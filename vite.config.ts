@@ -56,6 +56,12 @@ export default defineConfig(({ mode }) => {
   ] : [],
   optimizeDeps: { entries: ['index.html'] },
   server: {
+    proxy: {
+      '/api/ai': {
+        target: process.env.VITE_AI_SERVER_URL || 'http://127.0.0.1:4174',
+        changeOrigin: true,
+      },
+    },
     watch: { ignored: ['**/research/**', '**/.npm-cache/**', '**/test-results/**', '**/docs/**'] },
   },
   }

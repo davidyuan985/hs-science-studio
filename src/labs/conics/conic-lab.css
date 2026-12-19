@@ -1,0 +1,164 @@
+.conic-lab {
+  background: #f9fbf8;
+  border: 1px solid #d5e2dc;
+  border-radius: 14px;
+  padding: 12px;
+  margin: 12px 0;
+  color: #1d3632;
+}
+
+.conic-lab-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.conic-lab-head strong {
+  font-size: 0.95rem;
+  color: #114d3d;
+}
+
+.conic-lab-badge {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #e4f4ee;
+  color: #126a54;
+}
+
+.conic-lab-badge.is-tangent {
+  background: #e7eefb;
+  color: #2f57b4;
+}
+
+.conic-lab-badge.is-disjoint {
+  background: #fcebe0;
+  color: #b44f12;
+}
+
+.conic-lab-board {
+  width: 100%;
+  height: 300px;
+  background: #ffffff;
+  border: 1px solid #dce6e1;
+  border-radius: 10px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.conic-lab-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.conic-lab-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: #2d4c46;
+}
+
+.conic-lab-slider-top {
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+
+.conic-lab-slider input[type='range'] {
+  width: 100%;
+  accent-color: #14785f;
+}
+
+.conic-lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.conic-lab-actions button {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid #cad9d2;
+  background: #ffffff;
+  color: #1c4c40;
+  cursor: pointer;
+}
+
+.conic-lab-actions button:hover {
+  background: #eef6f2;
+}
+
+.conic-lab-actions button[aria-pressed='true'] {
+  background: #14785f;
+  border-color: #14785f;
+  color: #ffffff;
+}
+
+.conic-lab-algebra {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #dce6e1;
+  font-size: 0.85rem;
+  display: grid;
+  gap: 6px;
+}
+
+.conic-lab-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 6px;
+}
+
+.conic-lab-metric {
+  background: #f2f7f4;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.conic-lab-metric small {
+  display: block;
+  font-size: 0.72rem;
+  color: #4f6f67;
+}
+
+.conic-lab-metric strong {
+  font-size: 0.88rem;
+  color: #114335;
+  font-variant-numeric: tabular-nums;
+}
+
+.conic-lab-warn {
+  margin: 4px 0 0;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: #fff3e6;
+  color: #8c3f0a;
+  font-size: 0.82rem;
+}
+
+.conic-lab-proof {
+  margin: 4px 0 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f0f5fc;
+  color: #203d6e;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 520px) {
+  .conic-lab-board {
+    height: 250px;
+  }
+}

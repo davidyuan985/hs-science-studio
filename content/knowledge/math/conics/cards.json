@@ -1,0 +1,429 @@
+[
+  {
+    "id": "math-conic-axes",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "axes",
+    "title": "椭圆 · 哪个数是半轴，哪个是焦距",
+    "chapter": "选择性必修一 3.1 椭圆",
+    "stage": 0,
+    "formulas": [
+      "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\quad(a>b>0)",
+      "a^2=b^2+c^2",
+      "e=\\frac{c}{a}\\in(0,1)"
+    ],
+    "intuition": "把绳长固定为 2a、两端固定在相距 2c 的两焦点上。动点走到上顶点 (0,b) 时，到两焦点距离相等各为 a，形成直角边为 b、c、斜边为 a 的直角三角形。",
+    "boundaries": [
+      "只有 0<c<a 时轨迹才是椭圆；c=0 退化为圆，c=a 退化为线段。",
+      "标准方程分母是平方量 a² 与 b²，焦点坐标是 ±c，焦距是 2c。"
+    ],
+    "commonMistakes": [
+      "把焦距 2c 直接当成半焦距 c。",
+      "把 b²=a²-c² 错写成 b²=a²+c²（混淆椭圆与双曲线的最大量）。",
+      "把分母中的 a² 直接读作半长轴 a。"
+    ],
+    "prerequisites": ["root"],
+    "errorTags": ["conic.geometry"],
+    "example": {
+      "prompt": "横放的标准椭圆半长轴 a=5，半焦距 c=3，求半短轴 b 与离心率 e。",
+      "steps": [
+        "由椭圆基本关系 b²=a²-c²=25-9=16，取正根得 b=4。",
+        "由离心率定义 e=c/a=3/5=0.6。"
+      ],
+      "answer": "b=4，e=0.6",
+      "check": {
+        "kind": "ellipse_b",
+        "params": { "a": 5, "c": 3 },
+        "expected": 4
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "ellipse", "a": 5, "c": 3 }
+  },
+  {
+    "id": "math-conic-ellipse",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "ellipse",
+    "title": "椭圆为什么有两个焦点",
+    "chapter": "选择性必修一 3.1 椭圆定义",
+    "stage": 3,
+    "formulas": [
+      "|PF_1|+|PF_2|=2a\\quad(2a>|F_1F_2|=2c)",
+      "e=\\frac{c}{a}"
+    ],
+    "intuition": "两个图钉拉开越远（e 越接近 1），同样的绳长被横向拉得越扁；两个图钉靠在一起（e=0），椭圆就恢复成圆。",
+    "boundaries": [
+      "定义要求 2a>2c；若 2a=2c 只剩线段 F₁F₂，若 2a<2c 无轨迹。"
+    ],
+    "commonMistakes": [
+      "误以为动点移动时 |PF₁| 与 |PF₂| 分别不变；不变的是两者之和 2a。"
+    ],
+    "prerequisites": ["axes"],
+    "errorTags": ["conic.geometry"],
+    "example": {
+      "prompt": "椭圆上一点 P 到左焦点距离 |PF₁|=3，椭圆长轴长 2a=10，求 |PF₂|。",
+      "steps": [
+        "利用定义 |PF₁|+|PF₂|=2a=10。",
+        "解得 |PF₂|=10-3=7。"
+      ],
+      "answer": "|PF₂|=7",
+      "check": {
+        "kind": "ellipse_pf2",
+        "params": { "twoA": 10, "pf1": 3 },
+        "expected": 7
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "ellipse", "a": 5, "c": 3 }
+  },
+  {
+    "id": "math-conic-focus26",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "focus26",
+    "title": "椭圆 · 焦点和离心率给了哪两把钥匙",
+    "chapter": "选择性必修一 3.1 椭圆标准方程",
+    "stage": 1,
+    "formulas": [
+      "c=|OF|,\\quad a=\\frac{c}{e},\\quad b^2=a^2-c^2"
+    ],
+    "intuition": "焦点位置同时定下“长轴方向”和 c 的值；离心率 e=c/a 是比例尺，让你立刻算出 a，再用直角三角形补出 b²。",
+    "boundaries": [
+      "先判断焦点在 x 轴还是 y 轴，确定哪一个坐标项下面放较大的分母 a²。"
+    ],
+    "commonMistakes": [
+      "直接写 x²/a+y²/b=1，忘了对半轴平方。",
+      "把焦点 (-2,0) 中的负号带进 c（距离量 c 必须取正）。"
+    ],
+    "prerequisites": ["axes"],
+    "errorTags": ["conic.geometry", "conic.setup"],
+    "example": {
+      "prompt": "横放的标准椭圆左焦点 (-2,0)，离心率 e=1/2，求标准方程中的 x² 与 y² 分母。",
+      "steps": [
+        "左焦点给出 c=2。",
+        "由 e=c/a=1/2 得 a=4，故 a²=16。",
+        "由 b²=a²-c²=16-4=12。"
+      ],
+      "answer": "a²=16，b²=12（方程 x²/16+y²/12=1）",
+      "check": {
+        "kind": "ellipse_b2_from_ce",
+        "params": { "c": 2, "e": 0.5 },
+        "expected": 12
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "ellipse", "a": 4, "c": 2 }
+  },
+  {
+    "id": "math-conic-point24",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "point24",
+    "title": "椭圆 · 已知曲线上的点就代进去",
+    "chapter": "选择性必修一 3.1 椭圆方程求解",
+    "stage": 1,
+    "formulas": [
+      "\\frac{x_0^2}{a^2}+\\frac{y_0^2}{b^2}=1"
+    ],
+    "intuition": "标准方程就像入场规则。优先代入含 0 的顶点坐标，能一次消掉一个未知分母，再把第二个点代入解剩余参数。",
+    "boundaries": [
+      "代入坐标时先确认横纵轴方向；若长轴方向未知，需设 mx²+ny²=1（m>0,n>0,m≠n）避免漏解。"
+    ],
+    "commonMistakes": [
+      "忘记对代入点的纵坐标平方（例如 y=1/2b 时纵坐标项是 1/4 而不是 1/2）。"
+    ],
+    "prerequisites": ["focus26"],
+    "errorTags": ["conic.setup", "conic.geometry"],
+    "example": {
+      "prompt": "横放的标准椭圆过 (0,2) 和 (3,1)，求 a²。",
+      "steps": [
+        "代入 (0,2) 得 4/b²=1，故 b²=4。",
+        "代入 (3,1) 得 9/a²+1/4=1，即 9/a²=3/4。",
+        "解得 a²=12。"
+      ],
+      "answer": "a²=12",
+      "check": {
+        "kind": "ellipse_a2_from_point",
+        "params": { "b": 2, "px": 3, "py": 1 },
+        "expected": 12
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "ellipse", "a": 3.46, "c": 2.83 }
+  },
+  {
+    "id": "math-conic-corner25",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "corner25",
+    "title": "椭圆 · 两个顶点之间的斜线",
+    "chapter": "选择性必修一 3.1 椭圆几何条件翻译",
+    "stage": 1,
+    "formulas": [
+      "|AB|^2=a^2+b^2",
+      "\\frac{b^2}{a^2}=1-e^2"
+    ],
+    "intuition": "下顶点 (0,-b) 与右顶点 (a,0) 沿坐标轴围成直角三角形，其连线长度平方直接给出 a²+b²，再配合 e²=1-b²/a² 可按份数拆分。",
+    "boundaries": [
+      "注意区分“下顶点到右顶点距离 √(a²+b²)”与“焦点到上顶点距离 a”。"
+    ],
+    "commonMistakes": [
+      "把 a²+b²=20 且 b²=a²/4 算成 b²=5（漏算了 b² 自身占 1 份，总共 5 份）。"
+    ],
+    "prerequisites": ["point24"],
+    "errorTags": ["conic.geometry", "conic.setup"],
+    "example": {
+      "prompt": "横放的标准椭圆离心率 e=2√2/3，下顶点到右顶点距离为 √10，求 a² 与 b²。",
+      "steps": [
+        "由顶点距离得 a²+b²=10。",
+        "由 b²/a²=1-e²=1-8/9=1/9，得 a²=9b²。",
+        "代入 10b²=10，得 b²=1，a²=9。"
+      ],
+      "answer": "a²=9，b²=1",
+      "check": {
+        "kind": "ellipse_corner",
+        "params": { "dist2": 10, "e2_num": 8, "e2_den": 9 },
+        "expected": 9
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "ellipse", "a": 3, "c": 2.83 }
+  },
+  {
+    "id": "math-conic-hyper",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "hyper",
+    "title": "双曲线 · 先辨认哪个量最大",
+    "chapter": "选择性必修一 3.2 双曲线",
+    "stage": 1,
+    "formulas": [
+      "\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\quad(a>0,b>0)",
+      "c^2=a^2+b^2",
+      "e=\\frac{c}{a}=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}>1"
+    ],
+    "intuition": "双曲线中焦点比顶点离中心更远，所以斜边是 c 而不是 a；虚轴长 2b 与实轴长 2a 的比值直接决定了开口张开程度与离心率。",
+    "boundaries": [
+      "双曲线不要求 a>b；只有 c 一定大于 a 和 b，且 e>1。"
+    ],
+    "commonMistakes": [
+      "沿用椭圆公式写成 c²=a²-b² 或 e<1。",
+      "把实轴长 2a 与虚轴长 2b 的比忘平方就直接加 1。"
+    ],
+    "prerequisites": ["axes"],
+    "errorTags": ["conic.geometry"],
+    "example": {
+      "prompt": "双曲线虚轴长是实轴长的 √7 倍，求 e²。",
+      "steps": [
+        "由 2b/2a=√7 得 b/a=√7，(b/a)²=7。",
+        "由双曲线公式 e²=1+(b/a)²=1+7=8。"
+      ],
+      "answer": "e²=8（e=2√2）",
+      "check": {
+        "kind": "hyper_e2",
+        "params": { "ratio2": 7 },
+        "expected": 8
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "hyperbola", "a": 2, "c": 3 }
+  },
+  {
+    "id": "math-conic-standard",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "standard",
+    "title": "双曲线 · 系数怎么跑到分母下面",
+    "chapter": "选择性必修一 3.2 双曲线标准型",
+    "stage": 1,
+    "formulas": [
+      "mx^2-ny^2=1\\iff \\frac{x^2}{1/m}-\\frac{y^2}{1/n}=1",
+      "\\frac{b^2}{a^2}=\\frac{1/n}{1/m}=\\frac{m}{n}"
+    ],
+    "intuition": "把乘 m 改成除以 1/m，右边保持为 1 就能直接读出正项分母 a² 与负项分母 b²；分母越大，对应半轴越长。",
+    "boundaries": [
+      "若方程为 ny²-mx²=1，则焦点在 y 轴上，正项分母仍是 a²，负项分母是 b²。"
+    ],
+    "commonMistakes": [
+      "看到 4x²-9y²=1 直接把 a² 读成 4、b² 读成 9，导致 b²/a² 倒置。"
+    ],
+    "prerequisites": ["hyper"],
+    "errorTags": ["conic.setup", "conic.geometry"],
+    "example": {
+      "prompt": "双曲线 4x²-9y²=1，求 b²/a²。",
+      "steps": [
+        "化标准型：x²/(1/4)-y²/(1/9)=1。",
+        "正项分母 a²=1/4，负项分母 b²=1/9。",
+        "计算 b²/a²=(1/9)÷(1/4)=4/9。"
+      ],
+      "answer": "b²/a²=4/9",
+      "check": {
+        "kind": "hyper_std_ratio",
+        "params": { "m": 4, "n": 9 },
+        "expected": 0.4444444444
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "hyperbola", "a": 2.5, "c": 3.5 }
+  },
+  {
+    "id": "math-conic-parabola",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "parabola",
+    "title": "抛物线 · 没有平方的字母指向哪边",
+    "chapter": "选择性必修一 3.3 抛物线",
+    "stage": 1,
+    "formulas": [
+      "y^2=2px\\Rightarrow F\\left(\\frac{p}{2},0\\right),\\; x=-\\frac{p}{2}",
+      "x^2=2py\\Rightarrow F\\left(0,\\frac{p}{2}\\right),\\; y=-\\frac{p}{2}",
+      "|PF|=d(P,\\text{准线})"
+    ],
+    "intuition": "抛物线上的每一点到焦点的距离都严格等于到准线的垂线段长度；哪一个字母是一次项（没平方），开口与焦点就在哪条坐标轴上。",
+    "boundaries": [
+      "定义中 p>0 表示焦点到准线的距离，不是焦点坐标；焦点坐标要再除以 2 取 p/2。"
+    ],
+    "commonMistakes": [
+      "把 y²=12x 的焦点误写成 (6,0)（忘了再除以 2）。",
+      "把 x²=12y 的焦点误放在 x 轴上。"
+    ],
+    "prerequisites": ["balance"],
+    "errorTags": ["conic.geometry", "conic.setup"],
+    "example": {
+      "prompt": "抛物线 x²=12y 的焦点纵坐标是多少？",
+      "steps": [
+        "没有平方的是 y 且系数为正，开口向上，焦点在 y 轴正半轴。",
+        "由 2p=12 得 p=6，焦点纵坐标为 p/2=3。"
+      ],
+      "answer": "(0, 3)",
+      "check": {
+        "kind": "parabola_focus",
+        "params": { "twoP": 12 },
+        "expected": 3
+      }
+    },
+    "labMode": "focus-eccentricity",
+    "labPreset": { "curve": "parabola", "p": 2 }
+  },
+  {
+    "id": "math-conic-lineConic",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "lineConic",
+    "title": "直线与椭圆联立 · 先消元再看判别式 Δ",
+    "chapter": "选择性必修一 3.1.2 直线与椭圆位置关系",
+    "stage": 1,
+    "formulas": [
+      "3x^2+4y^2=12,\\; y=kx+m \\Rightarrow (3+4k^2)x^2+8kmx+4(m^2-3)=0",
+      "\\Delta=b^2-4ac=48(3+4k^2-m^2)"
+    ],
+    "intuition": "把直线 y=kx+m 代入椭圆方程，等价于只保留交点的横坐标。二次方程有几个实根，几何上直线就穿过椭圆几次。",
+    "boundaries": [
+      "Δ>0 相交（2 个不同交点）；Δ=0 相切（1 个交点）；Δ<0 相离（无交点）。",
+      "对含双曲线/抛物线的联立，还要单独检查二次项系数是否为 0（可能退化成一次方程，仅 1 个交点）。"
+    ],
+    "commonMistakes": [
+      "展开 4(kx+m)² 时漏掉交叉项 8kmx。",
+      "写完韦达定理就往下算弦长或定值，忘记先验 Δ>0。"
+    ],
+    "prerequisites": ["focus26"],
+    "errorTags": ["conic.setup", "conic.discriminant"],
+    "example": {
+      "prompt": "椭圆 x²/4+y²/3=1 与直线 y=x+m 联立，求 Δ 表达式及相切时的 m²。",
+      "steps": [
+        "椭圆去分母得 3x²+4y²=12，代入 y=x+m 得 7x²+8mx+4m²-12=0。",
+        "计算 Δ=(8m)²-4×7×(4m²-12)=48(7-m²)。",
+        "相切时 Δ=0，解得 m²=7。"
+      ],
+      "answer": "Δ=48(7-m²)，相切时 m²=7",
+      "check": {
+        "kind": "ellipse_line_m2",
+        "params": { "a2": 4, "b2": 3, "k": 1 },
+        "expected": 7
+      }
+    },
+    "labMode": "line-ellipse",
+    "labPreset": { "a2": 4, "b2": 3, "k": 1, "m": 0 }
+  },
+  {
+    "id": "math-conic-vietaChord",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "vietaChord",
+    "title": "韦达定理与弦长 · 设而不求算长度与面积",
+    "chapter": "选择性必修一 3.1.2 直线与圆锥曲线综合",
+    "stage": 3,
+    "formulas": [
+      "x_1+x_2=-\\frac{B}{A},\\quad x_1x_2=\\frac{C}{A}",
+      "|AB|=\\sqrt{1+k^2}\\,|x_1-x_2|=\\sqrt{1+k^2}\\sqrt{(x_1+x_2)^2-4x_1x_2}",
+      "S_{\\triangle OAB}=\\frac{1}{2}|AB|\\cdot\\frac{|m|}{\\sqrt{1+k^2}}=\\frac{1}{2}|m|\\,|x_1-x_2|"
+    ],
+    "intuition": "斜弦 AB 和水平投影 |x₁-x₂|、竖直投影 |k(x₁-x₂)| 构成直角三角形。只要知道两根和与积，就能绕开丑陋的根号直接求出斜弦长度和面积。",
+    "boundaries": [
+      "使用韦达定理前必须确认 Δ>0；若直线过原点或竖直，斜截式 y=kx+m 需另行讨论（x=m）。",
+      "计算 △OAB 面积时，弦长里的 √(1+k²) 会与点到直线距离分母 √(1+k²) 恰好抵消。"
+    ],
+    "commonMistakes": [
+      "把水平跨度 |x₁-x₂| 直接当成弦长 |AB|，漏乘 √(1+k²)。",
+      "写两根之和 -B/A 时漏掉负号。",
+      "把 (x₁-x₂)² 错写成 (x₁+x₂)²-2x₁x₂。"
+    ],
+    "prerequisites": ["lineConic"],
+    "errorTags": ["conic.vietaChord", "conic.discriminant"],
+    "example": {
+      "prompt": "斜率 k=1 的直线与椭圆相交，联立得 x₁+x₂=4，x₁x₂=3，求弦长 |AB|。",
+      "steps": [
+        "先算 (x₁-x₂)²=(x₁+x₂)²-4x₁x₂=16-12=4，故 |x₁-x₂|=2。",
+        "再乘斜率因子 √(1+k²)=√2，得 |AB|=2√2。"
+      ],
+      "answer": "2√2",
+      "check": {
+        "kind": "vieta_chord",
+        "params": { "k": 1, "sum": 4, "prod": 3 },
+        "expected": 2.8284271247
+      }
+    },
+    "labMode": "line-ellipse",
+    "labPreset": { "a2": 4, "b2": 3, "k": 1, "m": 1 }
+  },
+  {
+    "id": "math-conic-conicFixed",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "conicFixed",
+    "title": "定点与定值 · 先消参数猜位置，再用韦达证不变",
+    "chapter": "选择性必修一 第 3 章 圆锥曲线综合",
+    "stage": 4,
+    "formulas": [
+      "k\\cdot A(x,y)+B(x,y)=0 \\Rightarrow A(x,y)=0,\\; B(x,y)=0",
+      "k_{PA}\\cdot k_{PB}=-\\frac{b^2}{a^2}\\quad(\\text{过中心弦 }AB)"
+    ],
+    "intuition": "把参数 k 想象成转轴角度。拖动 k 时直线簇像扇子一样绕着一颗“图钉”旋转；代数上只要把方程按 k 归类，令 k 的系数为 0，参数就被锁死并露出定点坐标。",
+    "boundaries": [
+      "通过特例猜出的定点/定值不能代替证明，必须代回一般参数并结合韦达定理消参严格验证，同时交代 Δ>0 与斜率存在性。"
+    ],
+    "commonMistakes": [
+      "化简 y=kx+2k-1 时写错符号，把定点 (-2,-1) 误读成 (2,-1)。",
+      "证定值时只算了特殊值 k=0，没有给出一般化消参步骤。"
+    ],
+    "prerequisites": ["vietaChord"],
+    "errorTags": ["conic.invariant", "conic.vietaChord"],
+    "example": {
+      "prompt": "求直线 y=kx+2k-1 所过的定点，并计算椭圆 x²/4+y²/3=1 中过中心弦对应的斜率积定值 -b²/a²。",
+      "steps": [
+        "按参数 k 归类：k(x+2)-(y+1)=0。",
+        "令 x+2=0 且 y+1=0，得定点 (-2,-1)。",
+        "椭圆 a²=4、b²=3，斜率积定值为 -b²/a²=-3/4。"
+      ],
+      "answer": "定点 (-2,-1)，斜率积定值 -3/4",
+      "check": {
+        "kind": "slope_prod",
+        "params": { "a2": 4, "b2": 3 },
+        "expected": -0.75
+      }
+    },
+    "labMode": "fixed-invariant",
+    "labPreset": { "a2": 4, "b2": 3, "fx": -2, "fy": -1, "k": 0.5 }
+  }
+]

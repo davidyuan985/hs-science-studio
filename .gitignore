@@ -10,6 +10,8 @@ __pycache__/
 # Private student records & internal research notes (never publish!)
 docs/
 knowledge/
+!content/knowledge/
+!content/knowledge/**
 Gemini4neon-拾阶数学交接.md
 
 # Large release binaries & Android SDK / signing secrets (never publish keystore!)
@@ -34,5 +36,6 @@ research/*
 *.pem
 *.key
 .env*
+!.env.example
 /output/
 /my-materials/

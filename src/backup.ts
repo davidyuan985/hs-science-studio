@@ -5,7 +5,7 @@ import {units} from './units'
 import {courses} from './content'
 
 const format='shijie-progress'
-const keys=['math-last','normal-step','trial-stage','foundation-last',
+const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1',
  ...Array.from({length:5},(_,i)=>'lesson-path-'+i),
  ...Object.keys(foundations).map(id=>'base-v1-'+id),
  ...Object.keys(units).map(id=>'level-progress-'+id)]
@@ -28,6 +28,26 @@ function fields(v:unknown,tests:Record<string,(n:unknown)=>boolean>){
 function validateLocal(key:string,s:unknown){
  check(typeof s==='string' && keys.includes(key))
  if(key.endsWith('-last')){check(/^[\w-]{1,80}$/.test(s));return}
+ if(key==='adaptive-v1'){
+  const parsed=JSON.parse(s)
+  check(dict(parsed))
+  const tier=(v:unknown)=>typeof v==='string'&&['foundation','consolidation','challenge'].includes(v)
+  const tagKey=(k:string)=>['conic.geometry','conic.setup','conic.discriminant','conic.vietaChord','conic.invariant'].includes(k)
+  for(const [k,val] of Object.entries(parsed)){
+   if(k==='tierOverride')check(tier(val))
+   else if(k==='lastWrongTag')check(typeof val==='string'&&tagKey(val))
+   else if(k==='lastLessonId')check(typeof val==='string'&&/^[\w-]{1,80}$/.test(val))
+   else if(k==='helperOpens')check(int(val,1e6))
+   else if(k==='tags'){
+    check(dict(val))
+    for(const [tk,tv] of Object.entries(val)){
+     check(tagKey(tk))
+     fields(tv,{right:v=>int(v,1e6),wrong:v=>int(v,1e6),hints:v=>int(v,1e6),lastAt:v=>int(v,8640000000000000)})
+    }
+   }else check(false)
+  }
+  return
+ }
  if(key.startsWith('base-v1-')){
   fields(JSON.parse(s),{step:v=>int(v,3),round:v=>int(v,1e7),due:v=>int(v,8640000000000000),first:bool,recovered:bool,recent:bool})
   return

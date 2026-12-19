@@ -22,6 +22,9 @@ import {Live,type Model} from './Live'
 import {Enlarge} from './Visual'
 import {stageHints} from './mascotConfig'
 import {MascotCard} from './Mascot'
+import {SUBJECTS} from './platform/subjects'
+import {getEffectiveTier,readProfile} from './adaptive/profile'
+import {CompanionPanel} from './companion/CompanionPanel'
 function Chapter({link}:{link:(id:string)=>void}){
  const [i,go]=useState(()=>{try{return Math.min(10,Math.max(0,Number(storage.getItem('normal-step'))||0))}catch{return 0}})
  const step=sample.steps[i]
@@ -99,7 +102,9 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  return old?<a key={id} data-item={id} href={old.url}>{body}</a>:<button key={id} data-item={id} onClick={()=>choose(at,id)}>{body}</button>})}</section>})}
  <p className="note">选用 2024—2026 年真题。整题分值仅供参考，同一道题的分数不重复计算。阅读进度不代表掌握。建议始终用同一浏览器打开同一份文件。</p>
  <BackupPanel/>
+ <details><summary>高中多学科知识体系路线（数学已开放 · 物化生预留）</summary><div style={{display:'grid',gap:6,marginTop:6}}>{Object.values(SUBJECTS).map(s=><div key={s.id} style={{fontSize:'0.84rem',padding:'6px 8px',borderRadius:8,background:s.enabled?'#eef7f3':'#f4f6f8'}}><strong>{s.name}</strong> · {s.statusText}<br/><small>{s.description}</small></div>)}</div></details>
  <details><summary>模型来源与开源许可</summary><p>正弦定理、椭圆、割线和二面角取自 qzp001 的不变量动态模型实验室（gitcode.com/qzp001/gaoshu，8acf7a1，代码 Apache 2.0，文档 CC BY 4.0，creativecommons.org/licenses/by/4.0/）。正弦曲线来自一知未来 math-viz-demos（2c3a88d）。已调整手机排版、导航、说明和拖动轨迹。立体几何样章用 Three.js 投影。教学文字与教材例图对应，非教材原文。</p><pre>{apache+'\n'+mit+'\n'+three}</pre></details></>}
+ {!foundations[active]&&<CompanionPanel context={{lessonId:active||undefined,lessonTitle:m?.[0]||(active?title(active):'数学课程目录'),tier:getEffectiveTier(readProfile(),at)}} onJumpLesson={link}/>}
  {active&&path&&submenu>=0&&<div className="routebox routed"><small>{path[0]} · 第 {submenu+1} / {path[2].length} 节</small>
  {path[2][submenu+1]?<button className="jump" onClick={()=>link(path[2][submenu+1])}>本组下一节 · {mods[path[2][submenu+1]]?.[0]||title(path[2][submenu+1])} →</button>:<button className="jump" onClick={()=>choose(at)}>回到本组目录</button>}</div>}</main></div>
 }

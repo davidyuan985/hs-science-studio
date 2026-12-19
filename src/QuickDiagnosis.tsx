@@ -1,5 +1,9 @@
 import {useState} from 'react'
 import {foundations} from './foundations'
+import {CONIC_ERROR_TAGS,getLessonErrorTags} from './adaptive/errorTags'
+import {CONIC_PROBES} from './adaptive/probes'
+import {recordProbeResult} from './adaptive/profile'
+import type {ErrorTagId} from './platform/schema'
 // One prerequisite question after an error. No automatic placement.
 type Probe=[string,[string,string],number,string,string,string]
 const probes:Record<string,Probe>={
@@ -21,8 +25,27 @@ const probes:Record<string,Probe>={
  ratio:['除以 1/3，相当于乘多少？',['1/3','3'],1,'先确认分式上下各是哪一项，再乘倒数。','1 里面有 3 个三分之一，所以 1÷(1/3)＝3。','fraction']
 }
 const ids:Record<string,string>={dataTable:'group',classicProb:'part',subset:'strict',complement:'strict',sign:'strict',wind:'length',mirror:'length',hinge:'length',cone:'length',coordinates:'length',squareI:'imag',divideI:'imag',period:'input',rise:'input',sequence:'n',power:'n',sumDiff:'sum',seqSum:'sum',chance:'part',point24:'axes',corner25:'axes',focus26:'axes',lineConic:'axes',natural:'power',domain:'power',expMono:'mono',logOps:'logop',expBridge:'mono',expCross:'logop',rate:'line',reverse:'line',derivMono:'line',derivExt:'line',expectVal:'part',chiSquare:'group',vecNormal:'right',vietaChord:'axes',compFunc:'mono',seqSplit:'sum',seqShift:'sum',derivParam:'line',conicFixed:'axes',funcZero:'line',logicUse:'strict',quadIneq:'strict',amgm:'length',normalDist:'part',counting:'part',doubleAngle:'angle',commonTan:'line',circumSphere:'length',pyramid:'right',vecCoord:'right',special:'angle',standard:'ratio',hyper:'ratio',cancel:'ratio'}
-export function QuickDiagnosis({id,link}:{id:string;link:(id:string)=>void}){
+export function QuickDiagnosis({id,link,onTagFocus}:{id:string;link:(id:string)=>void;onTagFocus?:(tag:ErrorTagId)=>void}){
  const [choice,pick]=useState(-1)
+ const conicTags=getLessonErrorTags(id)
+ const [tagIdx,setTagIdx]=useState(0)
+ if(conicTags.length>0){
+  const activeTag=conicTags[Math.min(tagIdx,conicTags.length-1)]
+  const probe=CONIC_PROBES[activeTag]
+  const meta=CONIC_ERROR_TAGS[activeTag]
+  const answer=(k:number)=>{
+   pick(k)
+   recordProbeResult(activeTag,k===probe.correct)
+   onTagFocus?.(activeTag)
+  }
+  return <details className="probe" open><summary>精准错因定位 · {meta.shortLabel}</summary>
+   {conicTags.length>1&&<div className="tools" role="tablist" aria-label="切换排查维度">{conicTags.map((t,i)=><button key={t} type="button" role="tab" aria-selected={i===tagIdx} onClick={()=>{setTagIdx(i);pick(-1);onTagFocus?.(t)}}>{CONIC_ERROR_TAGS[t].shortLabel}</button>)}</div>}
+   <p>{probe.question}</p>
+   <div className="tools">{probe.options.map((s,k)=><button key={k} type="button" onClick={()=>answer(k)} aria-pressed={choice===k}>{s}</button>)}</div>
+   {choice>=0&&<><p className="explain">{choice===probe.correct?probe.yes:probe.no}</p>
+   {choice!==probe.correct&&id!==probe.target&&<button className="jump" type="button" onClick={()=>link(probe.target)}>先补这一步：{foundations[probe.target]?.name||meta.label} →</button>}</>}
+  </details>
+ }
  const probe=probes[ids[id]]
  if(!probe)return null
  const [ask,options,ok,yes,no,target]=probe

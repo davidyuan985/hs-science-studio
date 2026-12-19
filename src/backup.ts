@@ -5,7 +5,7 @@ import {units} from './units'
 import {courses} from './content'
 
 const format='shijie-progress'
-const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1',
+const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1','companion-chat-v1',
  ...Array.from({length:5},(_,i)=>'lesson-path-'+i),
  ...Object.keys(foundations).map(id=>'base-v1-'+id),
  ...Object.keys(units).map(id=>'level-progress-'+id)]
@@ -45,6 +45,19 @@ function validateLocal(key:string,s:unknown){
      fields(tv,{right:v=>int(v,1e6),wrong:v=>int(v,1e6),hints:v=>int(v,1e6),lastAt:v=>int(v,8640000000000000)})
     }
    }else check(false)
+  }
+  return
+ }
+ if(key==='companion-chat-v1'){
+  const parsed=JSON.parse(s)
+  check(dict(parsed))
+  const entries=Object.entries(parsed)
+  check(entries.length<=12)
+  for(const [cid,list] of entries){
+   check(/^[\w-]{1,80}$/.test(cid)&&Array.isArray(list)&&list.length<=24)
+   for(const item of list){
+    check(dict(item)&&(item.role==='user'||item.role==='assistant')&&typeof item.content==='string')
+   }
   }
   return
  }

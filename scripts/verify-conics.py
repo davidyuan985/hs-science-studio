@@ -60,20 +60,42 @@ def verify_card(card):
 
 
 def verify_coniclab_formulas():
-    # Symbolically verify ConicLab line-ellipse elimination and triangle area simplification.
-    x, k, m, a, b = sp.symbols("x k m a b", positive=True)
+    # Symbolically verify ConicLab line-conic elimination, triangle area, and central-chord slope product.
+    a, b, p = sp.symbols("a b p", positive=True)
     x_var, k_var, m_var = sp.symbols("x_var k_var m_var", real=True)
-    expr = sp.expand(b**2 * x_var**2 + a**2 * (k_var * x_var + m_var) ** 2 - a**2 * b**2)
-    A, B, C = sp.Poly(expr, x_var).all_coeffs()
-    assert sp.simplify(A - (b**2 + a**2 * k_var**2)) == 0
-    assert sp.simplify(B - (2 * a**2 * k_var * m_var)) == 0
-    assert sp.simplify(C - (a**2 * (m_var**2 - b**2))) == 0
+    # Ellipse
+    expr_e = sp.expand(b**2 * x_var**2 + a**2 * (k_var * x_var + m_var) ** 2 - a**2 * b**2)
+    Ae, Be, Ce = sp.Poly(expr_e, x_var).all_coeffs()
+    assert sp.simplify(Ae - (b**2 + a**2 * k_var**2)) == 0
+    assert sp.simplify(Be - (2 * a**2 * k_var * m_var)) == 0
+    assert sp.simplify(Ce - (a**2 * (m_var**2 - b**2))) == 0
+    # Hyperbola
+    expr_h = sp.expand(b**2 * x_var**2 - a**2 * (k_var * x_var + m_var) ** 2 - a**2 * b**2)
+    Ah, Bh, Ch = sp.Poly(expr_h, x_var).all_coeffs()
+    assert sp.simplify(Ah - (b**2 - a**2 * k_var**2)) == 0
+    assert sp.simplify(Bh - (-2 * a**2 * k_var * m_var)) == 0
+    assert sp.simplify(Ch - (-a**2 * (m_var**2 + b**2))) == 0
+    # Parabola y^2 = 2px
+    expr_p = sp.expand((k_var * x_var + m_var) ** 2 - 2 * p * x_var)
+    Ap, Bp, Cp = sp.Poly(expr_p, x_var).all_coeffs()
+    assert sp.simplify(Ap - k_var**2) == 0
+    assert sp.simplify(Bp - (2 * k_var * m_var - 2 * p)) == 0
+    assert sp.simplify(Cp - m_var**2) == 0
+    # Triangle area cancellation
     dx = sp.symbols("dx", positive=True)
     chord = sp.sqrt(1 + k_var**2) * dx
     dist = sp.Abs(m_var) / sp.sqrt(1 + k_var**2)
     area = sp.simplify(sp.Rational(1, 2) * chord * dist)
     assert sp.simplify(area - sp.Rational(1, 2) * sp.Abs(m_var) * dx) == 0
-    return "OK ConicLab symbolic formulas (A, B, C, S_OAB)"
+    # Central chord slope product: A=(x0,y0), B=(-x0,-y0), P=(x1,y1) on x^2/a^2 + y^2/b^2 = 1
+    x0, x1, y0, y1 = sp.symbols("x0 x1 y0 y1", real=True)
+    k_pa = (y1 - y0) / (x1 - x0)
+    k_pb = (y1 + y0) / (x1 + x0)
+    num_sub = sp.expand((y1 - y0) * (y1 + y0)).subs({y1**2: b**2 * (1 - x1**2 / a**2), y0**2: b**2 * (1 - x0**2 / a**2)})
+    den = sp.expand((x1 - x0) * (x1 + x0))
+    prod_sub = sp.simplify(num_sub / den)
+    assert sp.simplify(prod_sub - (-b**2 / a**2)) == 0
+    return "OK ConicLab symbolic formulas (ellipse/hyperbola/parabola, S_OAB, k_PA*k_PB=-b^2/a^2)"
 
 
 def main():

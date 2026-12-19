@@ -1,12 +1,55 @@
-import { useEffect, useState } from 'react'
-import { MessageCircle, RotateCcw, Send, Sparkles, X } from 'lucide-react'
-import { TIER_LABELS } from '../adaptive/profile'
-import { CONIC_ERROR_TAGS } from '../adaptive/errorTags'
-import { askCompanion, fetchCompanionStatus, generateStudioArtifact } from './api'
-import { AssistantMarkdown } from './AssistantMarkdown'
-import { StudioWidgets } from './StudioWidgets'
-import type { CompanionContext, CompanionSource, CompanionStatus, CompanionTurn, StudioResult } from './types'
+import {useEffect,useState} from 'react'
+import {MessageCircle,RotateCcw,Send,Sparkles,X} from 'lucide-react'
+import {storage} from '../storage'
+import {TIER_LABELS} from '../adaptive/profile'
+import {CONIC_ERROR_TAGS} from '../adaptive/errorTags'
+import {askCompanion,fetchCompanionStatus,generateStudioArtifact} from './api'
+import {AssistantMarkdown} from './AssistantMarkdown'
+import {StudioWidgets} from './StudioWidgets'
+import type {CompanionContext,CompanionSource,CompanionStatus,CompanionTurn,StudioResult} from './types'
 import './companion.css'
+
+const CHAT_STORE_KEY = 'companion-chat-v1'
+const MAX_LESSONS = 6
+const MAX_TURNS_PER_LESSON = 12
+
+type ChatStore = Record<string, CompanionTurn[]>
+
+function readChatStore(): ChatStore {
+  try {
+    const raw = storage.getItem(CHAT_STORE_KEY)
+    if (!raw) return {}
+    const parsed = JSON.parse(raw)
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? (parsed as ChatStore) : {}
+  } catch {
+    return {}
+  }
+}
+
+function saveLessonTurns(key: string, turns: CompanionTurn[]) {
+  try {
+    const store = readChatStore()
+    if (turns.length === 0) {
+      delete store[key]
+    } else {
+      const compact = turns.slice(-MAX_TURNS_PER_LESSON).map(t => ({
+        role: t.role,
+        content: t.content.slice(0, 3000),
+        ...(t.sources?.length ? { sources: t.sources.slice(0, 6) } : {}),
+      }))
+      delete store[key]
+      store[key] = compact
+      const keys = Object.keys(store)
+      while (keys.length > MAX_LESSONS) {
+        const oldest = keys.shift()
+        if (oldest) delete store[oldest]
+      }
+    }
+    storage.setItem(CHAT_STORE_KEY, JSON.stringify(store))
+  } catch {
+    // Ignore quota errors in restricted browsers.
+  }
+}
 
 const QUICK_PROMPTS = [
   '用直觉帮我理解这一节最核心的关系',
@@ -21,16 +64,21 @@ export function CompanionPanel({
   context: CompanionContext
   onJumpLesson?: (lessonId: string) => void
 }) {
+  const chatKey = context.lessonId || 'catalog'
   const [open, setOpen] = useState(false)
   const [tab, setTab] = useState<'chat' | 'studio'>('chat')
   const [status, setStatus] = useState<CompanionStatus>({ online: false, configured: false })
-  const [turns, setTurns] = useState<CompanionTurn[]>([])
+  const [turns, setTurns] = useState<CompanionTurn[]>(() => readChatStore()[chatKey] || [])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [noteText, setNoteText] = useState('')
   const [studioResult, setStudioResult] = useState<StudioResult | null>(null)
   const [studioLoading, setStudioLoading] = useState(false)
+
+  useEffect(() => {
+    setTurns(readChatStore()[chatKey] || [])
+  }, [chatKey])
 
   useEffect(() => {
     if (!open) return
@@ -48,6 +96,7 @@ export function CompanionPanel({
     setError('')
     const nextTurns: CompanionTurn[] = [...turns, { role: 'user', content: q }]
     setTurns(nextTurns)
+    saveLessonTurns(chatKey, nextTurns)
     setLoading(true)
     try {
       const res = await askCompanion({
@@ -56,7 +105,11 @@ export function CompanionPanel({
         context,
         externalNotes,
       })
-      setTurns(prev => [...prev, { role: 'assistant', content: res.answer, sources: res.sources }])
+      setTurns(prev => {
+        const updated: CompanionTurn[] = [...prev, { role: 'assistant', content: res.answer, sources: res.sources }]
+        saveLessonTurns(chatKey, updated)
+        return updated
+      })
     } catch (err) {
       setError(err instanceof Error ? err.message : '请求失败，请检查后端服务。')
     } finally {
@@ -115,6 +168,7 @@ export function CompanionPanel({
                   title="清空对话"
                   onClick={() => {
                     setTurns([])
+                    saveLessonTurns(chatKey, [])
                     setError('')
                   }}
                 >

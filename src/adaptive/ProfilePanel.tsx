@@ -36,7 +36,7 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
         {total > 0 ? `（已记录 ${total} 次作答）` : '（做圆锥曲线自测后自动积累）'}
       </summary>
       <div style={{ display: 'grid', gap: 8, marginTop: 10, fontSize: '0.84rem' }}>
-        <p style={{ margin: 0, color: '#395a52' }}>
+        <p style={{ margin: 0 }}>
           {TIER_LABELS[tier].tip}
           {profile.tierOverride ? '（当前为手动档位）' : '（当前由正确率与提示次数自动评估）'}
         </p>
@@ -46,7 +46,7 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
           const sum = (st?.right || 0) + (st?.wrong || 0)
           const pct = sum > 0 ? Math.round(((st?.right || 0) / sum) * 100) : 0
           return (
-            <div key={tag.id} style={{ background: '#f6faf8', border: '1px solid #d7e5de', borderRadius: 9, padding: '7px 10px' }}>
+            <div key={tag.id} className="profile-tag-card" style={{ border: '1px solid #d7e5de', borderRadius: 9, padding: '7px 10px' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
                 <strong>{tag.label}</strong>
                 <span>{sum > 0 ? `${st?.right || 0}/${sum}（${pct}%）` : '暂无记录'}</span>

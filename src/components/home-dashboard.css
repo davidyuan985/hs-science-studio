@@ -1013,12 +1013,157 @@ html[data-theme="dark"] .trial > header button:not(.outline-open):hover {
   border-color: #58a6ff;
   color: #ffffff;
 }
-/* 课程正文与可视化实验保持高对比白底卡片，公式与 JSXGraph 图表清晰 */
+/* 课程正文与可视化实验：暗色模式统一为 Primer 深色卡片，仅 SVG/JSXGraph 画布保留高对比浅底 */
 html[data-theme="dark"] .trial .leaf {
-  background: #fbfdfc;
-  color: #16342f;
+  background: #161b22;
+  border: 1px solid #30363d;
+  color: #e6edf3;
   border-radius: 18px;
   padding: 18px 20px;
+}
+html[data-theme="dark"] .trial .leaf small,
+html[data-theme="dark"] .trial .leaf .source,
+html[data-theme="dark"] .trial .leaf .examtag {
+  color: #9da7b3;
+}
+html[data-theme="dark"] .trial .leaf .examtag {
+  background: #21262d;
+  border: 1px solid #30363d;
+}
+html[data-theme="dark"] .trial .leaf h1,
+html[data-theme="dark"] .trial .leaf h2,
+html[data-theme="dark"] .trial .leaf h3 {
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf p {
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .adaptive-bar {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .adaptive-bar strong {
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .adaptive-tier-btns button:not([aria-pressed="true"]),
+html[data-theme="dark"] .trial .leaf .pathway button[aria-pressed="false"],
+html[data-theme="dark"] .trial .leaf .turns button:first-child,
+html[data-theme="dark"] .trial .leaf .choices button:not([aria-pressed="true"]) {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf input,
+html[data-theme="dark"] .trial .leaf textarea {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .reveal {
+  background: #1f2d29;
+  border: 1px solid #2e6051;
+  color: #7ee2be;
+}
+html[data-theme="dark"] .trial .leaf .jump {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #79c0ff;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-top: 8px;
+}
+html[data-theme="dark"] .trial .leaf .turns {
+  background: rgba(22, 27, 34, .92);
+}
+html[data-theme="dark"] .trial .leaf .la-block {
+  background: #0d1117;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .la-title { color: #e6edf3; }
+html[data-theme="dark"] .trial .leaf .la-body,
+html[data-theme="dark"] .trial .leaf .la-if,
+html[data-theme="dark"] .trial .leaf .la-then,
+html[data-theme="dark"] .trial .leaf .la-ask,
+html[data-theme="dark"] .trial .leaf .la-caption,
+html[data-theme="dark"] .trial .leaf .la-steps li,
+html[data-theme="dark"] .trial .leaf .la-list li,
+html[data-theme="dark"] .trial .leaf .la-claim,
+html[data-theme="dark"] .trial .leaf .la-flaw,
+html[data-theme="dark"] .trial .leaf .la-counter {
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .la-formulas .formula {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .la-proof,
+html[data-theme="dark"] .trial .leaf .la-solve {
+  background: #161b22;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .la-proof > summary,
+html[data-theme="dark"] .trial .leaf .la-solve > summary {
+  color: #79c0ff;
+}
+html[data-theme="dark"] .trial .leaf .la-answer,
+html[data-theme="dark"] .trial .leaf .la-note,
+html[data-theme="dark"] .trial .leaf .la-warn {
+  background: #1c2128;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .ep {
+  background: transparent;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .ep-item {
+  background: #0d1117;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .ep-title,
+html[data-theme="dark"] .trial .leaf .ep-prompt,
+html[data-theme="dark"] .trial .leaf .ep-sol,
+html[data-theme="dark"] .trial .leaf .ep-steps li,
+html[data-theme="dark"] .trial .leaf .ep-answer,
+html[data-theme="dark"] .trial .leaf .ep-conclusion {
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .ep-sol {
+  background: #161b22;
+  border-color: #30363d;
+}
+html[data-theme="dark"] .trial .leaf .ep-filter,
+html[data-theme="dark"] .trial .leaf .ep-opt,
+html[data-theme="dark"] .trial .leaf .ep-sol-btn,
+html[data-theme="dark"] .trial .leaf .ep-reset {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .ep-filter[aria-pressed="true"] {
+  background: #166b56;
+  border-color: #166b56;
+  color: #fff;
+}
+/* 保持 JSXGraph / SVG / iframe 数学图形为高对比浅底，避免坐标轴与公式线看不清 */
+html[data-theme="dark"] .trial .leaf .visual-panel,
+html[data-theme="dark"] .trial .leaf .conic-lab,
+html[data-theme="dark"] .trial .leaf iframe,
+html[data-theme="dark"] .trial .leaf svg[viewBox="0 0 340 220"] {
+  background: #fbfdfc;
+  color: #16342f;
+  border-radius: 14px;
+}
+/* 顶栏返回按钮补足内边距 */
+.trial header .top button:not(.theme-toggle):not(.outline-open) {
+  padding: 0 12px;
+  gap: 5px;
+  white-space: nowrap;
 }
 html[data-theme="dark"] .trial .hd-foot-note {
   color: #8b949e;

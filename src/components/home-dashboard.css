@@ -1093,7 +1093,7 @@ html[data-theme="dark"] .trial .hd-bank-panel .ep-reset:not(:disabled):hover {
   color: #ffffff;
 }
 html[data-theme="dark"] .trial .profile-panel,
-html[data-theme="dark"] .trial .backup-panel {
+html[data-theme="dark"] .trial .backup {
   background: #161b22;
   border: 1px solid #30363d;
   color: #c9d1d9;
@@ -1102,12 +1102,14 @@ html[data-theme="dark"] .trial .backup-panel {
 }
 html[data-theme="dark"] .trial .profile-panel p,
 html[data-theme="dark"] .trial .profile-panel small,
-html[data-theme="dark"] .trial .backup-panel p,
-html[data-theme="dark"] .trial .backup-panel small {
+html[data-theme="dark"] .trial .backup p,
+html[data-theme="dark"] .trial .backup small,
+html[data-theme="dark"] .trial .backup label {
   color: #c9d1d9;
 }
 html[data-theme="dark"] .trial .profile-panel strong,
-html[data-theme="dark"] .trial .profile-panel span {
+html[data-theme="dark"] .trial .profile-panel span,
+html[data-theme="dark"] .trial .backup strong {
   color: #e6edf3;
 }
 .profile-tag-card {
@@ -1119,7 +1121,7 @@ html[data-theme="dark"] .trial .profile-tag-card {
   color: #e6edf3;
 }
 html[data-theme="dark"] .trial .profile-panel summary,
-html[data-theme="dark"] .trial .backup-panel summary {
+html[data-theme="dark"] .trial .backup summary {
   color: #e6edf3;
 }
 

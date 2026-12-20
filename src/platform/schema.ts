@@ -37,6 +37,14 @@ export type KnowledgeExample = {
   }
 }
 
+/** 教材正文块：定义 / 定理 / 运算法则 / 可视化实验室 / 典型例题 */
+export type LessonSection =
+  | { kind: 'definition'; title: string; body: string; formulas?: string[] }
+  | { kind: 'theorem'; title: string; condition?: string; conclusion: string; proof?: string; formulas?: string[] }
+  | { kind: 'rule'; title: string; steps: string[]; warning?: string }
+  | { kind: 'lab'; title: string; caption?: string }
+  | { kind: 'example'; title: string; prompt: string; steps: string[]; answer: string }
+
 export type KnowledgeCard = {
   id: string
   subject: SubjectId
@@ -52,6 +60,8 @@ export type KnowledgeCard = {
   prerequisites: string[]
   errorTags: ErrorTagId[]
   example: KnowledgeExample
+  /** 教材正文：按定义 → 实验 → 定理 → 法则 → 例题组织的讲解块 */
+  sections?: LessonSection[]
   labMode?: 'line-ellipse' | 'focus-eccentricity' | 'fixed-invariant'
   labPreset?: Record<string, number | string>
   externalSources?: ExternalSource[]

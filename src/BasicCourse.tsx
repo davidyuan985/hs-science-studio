@@ -24,6 +24,7 @@ import {
 import { courses } from './content'
 import type { State, Update } from './course'
 import { Text, Formula, QuizBox } from './ui'
+import { BRAND } from './platform/brand'
 import Venn from './Venn'
 import './style.css'
 const Graph = lazy(() => import('./Graph'))
@@ -67,7 +68,7 @@ export function BasicCourse({ initial }: { initial: Progress }) {
     notify('')
     window.scrollTo(0, 0)
     remember(c.id)
-    document.title = s.title + ' · 拾阶数学'
+    document.title = s.title + ' · ' + BRAND.name
   }, [key])
   function go(id: string, step?: string, from = '') {
     if (from && step === s.id) window.scrollTo(0, 0)
@@ -150,9 +151,9 @@ export function BasicCourse({ initial }: { initial: Progress }) {
         <div className="wrap top">
           <div className="brand">
             <Mark />
-            拾阶数学
+            {BRAND.name}
           </div>
-          <span className="tag">全国Ⅰ卷·2027</span>
+          <span className="tag">{BRAND.subtitle}</span>
           <div className="actions">
             <a href={homeUrl} className="exp-link">
               课程目录

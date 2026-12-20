@@ -1,0 +1,188 @@
+import {useEffect,useMemo,useRef,useState} from 'react'
+import {X,Search} from 'lucide-react'
+import {groups,mods,paths} from '../catalogData'
+import {foundations} from '../foundations'
+import {units} from '../units'
+import {courses} from '../content'
+import {parts} from '../courseParts'
+import {knowledgeCards} from '../platform/knowledge'
+import {SUBJECTS} from '../platform/subjects'
+import {BRAND} from '../platform/brand'
+import {badge,title as lessonTitle} from '../Foundation'
+import {bands} from '../Focus'
+import './outline.css'
+
+/** 难度档位参考徽章：0～40、40～60 … */
+export const bandLabel=(stage:number)=>bands[Math.min(Math.max(stage,0),bands.length-1)]??bands[0]
+
+/** 有可视化实验室的课时：互动模型（mods）或圆锥曲线三联动实验（labMode）。 */
+const labIds=new Set<string>([
+ ...Object.keys(mods),
+ ...knowledgeCards.filter(card=>!!card.labMode).map(card=>card.lessonId),
+])
+
+/** 有结构化教材正文的课时 ID */
+const articleIds=new Set<string>(knowledgeCards.filter(card=>(card.sections?.length??0)>0).map(card=>card.lessonId))
+
+/** 已经登记进 groups 的课时 ID */
+const grouped=new Set<string>(groups.flatMap(secList=>secList.flatMap(([,ids])=>ids)))
+
+export type OutlineEntry={
+ id:string
+ name:string
+ module:string
+ stage:number
+ lab:boolean
+ article:boolean
+}
+export type OutlineGroup={module:string;entries:OutlineEntry[]}
+
+let cache:OutlineGroup[]|null=null
+
+/** 课时标题：模型 → 基础课 → 进阶课 → 旧版基础课 → 专题页 → Foundation 兜底 */
+function nameOf(id:string){
+ const fromCourse=courses.find(course=>course.id===id)?.title
+ const fromPart=parts.find(part=>part[0]===id)?.[1]
+ return mods[id]?.[0]||foundations[id]?.name||units[id]?.name||fromCourse||fromPart||lessonTitle(id)||id
+}
+
+/**
+ * 汇总 groups / courses / parts / foundations / units / mods / knowledge / paths，
+ * 按「知识模块」把全书课时聚合起来，不按分数段截断。
+ */
+export function buildOutline():OutlineGroup[]{
+ if(cache)return cache
+ const entries=new Map<string,OutlineEntry>()
+ const add=(id:string,module:string,stage:number)=>{
+  if(entries.has(id))return
+  const name=nameOf(id)
+  const level=mods[id]?stage:foundations[id]?.stage??units[id]?.stage??stage
+  entries.set(id,{id,name,module,stage:level,lab:labIds.has(id),article:articleIds.has(id)})
+ }
+ // 目录里已有的模块顺序与档位
+ groups.forEach((secList,stage)=>{
+  for(const [module,ids] of secList)for(const id of ids)add(id,module,stage)
+ })
+ // paths 里出现、但 groups 没有登记的专题课时
+ for(const list of paths)for(const [, ,ids] of list)for(const id of ids)if(!grouped.has(id))add(id,'换元与探究专题',3)
+ // 只出现在知识卡里的课时
+ for(const card of knowledgeCards)if(!entries.has(card.lessonId))add(card.lessonId,card.module,card.stage)
+ // 同名模块合并到一起
+ const order:string[]=[]
+ const merged=new Map<string,OutlineEntry[]>()
+ for(const entry of entries.values()){
+  const bucket=merged.get(entry.module)
+  if(bucket)bucket.push(entry)
+  else{merged.set(entry.module,[entry]);order.push(entry.module)}
+ }
+ cache=order.map(module=>({module,entries:merged.get(module)!}))
+ return cache
+}
+
+type Props={
+ open:boolean
+ onClose:()=>void
+ onJump:(id:string)=>void
+}
+
+/**
+ * 「全书总目录」抽屉：顶部学科栏 + 搜索 + 仅看含实验室 + 按知识模块列出全书课时。
+ * 点某一节直接跳到该课时，并关闭抽屉。
+ */
+export function OutlineDrawer({open,onClose,onJump}:Props){
+ const [query,setQuery]=useState('')
+ const [labOnly,setLabOnly]=useState(false)
+ const closeRef=useRef<HTMLButtonElement>(null)
+ const lastFocus=useRef<Element|null>(null)
+ const outline=useMemo(()=>buildOutline(),[])
+
+ useEffect(()=>{
+  if(!open)return
+  lastFocus.current=document.activeElement
+  const prevOverflow=document.body.style.overflow
+  document.body.style.overflow='hidden'
+  closeRef.current?.focus()
+  const key=(e:KeyboardEvent)=>{if(e.key==='Escape')onClose()}
+  window.addEventListener('keydown',key)
+  return ()=>{
+   window.removeEventListener('keydown',key)
+   document.body.style.overflow=prevOverflow
+   const back=lastFocus.current
+   if(back instanceof HTMLElement)back.focus()
+  }
+ },[open,onClose])
+
+ const q=query.trim().toLowerCase()
+
+ const sections=useMemo(()=>outline
+  .map(({module,entries})=>({module,entries:entries
+   .map(entry=>({...entry,status:badge(entry.id)}))
+   .filter(entry=>{
+    if(labOnly&&!entry.lab)return false
+    if(!q)return true
+    const hay=[entry.name,module,entry.id,entry.status].join(' ').toLowerCase()
+    return q.split(/\s+/).every(token=>token==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(token))
+   })}))
+  .filter(section=>section.entries.length>0),[outline,labOnly,q])
+
+ const total=outline.reduce((n,group)=>n+group.entries.length,0)
+ const shown=sections.reduce((n,group)=>n+group.entries.length,0)
+
+ if(!open)return null
+
+ return <div className="outline-mask" role="presentation" onClick={e=>{if(e.target===e.currentTarget)onClose()}}>
+  <aside className="outline-drawer" role="dialog" aria-modal="true" aria-label="全书总目录">
+   <header className="outline-top">
+    <div>
+     <b>全书总目录</b>
+     <small>{BRAND.name} · {BRAND.subtitle}</small>
+    </div>
+    <button type="button" className="outline-close" aria-label="关闭总目录" onClick={onClose} ref={closeRef}><X size={20}/></button>
+   </header>
+
+   <div className="outline-subjects" aria-label="学科">
+    {Object.values(SUBJECTS).map(s=><span key={s.id} aria-current={s.enabled?'true':undefined} className={'outline-subject'+(s.enabled?' on':'')}>
+     {s.shortName}{s.enabled?' · 已开放':' · 预留'}
+    </span>)}
+   </div>
+
+   <div className="outline-tools">
+    <label className="outline-search">
+     <Search size={16} aria-hidden="true"/>
+     <input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜索课时、模块或关键词，如：椭圆、韦达、导数" aria-label="搜索总目录"/>
+     {query&&<button type="button" aria-label="清空搜索" onClick={()=>setQuery('')}>×</button>}
+    </label>
+    <label className="outline-labfilter">
+     <input type="checkbox" checked={labOnly} onChange={e=>setLabOnly(e.target.checked)}/>
+     仅看含实验室
+    </label>
+   </div>
+
+   <p className="outline-count" role="status">共 {total} 节，当前显示 {shown} 节 · 点任一节直接进入</p>
+
+   <div className="outline-scroll">
+    {sections.length===0&&<p className="outline-empty">没有匹配的课时。试试“椭圆”“数列”“导数”，或取消“仅看含实验室”。</p>}
+    {sections.map(({module,entries})=><section key={module} className="outline-module">
+     <h3>{module}<span>{entries.length}</span></h3>
+     <ul>
+      {entries.map(entry=><li key={entry.id}>
+       <button type="button" data-item={entry.id} onClick={()=>{onJump(entry.id);onClose()}}>
+        <span className="outline-name">{entry.name}</span>
+        <span className="outline-tags">
+         <i className="outline-band" title="难度参考">{bandLabel(entry.stage)}</i>
+         {entry.article&&<i className="outline-text">正文</i>}
+         {entry.lab&&<i className="outline-lab">实验室</i>}
+         {entry.status&&<i className="outline-status">{entry.status}</i>}
+        </span>
+       </button>
+      </li>)}
+     </ul>
+    </section>)}
+   </div>
+
+   <footer className="outline-foot"><small>进度与自测记录只保存在本机浏览器。阅读进度不代表掌握。</small></footer>
+  </aside>
+ </div>
+}
+
+export default OutlineDrawer

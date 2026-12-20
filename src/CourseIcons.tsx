@@ -1,10 +1,18 @@
+/**
+ * 品牌标记：一本摊开的几何书本。
+ * 只用几何图形表达“书页 + 书脊”，不带任何文字或旧标识。
+ */
 export function Mark() {
   return (
-    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden>
-      <rect width="40" height="40" rx="13" fill="#16755e" />
-      <circle cx="13" cy="12" r="4.2" fill="#ffd57e" />
-      <path d="M8 29V21H16V16H23V10H31V29Z" fill="#edfff3" />
-      <path d="M15 29L31 17V29Z" fill="#93d6ad" />
+    <svg width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="数理自学实验室">
+      <rect width="40" height="40" rx="12" fill="#16755e" />
+      <g fill="none" stroke="#edfff3" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20 14.2V29.4" />
+        <path d="M20 14.2C17.4 12.4 14.2 11.6 10.6 11.6V26.6C14.2 26.6 17.4 27.4 20 29.4" />
+        <path d="M20 14.2C22.6 12.4 25.8 11.6 29.4 11.6V26.6C25.8 26.6 22.6 27.4 20 29.4" />
+      </g>
+      <circle cx="14.6" cy="18.6" r="1.6" fill="#ffd57e" />
+      <circle cx="25.4" cy="21.8" r="1.6" fill="#93d6ad" />
     </svg>
   )
 }

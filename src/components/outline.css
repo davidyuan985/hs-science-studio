@@ -1,0 +1,151 @@
+/* 「全书总目录」抽屉 */
+
+.outline-mask{
+  position:fixed;inset:0;z-index:70;
+  display:flex;justify-content:flex-end;
+  background:rgba(14,38,34,.42);
+  backdrop-filter:blur(2px);
+  animation:outline-fade .16s ease-out;
+}
+@keyframes outline-fade{from{opacity:0}to{opacity:1}}
+
+.outline-drawer{
+  display:flex;flex-direction:column;
+  width:min(430px,94vw);height:100dvh;max-height:100dvh;
+  background:#fbfdfc;color:#203833;
+  border-left:1px solid #d6e6df;
+  box-shadow:-8px 0 28px rgba(15,52,45,.16);
+  animation:outline-slide .2s ease-out;
+  text-align:left;
+}
+@keyframes outline-slide{from{transform:translateX(22px);opacity:.6}to{transform:none;opacity:1}}
+
+/* —— 顶部 —— */
+.outline-top{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:14px 16px 10px;border-bottom:1px solid #e3ece8;background:#fff;
+}
+.outline-top b{display:block;font-size:18px;font-weight:800;letter-spacing:.02em;color:#123f35}
+.outline-top small{display:block;margin-top:3px;font-size:12px;color:#6c7d76}
+.outline-drawer .outline-close{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;min-height:44px;padding:0;border-radius:12px;
+  border:1px solid #d7e5df;background:#f2f8f5;color:#1e564a;
+}
+.outline-drawer .outline-close:not(:disabled):hover{background:#e2f0ea;border-color:#bcdcd0;color:#0e4c3d}
+
+/* —— 学科栏 —— */
+.outline-subjects{
+  display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px 4px;
+}
+.outline-subject{
+  display:inline-flex;align-items:center;
+  font-size:12.5px;font-weight:650;line-height:1.5;padding:4px 11px;border-radius:999px;
+  background:#f1f4f6;color:#7b8b93;border:1px solid #e2e8ec;
+}
+.outline-subject.on{background:#166b56;border-color:#166b56;color:#fff}
+
+/* —— 搜索与过滤 —— */
+.outline-tools{display:grid;gap:8px;padding:8px 16px 4px}
+.outline-search{
+  display:flex;align-items:center;gap:7px;
+  border:1.5px solid #c9ded6;border-radius:13px;background:#fff;padding:3px 9px;color:#5d7a72;
+}
+.outline-search:focus-within{border-color:#15705b}
+.outline-search input{
+  flex:1;min-width:0;min-height:40px;border:none;outline:none;background:transparent;
+  font:inherit;font-size:14.5px;color:#1b3b45;
+}
+.outline-drawer .outline-search button{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  min-width:34px;min-height:34px;padding:0;border:none;border-radius:999px;
+  background:#eef4f2;color:#3b5d68;font-size:16px;
+}
+.outline-labfilter{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:13.5px;color:#1f5347;font-weight:600;min-height:40px;
+}
+.outline-labfilter input{width:18px;height:18px;accent-color:#15705b;margin:0}
+
+.outline-count{margin:4px 16px 6px;font-size:12.5px;color:#6c7d76;line-height:1.6}
+
+/* —— 可滚动列表 —— */
+.outline-scroll{flex:1;min-height:0;overflow-y:auto;padding:0 12px 12px}
+.outline-empty{margin:14px 4px;font-size:13.5px;line-height:1.7;color:#6c7d76}
+
+.outline-module{margin:0 0 12px}
+.outline-module h3{
+  display:flex;align-items:center;gap:7px;
+  margin:0 0 6px;padding:8px 4px 6px;
+  font-size:14.5px;font-weight:800;color:#16564a;
+  border-bottom:1.5px solid #dcece5;line-height:1.5;
+}
+.outline-module h3 span{
+  font-size:11.5px;font-weight:700;color:#5d7b74;background:#eaf3ef;
+  border-radius:999px;padding:1px 8px;
+}
+.outline-module ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.outline-drawer .outline-module li>button{
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;
+  width:100%;min-height:52px;padding:10px 12px;
+  border:1px solid #dde8e4;border-radius:13px;background:#fff;
+  text-align:left;color:#1d3d38;
+}
+.outline-drawer .outline-module li>button:not(:disabled):hover{background:#f1f8f5;border-color:#bfdcd0;color:#124a3c}
+.outline-name{font-size:14.5px;font-weight:650;line-height:1.5;color:inherit}
+.outline-tags{display:flex;flex-wrap:wrap;gap:5px}
+.outline-tags i{
+  display:inline-flex;align-items:center;
+  font-style:normal;font-size:11.5px;font-weight:650;line-height:1.5;
+  padding:2px 8px;border-radius:999px;white-space:nowrap;
+}
+.outline-band{background:#e5eefb;color:#2c5ba8;border:1px solid #c9d9f4}
+.outline-lab{background:#dff1ec;color:#12604f;border:1px solid #b8ded3}
+.outline-text{background:#eef1f4;color:#5a6d78;border:1px solid #dde4ea}
+.outline-status{background:#fff2d8;color:#8a5410;border:1px solid #f0dcb0}
+
+/* —— 底部 —— */
+.outline-foot{
+  border-top:1px solid #e3ece8;background:#fff;
+  padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));
+}
+.outline-foot small{display:block;font-size:11.5px;line-height:1.6;color:#6c7d76}
+
+/* —— 打开按钮（Header 与首屏共用） —— */
+.outline-open{
+  display:inline-flex;align-items:center;gap:7px;
+  min-height:44px;padding:0 14px;border-radius:12px;
+  border:1px solid #166b56;background:#166b56;color:#fff;
+  font-size:14px;font-weight:700;white-space:nowrap;
+}
+.outline-open:not(:disabled):hover{background:#125a49;border-color:#125a49;color:#fff}
+.outline-open svg{color:#ffe7a6}
+/* Trial 顶栏是 space-between 布局：把按钮推到最右，副标题留在品牌旁边 */
+.trial header .top .outline-open{margin-left:auto}
+.trial header .top>.brand~small{margin-right:auto}
+@media(max-width:600px){
+ .trial header .top{gap:6px}
+ .trial header .top>.outline-open{padding:0 10px;font-size:13px;gap:5px}
+ /* 小屏顶栏只留品牌名和总目录按钮，副标题在抽屉与页面标题里仍可见 */
+ .trial header .top>small{display:none}
+}
+
+.outline-cta{
+  display:flex;flex-direction:column;align-items:flex-start;gap:8px;
+  width:100%;margin:12px 0;padding:16px 18px;
+  border-radius:16px;border:1px solid #cfe4dc;
+  background:linear-gradient(135deg,#f2faf7 0%,#eef5fd 100%);
+  text-align:left;color:#134438;min-height:0;
+}
+.outline-cta:not(:disabled):hover{background:#e6f4ee;border-color:#a9d5c5;color:#0d3a2e}
+.outline-cta b{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800}
+.outline-cta b svg{color:#166b56}
+.outline-cta small{display:block;font-size:13px;line-height:1.6;color:#4a675f}
+
+@media(max-width:520px){
+  .outline-drawer{width:100%;border-left:none}
+  .outline-top{padding:12px 14px 9px}
+  .outline-tools{padding:8px 14px 4px}
+  .outline-count{margin:4px 14px 6px}
+  .outline-scroll{padding:0 10px 10px}
+}

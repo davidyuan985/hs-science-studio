@@ -18,11 +18,14 @@ import type {ErrorTagId,LabSnapshot,StudentTier} from './platform/schema'
 import {getLessonErrorTags} from './adaptive/errorTags'
 import {TIER_LABELS,getEffectiveTier,readProfile,recordAttempt,recordHelperOpen,setTierOverride} from './adaptive/profile'
 import {CompanionPanel} from './companion/CompanionPanel'
+import {LessonArticle} from './components/LessonArticle'
 
 const ConicLab = lazy(() => import('./labs/conics/ConicLab'))
 
 const day=86400000
 const steps=['理解','原理','真题','自测']
+/** 有教材正文的课程，第 0 步叫「正文与实验」，标签也跟着换。 */
+const stepsFor=(id:string)=>getKnowledgeByLesson(id)?.sections?.length?['正文与实验',...steps.slice(1)]:steps
 type RecordStep={step?:number;due?:number;first?:boolean;recovered?:boolean;round?:number;recent?:boolean}
 const cache:Record<string,RecordStep>={}
 export function progress(id:string):RecordStep{
@@ -31,8 +34,8 @@ export function progress(id:string):RecordStep{
 }
 export function due(id:string){const r=progress(id);return !!r.due&&r.due<=Date.now()}
 export function badge(id:string){
- const r=progress(id)
- return due(id)?'到期 · 再做一次':r.due?r.recovered?'复习答对 · 一周后再看':r.recent===false?'需要巩固 · 一天后再试':r.first?'首次答对 · 明天再试':'需要巩固 · 明天再试':steps[r.step??-1]?'上次读到 · '+steps[r.step!]:''
+ const r=progress(id),names=stepsFor(id)
+ return due(id)?'到期 · 再做一次':r.due?r.recovered?'复习答对 · 一周后再看':r.recent===false?'需要巩固 · 一天后再试':r.first?'首次答对 · 明天再试':'需要巩固 · 明天再试':names[r.step??-1]?'上次读到 · '+names[r.step!]:''
 }
 export const title=(id:string)=>foundations[id]?.name||units[id]?.name||({sets:'交集与并集',quad:'二次函数图像',ellipse:'椭圆的两个焦点',normal:'线面垂直判定',practice:'指数换元 · 独立迁移',angle:'二面角 · 为什么要作两条垂线'} as Record<string,string>)[id]
 export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit:()=>void}){
@@ -67,6 +70,8 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
  answer(j)
  }
  const renderLab=()=>knowledge?.labMode?<Enlarge><Suspense fallback={<p>正在加载二次曲线三联动实验…</p>}><ConicLab lessonId={id} mode={knowledge.labMode} preset={knowledge.labPreset} onSnapshot={setLabSnapshot}/></Suspense></Enlarge>:null
+ const hasArticle=!!knowledge?.sections?.length
+ const stepNames=stepsFor(id)
  return <article className="leaf focus basic">
  <small>{bands[f.stage]} 分　·　{f.book}</small><h1>{f.name}</h1><div className="source">{f.exam}</div><Citation source={f.source}/>
  <div className="adaptive-bar" role="region" aria-label="自适应学习档位">
@@ -76,9 +81,15 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
    {(['foundation','consolidation','challenge'] as StudentTier[]).map(t=><button key={t} type="button" aria-pressed={profile.tierOverride===t} onClick={()=>changeTier(t)}>{TIER_LABELS[t].short}</button>)}
   </div>
  </div>
- <div className="pathway">{steps.map((s,i)=><button key={s} aria-pressed={step===i} onClick={()=>go(i)}>{s}</button>)}</div>
+ <div className="pathway">{stepNames.map((s,i)=><button key={s} aria-pressed={step===i} onClick={()=>go(i)}>{s}</button>)}</div>
  {lost&&<small>浏览器禁止保存，关闭页面后进度可能丢失。</small>}
- {step===0&&<><MascotCard id={id} stage={f.stage} size="chibi" mood="idle" richText={f.intro}/>{renderLab()}<details open={!knowledge?.labMode}><summary>{knowledge?.labMode?'展开基础示意动画（SVG）':'图示'}</summary><Enlarge><BasicVisual id={id}/></Enlarge></details></>}
+ {step===0&&(hasArticle&&knowledge?<>
+  <LessonArticle card={knowledge} renderLab={renderLab}/>
+  <details className="basic-extra"><summary>展开吉祥物讲解与基础示意动画（SVG）</summary>
+   <MascotCard id={id} stage={f.stage} size="chibi" mood="idle" richText={f.intro}/>
+   <Enlarge><BasicVisual id={id}/></Enlarge>
+  </details>
+ </>:<><MascotCard id={id} stage={f.stage} size="chibi" mood="idle" richText={f.intro}/>{renderLab()}<details open={!knowledge?.labMode}><summary>{knowledge?.labMode?'展开基础示意动画（SVG）':'图示'}</summary><Enlarge><BasicVisual id={id}/></Enlarge></details></>)}
  {step===1&&<><h2>为什么这样做？</h2><MascotCard id={id} stage={f.stage} size="chibi" mood="think" richText={f.why}/><div className="explain"><Text text={f.rule}/></div>
  {knowledge?.labMode&&renderLab()}
  <details><summary>带着这一步，再试一次</summary><Enlarge><BasicVisual id={id}/></Enlarge></details></>}

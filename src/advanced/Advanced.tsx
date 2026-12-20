@@ -19,6 +19,7 @@ import {
   HardDrive,
 } from 'lucide-react'
 import { Text, Formula, QuizBox } from '../ui'
+import { BRAND } from '../platform/brand'
 import { Guided, Independent } from './Practice'
 import { skills, units, models, sequence, problem } from './data'
 import { empty, type Props, type Progress, type Patch } from './Record'
@@ -417,7 +418,7 @@ export default function Advanced({
     [now, tick] = useState(Date.now())
   const dialog = useRef<HTMLDialogElement>(null)
   useEffect(() => {
-    document.title = '指数函数与二次换元 · 拾阶数学'
+    document.title = '指数函数与二次换元 · ' + BRAND.name
     db.then((d) => d.get('progress', 'exp-v1'))
       .then((v) => put(selectPart(v || empty)))
       .catch(() => {
@@ -485,9 +486,9 @@ export default function Advanced({
         <div className="wrap top">
           <a href={homeUrl} className="brand">
             <Mark />
-            拾阶数学
+            {BRAND.name}
           </a>
-          <span className="tag">全国Ⅰ卷·2027</span>
+          <span className="tag">{BRAND.subtitle}</span>
           <div className="actions">
             <a href={homeUrl}>
               <BookOpen size={17} />

@@ -2,8 +2,8 @@ import {aliases,hotKeys,firstQuestions,groups,paths,mods} from './catalogData'
 import {BackupPanel} from './BackupPanel'
 import {CatalogPicker} from './CatalogPicker'
 import {storage} from './storage'
-import {useEffect,useState} from 'react'
-import {ChevronRight,ArrowLeft,BookOpen} from 'lucide-react'
+import {useEffect,useMemo,useState} from 'react'
+import {ChevronRight,ArrowLeft,BookOpen,ListTree} from 'lucide-react'
 import {Normal} from './Normal'
 import {sample} from './sample'
 import apache from '../research/reuse/gaoshu/LICENSE?raw'
@@ -23,6 +23,9 @@ import {Enlarge} from './Visual'
 import {stageHints} from './mascotConfig'
 import {MascotCard} from './Mascot'
 import {SUBJECTS} from './platform/subjects'
+import {BRAND} from './platform/brand'
+import {OutlineDrawer,buildOutline} from './components/OutlineDrawer'
+import {courseUrl} from './navigation'
 import {getEffectiveTier,readProfile} from './adaptive/profile'
 import {ProfilePanel} from './adaptive/ProfilePanel'
 import {CompanionPanel} from './companion/CompanionPanel'
@@ -43,6 +46,8 @@ type Link={id:string;title:string;tip:string;status:string;url:string}
 export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const [at,select]=useState(()=>{try{const n=Number(storage.getItem('trial-stage'))||0;return Math.min(Math.max(0,n),groups.length-1)}catch{return 0}})
  const [active,open]=useState('')
+ const [outline,openOutline]=useState(false)
+ const outlineTotal=useMemo(()=>buildOutline().reduce((n,g)=>n+g.entries.length,0),[])
  const [query,setQuery]=useState('')
  const [filter,apply]=useState(0)
  const [pathIndex,setPath]=useState(()=>{try{return Number(storage.getItem('lesson-path-'+at)??-1)}catch{return -1}})
@@ -64,6 +69,14 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const old=list.find(l=>l.id===id)
  if(old){choose(n);location.href=old.url}else choose(n,id)
  }
+ // 「全书总目录」收录全书课时，可能点到当前档位之外：能切档位就切，否则按 URL 直接进入
+ const jump=(id:string)=>{
+ if(groups.some(g=>g.some(([,ids])=>ids.includes(id)))){link(id);return}
+ const old=list.find(l=>l.id===id)
+ if(old){location.href=old.url;return}
+ try{storage.setItem('foundation-last',id)}catch{}
+ location.href=courseUrl(id)
+ }
  const qClean=query.trim().toLowerCase()
  const hits=qClean?groups.flatMap((secList,stage)=>secList.flatMap(([sec,ids])=>ids.map(id=>{
   const old=list.find(l=>l.id===id),t=mods[id],u=foundations[id]||units[id]
@@ -73,8 +86,12 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   const ok=qClean.split(/\s+/).every(tok=>tok==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(tok))
   return ok?{id,stage,name,sub}:null
  }).filter(Boolean) as {id:string;stage:number;name:string;sub:string}[])):[]
- return <div className="trial"><header><div className="top wrap"><div className="brand"><Mark/>拾阶数学</div>{active?<button onClick={()=>choose(at)}><ArrowLeft size={16}/>课程目录</button>:<small>全国Ⅰ卷·2027</small>}</div></header>
+ return <div className="trial"><header><div className="top wrap"><div className="brand"><Mark/>{BRAND.name}</div>{active?<button onClick={()=>choose(at)}><ArrowLeft size={16}/>课程目录</button>:<small>{BRAND.subtitle}</small>}<button type="button" className="outline-open" onClick={()=>openOutline(true)} aria-haspopup="dialog"><ListTree size={17}/>全书总目录</button></div></header>
  <main>{foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge><ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button onClick={()=>choose(at)}>返回目录</button></article>:<>
+ <button type="button" className="outline-cta" onClick={()=>openOutline(true)} aria-haspopup="dialog">
+  <b><ListTree size={18}/>全书总目录 · {outlineTotal} 节</b>
+  <small>按知识模块聚合全书课时，可搜索、可只看含实验室的课，点一下直接进入。</small>
+ </button>
  <div className="searchbox" role="search">
   <div className="s-row">
    <span aria-hidden="true">🔍</span>
@@ -108,5 +125,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  <details><summary>模型来源与开源许可</summary><p>正弦定理、椭圆、割线和二面角取自 qzp001 的不变量动态模型实验室（gitcode.com/qzp001/gaoshu，8acf7a1，代码 Apache 2.0，文档 CC BY 4.0，creativecommons.org/licenses/by/4.0/）。正弦曲线来自一知未来 math-viz-demos（2c3a88d）。已调整手机排版、导航、说明和拖动轨迹。立体几何样章用 Three.js 投影。教学文字与教材例图对应，非教材原文。</p><pre>{apache+'\n'+mit+'\n'+three}</pre></details></>}
  {!foundations[active]&&<CompanionPanel context={{lessonId:active||undefined,lessonTitle:m?.[0]||(active?title(active):'数学课程目录'),tier:getEffectiveTier(readProfile(),at)}} onJumpLesson={link}/>}
  {active&&path&&submenu>=0&&<div className="routebox routed"><small>{path[0]} · 第 {submenu+1} / {path[2].length} 节</small>
- {path[2][submenu+1]?<button className="jump" onClick={()=>link(path[2][submenu+1])}>本组下一节 · {mods[path[2][submenu+1]]?.[0]||title(path[2][submenu+1])} →</button>:<button className="jump" onClick={()=>choose(at)}>回到本组目录</button>}</div>}</main></div>
+ {path[2][submenu+1]?<button className="jump" onClick={()=>link(path[2][submenu+1])}>本组下一节 · {mods[path[2][submenu+1]]?.[0]||title(path[2][submenu+1])} →</button>:<button className="jump" onClick={()=>choose(at)}>回到本组目录</button>}</div>}</main>
+ <OutlineDrawer open={outline} onClose={()=>openOutline(false)} onJump={jump}/>
+ </div>
 }

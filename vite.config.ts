@@ -2,9 +2,11 @@ import { existsSync, readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { preparePages } from './scripts/prepare-pages.mjs'
+import { BRAND } from './src/platform/brand.ts'
 
 const pagesBase = '/ShiJieMath/'
 const version = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')).version
+const fullName = BRAND.name + ' · ' + BRAND.subtitle
 export default defineConfig(({ mode }) => {
   const pages = mode === 'pages'
   return {
@@ -20,7 +22,7 @@ export default defineConfig(({ mode }) => {
         order: 'pre',
         handler: () => [
           { tag: 'meta', attrs: { name: 'version', content: version } },
-          { tag: 'meta', attrs: { name: 'apple-mobile-web-app-title', content: '拾阶数学' } },
+          { tag: 'meta', attrs: { name: 'apple-mobile-web-app-title', content: BRAND.shortName } },
           { tag: 'link', attrs: { rel: 'apple-touch-icon', sizes: '180x180', href: pagesBase + 'icons/apple-touch-icon.png' } },
           { tag: 'script', attrs: { type: 'module', src: '/src/pwaStatus.ts' }, injectTo: 'body' },
         ],
@@ -33,7 +35,7 @@ export default defineConfig(({ mode }) => {
       includeManifestIcons: false,
       registerType: 'prompt',
       manifest: {
-        id: pagesBase, name: '拾阶数学·2027 新高考全国Ⅰ卷', short_name: '拾阶数学',
+        id: pagesBase, name: fullName, short_name: BRAND.shortName,
         lang: 'zh-CN', start_url: pagesBase, scope: pagesBase,
         theme_color: '#f7f8f4', background_color: '#f7f8f4', display: 'standalone',
         icons: [

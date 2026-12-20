@@ -42,9 +42,10 @@ export type KnowledgeModule = {
   examMastered: number
   examReview: number
   levels: KnowledgeLevel[]
+  isBridge?: boolean
 }
 
-const MODULE_META: Array<{ id: string; title: string; subtitle: string; description: string; match: (rawMod: string, id: string) => boolean }> = [
+const MODULE_META: Array<{ id: string; title: string; subtitle: string; description: string; isBridge?: boolean; match: (rawMod: string, id: string) => boolean }> = [
   {
     id: 'sets-logic',
     title: '集合与常用逻辑',
@@ -57,7 +58,15 @@ const MODULE_META: Array<{ id: string; title: string; subtitle: string; descript
     title: '计算与代数基础',
     subtitle: '衔接基础 · 运算工具',
     description: '符号与分式运算、根式化简、展开因式分解与方程变形基本功。',
+    isBridge: true,
     match: (m) => m === '计算基础' || m === '代数起步' || m === '几何起步' || m === '角度与弧度',
+  },
+  {
+    id: 'sequence',
+    title: '数列',
+    subtitle: '选择性必修二 · 递推与求和',
+    description: '等差等比通项与前 n 项和、递推转化、裂项相消与错位相减。',
+    match: (m, id) => m.includes('数列') && id !== 'power' && id !== 'natural' && id !== 'input' && id !== 'rise' && id !== 'sign',
   },
   {
     id: 'functions',
@@ -79,13 +88,6 @@ const MODULE_META: Array<{ id: string; title: string; subtitle: string; descript
     subtitle: '必修一/二 · 周期与几何',
     description: '单位圆正弦曲线、二倍角与和差公式、正余弦定理与面积综合。',
     match: (m) => m.includes('三角'),
-  },
-  {
-    id: 'sequence',
-    title: '数列',
-    subtitle: '选择性必修二 · 递推与求和',
-    description: '等差等比通项与前 n 项和、递推转化、裂项相消与错位相减。',
-    match: (m) => m.includes('数列'),
   },
   {
     id: 'vector-complex',
@@ -242,6 +244,7 @@ export function buildModules(): KnowledgeModule[] {
         examMastered,
         examReview,
         levels: levels.length ? levels : (['L1'] as KnowledgeLevel[]),
+        isBridge: meta.isBridge,
       }
     })
     .filter(m => m.lessons.length > 0)

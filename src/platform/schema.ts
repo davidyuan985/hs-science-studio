@@ -15,6 +15,10 @@ export type ErrorTagId =
   | 'sets.operation'
   | 'sets.inclusion'
   | 'sets.logic'
+  | 'func.core'
+  | 'deriv.analysis'
+  | 'seq.method'
+  | 'trig.transform'
 
 export type ErrorTagMeta = {
   id: ErrorTagId

@@ -1,10 +1,18 @@
 import conicCards from '../../content/knowledge/math/conics/cards.json'
 import setCards from '../../content/knowledge/math/sets/cards.json'
+import functionCards from '../../content/knowledge/math/functions/cards.json'
+import derivativeCards from '../../content/knowledge/math/derivative/cards.json'
+import sequenceCards from '../../content/knowledge/math/sequence/cards.json'
+import trigCards from '../../content/knowledge/math/trig/cards.json'
 import type { KnowledgeCard, SubjectId } from './schema'
 
 export const knowledgeCards: KnowledgeCard[] = [
   ...(setCards as unknown as KnowledgeCard[]),
   ...(conicCards as unknown as KnowledgeCard[]),
+  ...(functionCards as unknown as KnowledgeCard[]),
+  ...(derivativeCards as unknown as KnowledgeCard[]),
+  ...(sequenceCards as unknown as KnowledgeCard[]),
+  ...(trigCards as unknown as KnowledgeCard[]),
 ]
 
 const byLesson = new Map<string, KnowledgeCard>()

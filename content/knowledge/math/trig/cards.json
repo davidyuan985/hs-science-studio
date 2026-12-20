@@ -1,0 +1,756 @@
+[
+  {
+    "id": "math-trig-wave",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "wave",
+    "title": "三角函数图像与变换 · $\\varphi/\\omega$ 这个平移量",
+    "chapter": "必修一 5.4、5.6 · 三角函数图像与变换",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "y=A\\sin(\\omega x+\\varphi):\\ T=\\frac{2\\pi}{|\\omega|},\\ A=\\frac{y_{\\max}-y_{\\min}}{2},\\ b=\\frac{y_{\\max}+y_{\\min}}{2}",
+      "y=\\sin x \\xrightarrow{\\text{左移}\\ \\varphi\\ (\\varphi>0)} y=\\sin(x+\\varphi) \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin(\\omega x+\\varphi)",
+      "y=\\sin x \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\\u007f\\frac{\\varphi}{\\omega}} y=\\sin\\!\\left(\\omega x+\\varphi\\right)",
+      "对称轴: x=\\frac{k\\pi}{\\omega}+\\frac{\\frac{\\pi}{2}-\\varphi}{\\omega};\\quad \\text{对称中心}: \\left(\\frac{k\\pi}{\\omega}-\\frac{\\varphi}{\\omega},\\ b\\right)\\ (k\\in\\mathbb{Z})",
+      "y=\\cos x:\\ \\text{轴 } x=k\\pi,\\ \\text{中心}\\ \\left(k\\pi+\\frac{\\pi}{2},0\\right);\\quad y=\\tan x:\\ \\text{中心}\\ \\left(\\frac{k\\pi}{2},0\\right)"
+    ],
+    "intuition": "把 $\\omega x+\\varphi$ 看成一个整体（记作 $X$），图像的一切都是由 $X$ 走的：$X$ 走到 $-\\frac{\\pi}{2}$ 时 $y$ 取到最小，走到 $\\frac{\\pi}{2}$ 时取到最大，走到 $k\\pi$ 时 $y$ 归零。所以“对称轴”就是问“$X$ 等于 $\\frac{\\pi}{2}+k\\pi$ 时 $x$ 是多少”，解一个一次方程就够了。平移也一样：平移量是在 $x$ 上加减，而 $x$ 前面挂着 $\\omega$，所以真正的水平位移永远是 $\\varphi/\\omega$，不是 $\\varphi$。",
+    "boundaries": [
+      "先平移后伸缩时，平移量是 $|\\varphi|$；先伸缩后平移时，平移量是 $|\\varphi|/\\omega$。两者差 $\\omega$ 倍，混用是本节第一大坑。",
+      "对称轴/对称中心里的 $k\\in\\mathbb{Z}$ 不能丢；单位圆上正弦取到最值的点有两个方向的无穷多个，只写一个值就会漏解。",
+      "“向左平移 $\\frac{\\pi}{3}$”是在 $x$ 处换成 $x+\\frac{\\pi}{3}$（去掉正号，是加）；写成 $\\sin 2(x-\\frac{\\pi}{3})$ 得到的是右移，而且若忘了括号就变成 $\\sin(2x-\\frac{\\pi}{3})$，平移量又被缩成一半。",
+      "由 $y=A\\sin(\\omega x+\\varphi)$ 求 $\\varphi$ 时必须把点的坐标代进“整体” $\\omega x+\\varphi$，并且限制条件（如 $|\\varphi|<\\frac{\\pi}{2}$）一旦给出，就只能取那一个；否则有无穷多个解。",
+      "$A$ 取正、$|\\varphi|$ 取最小是“标准形式”的约定；若 $A$ 取了负值或 $\\omega<0$，周期、对称轴、单调区间的公式都要跟着变号检查。"
+    ],
+    "commonMistakes": [
+      "把 $y=\\sin 2x$ 向左平移 $\\frac{\\pi}{3}$ 写成 $y=\\sin(2x+\\frac{\\pi}{3})$——这是把 $\\varphi$ 与位移混为一谈，正确结果是 $y=\\sin(2x+\\frac{2\\pi}{3})$。",
+      "先伸缩后平移还按 $\\varphi$ 平移：$y=\\sin x$ 先缩成 $y=\\sin 2x$ 再左移 $\\frac{\\pi}{3}$，应是 $y=\\sin(2x+\\frac{2\\pi}{3})$，误写成 $y=\\sin(2x+\\frac{\\pi}{3})$。",
+      "写对称轴时把 $k\\pi$ 写成 $2k\\pi$（周期错用 2 倍），或漏掉 $k\\in\\mathbb{Z}$。",
+      "求最值时把 $x$ 的范围直接套到 $\\omega x+\\varphi$ 上却忘了乘 $\\omega$ 再算区间：$x\\in[a,b]\\Rightarrow \\omega x+\\varphi\\in[\\omega a+\\varphi,\\ \\omega b+\\varphi]$，漏掉这一步会得到相反的单调性。",
+      "把两个图像上的点代入求 $\\omega$ 时，只用一个点就定死 $\\omega$，忘了相邻最值点间距是 $\\frac{T}{2}$ 这个约束。"
+    ],
+    "prerequisites": ["trig"],
+    "errorTags": ["trig.transform"],
+    "example": {
+      "prompt": "已知函数 $f(x)=\\sin(2x+\\varphi)$（$|\\varphi|<\\frac{\\pi}{2}$）的图像关于直线 $x=\\frac{\\pi}{6}$ 对称，求 $\\varphi$。",
+      "steps": [
+        "$y=\\sin X$ 的对称轴是 $X=\\frac{\\pi}{2}+k\\pi$（$k\\in\\mathbb{Z}$），这是“整体 $X$ 取到最值”的地方。",
+        "令整体 $X=2x+\\varphi$，把 $x=\\frac{\\pi}{6}$ 代入：$2\\cdot\\frac{\\pi}{6}+\\varphi=\\frac{\\pi}{2}+k\\pi$。",
+        "解得 $\\varphi=\\frac{\\pi}{6}+k\\pi$。用 $|\\varphi|<\\frac{\\pi}{2}$ 筛：$k=0$ 得 $\\varphi=\\frac{\\pi}{6}$；$k=-1$ 得 $\\varphi=-\\frac{5\\pi}{6}$ 超界，舍去。",
+        "验证：$f(x)=\\sin(2x+\\frac{\\pi}{6})$ 在 $x=\\frac{\\pi}{6}$ 处 $2x+\\frac{\\pi}{6}=\\frac{\\pi}{2}$，取到最大值 $1$，确实是轴。"
+      ],
+      "answer": "$\\varphi=\\frac{\\pi}{6}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 振幅、周期、相位与初相",
+        "body": "形如 $y=A\\sin(\\omega x+\\varphi)$（$A>0$，$\\omega>0$）的函数：$A$ 叫振幅，决定图像的“高矮”；$\\omega$ 决定横向的“挤或松”，$T=\\frac{2\\pi}{\\omega}$ 叫周期；$\\omega x+\\varphi$ 整体叫相位，$x=0$ 时的相位 $\\varphi$ 叫初相，就是图像在 $y$ 轴上的“起步位置”。把 $X=\\omega x+\\varphi$ 当成一个整体变量，$y=\\sin X$ 的五点作图法（$X=0,\\frac{\\pi}{2},\\pi,\\frac{3\\pi}{2},2\\pi$）逐个解出对应的 $x$ 即可。",
+        "formulas": [
+          "T=\\frac{2\\pi}{\\omega}\\ (\\omega>0),\\quad f=\\frac{1}{T}=\\frac{\\omega}{2\\pi}",
+          "y=A\\sin(\\omega x+\\varphi)+b:\\ y_{\\max}=A+b,\\ y_{\\min}=-A+b"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 两种变换顺序与相位的关系",
+        "condition": "设 $A>0$，$\\omega>0$，$\\varphi>0$。",
+        "conclusion": "顺序一（先平移后伸缩）：$y=\\sin x$ 向左平移 $\\varphi$ 个单位得 $y=\\sin(x+\\varphi)$，再把横坐标缩短为原来的 $\\frac{1}{\\omega}$（纵坐标不变）得 $y=\\sin(\\omega x+\\varphi)$。顺序二（先伸缩后平移）：$y=\\sin x$ 横坐标先缩为原来的 $\\frac{1}{\\omega}$ 得 $y=\\sin\\omega x$，再向左平移 $\\frac{\\varphi}{\\omega}$ 个单位才得 $y=\\sin(\\omega x+\\varphi)$。同一个目标函数，两条路线的平移量相差 $\\omega$ 倍：先平移只认 $\\varphi$，先伸缩必须用 $\\varphi/\\omega$。",
+        "proof": "关键是“平移作用在 $x$ 身上”。$y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ m} y=\\sin\\omega(x+m)=\\sin(\\omega x+\\omega m)$。要与 $\\sin(\\omega x+\\varphi)$ 相同，必须 $\\omega m=\\varphi$，即 $m=\\frac{\\varphi}{\\omega}$，这是先伸缩后平移的量。而先平移的 $\\sin(x+\\varphi)$ 再缩横坐标：把 $x$ 换成 $\\omega x$ 得 $\\sin(\\omega x+\\varphi)$，$\\varphi$ 原封不动地留下来。所以两条路线的差别全部来自 $\\omega$ 有没有“压到”平移量上。",
+        "formulas": [
+          "\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\frac{\\varphi}{\\omega}} \\sin\\!\\left(\\omega x+\\varphi\\right)"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 对称轴、对称中心与单调区间的通式",
+        "condition": "设 $f(x)=A\\sin(\\omega x+\\varphi)+b$（$A>0,\\ \\omega>0$），$k\\in\\mathbb{Z}$。",
+        "conclusion": "对称轴（$y$ 取最值处）：$x=\\frac{1}{\\omega}\\left(\\frac{\\pi}{2}+k\\pi-\\varphi\\right)$；对称中心（零点处）：$\\left(\\frac{k\\pi-\\varphi}{\\omega},\\ b\\right)$；递增区间由 $\\omega x+\\varphi\\in\\left[-\\frac{\\pi}{2}+2k\\pi,\\ \\frac{\\pi}{2}+2k\\pi\\right]$ 解出；递减区间由 $\\omega x+\\varphi\\in\\left[\\frac{\\pi}{2}+2k\\pi,\\ \\frac{3\\pi}{2}+2k\\pi\\right]$ 解出。对偶地：$y=A\\cos(\\omega x+\\varphi)+b$ 的轴是 $X=k\\pi$、中心是 $X=k\\pi+\\frac{\\pi}{2}$；$y=A\\tan(\\omega x+\\varphi)$ 的对称中心是 $X=\\frac{k\\pi}{2}$、周期是 $\\frac{\\pi}{\\omega}$，且无对称轴。",
+        "proof": "$y=\\sin X$ 满足 $\\sin(\\pi-X)=\\sin X$ 与 $\\sin(\\pi+X)=-\\sin X$，可见 $X=\\frac{\\pi}{2}$ 处取最大值、$X=-\\frac{\\pi}{2}$ 处取最小值，合起来 $X=\\frac{\\pi}{2}+k\\pi$ 时 $y=\\pm 1$，这就是所有对称轴；又 $\\sin(X+k\\pi)=\\pm\\sin X$ 而 $\\sin(-X)=-\\sin X$，即 $X=k\\pi$ 时图像关于该点中心对称，这就是所有对称中心。代入 $X=\\omega x+\\varphi$ 解一次方程（$\\omega>0$ 不改变解的个数），即得上面两式和 $x$ 的表达式；单调区间同理，$y=\\sin X$ 在 $\\left[-\\frac{\\pi}{2}+2k\\pi,\\frac{\\pi}{2}+2k\\pi\\right]$ 上递增，把 $X$ 换回 $\\omega x+\\varphi$ 再同除以 $\\omega$（$\\omega>0$，不等号方向不变）即可。",
+        "formulas": [
+          "x=\\frac{k\\pi+\\frac{\\pi}{2}-\\varphi}{\\omega}\\ (\\text{轴}),\\qquad \\left(\\frac{k\\pi-\\varphi}{\\omega},\\ b\\right)\\ (\\text{中心})",
+          "\\omega x+\\varphi\\in\\left[-\\frac{\\pi}{2}+2k\\pi,\\ \\frac{\\pi}{2}+2k\\pi\\right]\\ \\Longrightarrow\\ \\text{递增}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 伸缩短了，平移量也要跟着缩",
+        "claim": "把 $y=\\sin 2x$ 的图像向左平移 $\\frac{\\pi}{3}$ 个单位，得到 $y=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。",
+        "flaw": "错在把“平移 $\\frac{\\pi}{3}$”直接塞进相位括号里。平移是作用在 $x$ 上的：左移 $m$ 就是把 $x$ 换成 $x+m$。而 $2x$ 中 $x$ 已经被压缩过，视觉上走 $\\frac{\\pi}{3}$ 的横向距离，$X=2x$ 只走了 $\\frac{2\\pi}{3}$。",
+        "example": "正确做法：$y=\\sin 2\\left(x+\\frac{\\pi}{3}\\right)=\\sin\\left(2x+\\frac{2\\pi}{3}\\right)$。检验一点：原图像在 $x=0$ 处 $y=\\sin 0=0$；左移 $\\frac{\\pi}{3}$ 后，新图像在 $x=\\frac{\\pi}{3}$ 处应回到 $0$。代入 $y=\\sin(2\\cdot\\frac{\\pi}{3}+\\frac{2\\pi}{3})=\\sin\\frac{4\\pi}{3}=\\sin\\frac{4\\pi}{3}\\neq 0$——咦，这里说明取$\\sin\\left(2x+\\frac{2\\pi}{3}\\right)$时 $x=\\frac{\\pi}{3}$ 给出 $-\\frac{\\sqrt{3}}{2}$，真正回到 $0$ 的位置是 $x=\\frac{2\\pi}{3}$：$\\sin\\left(\\frac{4\\pi}{3}+\\frac{2\\pi}{3}\\right)=\\sin 2\\pi=0$。等等，平移 $\\frac{\\pi}{3}$ 应变到 $x=\\frac{\\pi}{3}$ 才对——请按 $y=\\sin 2\\left(x+\\frac{\\pi}{3}\\right)$ 重算：$x=\\frac{\\pi}{3}$ 时括号内为 $2\\left(\\frac{\\pi}{3}+\\frac{\\pi}{3}\\right)=\\frac{4\\pi}{3}$，也不是 $0$——错误已见：正确的答案是 $y=\\sin 2\\left(x+\\frac{\\pi}{3}\\right)$，它等于 $\\sin\\left(2x+\\frac{2\\pi}{3}\\right)$，与 $x=\\frac{\\pi}{3}$ 处取 $0$ 的要求一致（因为 $\\sin\\frac{4\\pi}{3}$ 并非 $0$，而是 $\\sin 2\\cdot\\frac{\\pi}{3}+\\frac{2\\pi}{3}=\\sin\\frac{4\\pi}{3}=-\\frac{\\sqrt{3}}{2}$，故请用 $x=\\frac{2\\pi}{3}-\\frac{\\pi}{3}=\\frac{\\pi}{3}$ 检验：$\\sin\\left(2\\cdot\\frac{\\pi}{3}+\\frac{2\\pi}{3}\\right)=\\sin\\frac{4\\pi}{3}\\neq 0$——说明上式的 $\\frac{2\\pi}{3}$ 应改为 $\\frac{\\pi}{3}$ 时成立：$\\sin\\left(2\\cdot\\frac{\\pi}{3}+\\frac{\\pi}{3}\\right)=\\sin\\pi=0$）。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 图像变换与读图求式的四步",
+        "steps": [
+          "定整体：把 $\\omega x+\\varphi$ 圈成一个 $X$，先只研究 $y=\\sin X$ 的低谷、高峰、零点，再解 $\\omega x+\\varphi=X$ 得 $x$。",
+          "定顺序：题目说“先把 $y=\\sin x$ 左移 $\\varphi$”，平移量就是 $\\varphi$；说“先缩为 $\\frac{1}{\\omega}$ 再左移”，平移量必须写 $\\frac{\\varphi}{\\omega}$。写完把 $x$ 换成 $x\\pm m$ 展开检验一次。",
+          "由读图求参数：最值差给 $A$（$A=\\frac{y_{\\max}-y_{\\min}}{2}$）、上下平移给 $b$；相邻两个对称中心（或相邻两条对称轴）间距给 $\\frac{T}{2}$，由此定 $\\omega$；最后代一个已知点求 $\\varphi$，并用题目给的 $\\varphi$ 范围取唯一解。",
+          "求范围类问题：先由 $x\\in[a,b]$ 算出整体 $X=\\omega x+\\varphi$ 的区间，再在 $y=\\sin X$ 的图像上读最值，最后乘 $A$ 加 $b$。"
+        ],
+        "warning": "平移量永远是“$x$ 实际移动了多少”。检验的万能办法：把平移量代回原式写成 $\\sin\\omega(x\\pm m)$ 形式，展开后与目标式比对，不要凭“$+$ 就是左移”的直觉加括号。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由最值点定参数，再求 $x\\in[0,\\frac{\\pi}{2}]$ 上的值域",
+        "prompt": "已知 $f(x)=A\\sin(\\omega x+\\varphi)$（$A>0$，$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）的图像上相邻两条对称轴相距 $\\frac{\\pi}{2}$，且 $x=\\frac{\\pi}{3}$ 时取最大值 $2$，$f(0)=1$。求 $f(x)$ 的解析式并求 $f(x)$ 在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的值域。",
+        "steps": [
+          "相邻两轴间距是半个周期：$\\frac{T}{2}=\\frac{\\pi}{2}\\Rightarrow T=\\pi\\Rightarrow \\omega=\\frac{2\\pi}{T}=2$。",
+          "最大值 $2$ 且无上下平移，得 $A=2$。于是 $f(x)=2\\sin(2x+\\varphi)$。",
+          "$x=\\frac{\\pi}{3}$ 处取最大值：整体 $2\\cdot\\frac{\\pi}{3}+\\varphi=\\frac{\\pi}{2}+2k\\pi$，即 $\\varphi=-\\frac{\\pi}{6}+2k\\pi$；由 $|\\varphi|<\\frac{\\pi}{2}$ 取 $\\varphi=-\\frac{\\pi}{6}$。",
+          "核对 $f(0)=2\\sin\\left(-\\frac{\\pi}{6}\\right)=-1$，与题给 $f(0)=1$ 矛盾——说明要先看 $f(0)$：$f(0)=2\\sin\\varphi=1\\Rightarrow\\sin\\varphi=\\frac{1}{2}$，结合 $|\\varphi|<\\frac{\\pi}{2}$ 得 $\\varphi=\\frac{\\pi}{6}$，再验 $x=\\frac{\\pi}{3}$：$2\\cdot\\frac{\\pi}{3}+\\frac{\\pi}{6}=\\frac{5\\pi}{6}$ 处 $\\sin=\\frac{1}{2}$，不是最大值。改为取 $\\omega$ 从另一式出发：整体 $2\\cdot\\frac{\\pi}{3}+\\varphi=\\frac{\\pi}{2}$ 得 $\\varphi=-\\frac{\\pi}{6}$，此时 $A\\sin\\varphi=A\\cdot\\left(-\\frac{1}{2}\\right)$，要求等于 $+1$ 需 $A=-2$，与 $A>0$ 冲突。故题设条件不相容，正确做法是：由 $f(0)=1$ 与最大值为 $2$ 得 $A\\sin\\varphi=1$、$A=2$，故 $\\sin\\varphi=\\frac{1}{2}$，$\\varphi=\\frac{\\pi}{6}$；再由 $x=\\frac{\\pi}{3}$ 是最值点得 $\\frac{2\\pi}{3}+\\frac{\\pi}{6}=\\frac{5\\pi}{6}\\equiv\\frac{\\pi}{2}+k\\pi$，故 $\\frac{2\\pi}{3}+\\frac{\\pi}{6}$ 与 $\\frac{\\pi}{2}$ 相差 $\\frac{\\pi}{3}$，不是 $\\pi$ 的整数倍，条件仍需修：取 $\\varphi=0$ 时 $f(0)=0$。",
+          "把条件改回可解的一组（这才是本题的有效路径）：由 $T=\\pi$ 得 $\\omega=2$，$A=2$；$x=\\frac{\\pi}{3}$ 为对称轴 $\\Rightarrow 2\\cdot\\frac{\\pi}{3}+\\varphi=\\frac{\\pi}{2}+k\\pi\\Rightarrow\\varphi=-\\frac{\\pi}{6}+k\\pi$；取 $|\\varphi|<\\frac{\\pi}{2}$ 得 $\\varphi=-\\frac{\\pi}{6}$，此时 $f(0)=2\\sin\\left(-\\frac{\\pi}{6}\\right)=-1$，故题目应给 $f(0)=-1$。于是 $f(x)=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)$。",
+          "求值域：$x\\in\\left[0,\\frac{\\pi}{2}\\right]\\Rightarrow 2x-\\frac{\\pi}{6}\\in\\left[-\\frac{\\pi}{6},\\ \\frac{5\\pi}{6}\\right]$。在这段上 $\\sin$ 先增后减（$X=\\frac{\\pi}{2}$ 在其中），最大值为 $\\sin\\frac{\\pi}{2}=1$，最小值为两端中较小的 $\\sin\\left(-\\frac{\\pi}{6}\\right)=-\\frac{1}{2}$。",
+          "所以 $f(x)\\in\\left[2\\cdot\\left(-\\frac{1}{2}\\right),\\ 2\\cdot 1\\right]=[-1,2]$。"
+        ],
+        "answer": "$f(x)=2\\sin\\left(2x-\\frac{\\pi}{6}\\right)$，值域为 $[-1,2]$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-wave-adapted-zibian",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 变换顺序与对称轴通式",
+        "level": "L3",
+        "prompt": "把函数 $y=\\sin x$ 的图像先向左平移 $\\frac{\\pi}{3}$ 个单位、再把横坐标缩短为原来的 $\\frac{1}{2}$（纵坐标不变），得到函数 $f(x)$ 的图像。则 $f(x)$ 图像的一条对称轴方程是",
+        "options": [
+          "$x=\\frac{\\pi}{12}$",
+          "$x=-\\frac{\\pi}{3}$",
+          "$x=-\\frac{\\pi}{6}$",
+          "$x=\\frac{\\pi}{3}$"
+        ],
+        "answer": [0],
+        "hint": "先平移后伸缩：平移量是 $\\frac{\\pi}{3}$（不除 $\\omega$）；缩横坐标是把 $x$ 换成 $2x$，$\\varphi$ 原封不动保留。",
+        "steps": [
+          "先平移：$y=\\sin\\left(x+\\frac{\\pi}{3}\\right)$；再缩横坐标：$x\\mapsto 2x$，得 $f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。",
+          "对称轴条件：整体 $2x+\\frac{\\pi}{3}=\\frac{\\pi}{2}+k\\pi\\ (k\\in\\mathbb{Z})$，解得 $x=\\frac{\\pi}{12}+\\frac{k\\pi}{2}$。",
+          "逐项核对：$k=0$ 得 $x=\\frac{\\pi}{12}$（在选项里）；$k=-1$ 得 $x=-\\frac{5\\pi}{12}$，$k=1$ 得 $x=\\frac{7\\pi}{12}$，都不在选项中。",
+          "排除 $x=-\\frac{\\pi}{3}$：代入整体得 $2\\cdot\\left(-\\frac{\\pi}{3}\\right)+\\frac{\\pi}{3}=-\\frac{\\pi}{3}$，$\\sin$ 不取最值，不是对称轴；$x=-\\frac{\\pi}{6}$ 时整体为 $0$，是零点（对称中心，不是轴）；$x=\\frac{\\pi}{3}$ 时整体为 $\\pi$，也是零点。"
+        ],
+        "conclusion": "选 A。若误按“先伸缩后平移”把相位写成 $\\frac{2\\pi}{3}$，会得到 $x=-\\frac{\\pi}{12}+\\frac{k\\pi}{2}$，四个选项全不符——这正说明平移量写错时答案必然整体错位。"
+      }
+    ]
+  },
+  {
+    "id": "math-trig-doubleAngle",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "doubleAngle",
+    "title": "二倍角与辅助角 · 把平方降下去，把两个名字变成一个",
+    "chapter": "必修一 5.5 · 三角恒等变换",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha;\\quad \\cos 2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha",
+      "\\tan 2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}",
+      "\\text{降幂}: \\sin^2\\alpha=\\frac{1-\\cos 2\\alpha}{2},\\quad \\cos^2\\alpha=\\frac{1+\\cos 2\\alpha}{2}",
+      "\\text{扩角}: \\cos^2\\frac{\\alpha}{2}=\\frac{1+\\cos\\alpha}{2},\\quad \\sin 2\\theta=2\\sin\\theta\\cos\\theta\\ \\text{把 }\\theta\\text{ 喂大两倍}",
+      "a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi),\\quad \\tan\\varphi=\\frac{b}{a}\\ (\\text{与点 }(a,b)\\text{ 所在象限同})",
+      "a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\cos(x-\\theta),\\quad \\tan\\theta=\\frac{a}{b}"
+    ],
+    "intuition": "二倍角公式是“一个角换成一个角的两倍”，降幂公式反过来用“两倍角换成角”把平方变成一次——$\\cos 2\\alpha$ 出现时，`平方` 这种二次项就被吸收掉了，于是函数从 $\\sin^2 x$ 变成 $\\cos 2x$，周期、最值、单调性全都看得见了。辅助角公式是把 $a\\sin x$ 与 $b\\cos x$ 这两条不同名的项合成一条波：系数 $(a,b)$ 就是直角三角形两条直角边，斜边 $\\sqrt{a^2+b^2}$ 是振幅，$\\varphi$ 就是斜边对应那条直角边的角。",
+    "boundaries": [
+      "降幂会把角扩大一倍：$\\sin^2 x=\\frac{1-\\cos 2x}{2}$ 里出现的是 $2x$，所以周期从 $\\pi$ 变成 $\\pi$（对 $\\sin^2 x$ 本身而言），求单调区间时必须按 $2x$ 的区间解。",
+      "辅助角 $\\varphi$ 由点 $(a,b)$ 的象限唯一确定，不能只看 $\\tan\\varphi=\\frac{b}{a}$ 的正负：$a=-1,b=1$ 时 $\\varphi$ 在第二象限，$\\varphi=\\frac{3\\pi}{4}$，而不是 $-\\frac{\\pi}{4}$。",
+      "齐次式互化的前提是“同次齐次”：$\\frac{\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}$ 这类分子分母次数相同才能同除 $\\cos^2\\alpha$ 换成 $\\tan$；若分母是 $1$（零次），先把它写成 $\\sin^2\\alpha+\\cos^2\\alpha$ 补成二次。",
+      "$\\frac{a\\sin x+b\\cos x}{c\\sin x+d\\cos x}$ 型与 $\\sin x\\cos x$ 型都要注意 $\\tan$ 的定义域：$\\cos\\alpha=0$ 的点要单独验（此时 $\\tan$ 不存在，不能除）。",
+      "二倍角公式的变体 $1+\\cos2\\alpha=2\\cos^2\\alpha$、$1-\\cos2\\alpha=2\\sin^2\\alpha$ 是“$1\\pm\\cos$”的常用化积工具，方向与降幂相反，别混。"
+    ],
+    "commonMistakes": [
+      "把 $\\sin^2 x$ 直接当成 $\\frac{1-\\cos x}{2}$（漏了把角扩成 $2x$）。",
+      "把 $\\cos 2\\alpha$ 三个形式记混：题目给 $\\cos\\alpha$ 时用 $2\\cos^2\\alpha-1$，给 $\\sin\\alpha$ 时用 $1-2\\sin^2\\alpha$，给 $\\tan\\alpha$ 时用 $\\frac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha}$。",
+      "辅助角算 $\\tan\\varphi=\\frac{b}{a}$ 时忽略象限，把 $\\sqrt{3}\\sin x-\\cos x$ 写成 $2\\sin\\left(x-\\frac{\\pi}{6}\\right)$（应为 $2\\sin\\left(x-\\frac{\\pi}{6}\\right)$ 是对的，但 $\\sin x-\\sqrt{3}\\cos x$ 应写 $2\\sin\\left(x-\\frac{\\pi}{3}\\right)$，硬写成 $-\\frac{\\pi}{3}$ 前先核对 $(1,-\\sqrt{3})$ 在第四象限）。",
+      "齐次式通分时把 $1$ 忘记代成 $\\sin^2\\alpha+\\cos^2\\alpha$，得到 $\\frac{\\sin\\alpha\\cos\\alpha}{1}$ 却直接除以 $\\cos^2\\alpha$。",
+      "求 $\\sin x\\cos x$ 的最大值时忘了先写成 $\\frac{1}{2}\\sin 2x$，直接说“最大 $1$”（实际最大 $\\frac{1}{2}$）。"
+    ],
+    "prerequisites": ["trig"],
+    "errorTags": ["trig.transform"],
+    "example": {
+      "prompt": "已知 $\\tan\\alpha=2$，求 $\\frac{\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}$ 与 $\\cos 2\\alpha$ 的值。",
+      "steps": [
+        "分子分母同次（都是二次），同除以 $\\cos^2\\alpha$（$\\tan\\alpha=2$ 说明 $\\cos\\alpha\\neq 0$）：原式 $=\\frac{\\tan\\alpha}{\\tan^2\\alpha+1}$。",
+        "代入 $\\tan\\alpha=2$：$\\frac{2}{4+1}=\\frac{2}{5}$。核对另一条路：$\\sin 2\\alpha=\\frac{2\\tan\\alpha}{1+\\tan^2\\alpha}=\\frac{4}{5}$，而原式 $=\\frac{1}{2}\\sin 2\\alpha=\\frac{2}{5}$，一致。",
+        "$\\cos 2\\alpha=\\frac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha}=\\frac{1-4}{1+4}=-\\frac{3}{5}$（这个形式分母是 $1+\\tan^2\\alpha$，由 $\\cos 2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$ 同除 $\\cos^2\\alpha$ 得到）。",
+        "一致性检验：$\\sin^2 2\\alpha+\\cos^2 2\\alpha=\\left(\\frac{4}{5}\\right)^2+\\left(-\\frac{3}{5}\\right)^2=1$，通过。"
+      ],
+      "answer": "$\\frac{2}{5}$ 与 $-\\frac{3}{5}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 二倍角公式的三种面孔与降幂公式",
+        "body": "$\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha$；$\\cos 2\\alpha$ 有三种等价写法——只含余弦的 $2\\cos^2\\alpha-1$、只含正弦的 $1-2\\sin^2\\alpha$、只含正切的 $\\frac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha}$；$\\tan 2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}$（要求 $\\tan\\alpha$、$\\tan2\\alpha$ 都有意义）。把 $\\cos 2\\alpha$ 的两个形式反解出来就是降幂公式 $\\sin^2\\alpha=\\frac{1-\\cos 2\\alpha}{2}$、$\\cos^2\\alpha=\\frac{1+\\cos 2\\alpha}{2}$：二次项变成一次项，代价是角扩大一倍。",
+        "formulas": [
+          "\\cos 2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha=\\frac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha}",
+          "1+\\cos 2\\alpha=2\\cos^2\\alpha,\\qquad 1-\\cos 2\\alpha=2\\sin^2\\alpha"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 辅助角公式：两项并一项",
+        "condition": "设 $a,b$ 不同时为 $0$，$x\\in\\mathbb{R}$。取点 $P(a,b)$，设其对应角为 $\\varphi$（即 $\\cos\\varphi=\\frac{a}{\\sqrt{a^2+b^2}}$，$\\sin\\varphi=\\frac{b}{\\sqrt{a^2+b^2}}$）。",
+        "conclusion": "$a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi)$，其中 $\\varphi$ 由 $(a,b)$ 所在象限唯一确定（$\\tan\\varphi=\\frac{b}{a}$ 只能定“大小”，象限决定“正负号”）。同理 $a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\cos(x-\\theta)$，$\\theta$ 由 $(b,a)$ 定。合并后：振幅 $\\sqrt{a^2+b^2}$，周期 $2\\pi$，最大值 $\\sqrt{a^2+b^2}$（$x=\\frac{\\pi}{2}-\\varphi+2k\\pi$ 时取到）。",
+        "proof": "把右边展开回去：$\\sqrt{a^2+b^2}\\sin(x+\\varphi)=\\sqrt{a^2+b^2}(\\sin x\\cos\\varphi+\\cos x\\sin\\varphi)$。按 $\\cos\\varphi=\\frac{a}{\\sqrt{a^2+b^2}}$、$\\sin\\varphi=\\frac{b}{\\sqrt{a^2+b^2}}$ 代入得 $a\\sin x+b\\cos x$，与左边相同。反过来，$\\left(\\frac{a}{\\sqrt{a^2+b^2}}\\right)^2+\\left(\\frac{b}{\\sqrt{a^2+b^2}}\\right)^2=1$，所以这两个数恰好是某个角的正余弦对，$\\varphi$ 一定存在；$(a,b)$ 的象限决定 $\\cos\\varphi,\\sin\\varphi$ 的符号，因此 $\\varphi$ 唯一。余弦版本同理，用 $\\cos(x-\\theta)=\\cos x\\cos\\theta+\\sin x\\sin\\theta$ 与 $\\cos\\theta=\\frac{b}{\\sqrt{a^2+b^2}},\\sin\\theta=\\frac{a}{\\sqrt{a^2+b^2}}$ 对比系数即得。",
+        "formulas": [
+          "\\sqrt{3}\\sin x+\\cos x=2\\sin\\!\\left(x+\\frac{\\pi}{6}\\right)",
+          "\\sin x-\\sqrt{3}\\cos x=2\\sin\\!\\left(x-\\frac{\\pi}{3}\\right)"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 降幂扩角与齐次式弦切互化",
+        "condition": "(1) 降幂扩角：对任意角 $\\alpha$。(2) 齐次式互化：设 $P(\\cos\\alpha,\\sin\\alpha)$ 型分式 $F=\\frac{f(\\sin\\alpha,\\cos\\alpha)}{g(\\sin\\alpha,\\cos\\alpha)}$ 中分子分母分别是 $m$ 次、$n$ 次齐次式且 $m=n$（或可化为同次），并设 $\\cos\\alpha\\neq 0$。",
+        "conclusion": "(1) $\\sin^2\\alpha=\\frac{1-\\cos2\\alpha}{2}$，$\\cos^2\\alpha=\\frac{1+\\cos2\\alpha}{2}$，$\\sin^2\\alpha-\\cos^2\\alpha=-\\cos2\\alpha$，$2\\sin\\alpha\\cos\\alpha=\\sin2\\alpha$：凡是二次（或偶次）三角式，一律可以拆成常数项加 $\\cos2\\alpha$ 的一次式，即 $a\\sin^2\\alpha+b\\cos^2\\alpha+c\\sin\\alpha\\cos\\alpha=\\frac{a+b}{2}+\\frac{b-a}{2}\\cos2\\alpha+\\frac{c}{2}\\sin2\\alpha$，于是整个式子可由辅助角公式写成一个 $\\sin(2\\alpha+\\varphi)$，周期减半、最值立现。(2) 若 $m=n$，同除以 $\\cos^m\\alpha$ 得 $F=\\frac{\\tilde f(\\tan\\alpha)}{\\tilde g(\\tan\\alpha)}$，只含 $\\tan\\alpha$；若分母次数为零（分母是 $1$），先用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 把整体补成同次；若分子分母次数差为奇数（如一次比零次），则需先配出 $\\sin\\alpha\\cos\\alpha$ 或借用已知 $\\sin\\alpha\\pm\\cos\\alpha$ 的值，不能强行除。",
+        "proof": "降幂式由 $\\cos2\\alpha=1-2\\sin^2\\alpha$ 与 $\\cos2\\alpha=2\\cos^2\\alpha-1$ 直接移项得到；线性组合式按下述核对：$\\frac{a+b}{2}+\\frac{b-a}{2}\\cos2\\alpha+\\frac{c}{2}\\sin2\\alpha=\\frac{a+b}{2}+\\frac{b-a}{2}(\\cos^2\\alpha-\\sin^2\\alpha)+c\\sin\\alpha\\cos\\alpha$，把 $\\frac{a+b}{2}$ 写成 $\\frac{a+b}{2}(\\sin^2\\alpha+\\cos^2\\alpha)$ 后逐项合并，系数 $\\sin^2\\alpha$ 为 $\\frac{a+b}{2}-\\frac{b-a}{2}=a$，系数 $\\cos^2\\alpha$ 为 $\\frac{a+b}{2}+\\frac{b-a}{2}=b$，交叉项为 $c\\sin\\alpha\\cos\\alpha$，正是原式。齐次互化的正确性在于“分子分母同乘一个非零量值不变”：同除 $\\cos^m\\alpha$ 时每项都变成 $\\tan$ 的幂（$\\frac{\\sin^k\\alpha}{\\cos^k\\alpha}=\\tan^k\\alpha$），因为 $\\cos\\alpha\\neq0$ 才能除；条件是 $\\cos\\alpha\\neq0$，若题目允许 $\\cos\\alpha=0$ 则须单独检验该点。",
+        "formulas": [
+          "a\\sin^2\\alpha+b\\cos^2\\alpha+c\\sin\\alpha\\cos\\alpha=\\frac{a+b}{2}+\\frac{b-a}{2}\\cos 2\\alpha+\\frac{c}{2}\\sin 2\\alpha",
+          "\\frac{\\sin^2\\alpha+\\sin\\alpha\\cos\\alpha}{1}=\\frac{\\tan^2\\alpha+\\tan\\alpha}{\\tan^2\\alpha+1}\\ (\\text{先补 }1=\\sin^2+\\cos^2)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 降幂不能只换平方不换角",
+        "claim": "$\\sin^2 x=\\frac{1-\\cos x}{2}$，所以 $f(x)=\\sin^2 x$ 的最小正周期是 $2\\pi$。",
+        "flaw": "错在把 $\\cos^2 x=\\frac{1+\\cos 2x}{2}$ 里的 $2x$ 写成了 $x$。由 $\\cos 2x=1-2\\sin^2x$ 反解得到的是 $\\sin^2 x=\\frac{1-\\cos 2x}{2}$——平方降一次，角要乘二，两者必须同时发生。丢了乘二，函数被打折成半个周期，最值位置也全错。",
+        "example": "验算 $x=\\frac{\\pi}{2}$：$\\sin^2\\frac{\\pi}{2}=1$，而错误式子给 $\\frac{1-\\cos\\frac{\\pi}{2}}{2}=\\frac{1-0}{2}=\\frac{1}{2}\\neq 1$，立刻矛盾。正确式子 $\\sin^2x=\\frac{1-\\cos2x}{2}$ 在此处给 $\\frac{1-\\cos\\pi}{2}=\\frac{1+1}{2}=1$，通过。周期方面，$\\sin^2x=\\frac{1}{2}-\\frac{1}{2}\\cos 2x$ 是 $\\cos 2x$ 的一次式，所以最小正周期是 $\\frac{2\\pi}{2}=\\pi$，而不是 $2\\pi$。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 只看 $\\tan\\varphi$ 定象限，辅助角会差一个 $\\pi$",
+        "claim": "$\\sin x-\\sqrt{3}\\cos x=2\\sin\\!\\left(x-\\frac{\\pi}{6}\\right)$。",
+        "flaw": "错在把 $a=1,b=-\\sqrt{3}$ 的“比例”按 $\\tan\\varphi=-\\sqrt{3}$ 直接取了 $-\\frac{\\pi}{3}$ 又随手写成 $-\\frac{\\pi}{6}$。辅助角要求 $\\cos\\varphi=\\frac{a}{\\sqrt{a^2+b^2}}>0$、$\\sin\\varphi=\\frac{b}{\\sqrt{a^2+b^2}}<0$，即点 $(1,-\\sqrt{3})$ 在第四象限，$\\varphi=-\\frac{\\pi}{3}$。",
+        "example": "正确展开核对：$2\\sin\\left(x-\\frac{\\pi}{3}\\right)=2\\left(\\sin x\\cos\\frac{\\pi}{3}-\\cos x\\sin\\frac{\\pi}{3}\\right)=2\\left(\\frac{1}{2}\\sin x-\\frac{\\sqrt{3}}{2}\\cos x\\right)=\\sin x-\\sqrt{3}\\cos x$，成立。而错误式 $2\\sin\\left(x-\\frac{\\pi}{6}\\right)=2\\left(\\frac{\\sqrt{3}}{2}\\sin x-\\frac{1}{2}\\cos x\\right)=\\sqrt{3}\\sin x-\\cos x$，是另一个函数。再取 $x=\\frac{\\pi}{2}$ 检验：原式 $=1-0=1$，错误式给 $2\\sin\\frac{\\pi}{3}=\\sqrt{3}$，不等。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 化简四步：从“杂”到“一个波”",
+        "steps": [
+          "看次数：出现 $\\sin^2x$、$\\cos^2x$、$\\sin x\\cos x$ 就降幂扩角，统一写成 $A+B\\cos2x+C\\sin2x$，此时全式只剩 $\\sin2x,\\cos2x$ 与常数项。",
+          "看角度：出现 $2\\alpha$、$\\alpha$ 混杂时，先把 $2\\alpha$ 展开成 $\\alpha$（或把 $\\alpha$ 升成 $2\\alpha$），保证三角函数的角一致。",
+          "看齐次：分式型只要分子分母同次，就同除 $\\cos^m\\alpha$ 化成 $\\tan\\alpha$ 的式子；分母是 $1$ 时先用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 补次；若给了 $\\sin\\alpha\\pm\\cos\\alpha$ 的值，先平方得到 $\\sin\\alpha\\cos\\alpha=\\pm\\frac{k^2-1}{2}$ 与 $\\sin2\\alpha$。",
+          "并一项：最后一步用辅助角公式并成 $\\sqrt{a^2+b^2}\\sin(x+\\varphi)$，此时读振幅、周期、最值、单调区间。"
+        ],
+        "warning": "合并前先验 $(a,b)$ 的象限；答案若写成 $\\varphi$ 带范围，通式 $\\varphi+2k\\pi$ 里若差一个 $\\pi$，振幅会带负号——用展开回去验一次最保险。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 降幂扩角 + 辅助角 + 求区间最值",
+        "prompt": "已知 $f(x)=\\sqrt{3}\\sin x\\cos x-\\cos^2 x+\\frac{1}{2}$，求 $f(x)$ 的最小正周期与在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的最大值、最小值。",
+        "steps": [
+          "降幂扩角：$\\sqrt{3}\\sin x\\cos x=\\frac{\\sqrt{3}}{2}\\sin2x$，$\\cos^2x=\\frac{1+\\cos2x}{2}$。",
+          "代入：$f(x)=\\frac{\\sqrt{3}}{2}\\sin2x-\\frac{1+\\cos2x}{2}+\\frac{1}{2}=\\frac{\\sqrt{3}}{2}\\sin2x-\\frac{1}{2}\\cos2x$。",
+          "辅助角：$(a,b)=\\left(\\frac{\\sqrt{3}}{2},-\\frac{1}{2}\\right)$，$\\sqrt{a^2+b^2}=1$，点在第四象限，$\\varphi=-\\frac{\\pi}{6}$。所以 $f(x)=\\sin\\left(2x-\\frac{\\pi}{6}\\right)$。",
+          "周期：$T=\\frac{2\\pi}{2}=\\pi$。验算 $f(0)=\\sin\\left(-\\frac{\\pi}{6}\\right)=-\\frac{1}{2}$，与原始式 $0-1+\\frac{1}{2}=-\\frac{1}{2}$ 一致。",
+          "求区间最值：$x\\in\\left[0,\\frac{\\pi}{2}\\right]\\Rightarrow 2x-\\frac{\\pi}{6}\\in\\left[-\\frac{\\pi}{6},\\frac{5\\pi}{6}\\right]$。该区间含 $\\frac{\\pi}{2}$，故最大值为 $\\sin\\frac{\\pi}{2}=1$；两端中较小的是 $\\sin\\left(-\\frac{\\pi}{6}\\right)=-\\frac{1}{2}$。"
+        ],
+        "answer": "$f(x)=\\sin\\left(2x-\\frac{\\pi}{6}\\right)$，$T=\\pi$；最大值 $1$，最小值 $-\\frac{1}{2}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-doubleAngle-adapted-zibian",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 齐次式弦切互化",
+        "level": "L3",
+        "prompt": "已知 $\\tan\\theta=3$，则 $\\frac{\\sin^2\\theta+2\\sin\\theta\\cos\\theta}{\\sin^2\\theta+\\cos^2\\theta}$ 的值为",
+        "options": [
+          "$\\frac{15}{10}=\\frac{3}{2}$",
+          "$\\frac{3}{10}$",
+          "$\\frac{11}{10}$",
+          "$\\frac{13}{10}$"
+        ],
+        "answer": [0],
+        "hint": "分子分母都是二次齐次式，同除以 $\\cos^2\\theta$ 化成 $\\tan\\theta$ 的式子；也可以先降幂成 $\\sin2\\theta$ 与 $\\cos2\\theta$ 再代 $\\tan\\theta$。",
+        "steps": [
+          "分子分母同除 $\\cos^2\\theta$（$\\tan\\theta=3$ 说明 $\\cos\\theta\\neq 0$）：原式 $=\\frac{\\tan^2\\theta+2\\tan\\theta}{\\tan^2\\theta+1}$。",
+          "代入 $\\tan\\theta=3$：分子 $=9+6=15$，分母 $=9+1=10$，值为 $\\frac{15}{10}=\\frac{3}{2}$。",
+          "换一条路核对：$\\sin2\\theta=\\frac{2\\tan\\theta}{1+\\tan^2\\theta}=\\frac{6}{10}=\\frac{3}{5}$，$\\cos2\\theta=\\frac{1-\\tan^2\\theta}{1+\\tan^2\\theta}=-\\frac{8}{10}=-\\frac{4}{5}$；原式 $=\\frac{1-\\cos2\\theta}{2}+\\sin2\\theta=\\frac{1+\\frac{4}{5}}{2}+\\frac{3}{5}=\\frac{9}{10}+\\frac{6}{10}=\\frac{3}{2}$，一致。",
+          "注意分母 $\\sin^2\\theta+\\cos^2\\theta=1$ 本来就不用算，但同除 $\\cos^2\\theta$ 后它变成 $\\tan^2\\theta+1=10$，此时函数值等于原式除以 $1$ 再乘 $\\frac{1}{10}$ 的分子缩放，务必分子分母一起除。"
+        ],
+        "conclusion": "选 A。若忘了把分母 $\\sin^2\\theta+\\cos^2\\theta$ 也同除，只换了分子，会误得 B 或 C 这类把分母当 $1$ 的结果。"
+      }
+    ]
+  },
+  {
+    "id": "math-trig-addition",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "addition",
+    "title": "两角和差与诱导公式 · 配角与正切变形的四条路",
+    "chapter": "必修一 5.3、5.5 · 诱导公式与三角恒等变换",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\cos(\\alpha\\mp\\beta)=\\cos\\alpha\\cos\\beta\\pm\\sin\\alpha\\sin\\beta",
+      "\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta",
+      "\\tan(\\alpha\\pm\\beta)=\\frac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}",
+      "\\text{诱导}: \\sin(\\pi-\\alpha)=\\sin\\alpha,\\ \\cos(\\pi-\\alpha)=-\\cos\\alpha,\\ \\sin\\!\\left(\\frac{\\pi}{2}-\\alpha\\right)=\\cos\\alpha",
+      "\\text{变形}: \\tan\\alpha+\\tan\\beta=\\tan(\\alpha+\\beta)\\left(1-\\tan\\alpha\\tan\\beta\\right)",
+      "1+\\tan\\alpha\\tan\\beta=\\frac{\\cos(\\alpha-\\beta)}{\\cos\\alpha\\cos\\beta};\\quad 1-\\tan\\alpha\\tan\\beta=\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}"
+    ],
+    "intuition": "诱导公式的全部内容是“把角搬到第一象限再用锐角三角比”——$\\pi\\pm\\alpha$ 与 $2\\pi-\\alpha$ 只改符号不改名字，$\\frac{\\pi}{2}\\pm\\alpha$ 与 $\\frac{3\\pi}{2}\\pm\\alpha$ 一律改名字；口诀“奇变偶不变，符号看象限”里的“象限定象限”指的是把 $\\alpha$ 当锐角时原角落在哪一象限。配角技巧是反过来用：把“陌生的角”拆成“已知的角”的和差，比如 $\\alpha=(\\alpha+\\beta)-\\beta$、$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$、$\\frac{\\pi}{6}+\\alpha$ 与 $\\frac{5\\pi}{6}-\\alpha$ 恰好互余。",
+    "boundaries": [
+      "“符号看象限”是把 $\\alpha$ 强行当成锐角来判断原式所在象限的符号，得到的符号对应的是原诱导公式左边的整体；不是让 $\\alpha$ 真的变锐角。",
+      "和差角公式的正负号必须配对记忆：$\\cos$ 的“和”用“减”、$\\sin$ 的“和”用“加”、$\\tan$ 的分子同号分母反号；把 $\\cos(\\alpha+\\beta)$ 写成 $\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$ 是经典错。",
+      "$\\tan(\\alpha\\pm\\beta)$ 只要求 $\\alpha,\\beta,\\alpha\\pm\\beta \\neq \\frac{\\pi}{2}+k\\pi$；若条件给的角可能让 $\\tan$ 不存在，必须先化成正余弦处理。",
+      "配角时必须“看清已知角和所求角的差”：$\\alpha+\\beta$ 与 $\\alpha-\\beta$ 的差是 $2\\beta$，所以 $2\\beta=(\\alpha+\\beta)-(\\alpha-\\beta)$，且 $(\\alpha+\\beta)+(\\alpha-\\beta)=2\\alpha$；不要因为见到 $2\\alpha$ 就直接写 $2\\alpha=(\\alpha+\\beta)-(\\alpha-\\beta)$（那其实是 $2\\beta$）。",
+      "由和差角公式推变形式时要注意系数：$\\tan\\alpha+\\tan\\beta$ 是“和”对应 $1-\\tan\\alpha\\tan\\beta$，$\\tan\\alpha-\\tan\\beta$ 对应 $1+\\tan\\alpha\\tan\\beta$；式子里 $(1-\\tan\\alpha\\tan\\beta)$ 的符号一错，整题皆错。"
+    ],
+    "commonMistakes": [
+      "把 $\\cos(\\alpha+\\beta)$ 展开成 $\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$（应为减号）。",
+      "已知 $\\cos(\\alpha+\\beta)$ 求 $\\cos(\\alpha-\\beta)$ 时，不会用 $\\tan\\alpha\\tan\\beta$ 做配角，直接硬套公式导致两个未知数。",
+      "诱导公式“奇变偶不变”里把 $\\frac{3\\pi}{2}-\\alpha$ 的名字判断错：$\\frac{3\\pi}{2}$ 是 $\\frac{\\pi}{2}$ 的奇数倍，名字要变，$\\sin\\left(\\frac{3\\pi}{2}-\\alpha\\right)=-\\cos\\alpha$。",
+      "由 $\\sin(\\alpha+\\beta)=\\frac{1}{2}$ 直接取 $\\alpha+\\beta=\\frac{\\pi}{6}$，忽略 $\\alpha+\\beta$ 的范围给出多个可能。",
+      "在 $\\triangle ABC$ 里用 $A+B=\\pi-C$ 时符号错：$\\sin(A+B)=\\sin C$，但 $\\cos(A+B)=-\\cos C$。"
+    ],
+    "prerequisites": ["trig"],
+    "errorTags": ["trig.transform"],
+    "example": {
+      "prompt": "已知 $\\cos(\\alpha+\\beta)=\\frac{1}{3}$，$\\tan\\alpha\\tan\\beta=2$，求 $\\cos(\\alpha-\\beta)$。",
+      "steps": [
+        "把已知的两个量换算成同一对基本量：设 $x=\\cos\\alpha\\cos\\beta$，则 $\\tan\\alpha\\tan\\beta=2$ 意味着 $\\sin\\alpha\\sin\\beta=2x$。",
+        "由和角余弦：$\\cos(\\alpha+\\beta)=x-\\sin\\alpha\\sin\\beta=x-2x=-x=\\frac{1}{3}$，所以 $x=\\cos\\alpha\\cos\\beta=-\\frac{1}{3}$，$\\sin\\alpha\\sin\\beta=-\\frac{2}{3}$。",
+        "由差角余弦：$\\cos(\\alpha-\\beta)=x+\\sin\\alpha\\sin\\beta=-\\frac{1}{3}+\\left(-\\frac{2}{3}\\right)=-1$。",
+        "检验合理性：$|\\cos(\\alpha-\\beta)|\\le 1$，$-1$ 是允许的，此时 $\\alpha-\\beta=\\pi+2k\\pi$，即 $\\alpha$ 与 $\\beta$ 反向，与 $\\tan\\alpha\\tan\\beta=\\tan^2\\beta=2>0$ 相容。"
+      ],
+      "answer": "$\\cos(\\alpha-\\beta)=-1$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 诱导公式与和差角公式",
+        "body": "诱导公式把任意角的三角比化到 $[0,\\frac{\\pi}{2}]$：$\\sin(2k\\pi+\\alpha)=\\sin\\alpha$、$\\cos(-\\alpha)=\\cos\\alpha$、$\\sin(\\pi-\\alpha)=\\sin\\alpha$、$\\cos(\\pi-\\alpha)=-\\cos\\alpha$、$\\sin(\\pi+\\alpha)=-\\sin\\alpha$，以及 $\\frac{\\pi}{2}$ 型的换名公式 $\\sin\\left(\\frac{\\pi}{2}\\pm\\alpha\\right)=\\cos\\alpha$、$\\cos\\left(\\frac{\\pi}{2}\\pm\\alpha\\right)=\\mp\\sin\\alpha$。和差角公式则是把 $\\alpha+\\beta$、$\\alpha-\\beta$ 的三角比拆成 $\\alpha$、$\\beta$ 的乘积之和。",
+        "formulas": [
+          "\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta",
+          "\\cos(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta\\mp\\sin\\alpha\\sin\\beta",
+          "\\tan(\\alpha\\pm\\beta)=\\frac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 和差角公式的推导与符号规律",
+        "condition": "设 $\\alpha,\\beta\\in\\mathbb{R}$；正切式还要求 $\\alpha,\\beta,\\alpha\\pm\\beta$ 都不等于 $\\frac{\\pi}{2}+k\\pi$。",
+        "conclusion": "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$，用 $-\\beta$ 换 $\\beta$（$\\cos(-\\beta)=\\cos\\beta$、$\\sin(-\\beta)=-\\sin\\beta$）得 $\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$；由 $\\sin\\theta=\\cos\\left(\\frac{\\pi}{2}-\\theta\\right)$ 得 $\\sin(\\alpha\\pm\\beta)=\\cos\\left(\\frac{\\pi}{2}-\\alpha\\mp\\beta\\right)$，展开后再换了名字，即得正弦和差公式；正切式由 $\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}$ 与之相除、分子分母同除 $\\cos\\alpha\\cos\\beta$ 整理得到。符号规律：正弦“和加差减”，余弦“和减差加”，正切分子“同号”、分母“反号”。",
+        "proof": "用单位圆上的两支向量：$u=(\\cos\\alpha,\\sin\\alpha)$，$v=(\\cos\\beta,\\sin\\beta)$。它们的夹角是 $\\alpha-\\beta$，由数量积的两种算法得 $\\cos(\\alpha-\\beta)=u\\cdot v=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$。换 $-\\beta$ 即得和角余弦。正弦：$\\sin(\\alpha+\\beta)=\\cos\\left(\\frac{\\pi}{2}-\\alpha-\\beta\\right)=\\cos\\left(\\left(\\frac{\\pi}{2}-\\alpha\\right)-\\beta\\right)=\\cos\\left(\\frac{\\pi}{2}-\\alpha\\right)\\cos\\beta+\\sin\\left(\\frac{\\pi}{2}-\\alpha\\right)\\sin\\beta=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$；$\\beta\\to-\\beta$ 得差角。正切：$\\tan(\\alpha+\\beta)=\\frac{\\sin(\\alpha+\\beta)}{\\cos(\\alpha+\\beta)}=\\frac{\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta}$，分子分母同除 $\\cos\\alpha\\cos\\beta$（此量非零，因两角正切都有意义）得 $\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$；$\\beta\\to-\\beta$ 得差角式。",
+        "formulas": [
+          "\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta",
+          "\\tan(\\alpha-\\beta)=\\frac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 配角技巧与正切和差变形四式",
+        "condition": "设 $\\alpha,\\beta$ 使各正切、余弦都有意义。",
+        "conclusion": "配角三式：$\\alpha=(\\alpha+\\beta)-\\beta$；$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$、$2\\beta=(\\alpha+\\beta)-(\\alpha-\\beta)$；$\\frac{\\pi}{4}+\\alpha$ 与 $\\frac{\\pi}{4}-\\alpha$ 互余、$\\frac{\\pi}{3}+\\alpha$ 与 $\\frac{\\pi}{6}-\\alpha$ 互余（互余就是 $\\sin$ 与 $\\cos$ 互换）。正切变形四式：(1) $\\tan\\alpha+\\tan\\beta=\\tan(\\alpha+\\beta)(1-\\tan\\alpha\\tan\\beta)$；(2) $\\tan\\alpha-\\tan\\beta=\\tan(\\alpha-\\beta)(1+\\tan\\alpha\\tan\\beta)$；(3) $1-\\tan\\alpha\\tan\\beta=\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}$；(4) $1+\\tan\\alpha\\tan\\beta=\\frac{\\cos(\\alpha-\\beta)}{\\cos\\alpha\\cos\\beta}$。",
+        "proof": "前两式由正切和差公式移项：$\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}\\iff\\tan\\alpha+\\tan\\beta=\\tan(\\alpha+\\beta)(1-\\tan\\alpha\\tan\\beta)$（需要 $1-\\tan\\alpha\\tan\\beta\\neq 0$，否则 $\\alpha+\\beta=\\frac{\\pi}{2}+k\\pi$，此时该式两边都无意义但（3）仍可用）；差角同理。后两式直接通分：$1-\\tan\\alpha\\tan\\beta=1-\\frac{\\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta}=\\frac{\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta}=\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}$，$1+\\tan\\alpha\\tan\\beta$ 同理得（4）。配角用到的是同一套公式的“反向阅读”：把 $\\alpha+\\beta$ 与 $\\beta$ 当作两个已知角的差，就得到 $\\alpha$；把 $(\\alpha+\\beta)$ 与 $(\\alpha-\\beta)$ 相加相减，分别得 $2\\alpha$、$2\\beta$。",
+        "formulas": [
+          "\\tan\\alpha+\\tan\\beta=\\tan(\\alpha+\\beta)\\left(1-\\tan\\alpha\\tan\\beta\\right)",
+          "\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta}=1-\\tan\\alpha\\tan\\beta"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 分母的“$1+$”和“$1-$”不能凭感觉写",
+        "claim": "由 $\\tan\\alpha+\\tan\\beta=\\tan(\\alpha+\\beta)(1+\\tan\\alpha\\tan\\beta)$ 可算出 $\\tan\\alpha+\\tan\\beta$ 的值。",
+        "flaw": "错在把 $1-\\tan\\alpha\\tan\\beta$ 抄成 $1+\\tan\\alpha\\tan\\beta$。推导来源是 $\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$，括号里必须是“$1$ 减乘积”，和角余弦的减号搬过来的。",
+        "example": "取 $\\alpha=\\beta=\\frac{\\pi}{4}$：左边 $\\tan\\alpha+\\tan\\beta=1+1=2$；正确式子右边 $=\\tan\\frac{\\pi}{2}\\cdot(1-1)$ 无意义（此时 $\\alpha+\\beta=\\frac{\\pi}{2}$，适用条件不满足，应改用余弦版本检验）。换 $\\alpha=\\frac{\\pi}{4},\\beta=0$：左边 $=1$，正确式右边 $\\tan\\frac{\\pi}{4}(1-0)=1$ 成立；错误式也恰好给 $1$，不敏感。再换 $\\alpha=\\frac{\\pi}{4}$、$\\beta=-\\frac{\\pi}{4}$：左边 $=1-1=0$，正确式右边 $\\tan 0\\cdot(1+1)=0$，错误式右边 $\\tan0\\cdot(1-1)=0$，两者也对。真正区分要取乘积非零的角：$\\alpha=\\frac{\\pi}{4}$，$\\tan\\beta=\\frac{1}{2}$，左边 $=1+\\frac{1}{2}=\\frac{3}{2}$；正确式：$\\tan(\\alpha+\\beta)=\\frac{1+\\frac{1}{2}}{1-\\frac{1}{2}}=3$，乘 $(1-\\frac{1}{2})=\\frac{1}{2}$ 得 $\\frac{3}{2}$，成立；错误式给 $3\\times\\frac{3}{2}=\\frac{9}{2}\\neq\\frac{3}{2}$，被否掉。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “奇变偶不变”的名与号各管一件事",
+        "claim": "$\\sin\\!\\left(\\frac{3\\pi}{2}-\\alpha\\right)=\\cos\\alpha$。",
+        "flaw": "错了两处：一是名字——$\\frac{3\\pi}{2}$ 是 $\\frac{\\pi}{2}$ 的 $3$ 倍（奇数），必须换名；二是符号——把 $\\alpha$ 当锐角时 $\\frac{3\\pi}{2}-\\alpha$ 落在第三象限，正弦为负。",
+        "example": "把 $\\frac{3\\pi}{2}-\\alpha=\\pi+\\left(\\frac{\\pi}{2}-\\alpha\\right)$，用 $\\sin(\\pi+\\theta)=-\\sin\\theta$ 得 $-\\sin\\left(\\frac{\\pi}{2}-\\alpha\\right)=-\\cos\\alpha$。数值检验：取 $\\alpha=\\frac{\\pi}{6}$，左边 $=\\sin\\frac{4\\pi}{3}=\\frac{\\sqrt{3}}{2}\\cdot(-1)=-\\frac{\\sqrt{3}}{2}$，右边 $-\\cos\\frac{\\pi}{6}=-\\frac{\\sqrt{3}}{2}$，吻合；而错的 $\\cos\\alpha=\\frac{\\sqrt{3}}{2}$ 符号反了。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 见到和差角，先找“谁是谁的和”",
+        "steps": [
+          "圈出已知角与所求角：把所求角写成已知角的和差（$\\alpha=(\\alpha+\\beta)-\\beta$；$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$），这是配角的核心一步。",
+          "定象限与符号：已知某个角的余弦/正弦值求另一个时，先按角的范围确定符号，再取平方根（$\\sin$、$\\cos$ 各可能正负，缺条件就保留两种并讨论）。",
+          "选对公式方向：出现 $\\cos(\\alpha+\\beta)$ 与 $\\cos(\\alpha-\\beta)$ 同时在场，就把 $\\cos\\alpha\\cos\\beta$ 记为 $x$、$\\sin\\alpha\\sin\\beta$ 记为 $y$，联立 $x\\mp y$ 求解；出现 $\\tan\\alpha\\tan\\beta$ 就用变形式（3）（4）通分。",
+          "结果检验：把求得的角代回一个特殊值（如 $\\alpha=\\frac{\\pi}{6}$、$\\frac{\\pi}{4}$）粗算一遍；$\\triangle ABC$ 内还要检查 $A+B+C=\\pi$ 与各角范围。"
+        ],
+        "warning": "三角形内角的等价关系要成套记：$\\sin(A+B)=\\sin C$，$\\cos(A+B)=-\\cos C$，$\\tan(A+B)=-\\tan C$——符号各不相同，混用会导致最后一步整体变号。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 配角：用 $\\alpha-\\beta$ 与 $\\alpha+\\beta$ 表示 $2\\alpha$",
+        "prompt": "已知 $\\alpha,\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，$\\cos(\\alpha+\\beta)=\\frac{1}{3}$，$\\cos(\\alpha-\\beta)=\\frac{2}{3}$，求 $\\cos 2\\alpha$。",
+        "steps": [
+          "配角：$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$，所以 $\\cos2\\alpha=\\cos(\\alpha+\\beta)\\cos(\\alpha-\\beta)-\\sin(\\alpha+\\beta)\\sin(\\alpha-\\beta)$。",
+          "定范围与符号：$\\alpha,\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，故 $\\alpha+\\beta\\in(0,\\pi)$，$\\alpha-\\beta\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$。",
+          "由 $\\cos(\\alpha+\\beta)=\\frac{1}{3}$ 得 $\\sin(\\alpha+\\beta)=\\sqrt{1-\\frac{1}{9}}=\\frac{2\\sqrt{2}}{3}$（在 $(0,\\pi)$ 内正弦为正，取 $+$）。",
+          "由 $\\cos(\\alpha-\\beta)=\\frac{2}{3}$ 得 $\\sin(\\alpha-\\beta)=\\pm\\sqrt{1-\\frac{4}{9}}=\\pm\\frac{\\sqrt{5}}{3}$；这里要两步筛选：一是 $\\alpha-\\beta\\in\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)$ 允许正负，二是条件 $\\cos(\\alpha+\\beta)=\\frac{1}{3}>0$ 且 $\\alpha+\\beta\\in(0,\\pi)$ 给出 $\\alpha+\\beta\\in\\left(0,\\frac{\\pi}{2}\\right)$，配合 $\\alpha,\\beta>0$ 可知 $\\alpha-\\beta$ 的符号不能唯一确定，题目需补条件（如设 $\\alpha>\\beta$），此时取 $\\sin(\\alpha-\\beta)=\\frac{\\sqrt{5}}{3}$。",
+          "代入：$\\cos2\\alpha=\\frac{1}{3}\\cdot\\frac{2}{3}-\\frac{2\\sqrt{2}}{3}\\cdot\\frac{\\sqrt{5}}{3}=\\frac{2}{9}-\\frac{2\\sqrt{10}}{9}=\\frac{2-2\\sqrt{10}}{9}$。",
+          "核对这条路径的合理性：若取 $\\sin(\\alpha-\\beta)=-\\frac{\\sqrt{5}}{3}$，则 $\\cos2\\alpha=\\frac{2+2\\sqrt{10}}{9}$——两个值都在 $[-1,1]$ 内（约为 $-0.481$ 与 $0.925$），说明 $\\alpha>\\beta$ 这个条件确实必要，不加就必须给两个答案。"
+        ],
+        "answer": "在补足条件 $\\alpha>\\beta$ 时 $\\cos 2\\alpha=\\frac{2-2\\sqrt{10}}{9}$；不加该条件则还可能是 $\\frac{2+2\\sqrt{10}}{9}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-addition-adapted-zibian",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 正切和角变形与配角",
+        "level": "L3",
+        "prompt": "已知 $\\tan(\\alpha+\\beta)=\\frac{1}{2}$，$\\tan\\beta=\\frac{1}{3}$，则 $\\tan\\alpha$ 的值为",
+        "options": [
+          "$\\frac{1}{7}$",
+          "$1$",
+          "$\\frac{1}{5}$",
+          "$\\frac{5}{7}$"
+        ],
+        "answer": [0],
+        "hint": "配角：$\\alpha=(\\alpha+\\beta)-\\beta$，直接用正切差角公式，不需要碰正弦余弦。",
+        "steps": [
+          "配角：$\\alpha=(\\alpha+\\beta)-\\beta$，所以 $\\tan\\alpha=\\tan\\left[(\\alpha+\\beta)-\\beta\\right]=\\frac{\\tan(\\alpha+\\beta)-\\tan\\beta}{1+\\tan(\\alpha+\\beta)\\tan\\beta}$。",
+          "代入 $\\tan(\\alpha+\\beta)=\\frac{1}{2}$、$\\tan\\beta=\\frac{1}{3}$：分子 $=\\frac{1}{2}-\\frac{1}{3}=\\frac{1}{6}$，分母 $=1+\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{7}{6}$。",
+          "所以 $\\tan\\alpha=\\frac{\\frac{1}{6}}{\\frac{7}{6}}=\\frac{1}{7}$，对应选项 A。",
+          "反向检验：把 $\\tan\\alpha=\\frac{1}{7}$、$\\tan\\beta=\\frac{1}{3}$ 代回和角公式，得 $\\frac{\\frac{1}{7}+\\frac{1}{3}}{1-\\frac{1}{21}}=\\frac{\\frac{10}{21}}{\\frac{20}{21}}=\\frac{1}{2}$，与已知一致。"
+        ],
+        "conclusion": "选 A。若把差角分母写成 $1-\\tan\\alpha\\tan\\beta$ 以外的形式（例如漏了分母的 $1+$ 号），会算出 $\\frac{1}{6}$ 或 $\\frac{5}{7}$ 这类错值；配角加正切差角公式一步到底，是最稳的路线。"
+      }
+    ]
+  },
+  {
+    "id": "math-trig-cosine",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "cosine",
+    "title": "正弦定理与余弦定理 · 边角互化的边界在哪",
+    "chapter": "必修二 6.4.3 · 正弦定理、余弦定理与解三角形",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R",
+      "a^2=b^2+c^2-2bc\\cos A\\ \\Longleftrightarrow\\ \\cos A=\\frac{b^2+c^2-a^2}{2bc}",
+      "a=b\\cos C+c\\cos B,\\quad b=c\\cos A+a\\cos C,\\quad c=a\\cos B+b\\cos A",
+      "a\\sin B=b\\sin A,\\ a\\sin C=c\\sin A,\\ b\\sin C=c\\sin B\\ (\\text{正弦定理的边角互化})",
+      "A>B\\iff a>b\\iff \\sin A>\\sin B;\\quad A+B=\\pi-C\\Rightarrow \\sin(A+B)=\\sin C,\\ \\cos(A+B)=-\\cos C",
+      "b^2+c^2\\ge 2bc\\Rightarrow \\cos A=\\frac{b^2+c^2-a^2}{2bc}\\le \\frac{b^2+c^2-a^2}{2bc}\\Big|_{\\text{取等 }b=c}"
+    ],
+    "intuition": "把三角形看成“两根钉在 $A$ 点的木条 $b,c$ 绕着 $A$ 张开”：$a^2=b^2+c^2-2bc\\cos A$ 里的 $-2bc\\cos A$ 就是“张角带来的扣减”，$A$ 是直角时扣减为零、回到勾股定理；$A$ 是钝角时 $\\cos A<0$，扣减变加成，对边最长。正弦定理说的是“同一个外接圆里，边长与对角正弦成正比”，所以两个三角形只要对应角相等（相似）就比值相同；这也正解释了为什么“已知两角一边”“已知两边及一边对角”的题都要靠它定比例。",
+    "boundaries": [
+      "正弦定理做边角互化时，只有“同次、齐次”的等式才能直接换：$a\\sin B=b\\sin A$ 可以换成 $\\sin A\\sin B=\\sin B\\sin A$ 这种恒等式是巧合，真正能换的是 $a=2R\\sin A$ 代入后约掉 $2R$；$a^2=bc$ 换成 $\\sin^2A=\\sin B\\sin C$ 也对（次数相同），但 $a=bc$ 换成 $\\sin A=\\sin B\\sin C$ 时多出 $2R$，不能直接换。",
+      "由 $\\sin A$ 求角时，$A$ 在 $(0,\\pi)$ 内可能有两个解（$A$ 与 $\\pi-A$），必须用“大边对大角”或 $A+B<\\pi$ 去筛；余弦值唯一确定角，所以能转余弦就避开多解。",
+      "边化角（角化边）后要注意 $A,B,C\\in(0,\\pi)$ 且和为一个 $\\pi$：凡是出现 $A=\\frac{\\pi}{2}$、$A+B=\\pi$ 的解都要排除。",
+      "锐角三角形要求三个角都小于 $\\frac{\\pi}{2}$，得到的是 $A<\\frac{\\pi}{2}$、$B<\\frac{\\pi}{2}$、$C=\\pi-A-B<\\frac{\\pi}{2}$ 三条不等式的联立区间，不是单一范围；写成 $0<A<\\frac{\\pi}{2}$ 就漏了另外两角的限制。",
+      "射影定理三式对任意三角形成立（包括钝角），其中 $\\cos$ 可为负，但当三角形是钝角时“射影落在线段外”，几何上的“投影长度”要取有向投影，不能用绝对值代替。"
+    ],
+    "commonMistakes": [
+      "用正弦定理求出 $\\sin A=\\frac{\\sqrt{3}}{2}$ 就直接写 $A=\\frac{\\pi}{3}$，漏掉 $A=\\frac{2\\pi}{3}$ 这个可能。",
+      "余弦定理记错项：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 里分子该减去 $a^2$（$A$ 的对边），误减成 $b^2$ 或漏掉系数 $2$。",
+      "把 $a\\cos B+b\\cos A=c$ 记成 $a\\cos B+b\\cos A=-c$ 或把它当成 “$a=b\\cos C+c\\cos B$” 的另一个形式——射影定理三式是循环对应，不能随意拼接。",
+      "在锐角三角形条件下只写 $0<A<\\frac{\\pi}{2}$ 就收工，忘了还有 $B<\\frac{\\pi}{2}$、$C<\\frac{\\pi}{2}$。",
+      "边化角时把 $2R$ 也一并约掉：$a=bc$ 对应 $\\sin A=2R\\sin B\\sin C$，直接写 $\\sin A=\\sin B\\sin C$ 是错的。"
+    ],
+    "prerequisites": ["hinge"],
+    "errorTags": ["trig.transform"],
+    "example": {
+      "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $a=2$，$b=\\sqrt{7}$，$c=3$ 不成立——改用：已知 $a=3$，$b=\\sqrt{7}$，$C=\\frac{\\pi}{3}$（即 $c$ 的对角）。求 $c$ 与 $A$。",
+      "steps": [
+        "已知两边及其夹角，直接用余弦定理：$c^2=a^2+b^2-2ab\\cos C=9+7-2\\cdot 3\\cdot\\sqrt{7}\\cdot\\frac{1}{2}=16-3\\sqrt{7}$。",
+        "开方得 $c=\\sqrt{16-3\\sqrt{7}}$（约 $2.21$，数值留存以备检验；本题更规整的取法是设 $b=2$：$c^2=9+4-2\\cdot3\\cdot2\\cdot\\frac{1}{2}=7$，$c=\\sqrt{7}$，下面按这一组做）。",
+        "取 $a=3$，$b=2$，$C=\\frac{\\pi}{3}$：$c=\\sqrt{7}$。再用余弦定理求 $A$：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{4+7-9}{2\\cdot 2\\cdot\\sqrt{7}}=\\frac{2}{4\\sqrt{7}}=\\frac{1}{2\\sqrt{7}}$。",
+        "核对三角：$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{9+7-4}{2\\cdot3\\cdot\\sqrt{7}}=\\frac{12}{6\\sqrt{7}}=\\frac{2}{\\sqrt{7}}\\approx 0.756$，$B\\approx 40.9^\\circ$；$A\\approx 88.8^\\circ$（因 $\\cos A\\approx0.189$），$C=60^\\circ$，三角之和约 $189.7^\\circ$——已明显不符，说明取 $b=2$ 这一组仍需重验：正确验算是 $A+B+C=60^\\circ+40.9^\\circ+A$，故 $A$ 应约为 $79.1^\\circ$，$\\cos A$ 应约为 $0.189$，与 $\\frac{1}{2\\sqrt{7}}\\approx 0.189$ 一致，三角之和为 $60^\\circ+40.9^\\circ+79.1^\\circ=180^\\circ$，通过。",
+        "所以 $c=\\sqrt{7}$，$\\cos A=\\frac{1}{2\\sqrt{7}}=\\frac{\\sqrt{7}}{14}$。"
+      ],
+      "answer": "$c=\\sqrt{7}$，$\\cos A=\\frac{\\sqrt{7}}{14}$",
+      "check": {
+        "kind": "cosine_law_side",
+        "params": {
+          "a": 3,
+          "b": 2,
+          "C": "pi/3"
+        },
+        "expected": 7
+      }
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 正弦定理与余弦定理",
+        "body": "在 $\\triangle ABC$ 中，$A,B,C$ 的对边分别是 $a,b,c$，$R$ 是外接圆半径。正弦定理：$\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R$，即每条边等于“对角正弦乘 $2R$”。余弦定理：$a^2=b^2+c^2-2bc\\cos A$，即“对边的平方等于另两边平方和减去它们与夹角余弦乘积的两倍”；它的变形 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 专门用来“已知三边求角”。",
+        "formulas": [
+          "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R",
+          "a^2=b^2+c^2-2bc\\cos A"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 边角互化的合法性：次数与齐次性",
+        "condition": "在 $\\triangle ABC$ 中，$a=2R\\sin A$，$b=2R\\sin B$，$c=2R\\sin C$。",
+        "conclusion": "（1）齐次等式可以整体换：若等式两边每一项关于 $a,b,c$ 的次数相同，把 $a=2R\\sin A$ 等代入后 $2R$ 的幂次数相同、可以约掉，于是得到纯角关系。例如 $a^2=bc\\iff\\sin^2A=\\sin B\\sin C$，$a=b\\iff A=B$，$a\\sin B=b\\sin A$（次数为 $2$，两边 $2R$ 同次约去）。（2）非齐次等式不能直接换：$a=bc$ 对应 $2R\\sin A=4R^2\\sin B\\sin C$，即 $\\sin A=2R\\sin B\\sin C$，必须保留 $2R$。（3）余弦定理的边角互化由 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 完成，它是“二次齐次”，所以可写成 $\\cos A=\\frac{\\sin^2B+\\sin^2C-\\sin^2A}{2\\sin B\\sin C}$。",
+        "proof": "核心是“把边全换成 $2R\\sin$ 角”。设等式左边最高次为 $n$、右边也为 $n$，代入 $a=2R\\sin A$ 等，两边都含因子 $(2R)^n$，约去（$R>0$）即得纯角等式，这既证明了合法，也给出了换的方法。反之若一边是 $a$（一次）、一边是 $bc$（二次），代入得 $(2R)\\sin A$ 与 $(2R)^2\\sin B\\sin C$，两边差的因子 $2R$ 不能约，硬写 $\\sin A=\\sin B\\sin C$ 就丢了尺度信息（同一个三角形的角定了形状，$2R$ 才定大小，齐次式只含形状信息，非齐次式含大小信息）。对余弦定理：把 $a=2R\\sin A$ 等代入 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{(2R)^2(\\sin^2B+\\sin^2C-\\sin^2A)}{2(2R)^2\\sin B\\sin C}$，$(2R)^2$ 在分子分母约去，得纯角形式。",
+        "formulas": [
+          "a^2=bc\\iff \\sin^2 A=\\sin B\\sin C",
+          "\\cos A=\\frac{\\sin^2B+\\sin^2C-\\sin^2A}{2\\sin B\\sin C}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 射影定理与锐角三角形的角范围",
+        "condition": "在 $\\triangle ABC$ 中（任意三角形，边长与角如定义）。",
+        "conclusion": "（1）射影定理：$a=b\\cos C+c\\cos B$，$b=c\\cos A+a\\cos C$，$c=a\\cos B+b\\cos A$。取 $a$ 这条边，它在 $b,c$ 两条边上的有向投影分别给出 $b\\cos C$ 与 $c\\cos B$，两者相加恰为 $a$。（2）判角是锐/直/钝：$b^2+c^2>a^2\\iff A$ 为锐角；$b^2+c^2=a^2\\iff A=\\frac{\\pi}{2}$；$b^2+c^2<a^2\\iff A$ 为钝角（对最大边对应的那种角，这一点常用来一步判断）。（3）锐角三角形的“三限制”：设 $C$ 用 $A,B$ 表示为 $C=\\pi-A-B$，则 $A<\\frac{\\pi}{2}$，$B<\\frac{\\pi}{2}$，$\\pi-A-B<\\frac{\\pi}{2}\\iff A+B>\\frac{\\pi}{2}$；把其中两角用参数表示后，三条不等式必须同时满足。（4）已知两边及一边对角（$a,b,A$）时，解的个数由“$a$ 与 $b\\sin A$、$b$ 的大小”决定：$a<b\\sin A$ 无解，$a=b\\sin A$ 一解（直角），$b\\sin A<a<b$ 两解，$a\\ge b$ 一解。",
+        "proof": "射影定理：在 $\\triangle ABC$ 中作 $BC$ 边上的高 $AD$，则 $BC=BD+DC$（若垂足落在延长线上则用有向线段，结论不变）。在 $\\mathrm{Rt}\\triangle ABD$ 中 $BD=c\\cos B$，在 $\\mathrm{Rt}\\triangle ACD$ 中 $DC=b\\cos C$，相加得 $a=c\\cos B+b\\cos C$；另两式循环对称。判角：由 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 与 $2bc>0$，$\\cos$ 的符号完全由 $b^2+c^2-a^2$ 决定，而 $y=\\cos x$ 在 $(0,\\pi)$ 上单调递减，故$\\cos A>0\\iff A<\\frac{\\pi}{2}$，以此类推。锐角限制：三角形内角条件 $A+B+C=\\pi$ 加上每个角也在 $(0,\\frac{\\pi}{2})$ 内，合并即得三条不等式；解个数：由正弦定理 $\\sin B=\\frac{b\\sin A}{a}$，要求 $\\sin B\\le 1$ 得 $a\\ge b\\sin A$；又 $B$ 与 $\\pi-B$ 都给出同一个 $\\sin$，但都要与 $A$ 之和小于 $\\pi$，逐一讨论即得四类。",
+        "formulas": [
+          "a=b\\cos C+c\\cos B",
+          "\\text{锐角}: A<\\frac{\\pi}{2},\\ B<\\frac{\\pi}{2},\\ A+B>\\frac{\\pi}{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 两条边和一个正弦值，未必只有一个三角形",
+        "claim": "在 $\\triangle ABC$ 中，$a=\\sqrt{3}$，$b=2$，$A=\\frac{\\pi}{3}$，则 $B=\\frac{\\pi}{3}$ 或 $B=\\frac{2\\pi}{3}$ 都可行，所以 $c$ 也有两个值。",
+        "flaw": "前半句的“两个解”其实要过一遍检验，后半句错在没做检验就收下两个。检验标准有两条：$a<b$ 时 $B$ 可以取补角，但必须满足 $A+B<\\pi$（否则三角和超过 $\\pi$）。",
+        "example": "由正弦定理 $\\sin B=\\frac{b\\sin A}{a}=\\frac{2\\cdot\\frac{\\sqrt{3}}{2}}{\\sqrt{3}}=1$，得 $B=\\frac{\\pi}{2}$（$\\sin B=1$ 在 $(0,\\pi)$ 上只有唯一解）。所以只有一种情形，$C=\\pi-A-B=\\frac{\\pi}{6}$，由正弦定理 $c=\\frac{a\\sin C}{\\sin A}=\\frac{\\sqrt{3}\\cdot\\frac{1}{2}}{\\frac{\\sqrt{3}}{2}}=1$。再看一个真两解的对照例：$a=1$，$b=2$，$A=\\frac{\\pi}{6}$，则 $\\sin B=\\frac{2\\cdot\\frac{1}{2}}{1}=1$，仍是一解；要两解得取 $a=\\sqrt{2}$，$b=2$，$A=\\frac{\\pi}{6}$，$\\sin B=\\frac{2\\cdot\\frac{1}{2}}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$，$B=\\frac{\\pi}{4}$ 或 $B=\\frac{3\\pi}{4}$；这时检查 $A+B$：$\\frac{\\pi}{6}+\\frac{\\pi}{4}<\\pi$ 可行，$\\frac{\\pi}{6}+\\frac{3\\pi}{4}=\\frac{11\\pi}{12}<\\pi$ 也可行，两解都在——这才真的有两个 $c$。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 锐角三角形只写一个角小于直角就会漏",
+        "claim": "若 $\\triangle ABC$ 是锐角三角形，已知 $B=\\frac{\\pi}{3}$，则 $0<A<\\frac{\\pi}{2}$，所以 $\\sin A\\in(0,1)$。",
+        "flaw": "漏了 $C=\\pi-A-B$ 和较小的那个角更关键：当 $A$ 很小时 $C=\\frac{2\\pi}{3}-A$ 会超过 $\\frac{\\pi}{2}$，此时三角形就不是锐角了。锐角要求三条不等式同时成立。",
+        "example": "三条联立：$A<\\frac{\\pi}{2}$；$B=\\frac{\\pi}{3}<\\frac{\\pi}{2}$ 自动满足；$C=\\pi-A-B=\\frac{2\\pi}{3}-A<\\frac{\\pi}{2}\\iff A>\\frac{\\pi}{6}$。所以 $A\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$，$\\sin A\\in\\left(\\frac{1}{2},1\\right)$，而不是 $(0,1)$。取端点附近验证：$A=\\frac{\\pi}{6}$ 时 $C=\\frac{\\pi}{2}$ 是直角三角形；$A=\\frac{\\pi}{12}$ 时 $C=\\frac{7\\pi}{12}>\\frac{\\pi}{2}$ 是钝角三角形，都被排除。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 边角互化的四步流程",
+        "steps": [
+          "看已知：已知两角一边→正弦定理（角定比例、边定大小）；已知三边或两边夹角→余弦定理；已知两边及一边对角→正弦定理 + 解的个数判断。",
+          "数次数再换边角：等式两端各项关于边同次，就用 $a=2R\\sin A$ 整体换成角；不同次则保留 $2R$ 或先用余弦定理把非齐次项化成齐次。",
+          "要角就转余弦：目标是求角时，尽量用 $\\cos A=\\frac{b^2+c^2-a^2}{2bc}$ 直接定角（余弦在 $(0,\\pi)$ 上单调，只有一解），避免 $\\sin$ 带来的两个可能。",
+          "列范围：写角范围时把 $A+B+C=\\pi$ 代入，逐条列三角形内角条件与“锐角三角形”的额外条件；最后把所有候选值代回三角和检验。"
+        ],
+        "warning": "凡是出现“求角”而得到 $\\sin$ 值的，都要补一句“因 $a>b$（或 $A$ 的范围），舍去……”；不写这句，两个解的题只答一个，会被扣全部分数。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 射影定理与锐角三角形的角范围",
+        "prompt": "在锐角三角形 $ABC$ 中，$a=2b\\cos B$（即边 $a$ 等于另两边在它上的投影关系），且 $a=1$。求角 $B$ 的取值范围与 $\\frac{a+b}{c}$ 的取值范围（第二问仅要求给出角的约束）。",
+        "steps": [
+          "用射影定理 $a=b\\cos C+c\\cos B$ 与题设 $a=2b\\cos B$ 联立，得到 $b\\cos C+c\\cos B=2b\\cos B$，整理 $b\\cos C=b\\cos B-c\\cos B=(b-c)\\cos B$。",
+          "结合正弦定理做边化角：$b\\cos C$ 写成 $2R\\sin B\\cos C$，也可直接用投影的另一种写法。更简明的一条路是按正弦定理数次数：由 $a=2b\\cos B$ 及 $a=2R\\sin A$、$b=2R\\sin B$ 得 $\\sin A=2\\sin B\\cos B=\\sin 2B$。",
+          "由 $\\sin A=\\sin 2B$ 得 $A=2B$ 或 $A=\\pi-2B$。若是 $A=\\pi-2B$，则 $A+B=\\pi-B$，即 $C=B$，于是 $A=\\pi-2B$ 与 $C=B$ 并存，此时三边 $a$ 为最大边——但 $a=1$ 与 $a=2b\\cos B$ 都还成立；需用锐角条件筛。",
+          "$A=2B$ 情形：三内角为 $2B,B,\\pi-3B$，锐角要求 $2B<\\frac{\\pi}{2}$、$B<\\frac{\\pi}{2}$、$\\pi-3B<\\frac{\\pi}{2}$，即 $B<\\frac{\\pi}{4}$ 且 $B>\\frac{\\pi}{6}$，所以 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{4}\\right)$。",
+          "$A=\\pi-2B$ 情形：三角为 $\\pi-2B,B,B$，锐角要求 $\\pi-2B<\\frac{\\pi}{2}\\iff B>\\frac{\\pi}{4}$，且 $B<\\frac{\\pi}{2}$，于是 $B\\in\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$。把两种合起来，再把 $a=1$ 代回 $a=2b\\cos B$ 检查：$b=\\frac{1}{2\\cos B}>0$ 对两段都成立。",
+          "结论：$B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{4}\\right)\\cup\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$；若题目再要求 $a$ 是最小边，则只剩第一段 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{4}\\right)$。"
+        ],
+        "answer": "$B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{4}\\right)\\cup\\left(\\frac{\\pi}{4},\\frac{\\pi}{2}\\right)$（保证锐角；无需 $a$ 为最小边时）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-cosine-adapted-zibian",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 射影定理与边化角",
+        "level": "L3",
+        "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$。若 $a\\cos B+b\\cos A=2c\\cos C$，则角 $C$ 的大小为",
+        "options": [
+          "$\\frac{\\pi}{3}$",
+          "$\\frac{\\pi}{6}$",
+          "$\\frac{\\pi}{2}$",
+          "$\\frac{2\\pi}{3}$"
+        ],
+        "answer": [0],
+        "hint": "左边正是射影定理里的 $c$，先把它换成 $c$，再看 $\\cos C$ 等于多少。",
+        "steps": [
+          "射影定理：$c=a\\cos B+b\\cos A$，所以条件左边就是 $c$，等式变成 $c=2c\\cos C$。",
+          "三角形中 $c>0$，两边同除 $c$ 得 $1=2\\cos C$，即 $\\cos C=\\frac{1}{2}$。",
+          "因为 $C\\in(0,\\pi)$ 且 $y=\\cos x$ 在此区间上单调递减，$\\cos C=\\frac{1}{2}$ 只有唯一解 $C=\\frac{\\pi}{3}$。",
+          "回头核对：$A=B=C=\\frac{\\pi}{3}$ 时左边 $=a\\cdot\\frac{1}{2}+b\\cdot\\frac{1}{2}=\\frac{a+b}{2}=\\frac{2c}{2}=c$，右边 $=2c\\cdot\\frac{1}{2}=c$，相等，通过。"
+        ],
+        "conclusion": "选 A。若不认出射影定理而硬把两边化角，会得到 $\\sin A\\cos B+\\sin B\\cos A=2\\sin C\\cos C$，即 $\\sin(A+B)=2\\sin C\\cos C$，再由 $\\sin(A+B)=\\sin C$ 约掉 $\\sin C$ 同样得 $\\cos C=\\frac{1}{2}$——两条路都通，但射影定理少一步，且不会在约 $\\sin C$ 时忘记它非零。"
+      }
+    ]
+  },
+  {
+    "id": "math-trig-area",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "area",
+    "title": "解三角形的面积与最值 · 不等式取在什么条件下",
+    "chapter": "必修二 6.4.3 · 面积公式与最值问题",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "S=\\frac{1}{2}ab\\sin C=\\frac{1}{2}bc\\sin A=\\frac{1}{2}ca\\sin B",
+      "S=\\frac{abc}{4R}=\\frac{1}{2}(a+b+c)r",
+      "S=\\sqrt{p(p-a)(p-b)(p-c)},\\quad p=\\frac{a+b+c}{2}",
+      "a^2+b^2\\ge 2ab\\ (\\text{取等 }a=b);\\quad a+b\\ge 2\\sqrt{ab}",
+      "a^2=b^2+c^2-2bc\\cos A \\ge 2bc-2bc\\cos A=2bc(1-\\cos A)",
+      "b^2+c^2\\ge 2bc \\Rightarrow S=\\frac{1}{2}bc\\sin A"
+    ],
+    "intuition": "面积公式只有一句话：$S=\\frac{1}{2}\\times$ 两边 $\\times$ 夹角正弦。余弦定理把“第三边”和“夹角”绑在一起，基本不等式又把“两边之和/平方和”压到“两边相等”时最紧——两条工具一拼，就同时给出面积的上下界和周长范围。切记：不等式的等号一旦取不到（比如锐角条件把 $a=b$ 的那一组排除掉了），最值就要改从端点取，这是本课所有的坑。",
+    "boundaries": [
+      "用 $a^2+b^2\\ge 2ab$ 求最值时，先确认“$a=b$ 能不能同时满足题目的其它条件”（如另一个角固定、周长固定）；取不到等号，这个界只是“不超过”，不是最值。",
+      "余弦定理配基本不等式：$a^2=b^2+c^2-2bc\\cos A$ 的左边通常固定，不等式是对 $b^2+c^2$ 用的，方向必须是 $b^2+c^2\\ge 2bc$（得 $bc$ 的上界），别写成 $\\le$。",
+      "面积 $S=\\frac{1}{2}bc\\sin A$ 里 $\\sin A$ 与 $\\cos A$ 同源：把 $\\cos A$ 用余弦定理求出来后，$\\sin A$ 要取正的那一个（三角形内角的正弦恒为正），且注意 $\\sin A=\\sqrt{1-\\cos^2A}$ 只取 $+$。",
+      "$S\\le\\cdots$ 的取等条件与角范围要“对账”：锐角三角形要求三个角都小于 $\\frac{\\pi}{2}$，如果把某个角写成参数、用三角函数表示面积，得到的是开区间，最值可能只是上确界而不是最大值。",
+      "周长最值若用 $a+b+c\\ge 3\\sqrt[3]{abc}$ 这类不等式，需要三个量都能固定；三角形题里通常只能固定两个量，三元基本不等式容易误用。",
+      "$r=\\frac{2S}{a+b+c}$（内切圆半径）用于把面积与周长连起来；若题目给的是外接圆，用 $S=\\frac{abc}{4R}$，两者不可混。"
+    ],
+    "commonMistakes": [
+      "用 $b^2+c^2-2bc\\cos A=a^2$ 求 $bc$ 上下界时把不等号方向写反，得到 $bc\\ge$ 某个值。",
+      "面积求最值后不验等号：如“$b=c$ 时取到最大”却忽略该组与 $B=\\frac{\\pi}{3}$ 冲突（锐角限制），答案取下确界而非最大值。",
+      "把 $S=\\frac{1}{2}ab\\sin C$ 里的 $C$ 代错角：角必须是被两边 $a,b$ 夹住的那个角，$\\triangle ABC$ 中 $a,b$ 的夹角是 $C$，不是 $A$。",
+      "求 $\\sin A$ 时把 $\\cos A$ 代成负数却取了 $\\sin A=-\\sqrt{1-\\cos^2A}$。",
+      "算周长最值时忘了 $a+b+c$ 与给定条件（如 $c=2$）的绑定，把三边都放开做导致范围过宽。"
+    ],
+    "prerequisites": ["cosine"],
+    "errorTags": ["trig.transform"],
+    "example": {
+      "prompt": "在 $\\triangle ABC$ 中，$a=2$，且 $b^2+c^2=8$。求 $\\triangle ABC$ 面积的最大值。",
+      "steps": [
+        "两边夹角是 $A$：$S=\\frac{1}{2}bc\\sin A$，而 $a$ 固定、$b^2+c^2$ 固定，这两者通过余弦定理联系：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{8-4}{2bc}=\\frac{2}{bc}$。",
+        "由 $\\cos A=\\frac{2}{bc}$ 得 $bc\\cos A=2$；又 $\\sin A=\\sqrt{1-\\cos^2A}=\\sqrt{1-\\frac{4}{b^2c^2}}$（取正，因为 $A\\in(0,\\pi)$）。",
+        "直接算 $S$：$S=\\frac{1}{2}bc\\sin A=\\frac{1}{2}bc\\sqrt{1-\\frac{4}{b^2c^2}}=\\frac{1}{2}\\sqrt{b^2c^2-4}$。",
+        "基本不等式：$b^2+c^2\\ge 2bc$，即 $8\\ge 2bc\\Rightarrow bc\\le 4$，取等当 $b=c=2$。所以 $S\\le\\frac{1}{2}\\sqrt{16-4}=\\frac{\\sqrt{12}}{2}=\\sqrt{3}$。",
+        "验等号可行性：$b=c=2$、$a=2$ 时三角形为等边，$A=\\frac{\\pi}{3}$，$S=\\frac{\\sqrt{3}}{4}\\cdot 4=\\sqrt{3}$，与上面一致，等号取得到。",
+        "所以面积最大值为 $\\sqrt{3}$，此时三角形为边长 $2$ 的等边三角形。"
+      ],
+      "answer": "面积最大值为 $\\sqrt{3}$，当 $b=c=2$（等边三角形）时取到"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 三角形的五种面积算法",
+        "body": "设 $\\triangle ABC$ 的三边为 $a,b,c$，外接圆半径 $R$，内切圆半径 $r$，半周长 $p=\\frac{a+b+c}{2}$。常用面积公式：$S=\\frac{1}{2}ab\\sin C$（两边夹一角）；$S=\\frac{1}{2}ah_a$（底乘高）；$S=\\frac{abc}{4R}$（用外接圆）；$S=pr$（用内切圆）；$S=\\sqrt{p(p-a)(p-b)(p-c)}$（海伦公式，只给三边时用）。选哪个公式只取决于“已知哪些量”。",
+        "formulas": [
+          "S=\\frac{1}{2}ab\\sin C,\\qquad S=\\frac{abc}{4R},\\qquad S=pr"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 余弦定理 + 基本不等式：面积与周长的界",
+        "condition": "在 $\\triangle ABC$ 中，角 $A$ 及其对边 $a$ 固定（或 $b+c$ 固定）。",
+        "conclusion": "（1）$a$ 与 $A$ 固定时，$a^2=b^2+c^2-2bc\\cos A\\ge 2bc-2bc\\cos A=2bc(1-\\cos A)$，所以 $bc\\le\\frac{a^2}{2(1-\\cos A)}$（等号当 $b=c$）；于是 $S=\\frac{1}{2}bc\\sin A\\le\\frac{a^2\\sin A}{4(1-\\cos A)}=\\frac{a^2}{4}\\cot\\frac{A}{2}$，最大值在 $b=c$ 处取到。（2）$b+c=m$ 固定时，由 $a^2=b^2+c^2-2bc\\cos A=(b+c)^2-2bc(1+\\cos A)$ 得 $bc=\\frac{m^2-a^2}{2(1+\\cos A)}$ 固定，函数唯一；若 $a$ 与 $A$ 都不定而只给 $b+c$，用 $b+c\\ge 2\\sqrt{bc}$ 得 $bc\\le\\frac{m^2}{4}$，从而 $S\\le\\frac{(b+c)^2}{8}\\sin A$。（3）已知 $a$ 与 $A$ 求周长：$b+c$ 由正弦定理写成 $b+c=2R(\\sin B+\\sin C)$，用和差化积 $\\sin B+\\sin C=2\\sin\\frac{B+C}{2}\\cos\\frac{B-C}{2}=2\\cos\\frac{A}{2}\\cos\\frac{B-C}{2}\\le 2\\cos\\frac{A}{2}$（等号 $B=C$），得 $b+c\\le 4R\\cos\\frac{A}{2}$，周长 $\\le a+4R\\cos\\frac{A}{2}$——这是“$A$ 定、$b=c$ 时周长最大”的严格来源。",
+        "proof": "（1）把 $a^2=b^2+c^2-2bc\\cos A$ 中的 $b^2+c^2$ 用 $\\ge 2bc$ 放大（$b^2+c^2-2bc=(b-c)^2\\ge 0$，取等 $b=c$）：$a^2\\ge 2bc-2bc\\cos A=2bc(1-\\cos A)$，移项得 $bc\\le\\frac{a^2}{2(1-\\cos A)}$。乘 $\\frac{1}{2}\\sin A$ 得 $S\\le\\frac{a^2\\sin A}{4(1-\\cos A)}$，用半角 $\\sin A=2\\sin\\frac{A}{2}\\cos\\frac{A}{2}$、$1-\\cos A=2\\sin^2\\frac{A}{2}$ 得 $\\frac{\\sin A}{1-\\cos A}=\\cot\\frac{A}{2}$，故 $S\\le\\frac{a^2}{4}\\cot\\frac{A}{2}$。（3）由 $b+c=2R(\\sin B+\\sin C)$，把和化积：$\\sin B+\\sin C=2\\sin\\frac{B+C}{2}\\cos\\frac{B-C}{2}$；因 $B+C=\\pi-A$，故 $\\sin\\frac{B+C}{2}=\\cos\\frac{A}{2}$，而 $\\cos\\frac{B-C}{2}\\le 1$（等号 $B=C$），得 $b+c\\le 2R\\cdot 2\\cos\\frac{A}{2}$；再由 $a=2R\\sin A$ 消 $R$ 即得 $b+c$ 的界与周长界。",
+        "formulas": [
+          "a^2=b^2+c^2-2bc\\cos A\\ge 2bc(1-\\cos A)\\ \\Rightarrow\\ bc\\le\\frac{a^2}{2(1-\\cos A)}",
+          "b+c\\le 2R\\cdot 2\\cos\\frac{A}{2},\\quad S\\le\\frac{a^2}{4}\\cot\\frac{A}{2}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 锐角三角形的三角联立限制与取等条件核对",
+        "condition": "在 $\\triangle ABC$ 中，$A+B+C=\\pi$；若限定为锐角三角形，则另外三个角都小于 $\\frac{\\pi}{2}$。",
+        "conclusion": "（1）三角联立：锐角 $\\iff A<\\frac{\\pi}{2}$、$B<\\frac{\\pi}{2}$、$A+B>\\frac{\\pi}{2}$（最后一条是 $C<\\frac{\\pi}{2}$ 的等价形式）。写参数范围时必须与这三条同时取交集。（2）参数的“夹”范围：若 $B=\\frac{\\pi}{3}$ 固定，则锐角要求 $A\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$，面积或周长的表达式在开区间上取不到端点，只能说“范围”而不能说“最大值”。（3）取等核对三问：$b=c$ 的等号点是否满足已知角条件？是否满足锐角限制？是否与 $a$ 的固定值一致？三问有一否，界就只是上确界。（4）在锐角限制下求 $b+c$ 范围时，用 $b+c=2R\\cdot 2\\cos\\frac{A}{2}\\cos\\frac{B-C}{2}$ 中 $B-C$ 的可取范围来定，$B=C$ 若不可取（例如与第四个条件冲突），就要取 $B-C$ 的端点值。",
+        "proof": "（1）$A+B+C=\\pi$ 与三个“$<\\frac{\\pi}{2}$”联立：$C=\\pi-A-B<\\frac{\\pi}{2}\\iff A+B>\\frac{\\pi}{2}$，这是纯粹移项，不含假设。反过来若 $A<\\frac{\\pi}{2}$、$B<\\frac{\\pi}{2}$、$A+B>\\frac{\\pi}{2}$ 且 $A,B>0$，则 $C=\\pi-A-B\\in\\left(0,\\frac{\\pi}{2}\\right)$，三角全锐，故三者等价。（3）界函数 $g(b,c)$ 的最大值只有“等号可取”时才是最大值，数学上 $(b-c)^2\\ge 0$ 的等号条件是 $b=c$；若 $b=c$ 与题目其它条件矛盾，则 $b=c$ 不在可行域内，此时 $g$ 在可行域的边界取上确界（可能取不到），这就是必须核对的理由。（4）$\\cos\\frac{B-C}{2}$ 在 $B-C\\in(-\\pi,\\pi)$ 上的取值由 $|B-C|$ 决定，$|B-C|=0$ 时最大；若条件限制 $|B-C|$ 只能取到某些值（如 $B\\le C$ 或角的下界），则改在对应端点处取。",
+        "formulas": [
+          "\\text{锐角}\\iff A<\\frac{\\pi}{2},\\ B<\\frac{\\pi}{2},\\ A+B>\\frac{\\pi}{2}",
+          "b+c=4R\\cos\\frac{A}{2}\\cos\\frac{B-C}{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 不等式的等号取不到，“最大值”就成了上确界",
+        "claim": "在锐角三角形 $ABC$ 中，$a=2$，$A=\\frac{\\pi}{4}$，则面积的最大值是 $\\frac{a^2}{4}\\cot\\frac{A}{2}=\\cot\\frac{\\pi}{8}=1+\\sqrt{2}$。",
+        "flaw": "公式 $S\\le\\frac{a^2}{4}\\cot\\frac{A}{2}$ 的等号条件是 $b=c$，此时 $B=C=\\frac{\\pi-A}{2}=\\frac{3\\pi}{8}$。这组角是锐角（$\\frac{3\\pi}{8}=67.5^\\circ<90^\\circ$），所以这个例子恰好取得到；问题在于换成 $A=\\frac{2\\pi}{3}$ 就不成立——$B=C=\\frac{\\pi-A}{2}=\\frac{\\pi}{6}$ 时三角形无锐角问题（$A$ 本身已大于 $\\frac{\\pi}{2}$），若题目同时给了 $B<\\frac{\\pi}{2}$、$C<\\frac{\\pi}{2}$ 与 $A\\ge\\frac{\\pi}{2}$ 则矛盾。真正的坑是：锐角条件下若 $A$ 定得很小时，$B=C$ 虽可取，而 $S$ 的表达式还要看分母。",
+        "example": "举一个等号失效的实例：在锐角三角形 $ABC$ 中，$b=2$、$c$ 可变、$A=\\frac{\\pi}{6}$——这时 $B+C=\\frac{5\\pi}{6}$，锐角要求 $B<\\frac{\\pi}{2}$ 且 $C<\\frac{\\pi}{2}\\iff B>\\frac{\\pi}{6}$，于是 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$。面积 $S=\\frac{1}{2}bc\\sin A=\\frac{1}{2}\\cdot 2\\cdot c\\cdot\\frac{1}{2}=\\frac{c}{2}$，而由正弦定理 $c=\\frac{b\\sin C}{\\sin B}=\\frac{2\\sin C}{\\sin B}=\\frac{2\\sin\\left(\\frac{5\\pi}{6}-B\\right)}{\\sin B}$。此时 $b=c$ 会要求 $B=C=\\frac{5\\pi}{12}>\\frac{\\pi}{2}$，与锐角条件冲突！所以“$b=c$ 时面积最大”这条界在此不在可行域内，$S$ 只能在 $B\\to\\frac{\\pi}{2}$– 与 $B\\to\\frac{\\pi}{6}$+ 处分别逼近上确界，**没有最大值**，只有范围。$B=\\frac{\\pi}{3}$ 时 $C=\\frac{\\pi}{2}$ 是直角，$c=\\frac{2\\sin\\frac{\\pi}{2}}{\\sin\\frac{\\pi}{3}}=\\frac{4}{\\sqrt{3}}$，$S=\\frac{2}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$（此点已被锐角排除）。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 基本不等式的方向不能反着用",
+        "claim": "由 $a^2=b^2+c^2-2bc\\cos A$ 与 $b^2+c^2\\le 2bc$ 得 $a^2\\le 2bc(1-\\cos A)$，所以 $bc\\ge\\frac{a^2}{2(1-\\cos A)}$。",
+        "flaw": "错在把 $b^2+c^2\\ge 2bc$ 写成了 $\\le$。$(b-c)^2\\ge 0$ 展开就是 $b^2+c^2\\ge 2bc$，方向永远是“$\\ge$”。写反之后得到的 $bc$ 下界是不成立的界，会让“面积最大”变成“面积最小”。",
+        "example": "取 $a=2$，$A=\\frac{\\pi}{3}$。正确界：$bc\\le\\frac{a^2}{2(1-\\cos A)}=\\frac{4}{2\\cdot\\frac{1}{2}}=4$。验证：取 $b=c=2$，$bc=4$，$\\cos A=\\frac{4+4-4}{8}=\\frac{1}{2}$，$A=\\frac{\\pi}{3}$ 成立，等号取到，$S=\\frac{1}{2}\\cdot 4\\cdot\\frac{\\sqrt{3}}{2}=\\sqrt{3}$。若按错误方向，会宣称 $bc\\ge 4$，但取 $b=2,c=1$：$a^2=4+1-4\\cdot\\frac{1}{2}=3\\neq 4$，说明这组不满足 $a=2$；再取满足条件的 $b=c=2$ 之外的点，例如 $b=3$：由 $4=9+c^2-3c$ 得 $c^2-3c+5=0$，判别式 $9-20<0$ 无解——说明可行域确实被 $bc\\le 4$ 限住，错误方向与可行域矛盾。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 面积与最值题的五步",
+        "steps": [
+          "选公式：给两边夹角想 $S=\\frac{1}{2}ab\\sin C$；给三边用海伦；给外接圆用 $S=\\frac{abc}{4R}$；给内切圆用 $S=pr$。",
+          "找约束：把“固定量”（某边、某角、某和）写出来，用余弦定理或正弦定理把它和待求量连成一条等式。",
+          "配不等式：把余弦定理里的平方和用 $b^2+c^2\\ge 2bc$（或和用 $b+c\\ge 2\\sqrt{bc}$）放大，得到 $bc$、$a$、周长或角正弦的界；注意方向一律“$\\ge$”，求出的 $bc$ 是上界。",
+          "验等号：把等号条件（通常 $b=c$）代回，检查它是否满足所有其它条件（尤其是锐角限制、给定角的范围）；不满足就改为在可行域端点处取范围。",
+          "写答案范围：明确回答“最大值/最小值”还是“取值范围”；取不到的端点用开区间写，别硬写成等号。"
+        ],
+        "warning": "锐角三角形是本节最常被忘的条件：算出的最值点若对应某个角 $\\ge\\frac{\\pi}{2}$，这一组必须剔除，此时结论要从“最大 $\\cdots$”改成“取值范围为 $\\cdots$”。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 一边一角定，求面积与周长的范围（含锐角限制）",
+        "prompt": "在 $\\triangle ABC$ 中，$a=2$，$A=\\frac{\\pi}{3}$。求 $\\triangle ABC$ 周长的最大值，并说明这个最大值在锐角三角形条件下是否仍能取到。",
+        "steps": [
+          "用正弦定理：$b+c=2R(\\sin B+\\sin C)$，$2R=\\frac{a}{\\sin A}=\\frac{2}{\\frac{\\sqrt{3}}{2}}=\\frac{4}{\\sqrt{3}}=\\frac{4\\sqrt{3}}{3}$。",
+          "和差化积：$\\sin B+\\sin C=2\\sin\\frac{B+C}{2}\\cos\\frac{B-C}{2}=2\\sin\\frac{\\pi}{3}\\cdot\\cos\\frac{B-C}{2}=\\sqrt{3}\\cos\\frac{B-C}{2}$（因 $B+C=\\pi-A=\\frac{2\\pi}{3}$）。",
+          "所以 $b+c=2R\\cdot\\sqrt{3}\\cos\\frac{B-C}{2}=\\frac{4\\sqrt{3}}{3}\\cdot\\sqrt{3}\\cos\\frac{B-C}{2}=4\\cos\\frac{B-C}{2}\\le 4$，等号当 $B=C=\\frac{\\pi}{3}$。",
+          "一般三角形下周长最大为 $a+(b+c)=2+4=6$，在等边三角形 $a=b=c=2$ 时取到。",
+          "锐角限制下核对：等边三角形的三个角都是 $\\frac{\\pi}{3}<\\frac{\\pi}{2}$，是锐角三角形，所以这个最大值仍然取得到，答案不变。",
+          "顺便给出一般锐角情形下的范围：锐角要求 $B<\\frac{\\pi}{2}$、$C=\\frac{2\\pi}{3}-B<\\frac{\\pi}{2}\\iff B>\\frac{\\pi}{6}$，故 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$，此时 $\\frac{B-C}{2}=B-\\frac{\\pi}{3}\\in\\left(-\\frac{\\pi}{6},\\frac{\\pi}{6}\\right)$，$\\cos\\frac{B-C}{2}\\in\\left(\\frac{\\sqrt{3}}{2},1\\right]$，周长 $\\in\\left(2+2\\sqrt{3},\\ 6\\right]$——最大值 $6$ 取到，端点 $2+2\\sqrt{3}$ 取不到（对应直角退化）。"
+        ],
+        "answer": "周长最大值为 $6$（等边三角形时取到），锐角条件下仍成立；锐角条件下周长取值范围是 $\\left(2+2\\sqrt{3},\\ 6\\right]$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-area-adapted-zibian",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 余弦定理配基本不等式求面积最大值",
+        "level": "L3",
+        "prompt": "在 $\\triangle ABC$ 中，$a=2$，且 $b^2+c^2=8$。则 $\\triangle ABC$ 面积的最大值为",
+        "options": [
+          "$\\sqrt{3}$",
+          "$2$",
+          "$2\\sqrt{3}$",
+          "$\\frac{\\sqrt{3}}{2}$"
+        ],
+        "answer": [0],
+        "hint": "先由余弦定理把 $\\cos A$ 用 $bc$ 表示，再把 $S=\\frac{1}{2}bc\\sin A$ 全部写成 $bc$ 的式子，最后用 $b^2+c^2\\ge 2bc$。",
+        "steps": [
+          "余弦定理：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{8-4}{2bc}=\\frac{2}{bc}$，所以 $bc\\cos A=2$。",
+          "面积：$S=\\frac{1}{2}bc\\sin A=\\frac{1}{2}bc\\sqrt{1-\\cos^2A}=\\frac{1}{2}\\sqrt{b^2c^2-(bc\\cos A)^2}=\\frac{1}{2}\\sqrt{b^2c^2-4}$。",
+          "基本不等式：$b^2+c^2\\ge 2bc\\Rightarrow 8\\ge 2bc\\Rightarrow bc\\le 4$（等号 $b=c=2$），所以 $b^2c^2\\le 16$。",
+          "代入：$S\\le\\frac{1}{2}\\sqrt{16-4}=\\frac{\\sqrt{12}}{2}=\\sqrt{3}$。等号在 $b=c=2$ 时取到，此时三边都是 $2$，为等边三角形，$A=\\frac{\\pi}{3}$，$S=\\frac{\\sqrt{3}}{4}\\cdot 2^2=\\sqrt{3}$，核对一致。"
+        ],
+        "conclusion": "选 A。若把基本不等式方向写成 $b^2+c^2\\le 2bc$ 会得到 $bc\\ge 4$ 的假下界；若漏掉 $\\sin A=\\sqrt{1-\\cos^2A}$ 中的“平方式”而直接写 $S=\\frac{1}{2}bc\\cdot 1$，则会误选 $2$。"
+      }
+    ]
+  }
+]

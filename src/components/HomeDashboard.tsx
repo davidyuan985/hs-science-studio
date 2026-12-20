@@ -91,38 +91,48 @@ export function HomeDashboard({
     }
   }, [filter])
 
+  const coreModules = useMemo(
+    () => modules.filter(module => !module.isBridge),
+    [modules],
+  )
+
+  const bridgeModules = useMemo(
+    () => modules.filter(module => !!module.isBridge),
+    [modules],
+  )
+
   const stats = useMemo(
     () => ({
-      modules: modules.length,
-      active: modules.filter(module => module.status === 'in_progress').length,
-      examMastered: modules.reduce((sum, module) => sum + module.examMastered, 0),
-      examTotal: modules.reduce((sum, module) => sum + module.examTotal, 0),
-      articles: modules.reduce((sum, module) => sum + module.articleCount, 0),
-      labs: modules.reduce((sum, module) => sum + module.labCount, 0),
+      modules: coreModules.length,
+      active: coreModules.filter(module => module.status === 'in_progress').length,
+      examMastered: coreModules.reduce((sum, module) => sum + module.examMastered, 0),
+      examTotal: coreModules.reduce((sum, module) => sum + module.examTotal, 0),
+      articles: coreModules.reduce((sum, module) => sum + module.articleCount, 0),
+      labs: coreModules.reduce((sum, module) => sum + module.labCount, 0),
     }),
-    [modules],
+    [coreModules],
   )
 
   const counts = useMemo(() => {
     const next: Record<FilterKey, number> = {
-      all: modules.length,
+      all: coreModules.length,
       in_progress: 0,
       not_started: 0,
       completed: 0,
       with_exam: 0,
     }
-    for (const module of modules) {
+    for (const module of coreModules) {
       if (module.status === 'in_progress') next.in_progress += 1
       if (module.status === 'not_started') next.not_started += 1
       if (module.status === 'completed') next.completed += 1
       if (module.examTotal > 0) next.with_exam += 1
     }
     return next
-  }, [modules])
+  }, [coreModules])
 
   const visible = useMemo(
-    () => modules.filter(module => matchesFilter(module, filter)),
-    [modules, filter],
+    () => coreModules.filter(module => matchesFilter(module, filter)),
+    [coreModules, filter],
   )
 
   const selected = selectedModuleId
@@ -389,7 +399,7 @@ export function HomeDashboard({
         </div>
 
         <p className="hd-status" role="status">
-          共 {modules.length} 个知识模块，当前显示 {visible.length} 个
+          共 {coreModules.length} 个高中核心模块，当前显示 {visible.length} 个
         </p>
 
         <section className="hd-grid-wrap" aria-label="知识模块">
@@ -463,6 +473,50 @@ export function HomeDashboard({
             </div>
           )}
         </section>
+
+        {bridgeModules.length > 0 && (
+          <details className="hd-reserved">
+            <summary>
+              可选衔接：计算与代数基础（{bridgeModules.reduce((n, m) => n + m.lessons.length, 0)} 节初中运算工具，默认折叠）
+            </summary>
+            <div className="hd-grid" style={{ marginTop: 12 }}>
+              {bridgeModules.map(module => {
+                const percent = percentOf(module.readCount, module.lessons.length)
+                return (
+                  <button
+                    key={module.id}
+                    type="button"
+                    className="hd-card"
+                    data-module={module.id}
+                    data-status={module.status}
+                    onClick={() => onSelectModule(module.id)}
+                  >
+                    <span className="hd-card-head">
+                      <b className="hd-card-title">{module.title}</b>
+                      <span className="hd-badge" data-status={module.status}>
+                        <i className="hd-dot" aria-hidden="true" />
+                        {STATUS_TEXT[module.status]}
+                      </span>
+                    </span>
+                    <span className="hd-card-current">
+                      <small className="hd-card-label">适用场景</small>
+                      <span className="hd-card-value">{module.description}</span>
+                    </span>
+                    <span className="hd-progress">
+                      <span className="hd-progress-track" aria-hidden="true">
+                        <span className="hd-progress-bar" style={{ width: `${percent}%` }} />
+                      </span>
+                      <span className="hd-progress-meta">
+                        <span>已学 {module.readCount} / {module.lessons.length} 节</span>
+                        <span className="hd-go" aria-hidden="true">→</span>
+                      </span>
+                    </span>
+                  </button>
+                )
+              })}
+            </div>
+          </details>
+        )}
 
         {RESERVED_SUBJECTS.length > 0 && (
           <details className="hd-reserved">

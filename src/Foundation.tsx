@@ -5,7 +5,6 @@ import {Text} from './ui'
 import {BasicVisual,Table} from './BasicVisual'
 import {foundations} from './foundations'
 import {units} from './units'
-import {bands} from './Focus'
 import './foundation.css'
 import {ReadPrompt} from './ReadPrompt'
 import {QuickDiagnosis} from './QuickDiagnosis'
@@ -73,8 +72,9 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
  const renderLab=()=>knowledge?.labMode?<Enlarge><Suspense fallback={<p>正在加载二次曲线三联动实验…</p>}><ConicLab lessonId={id} mode={knowledge.labMode} preset={knowledge.labPreset} onSnapshot={setLabSnapshot}/></Suspense></Enlarge>:null
  const hasArticle=!!knowledge?.sections?.length
  const stepNames=stepsFor(id)
+ const depthLabel=knowledge?.levels?.length?knowledge.levels.join(' / '):f.stage<=1?'L1 基础':f.stage<=3?'L2 进阶':'L3 综合'
  return <article className="leaf focus basic">
- <small>{bands[f.stage]} 分　·　{f.book}</small><h1>{f.name}</h1><div className="source">{f.exam}</div><Citation source={f.source}/>
+ <small>{depthLabel}　·　{f.book}</small><h1>{f.name}</h1><div className="source">{f.exam}</div><Citation source={f.source}/>
  <div className="adaptive-bar" role="region" aria-label="自适应学习档位">
   <div><strong>当前档位：{TIER_LABELS[tier].label}</strong><span>（{TIER_LABELS[tier].tip}）</span></div>
   <div className="adaptive-tier-btns">
@@ -101,12 +101,12 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
  <PaperCheck id={id} link={link}/>{hint<f.hints.length&&<button className="reveal" onClick={()=>{reveal(hint+1);if(conicTags.length>0)setProfile(recordHelperOpen())}}>只看一步提示　{hint}/{f.hints.length}</button>}
  <ExamWalkthrough id={id} exam={f.exam} ask={f.ask} steps={f.hints} result={f.result} visual={id==='dataTable'?<Table/>:<BasicVisual id={id}/>}/>
  {knowledge?.examItems?.length?<ExamPractice items={knowledge.examItems}/>:null}</>}
- {step===3&&repeat&&hasRecall(id)&&<><Recall id={id} round={round} record={ok=>{if(reviewed)return;save({step:3,round:round+1,recent:ok,recovered:ok,due:Date.now()+day*(ok?7:1)});if(conicTags.length>0)setProfile(recordAttempt(id,conicTags,ok,0));showResult(true)}}/>{reviewed&&<small>{badge(id)}</small>}</>}
- {step===3&&(!repeat||!hasRecall(id))&&<><small>独立小测 · 改换条件，先写结果再选。只记录本轮第一次作答。</small><p><Text text={f.test}/></p>
+ {step===3&&<><small>{repeat?'到期复习 · 先用选择题快速核验，本轮首次作答计入复习记录。':'独立小测 · 改换条件，先想思路再选，仅记录本轮第一次作答。'}</small><p><Text text={f.test}/></p>
  <Citation source={f.questionSource}/><QuestionArt figures={f.figures} answered={choice>=0} wrong={choice>=0&&choice!==f.correct}/>
  <div className="choices">{order.map(j=><button key={j} disabled={choice===f.correct&&choice!==j} aria-pressed={choice===j} onClick={()=>select(j)}><Text text={f.options[j]}/></button>)}</div>
  {choice>=0&&<><Citation source={f.solutionSource}/><MascotCard id={id} stage={f.stage} size="chibi" mood={choice===f.correct?'happy':'sad'} asStatus prefix={choice===f.correct?'这次答对了。':'再检查一下。'} richText={f.feedback[choice]}/><small>{badge(id)}。答对一道题还需要隔天复查。</small></>}
- {choice===f.correct&&hasRecall(id)&&<details><summary>不用选项，换数再算一次</summary><Recall id={id} round={round+2}/></details>}
+ {knowledge?.examItems?.length?<ExamPractice items={knowledge.examItems}/>:null}
+ {hasRecall(id)&&<details><summary>可选：不看选项，换数心算再练</summary><Recall id={id} round={round+(repeat?0:2)} record={repeat&&!reviewed?ok=>{save({step:3,round:round+1,recent:ok,recovered:ok,due:Date.now()+day*(ok?7:1)});if(conicTags.length>0)setProfile(recordAttempt(id,conicTags,ok,0));showResult(true)}:undefined}/></details>}
  {choice>=0&&choice!==f.correct&&<QuickDiagnosis id={id} link={link} onTagFocus={setFocusedTag}/>}
  {choice>=0&&choice!==f.correct&&<button className="jump" onClick={()=>go(1)}>回到这一步的原理</button>}
  </>}

@@ -10,6 +10,9 @@ import {foundations} from './foundations'
 import {Explore} from './Explore'
 import {ExamWalkthrough} from './ExamWalkthrough'
 import {MascotCard,personas,pickPersona} from './Mascot'
+import {getKnowledgeByLesson} from './platform/knowledge'
+import {LessonArticle} from './components/LessonArticle'
+import {ExamPractice} from './components/ExamPractice'
 const teal='#057664',blue='#3264ad',red='#c6491a',gray='#93a9b5'
 const {cos,sin,PI,sqrt,acos}=Math,deg=PI/180
 const fmt=(x:number)=>Number(x.toFixed(3))
@@ -128,15 +131,19 @@ export function Focus({id,link,lab}:{id:string;link:(id:string)=>void;lab:React.
  const stage=(k:number)=>{go(k);try{storage.setItem('level-progress-'+id,String(k))}catch{}window.scrollTo(0,0)}
  const chain=steps[id]||[],test=id==='stop'?undefined:checks[id]
  const next=Object.keys(units).filter(k=>units[k].back===id)
+ const knowledge=getKnowledgeByLesson(id)
+ const depthLabel=knowledge?.levels?.length?knowledge.levels.join(' / '):u.stage<=1?'L1 基础':u.stage<=3?'L2 进阶':'L3 综合'
  return <article className="leaf focus">
- <small>{bands[u.stage]} 分　·　{u.book}</small><h1>{u.name}</h1>
+ <small>{depthLabel}　·　{u.book}</small><h1>{u.name}</h1>
  <div className="source">{u.exam}</div><Citation source={u.source}/>
  <div className="pathway">{[...u.steps.map((_,j)=>'第 '+(j+1)+' 步'),'真题回练'].map((title,j)=><button key={title} aria-pressed={j===i} onClick={()=>stage(j)}>{title}</button>)}</div>
  {i<last?<><h2>{u.steps[i][0]}</h2><p>{u.steps[i][1]}</p>
  <Enlarge>{id==='area'?lab:setup[id]?<Figure id={id} i={i}/>:<Explore id={id} i={i}/>}</Enlarge>
+ {i===0&&knowledge?.sections?.length?<LessonArticle card={knowledge} renderLab={()=>null}/>:null}
  </>:<><h2>真题可视化讲解与自查</h2><small>按原卷考法拆解，先想一想，随时展开下方可视化原题讲解（不用翻试卷）。</small><p>{u.ask}</p><Citation source={u.questionSource}/><QuestionArt figures={u.figures} answered={!!msg} wrong={!!msg&&!msg.includes('结果正确')}/><ReadPrompt id={id}/>
- {test&&<form onSubmit={e=>{e.preventDefault();const a=entry.trim().replaceAll(' ','').replace('−','-').replace('／','/').replace('°','')
- result((a===test[1]||Math.abs(numeric(a)-numeric(test[1]))<1e-9)?'结果正确。再核对下方每一步的依据是否完整。':a===test[2]?test[3]:'与参考结果不符。检查单位、符号和输入格式，或展开一步提示。')}}><label>{test[0]}<input required autoComplete="off" value={entry} onChange={e=>{type(e.target.value);result('')}}/></label><button>核对</button></form>}
+ {knowledge?.examItems?.length?<ExamPractice items={knowledge.examItems}/>:null}
+ {test&&<details><summary>可选：心算核对（{test[0]}）</summary><form onSubmit={e=>{e.preventDefault();const a=entry.trim().replaceAll(' ','').replace('−','-').replace('／','/').replace('°','')
+ result((a===test[1]||Math.abs(numeric(a)-numeric(test[1]))<1e-9)?'结果正确。再核对下方每一步的依据是否完整。':a===test[2]?test[3]:'与参考结果不符。检查单位、符号和输入格式，或展开一步提示。')}}><label>{test[0]}<input required autoComplete="off" value={entry} onChange={e=>{type(e.target.value);result('')}}/></label><button>核对</button></form></details>}
  {msg&&<Citation source={u.solutionSource}/>}
  {msg?<MascotCard id={id} stage={u.stage} size="chibi" mood={msg.includes('结果正确')?'happy':'sad'} asStatus text={msg}/>:<div role="status"/>}
  {n>0&&<MascotCard id={id} stage={u.stage} size="chibi" mood="think">
@@ -147,6 +154,6 @@ export function Focus({id,link,lab}:{id:string;link:(id:string)=>void;lab:React.
  <div className="turns"><button disabled={!i} onClick={()=>stage(i-1)}>上一步</button><button onClick={()=>stage(i===last?0:i+1)}>{i===last?'回到讲解':i===last-1?'试做真题':'下一步'}</button></div>
  {bridge[id]&&<button className="jump" onClick={()=>link(bridge[id])}>← 回看　{foundations[bridge[id]].name}</button>}
  {u.back&&<button className="jump" onClick={()=>link(u.back!)}>← 回看　{units[u.back]?.name||({sets:'集合交集',wave:'单位圆与正弦曲线',quad:'二次函数图像',diff:'导数与切线'} as Record<string,string>)[u.back]}</button>}
- {next.map(k=><button className="jump branch" key={k} onClick={()=>link(k)}>接着学　{bands[units[k].stage]} 分 · {units[k].name} →</button>)}
+ {next.map(k=><button className="jump branch" key={k} onClick={()=>link(k)}>接着学　{units[k].name} →</button>)}
  </article>
 }

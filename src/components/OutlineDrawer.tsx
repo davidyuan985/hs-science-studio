@@ -9,13 +9,12 @@ import {knowledgeCards,getKnowledgeByLesson} from '../platform/knowledge'
 import {SUBJECTS} from '../platform/subjects'
 import {BRAND} from '../platform/brand'
 import {badge,title as lessonTitle} from '../Foundation'
-import {bands} from '../Focus'
 import {readExamProgress,summarizeExamItems} from '../adaptive/examProgress'
 import type {KnowledgeLevel} from '../platform/schema'
 import './outline.css'
 
-/** 难度档位参考徽章：0～40、40～60 … */
-export const bandLabel=(stage:number)=>bands[Math.min(Math.max(stage,0),bands.length-1)]??bands[0]
+/** 课时深度层级参考徽章：L1 基础 / L2 进阶 / L3 综合（替代旧版 0～40 分档） */
+export const bandLabel=(stage:number)=>stage<=1?'L1':stage<=3?'L2':'L3'
 
 /** 有可视化实验室的课时：互动模型（mods）或圆锥曲线三联动实验（labMode）。 */
 const labIds=new Set<string>([

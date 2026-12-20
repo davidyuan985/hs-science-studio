@@ -44,7 +44,7 @@ input:focus-visible {
 button:disabled {
   cursor: default;
 }
-button:not(:disabled):hover {
+button:not(:disabled):not(.hd *):not(.outline-drawer *):not(.theme-toggle):hover {
   color: var(--green);
   background: #ecf6f0;
 }

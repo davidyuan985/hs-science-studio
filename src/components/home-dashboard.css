@@ -1039,6 +1039,131 @@ html[data-theme="dark"] .trial .backup-panel {
   border-radius: 16px;
 }
 
+.trial header .top .theme-toggle:not(:disabled):hover {
+  background: #e2f0ea;
+  border-color: #bcdcd0;
+  color: #0e4c3d;
+}
+html[data-theme="dark"] .trial header .top .theme-toggle:not(:disabled):hover {
+  background: #21262d;
+  border-color: #58a6ff;
+  color: #f0f6fc;
+}
+html[data-theme="dark"] .trial .hd .hd-card:not(:disabled):hover {
+  background: var(--hd-surface-2);
+  border-color: var(--hd-accent);
+  color: var(--hd-text);
+}
+html[data-theme="dark"] .trial .hd .hd-chip:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-filter:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-back:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-lesson:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-hit:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-search-clear:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-route-btn:not(:disabled):hover {
+  background: var(--hd-surface-2);
+  border-color: var(--hd-accent);
+  color: var(--hd-text);
+}
+html[data-theme="dark"] .trial .hd .hd-filter[aria-pressed="true"]:not(:disabled):hover,
+html[data-theme="dark"] .trial .hd .hd-hero-outline:not(:disabled):hover {
+  background: var(--hd-accent-hover);
+  border-color: var(--hd-accent-hover);
+  color: var(--hd-on-accent);
+}
+html[data-theme="dark"] .trial .hd-meta-details summary:hover,
+html[data-theme="dark"] .trial .hd-bank-panel > summary:hover {
+  color: #79c0ff;
+}
+html[data-theme="dark"] .trial .profile-panel,
+html[data-theme="dark"] .trial .backup-panel {
+  background: #161b22;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  border-radius: 16px;
+  padding: 12px 16px;
+}
+html[data-theme="dark"] .trial .profile-panel summary,
+html[data-theme="dark"] .trial .backup-panel summary {
+  color: #e6edf3;
+}
+/* 暗色模式下的「全书总目录」抽屉 */
+html[data-theme="dark"] .outline-drawer {
+  background: #0d1117;
+  color: #e6edf3;
+  border-left-color: #30363d;
+}
+html[data-theme="dark"] .outline-top,
+html[data-theme="dark"] .outline-foot {
+  background: #161b22;
+  border-color: #30363d;
+}
+html[data-theme="dark"] .outline-top b { color: #e6edf3; }
+html[data-theme="dark"] .outline-top small,
+html[data-theme="dark"] .outline-count,
+html[data-theme="dark"] .outline-foot small,
+html[data-theme="dark"] .outline-empty { color: #8b949e; }
+html[data-theme="dark"] .outline-drawer .outline-close {
+  background: #21262d;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .outline-drawer .outline-close:not(:disabled):hover {
+  background: #30363d;
+  border-color: #58a6ff;
+  color: #f0f6fc;
+}
+html[data-theme="dark"] .outline-search {
+  background: #161b22;
+  border-color: #30363d;
+  color: #8b949e;
+}
+html[data-theme="dark"] .outline-search input { color: #e6edf3; }
+html[data-theme="dark"] .outline-drawer .outline-chips button {
+  background: #161b22;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .outline-drawer .outline-chips button:not(:disabled):hover {
+  background: #21262d;
+  border-color: #58a6ff;
+  color: #f0f6fc;
+}
+html[data-theme="dark"] .outline-drawer .outline-chips button[aria-pressed="true"] {
+  background: #166b56;
+  border-color: #166b56;
+  color: #fff;
+}
+html[data-theme="dark"] .outline-module {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0 0 12px;
+}
+html[data-theme="dark"] .outline-module h3 {
+  color: #e6edf3;
+  border-bottom-color: #30363d;
+}
+html[data-theme="dark"] .outline-module h3 span {
+  background: #21262d;
+  color: #8b949e;
+}
+html[data-theme="dark"] .outline-drawer .outline-module li > button {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .outline-drawer .outline-module li > button:not(:disabled):hover {
+  background: #1c2128;
+  border-color: #58a6ff;
+  color: #ffffff;
+}
+html[data-theme="dark"] .outline-subject:not(.on) {
+  background: #161b22;
+  border-color: #30363d;
+  color: #8b949e;
+}
 .trial header .top .theme-toggle {
   display: inline-flex;
   align-items: center;

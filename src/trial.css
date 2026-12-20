@@ -12,10 +12,10 @@
 .trial .bands button{flex:auto;font-weight:bold;min-width:76px;background:#e2ede9;font-size:14px}
 .trial button[aria-pressed=true]:not(.hd button),.trial .turns button:last-child{background:#176455;color:white}
 .trial .note{font-size:14px;color:#637471;margin:10px 0}
-.trial section:not(.hd section):not(.ep):not(.la-block),.trial .leaf{background:white;border:1px solid #dfe9e6;border-radius:18px;padding:16px;margin:12px 0}
-.trial section:not(.hd section):not(.ep):not(.la-block) h3{font-size:15px;margin:0 0 6px;color:#6b519c}
-.trial section:not(.hd section):not(.ep):not(.la-block):nth-of-type(even) h3{color:#ab572a}
-.trial section:not(.hd section):not(.ep):not(.la-block) :is(a,button){width:100%;text-align:left;justify-content:space-between;border-top:1px solid #f0f2f1;border-radius:0;padding:12px 0;margin:0}
+.trial section:not(.hd section):not(.ep):not(.la-block):not(.outline-module),.trial .leaf{background:white;border:1px solid #dfe9e6;border-radius:18px;padding:16px;margin:12px 0}
+.trial section:not(.hd section):not(.ep):not(.la-block):not(.outline-module) h3{font-size:15px;margin:0 0 6px;color:#6b519c}
+.trial section:not(.hd section):not(.ep):not(.la-block):not(.outline-module):nth-of-type(even) h3{color:#ab572a}
+.trial section:not(.hd section):not(.ep):not(.la-block):not(.outline-module) :is(a,button){width:100%;text-align:left;justify-content:space-between;border-top:1px solid #f0f2f1;border-radius:0;padding:12px 0;margin:0}
 .trial small{display:block;font-size:13px;color:#5c7373;line-height:1.6}
 .trial b+small{margin-top:5px}
 .trial pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}

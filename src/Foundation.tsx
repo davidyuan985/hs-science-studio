@@ -19,6 +19,7 @@ import {getLessonErrorTags} from './adaptive/errorTags'
 import {TIER_LABELS,getEffectiveTier,readProfile,recordAttempt,recordHelperOpen,setTierOverride} from './adaptive/profile'
 import {CompanionPanel} from './companion/CompanionPanel'
 import {LessonArticle} from './components/LessonArticle'
+import {ExamPractice} from './components/ExamPractice'
 
 const ConicLab = lazy(() => import('./labs/conics/ConicLab'))
 
@@ -98,7 +99,8 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
   {f.hints.slice(0,hint).map((x,k)=><p key={x} className="clue">{k===0&&<b>{personas[pickPersona(id,f.stage)].hintLead}</b>}<Text text={x}/></p>)}
  </MascotCard>}
  <PaperCheck id={id} link={link}/>{hint<f.hints.length&&<button className="reveal" onClick={()=>{reveal(hint+1);if(conicTags.length>0)setProfile(recordHelperOpen())}}>只看一步提示　{hint}/{f.hints.length}</button>}
- <ExamWalkthrough id={id} exam={f.exam} ask={f.ask} steps={f.hints} result={f.result} visual={id==='dataTable'?<Table/>:<BasicVisual id={id}/>}/></>}
+ <ExamWalkthrough id={id} exam={f.exam} ask={f.ask} steps={f.hints} result={f.result} visual={id==='dataTable'?<Table/>:<BasicVisual id={id}/>}/>
+ {knowledge?.examItems?.length?<ExamPractice items={knowledge.examItems}/>:null}</>}
  {step===3&&repeat&&hasRecall(id)&&<><Recall id={id} round={round} record={ok=>{if(reviewed)return;save({step:3,round:round+1,recent:ok,recovered:ok,due:Date.now()+day*(ok?7:1)});if(conicTags.length>0)setProfile(recordAttempt(id,conicTags,ok,0));showResult(true)}}/>{reviewed&&<small>{badge(id)}</small>}</>}
  {step===3&&(!repeat||!hasRecall(id))&&<><small>独立小测 · 改换条件，先写结果再选。只记录本轮第一次作答。</small><p><Text text={f.test}/></p>
  <Citation source={f.questionSource}/><QuestionArt figures={f.figures} answered={choice>=0} wrong={choice>=0&&choice!==f.correct}/>

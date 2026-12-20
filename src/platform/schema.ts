@@ -2,12 +2,19 @@ export type SubjectId = 'math' | 'physics' | 'chemistry' | 'biology'
 
 export type StudentTier = 'foundation' | 'consolidation' | 'challenge'
 
+export type KnowledgeLevel = 'L1' | 'L2' | 'L3'
+
+export type ExamSourceType = 'gaokao' | 'mock' | 'adapted'
+
 export type ErrorTagId =
   | 'conic.geometry'
   | 'conic.setup'
   | 'conic.discriminant'
   | 'conic.vietaChord'
   | 'conic.invariant'
+  | 'sets.operation'
+  | 'sets.inclusion'
+  | 'sets.logic'
 
 export type ErrorTagMeta = {
   id: ErrorTagId
@@ -37,13 +44,32 @@ export type KnowledgeExample = {
   }
 }
 
-/** 教材正文块：定义 / 定理 / 运算法则 / 可视化实验室 / 典型例题 */
+/** 教材正文块：定义 / 定理 / 二级结论 / 反例辨析 / 运算法则 / 可视化实验室 / 典型例题 */
 export type LessonSection =
-  | { kind: 'definition'; title: string; body: string; formulas?: string[] }
-  | { kind: 'theorem'; title: string; condition?: string; conclusion: string; proof?: string; formulas?: string[] }
-  | { kind: 'rule'; title: string; steps: string[]; warning?: string }
-  | { kind: 'lab'; title: string; caption?: string }
-  | { kind: 'example'; title: string; prompt: string; steps: string[]; answer: string }
+  | { kind: 'definition'; title: string; body: string; formulas?: string[]; level?: KnowledgeLevel }
+  | { kind: 'theorem'; title: string; condition?: string; conclusion: string; proof?: string; formulas?: string[]; level?: KnowledgeLevel }
+  | { kind: 'corollary'; title: string; condition?: string; conclusion: string; proof?: string; formulas?: string[]; level?: KnowledgeLevel }
+  | { kind: 'counterexample'; title: string; claim: string; flaw: string; example: string; level?: KnowledgeLevel }
+  | { kind: 'rule'; title: string; steps: string[]; warning?: string; level?: KnowledgeLevel }
+  | { kind: 'lab'; title: string; caption?: string; level?: KnowledgeLevel }
+  | { kind: 'example'; title: string; prompt: string; steps: string[]; answer: string; level?: KnowledgeLevel }
+
+/** 真题 / 模拟题练习项（统一带选项，允许随时查看解析） */
+export type ExamItem = {
+  id: string
+  year: number
+  region: string
+  sourceType: ExamSourceType
+  label: string
+  level: KnowledgeLevel
+  prompt: string
+  options: string[]
+  /** 正确选项索引数组；长度为 1 表示单选，大于 1 表示多选 */
+  answer: number[]
+  hint?: string
+  steps: string[]
+  conclusion: string
+}
 
 export type KnowledgeCard = {
   id: string
@@ -60,8 +86,12 @@ export type KnowledgeCard = {
   prerequisites: string[]
   errorTags: ErrorTagId[]
   example: KnowledgeExample
-  /** 教材正文：按定义 → 实验 → 定理 → 法则 → 例题组织的讲解块 */
+  /** 教材正文：按定义 → 实验 → 定理 → 二级结论 → 反例 → 法则 → 例题组织的讲解块 */
   sections?: LessonSection[]
+  /** 知识层级标签：本课覆盖的深度层级（L1 基础 / L2 进阶 / L3 二级结论与综合） */
+  levels?: KnowledgeLevel[]
+  /** 真题与区域模拟题练习（可随时看解析，独立答对才算已过关） */
+  examItems?: ExamItem[]
   labMode?: 'line-ellipse' | 'focus-eccentricity' | 'fixed-invariant'
   labPreset?: Record<string, number | string>
   externalSources?: ExternalSource[]

@@ -5,11 +5,13 @@ import {foundations} from '../foundations'
 import {units} from '../units'
 import {courses} from '../content'
 import {parts} from '../courseParts'
-import {knowledgeCards} from '../platform/knowledge'
+import {knowledgeCards,getKnowledgeByLesson} from '../platform/knowledge'
 import {SUBJECTS} from '../platform/subjects'
 import {BRAND} from '../platform/brand'
 import {badge,title as lessonTitle} from '../Foundation'
 import {bands} from '../Focus'
+import {readExamProgress,summarizeExamItems} from '../adaptive/examProgress'
+import type {KnowledgeLevel} from '../platform/schema'
 import './outline.css'
 
 /** 难度档位参考徽章：0～40、40～60 … */
@@ -24,6 +26,10 @@ const labIds=new Set<string>([
 /** 有结构化教材正文的课时 ID */
 const articleIds=new Set<string>(knowledgeCards.filter(card=>(card.sections?.length??0)>0).map(card=>card.lessonId))
 
+/** 每个课时的深度层级（L1 / L2 / L3）与真题数 */
+const levelsByLesson=new Map<string,KnowledgeLevel[]>(knowledgeCards.map(card=>[card.lessonId,card.levels??['L1','L2']]))
+const examCountByLesson=new Map<string,number>(knowledgeCards.map(card=>[card.lessonId,card.examItems?.length??0]))
+
 /** 已经登记进 groups 的课时 ID */
 const grouped=new Set<string>(groups.flatMap(secList=>secList.flatMap(([,ids])=>ids)))
 
@@ -34,6 +40,8 @@ export type OutlineEntry={
  stage:number
  lab:boolean
  article:boolean
+ levels:KnowledgeLevel[]
+ examCount:number
 }
 export type OutlineGroup={module:string;entries:OutlineEntry[]}
 
@@ -57,7 +65,13 @@ export function buildOutline():OutlineGroup[]{
   if(entries.has(id))return
   const name=nameOf(id)
   const level=mods[id]?stage:foundations[id]?.stage??units[id]?.stage??stage
-  entries.set(id,{id,name,module,stage:level,lab:labIds.has(id),article:articleIds.has(id)})
+  entries.set(id,{
+   id,name,module,stage:level,
+   lab:labIds.has(id),
+   article:articleIds.has(id),
+   levels:levelsByLesson.get(id)??[],
+   examCount:examCountByLesson.get(id)??0,
+  })
  }
  // 目录里已有的模块顺序与档位
  groups.forEach((secList,stage)=>{
@@ -91,10 +105,11 @@ type Props={
  */
 export function OutlineDrawer({open,onClose,onJump}:Props){
  const [query,setQuery]=useState('')
- const [labOnly,setLabOnly]=useState(false)
+ const [chip,setChip]=useState<'all'|'lab'|'l3'|'exam'>('all')
  const closeRef=useRef<HTMLButtonElement>(null)
  const lastFocus=useRef<Element|null>(null)
  const outline=useMemo(()=>buildOutline(),[])
+ const examMap=useMemo(()=>open?readExamProgress():{},[open])
 
  useEffect(()=>{
   if(!open)return
@@ -116,14 +131,20 @@ export function OutlineDrawer({open,onClose,onJump}:Props){
 
  const sections=useMemo(()=>outline
   .map(({module,entries})=>({module,entries:entries
-   .map(entry=>({...entry,status:badge(entry.id)}))
+   .map(entry=>{
+    const card=getKnowledgeByLesson(entry.id)
+    const exam=summarizeExamItems(card?.examItems,examMap)
+    return {...entry,status:badge(entry.id),exam}
+   })
    .filter(entry=>{
-    if(labOnly&&!entry.lab)return false
+    if(chip==='lab'&&!entry.lab)return false
+    if(chip==='l3'&&!entry.levels.includes('L3'))return false
+    if(chip==='exam'&&entry.examCount===0)return false
     if(!q)return true
-    const hay=[entry.name,module,entry.id,entry.status].join(' ').toLowerCase()
+    const hay=[entry.name,module,entry.id,entry.status,entry.levels.join(' ')].join(' ').toLowerCase()
     return q.split(/\s+/).every(token=>token==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(token))
    })}))
-  .filter(section=>section.entries.length>0),[outline,labOnly,q])
+  .filter(section=>section.entries.length>0),[outline,chip,q,examMap])
 
  const total=outline.reduce((n,group)=>n+group.entries.length,0)
  const shown=sections.reduce((n,group)=>n+group.entries.length,0)
@@ -152,16 +173,17 @@ export function OutlineDrawer({open,onClose,onJump}:Props){
      <input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜索课时、模块或关键词，如：椭圆、韦达、导数" aria-label="搜索总目录"/>
      {query&&<button type="button" aria-label="清空搜索" onClick={()=>setQuery('')}>×</button>}
     </label>
-    <label className="outline-labfilter">
-     <input type="checkbox" checked={labOnly} onChange={e=>setLabOnly(e.target.checked)}/>
-     仅看含实验室
-    </label>
+    <div className="outline-chips" role="group" aria-label="目录筛选">
+     {([['all','全部'],['lab','含实验室'],['l3','含 L3 二级结论'],['exam','含真题/模拟']] as const).map(([k,label])=>
+      <button key={k} type="button" aria-pressed={chip===k} onClick={()=>setChip(k)}>{label}</button>
+     )}
+    </div>
    </div>
 
-   <p className="outline-count" role="status">共 {total} 节，当前显示 {shown} 节 · 点任一节直接进入</p>
+   <p className="outline-count" role="status">共 {total} 节，当前显示 {shown} 节 · 按知识模块组织，不按分数段截断</p>
 
    <div className="outline-scroll">
-    {sections.length===0&&<p className="outline-empty">没有匹配的课时。试试“椭圆”“数列”“导数”，或取消“仅看含实验室”。</p>}
+    {sections.length===0&&<p className="outline-empty">没有匹配的课时。试试“集合”“椭圆”“韦达”，或切回“全部”筛选。</p>}
     {sections.map(({module,entries})=><section key={module} className="outline-module">
      <h3>{module}<span>{entries.length}</span></h3>
      <ul>
@@ -169,9 +191,14 @@ export function OutlineDrawer({open,onClose,onJump}:Props){
        <button type="button" data-item={entry.id} onClick={()=>{onJump(entry.id);onClose()}}>
         <span className="outline-name">{entry.name}</span>
         <span className="outline-tags">
-         <i className="outline-band" title="难度参考">{bandLabel(entry.stage)}</i>
+         {entry.levels.length>0
+          ? entry.levels.map(lv=><i key={lv} className={'outline-lvl outline-lvl-'+lv.toLowerCase()}>{lv}</i>)
+          : <i className="outline-band" title="难度参考">{bandLabel(entry.stage)}</i>}
          {entry.article&&<i className="outline-text">正文</i>}
          {entry.lab&&<i className="outline-lab">实验室</i>}
+         {entry.exam.total>0&&<i className={'outline-exam'+(entry.exam.mastered===entry.exam.total?' ok':'')}>
+          真题 {entry.exam.mastered}/{entry.exam.total}{entry.exam.review>0?' · 待巩固 '+entry.exam.review:''}
+         </i>}
          {entry.status&&<i className="outline-status">{entry.status}</i>}
         </span>
        </button>

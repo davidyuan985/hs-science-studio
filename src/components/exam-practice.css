@@ -1,0 +1,215 @@
+/* 真题 / 模拟题练习（ExamPractice）：圆角 16px、墨绿 #166b56、柔和底色、触控 44px */
+
+.ep{display:grid;gap:12px;margin:10px 0 16px;max-width:100%}
+
+/* —— 抬头与统计 —— */
+.ep-head{padding:2px 0 6px;border-bottom:1px solid #e2ece8}
+.ep-title{display:block;margin:0 0 6px;font-size:clamp(18px,4.2vw,21px);line-height:1.45;color:#16342f}
+.ep-stat{margin:0;font-size:13px;line-height:1.6;color:#3f635b}
+
+/* —— 深度筛选 —— */
+.ep-filters{display:flex;flex-wrap:wrap;gap:8px}
+.ep .ep-filter{
+  flex:none;min-height:44px;padding:0 16px;border-radius:999px;
+  border:1px solid #cfe0d9;background:#f5faf8;color:#275349;
+  font-size:13.5px;font-weight:700;
+}
+.ep .ep-filter:not(:disabled):hover{background:#e6f4ee;border-color:#a9d5c5;color:#0e4c3d}
+.ep .ep-filter[aria-pressed="true"]{background:#166b56;border-color:#166b56;color:#fff}
+.ep .ep-filter[aria-pressed="true"]:not(:disabled):hover{background:#125a49;border-color:#125a49;color:#fff}
+
+/* —— 题目列表 —— */
+.ep-list{display:grid;gap:12px}
+.ep-item{
+  border:1px solid #dbe8e3;border-radius:16px;padding:13px 14px;background:#fff;
+  display:grid;gap:9px;min-width:0;box-shadow:none;margin:0;
+}
+.ep-item-ok{background:#f4fbf8;border-color:#c9e4d8}
+
+/* —— 徽章行 —— */
+.ep-item-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ep-src,.ep-lvl,.ep-badge{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  font-size:11.5px;font-weight:700;line-height:1.5;letter-spacing:.03em;
+  padding:2px 9px;border-radius:999px;border:1px solid transparent;
+}
+.ep-src-gaokao{background:#eaf4ef;color:#12513f;border-color:#c5e2d6}
+.ep-src-mock{background:#eaf0fb;color:#274e91;border-color:#c8d9f5}
+.ep-src-adapted{background:#fdf3e2;color:#8a5310;border-color:#f0d7ab}
+
+.ep-lvl{border-radius:7px;padding:1px 7px;font-size:11px;font-style:normal}
+.ep-lvl-l1{background:#e6f4ee;color:#146050}
+.ep-lvl-l2{background:#e8f0fc;color:#274e91}
+.ep-lvl-l3{background:#efeafd;color:#51359b}
+
+.ep-badge-unseen{background:#f1f4f6;color:#5a6d78;border-color:#dde4ea}
+.ep-badge-review{background:#fff4df;color:#8a5310;border-color:#f0d7ab}
+.ep-badge-mastered{background:#e2f5ec;color:#0f5c41;border-color:#b4dfc9}
+
+/* —— 题目正文 —— */
+.ep-meta{margin:0;font-size:12.5px;line-height:1.6;color:#68786f;overflow-wrap:anywhere}
+.ep-prompt{margin:0;font-size:15px;line-height:1.75;color:#1c3a35;overflow-wrap:anywhere;min-width:0}
+.ep-hint{
+  margin:0;font-size:13.5px;line-height:1.7;color:#7a3a1e;
+  background:#fff4ea;border:1px solid #f0d5c2;border-radius:11px;padding:8px 11px;
+  overflow-wrap:anywhere;
+}
+.ep-hint b{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;margin-right:7px;
+  border-radius:7px;background:#f6ddcc;color:#8a3f1c;vertical-align:1px}
+
+/* —— 选项按钮 —— */
+.ep-options{display:grid;gap:8px;min-width:0}
+.ep .ep-opt{
+  width:100%;min-height:48px;justify-content:flex-start;align-items:flex-start;
+  gap:10px;padding:11px 13px;border-radius:13px;text-align:left;
+  border:1.5px solid #d8e4dd;background:#fff;color:#1d3d38;
+  font-size:14.5px;line-height:1.6;overflow-wrap:anywhere;
+}
+.ep .ep-opt:not(:disabled):hover{background:#f2f9f6;border-color:#a9d5c5;color:#0e4c3d}
+.ep .ep-opt[aria-pressed="true"]{background:#edf7f2;border-color:#166b56;color:#0e4c3d}
+.ep .ep-opt[aria-pressed="true"]:not(:disabled):hover{background:#edf7f2;border-color:#166b56;color:#0e4c3d}
+.ep .ep-opt.ep-opt-selected{background:#edf7f2;border-color:#166b56;color:#0e4c3d}
+
+.ep .ep-mark{
+  flex:none;display:grid;place-items:center;width:22px;height:22px;margin-top:2px;
+  border-radius:6px;border:1.5px solid #b1c4ba;background:#fff;
+  font-style:normal;font-size:13px;font-weight:700;color:#fff;line-height:1;
+}
+.ep .ep-mark-single{border-radius:50%}
+.ep .ep-opt[aria-pressed="true"] .ep-mark{background:#238668;border-color:transparent;color:#fff}
+
+.ep .ep-opt-text{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+
+/* 答对 / 答错：优先于「已选」样式 */
+.ep .ep-opt.ep-opt-correct,
+.ep .ep-opt.ep-opt-correct[aria-pressed="true"]{background:#e8f7ef;border-color:#2f9a73;color:#0e4b36}
+.ep .ep-opt.ep-opt-correct .ep-mark,
+.ep .ep-opt.ep-opt-correct[aria-pressed="true"] .ep-mark{background:#238668;border-color:transparent;color:#fff}
+.ep .ep-opt.ep-opt-correct:not(:disabled):hover{background:#e8f7ef;border-color:#2f9a73;color:#0e4b36}
+
+.ep .ep-opt.ep-opt-wrong,
+.ep .ep-opt.ep-opt-wrong[aria-pressed="true"]{background:#fdeeee;border-color:#c6491a;color:#8d2f10}
+.ep .ep-opt.ep-opt-wrong .ep-mark,
+.ep .ep-opt.ep-opt-wrong[aria-pressed="true"] .ep-mark{background:#c6491a;border-color:transparent;color:#fff}
+.ep .ep-opt.ep-opt-wrong:not(:disabled):hover{background:#fdeeee;border-color:#c6491a;color:#8d2f10}
+
+/* —— 操作按钮 —— */
+.ep-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.ep .ep-submit,.ep .ep-sol-btn,.ep .ep-reset{
+  min-height:44px;padding:0 15px;border-radius:12px;font-size:13.5px;font-weight:700;
+}
+.ep .ep-submit{background:#166b56;border:1px solid #166b56;color:#fff}
+.ep .ep-submit:not(:disabled):hover{background:#125a49;border-color:#125a49;color:#fff}
+.ep .ep-submit:disabled{background:#e6eeea;border-color:#dfe8e4;color:#96a8a1}
+
+.ep .ep-sol-btn{background:#f5faf8;border:1px solid #cfe0d9;color:#1b5686}
+.ep .ep-sol-btn:not(:disabled):hover{background:#eaf3ef;border-color:#a9d5c5;color:#124a3c}
+
+.ep .ep-reset{background:#fff;border:1px solid #dfe8e4;color:#5b7169}
+.ep .ep-reset:not(:disabled):hover{background:#f2f6f4;border-color:#c3d3cc;color:#3d534c}
+
+/* —— 判分反馈 —— */
+.ep-feedback{
+  margin:0;border-radius:11px;padding:9px 12px;font-size:14px;line-height:1.7;
+  overflow-wrap:anywhere;
+}
+.ep-feedback.ep-ok{background:#eaf7f0;color:#124a3d;border:1px solid #c5e2d6}
+.ep-feedback.ep-no{background:#fff4e5;color:#7d3d15;border:1px solid #f0d5c2}
+
+/* —— 解析区（始终可展开） —— */
+.ep-sol{
+  margin-top:2px;border:1px solid #d7e3ea;border-radius:14px;padding:11px 13px;
+  background:#fbfdfe;display:grid;gap:8px;min-width:0;
+}
+/* display:grid 会盖掉 hidden 的默认 display:none，这里显式还原 */
+.ep-sol[hidden]{display:none}
+.ep-sol-title{margin:0;font-size:14px;font-weight:750;color:#1b5686}
+.ep-steps{margin:0;padding-left:0;list-style:none;display:grid;gap:7px;counter-reset:ep}
+.ep-steps li{
+  counter-increment:ep;position:relative;padding-left:30px;
+  font-size:14.5px;line-height:1.75;color:#22403c;overflow-wrap:anywhere;min-width:0;
+}
+.ep-steps li::before{
+  content:counter(ep);position:absolute;left:0;top:2px;width:21px;height:21px;
+  border-radius:50%;background:#17604c;color:#fff;font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+}
+.ep-answer{
+  margin:0;background:#eaf4ef;border-radius:11px;padding:9px 11px;
+  font-size:14.5px;line-height:1.75;color:#124a3d;overflow-wrap:anywhere;
+}
+.ep-conclusion{
+  margin:0;background:#f1f6f4;border-left:3px solid #1b755f;border-radius:0 11px 11px 0;
+  padding:9px 12px;font-size:14px;line-height:1.75;color:#1f4a44;overflow-wrap:anywhere;
+}
+.ep-answer b,.ep-conclusion b{
+  display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;margin-right:7px;
+  border-radius:7px;background:#cfe7db;color:#0f4335;vertical-align:1px;
+}
+.ep-conclusion b{background:#e5efec;color:#146050}
+
+/* —— 在 `.trial` / `.leaf` 容器内的兜底 —— */
+/* `.trial section` 会给根节点套一整块白色卡片，这里还原成透明容器 */
+.trial .ep{
+  display:grid;gap:12px;margin:10px 0 16px;
+  padding:0;border:none;border-radius:0;background:transparent;box-shadow:none;
+  max-width:100%;min-width:0;
+}
+/* `.trial .leaf p`（优先级 0,2,1）会盖掉本文件里单类名的段落规则，逐项顶回 */
+.trial .leaf .ep p,
+.trial .ep p{margin:0}
+.trial .ep .ep-title{margin:0 0 6px;font-size:clamp(18px,4.2vw,21px);line-height:1.45;color:#16342f}
+.trial .ep .ep-stat{margin:0;font-size:13px;line-height:1.6;color:#3f635b}
+.trial .ep .ep-meta{margin:0;font-size:12.5px;line-height:1.6;color:#68786f}
+.trial .ep .ep-prompt{margin:0;font-size:15px;line-height:1.75;color:#1c3a35}
+.trial .ep .ep-hint{margin:0;font-size:13.5px;line-height:1.7;color:#7a3a1e}
+.trial .ep .ep-feedback{margin:0;font-size:14px;line-height:1.7}
+.trial .ep .ep-answer{margin:0;font-size:14.5px;line-height:1.75;color:#124a3d}
+.trial .ep .ep-conclusion{margin:0;font-size:14px;line-height:1.75;color:#1f4a44}
+.trial .ep .ep-sol-title{margin:0;font-size:14px;font-weight:750;color:#1b5686}
+
+/* `.trial section :is(a,button)`（优先级 0,1,2）会把按钮撑成通栏、左右对齐，逐项还原 */
+.trial .ep .ep-filter,
+.trial .ep .ep-submit,
+.trial .ep .ep-sol-btn,
+.trial .ep .ep-reset{
+  width:auto;margin:0;padding:0 15px;border-radius:12px;
+  justify-content:center;text-align:center;
+}
+.trial .ep .ep-filter{flex:none;min-height:44px;padding:0 16px;border-radius:999px}
+.trial .ep .ep-opt{
+  width:100%;margin:0;padding:11px 13px;border-radius:13px;
+  justify-content:flex-start;text-align:left;
+}
+/* `.trial button[aria-pressed=true]`（优先级 0,2,1）会盖掉已选与筛选的高亮，这里顶回 */
+.trial .ep .ep-opt[aria-pressed="true"]{background:#edf7f2;border-color:#166b56;color:#0e4c3d}
+.trial .ep .ep-opt[aria-pressed="true"] .ep-mark{background:#238668;border-color:transparent;color:#fff}
+.trial .ep .ep-filter[aria-pressed="true"]{background:#166b56;border-color:#166b56;color:#fff}
+.trial .ep .ep-opt.ep-opt-correct,
+.trial .ep .ep-opt.ep-opt-correct[aria-pressed="true"]{background:#e8f7ef;border-color:#2f9a73;color:#0e4b36}
+.trial .ep .ep-opt.ep-opt-wrong,
+.trial .ep .ep-opt.ep-opt-wrong[aria-pressed="true"]{background:#fdeeee;border-color:#c6491a;color:#8d2f10}
+.trial .ep .ep-opt.ep-opt-correct .ep-mark{background:#238668;border-color:transparent;color:#fff}
+.trial .ep .ep-opt.ep-opt-wrong .ep-mark{background:#c6491a;border-color:transparent;color:#fff}
+
+@media(max-width:430px){
+  .ep{gap:10px}
+  .ep-head{padding:0 0 5px}
+  .ep-item{padding:11px 11px;border-radius:14px}
+  .ep-sol{padding:10px 11px;border-radius:12px}
+  .ep-prompt{font-size:14.5px}
+  .ep-meta{font-size:12px}
+  .ep .ep-opt{font-size:14px;padding:10px 11px;gap:9px}
+  .ep .ep-filter{padding:0 13px;font-size:13px}
+  .ep .ep-submit,.ep .ep-sol-btn,.ep .ep-reset{flex:1 1 auto;padding:0 12px;font-size:13px}
+  .ep-steps li{font-size:14px;padding-left:27px}
+  .ep-steps li::before{width:19px;height:19px;font-size:11.5px}
+  .trial .ep{gap:10px}
+  .trial .ep .ep-prompt{font-size:14.5px}
+  .trial .ep .ep-meta{font-size:12px}
+  .trial .ep .ep-opt{padding:10px 11px}
+  .trial .ep .ep-filter{padding:0 13px}
+  .trial .ep .ep-submit,
+  .trial .ep .ep-sol-btn,
+  .trial .ep .ep-reset{flex:1 1 auto;padding:0 12px}
+}

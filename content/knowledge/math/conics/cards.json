@@ -22,8 +22,12 @@
       "把 b²=a²-c² 错写成 b²=a²+c²（混淆椭圆与双曲线的最大量）。",
       "把分母中的 a² 直接读作半长轴 a。"
     ],
-    "prerequisites": ["root"],
-    "errorTags": ["conic.geometry"],
+    "prerequisites": [
+      "root"
+    ],
+    "errorTags": [
+      "conic.geometry"
+    ],
     "example": {
       "prompt": "横放的标准椭圆半长轴 a=5，半焦距 c=3，求半短轴 b 与离心率 e。",
       "steps": [
@@ -33,7 +37,10 @@
       "answer": "b=4，e=0.6",
       "check": {
         "kind": "ellipse_b",
-        "params": { "a": 5, "c": 3 },
+        "params": {
+          "a": 5,
+          "c": 3
+        },
         "expected": 4
       }
     },
@@ -59,7 +66,10 @@
         "condition": "设椭圆焦点在 $x$ 轴上，半长轴为 $a$，半短轴为 $b$，半焦距为 $c$。",
         "conclusion": "$a^2=b^2+c^2$，也就是 $b^2=a^2-c^2$。三者中 $a$ 最大，它充当斜边。",
         "proof": "取上顶点 $B(0,b)$。由定义 $|BF_1|+|BF_2|=2a$，而 $B$ 在焦点连线的中垂线上，两段相等，所以 $|BF_1|=|BF_2|=a$。又中心 $O$ 到焦点的距离 $|OF_1|=c$，$|OB|=b$，在直角三角形 $BF_1O$ 中由勾股定理得 $a^2=b^2+c^2$。",
-        "formulas": ["|BF_1|=|BF_2|=a", "a^2=b^2+c^2"]
+        "formulas": [
+          "|BF_1|=|BF_2|=a",
+          "a^2=b^2+c^2"
+        ]
       },
       {
         "kind": "rule",
@@ -80,10 +90,31 @@
           "由离心率定义 $e=\\frac{c}{a}=\\frac{3}{5}=0.6$。"
         ],
         "answer": "$b=4$，$e=0.6$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "椭圆离心率与形状、通径的快速对应",
+        "condition": "标准椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b>0)$，$c=\\sqrt{a^2-b^2}$。",
+        "conclusion": "离心率 $e=\\frac{c}{a}=\\sqrt{1-\\frac{b^2}{a^2}}\\in(0,1)$；$e$ 越接近 $0$ 越圆，越接近 $1$ 越扁；过焦点垂直长轴的弦（通径）长为 $\\frac{2b^2}{a}$。",
+        "formulas": [
+          "e = \\sqrt{1 - \\frac{b^2}{a^2}}",
+          "L_{\\text{通径}} = \\frac{2b^2}{a}"
+        ],
+        "proof": "将 $x=c$ 代入椭圆方程得 $\\frac{y^2}{b^2}=1-\\frac{c^2}{a^2}=\\frac{b^2}{a^2}$，故 $y=\\pm\\frac{b^2}{a}$，通径长为 $\\frac{2b^2}{a}$。"
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "ellipse", "a": 5, "c": 3 }
+    "labPreset": {
+      "curve": "ellipse",
+      "a": 5,
+      "c": 3
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
   },
   {
     "id": "math-conic-ellipse",
@@ -104,8 +135,12 @@
     "commonMistakes": [
       "误以为动点移动时 |PF₁| 与 |PF₂| 分别不变；不变的是两者之和 2a。"
     ],
-    "prerequisites": ["axes"],
-    "errorTags": ["conic.geometry"],
+    "prerequisites": [
+      "axes"
+    ],
+    "errorTags": [
+      "conic.geometry"
+    ],
     "example": {
       "prompt": "椭圆上一点 P 到左焦点距离 |PF₁|=3，椭圆长轴长 2a=10，求 |PF₂|。",
       "steps": [
@@ -115,7 +150,10 @@
       "answer": "|PF₂|=7",
       "check": {
         "kind": "ellipse_pf2",
-        "params": { "twoA": 10, "pf1": 3 },
+        "params": {
+          "twoA": 10,
+          "pf1": 3
+        },
         "expected": 7
       }
     },
@@ -140,7 +178,10 @@
         "condition": "$P$ 是椭圆上任意一点，$F_1$、$F_2$ 是两焦点，长轴长 $2a$、焦距 $2c$。",
         "conclusion": "$a-c\\le |PF_1|\\le a+c$，同时 $|PF_2|=2a-|PF_1|$。两端等号分别在 $P$ 落在长轴的两个端点时取到。",
         "proof": "在三角形 $PF_1F_2$ 中，两边之差的绝对值不超过第三边，所以 $|PF_1|$ 与 $|PF_2|$ 之差不超过 $|F_1F_2|=2c$。把 $|PF_2|=2a-|PF_1|$ 代入，分别考虑两个方向的差：$|PF_1|-(2a-|PF_1|)\\le 2c$ 与 $(2a-|PF_1|)-|PF_1|\\le 2c$，解出 $|PF_1|\\le a+c$ 与 $|PF_1|\\ge a-c$。",
-        "formulas": ["|PF_1|+|PF_2|=2a", "a-c\\le |PF_1|\\le a+c"]
+        "formulas": [
+          "|PF_1|+|PF_2|=2a",
+          "a-c\\le |PF_1|\\le a+c"
+        ]
       },
       {
         "kind": "rule",
@@ -161,10 +202,91 @@
           "移项得 $|PF_2|=10-3=7$。"
         ],
         "answer": "$|PF_2|=7$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "椭圆焦点三角形面积公式与焦半径范围",
+        "condition": "$P$ 为椭圆上异于长轴端点的点，$F_1,F_2$ 为两焦点，$\\theta=\\angle F_1PF_2$。",
+        "conclusion": "焦点三角形面积满足 $S_{\\triangle PF_1F_2}=b^2\\tan\\frac{\\theta}{2}$；焦半径满足 $a-c\\le |PF_1|\\le a+c$，且 $P$ 在短轴端点时 $\\theta$ 最大。",
+        "formulas": [
+          "S_{\\triangle PF_1F_2} = b^2\\tan\\frac{\\theta}{2}",
+          "a-c \\le |PF_1| \\le a+c"
+        ],
+        "proof": "设 $|PF_1|=r_1,|PF_2|=r_2$，则 $r_1+r_2=2a$。由余弦定理 $4c^2=r_1^2+r_2^2-2r_1r_2\\cos\\theta=(r_1+r_2)^2-2r_1r_2(1+\\cos\\theta)=4a^2-4r_1r_2\\cos^2\\frac{\\theta}{2}$，故 $r_1r_2=\\frac{b^2}{\\cos^2(\\theta/2)}$。代入 $S=\\frac12 r_1r_2\\sin\\theta=\\frac12\\cdot\\frac{b^2}{\\cos^2(\\theta/2)}\\cdot 2\\sin\\frac{\\theta}{2}\\cos\\frac{\\theta}{2}=b^2\\tan\\frac{\\theta}{2}$。"
+      },
+      {
+        "kind": "counterexample",
+        "level": "L2",
+        "title": "误把所有“距离和为定值”都当椭圆",
+        "claim": "平面内到两定点 $F_1,F_2$ 距离之和等于常数 $2a$ 的点轨迹一定是椭圆。",
+        "flaw": "忽略了三角形两边之和大于第三边的前提 $2a > |F_1F_2|$。",
+        "example": "当 $2a = |F_1F_2|$ 时轨迹是线段 $F_1F_2$；当 $2a < |F_1F_2|$ 时轨迹不存在（空集）。"
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "ellipse", "a": 5, "c": 3 }
+    "labPreset": {
+      "curve": "ellipse",
+      "a": 5,
+      "c": 3
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "examItems": [
+      {
+        "id": "conic-2024-nj1-q16-1",
+        "year": 2024,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2024 新高考Ⅰ卷 · 第16题（第1问）",
+        "level": "L2",
+        "prompt": "已知 $A(0,3)$ 和 $P\\left(3,\\frac{3}{2}\\right)$ 为椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\ (a>b>0)$ 上两点，则 $C$ 的离心率 $e=$",
+        "options": [
+          "$\\frac{1}{3}$",
+          "$\\frac{1}{2}$",
+          "$\\frac{\\sqrt{2}}{2}$",
+          "$\\frac{\\sqrt{3}}{2}$"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "先由短轴顶点 $A(0,3)$ 直接读出 $b$，再把点 $P$ 代入求 $a^2$。",
+        "steps": [
+          "将 $A(0,3)$ 代入椭圆方程，得 $\\frac{9}{b^2}=1\\implies b^2=9$。",
+          "将 $P\\left(3,\\frac{3}{2}\\right)$ 代入，得 $\\frac{9}{a^2}+\\frac{9/4}{9}=1\\implies \\frac{9}{a^2}=\\frac{3}{4}\\implies a^2=12$。",
+          "由 $c^2=a^2-b^2=12-9=3$，得离心率 $e=\\frac{c}{a}=\\sqrt{\\frac{3}{12}}=\\frac{1}{2}$。"
+        ],
+        "conclusion": "选 B。关键是先确定 $b^2=9$，再代点求出 $a^2=12$。"
+      },
+      {
+        "id": "conic-js-ftri-1",
+        "year": 2025,
+        "region": "江苏模拟改编",
+        "sourceType": "adapted",
+        "label": "江苏模拟改编 · 焦点三角形面积",
+        "level": "L3",
+        "prompt": "椭圆 $\\frac{x^2}{25}+\\frac{y^2}{16}=1$ 的左、右焦点为 $F_1,F_2$，点 $P$ 在椭圆上且 $\\angle F_1PF_2=90^\\circ$，则 $\\triangle PF_1F_2$ 的面积为",
+        "options": [
+          "$8$",
+          "$12$",
+          "$16$",
+          "$20$"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "直接用焦点三角形面积二级结论 $S=b^2\\tan\\frac{\\theta}{2}$，或用定义 + 勾股定理整体代换。",
+        "steps": [
+          "由方程得 $a=5,b=4,c=3$。",
+          "方法一（二级结论）：$S=b^2\\tan\\frac{90^\\circ}{2}=16\\times 1=16$。",
+          "方法二（通法验证）：$|PF_1|+|PF_2|=10$，$|PF_1|^2+|PF_2|^2=4c^2=36$，两式相减得 $2|PF_1||PF_2|=64$，故 $S=\\frac12|PF_1||PF_2|=16$。"
+        ],
+        "conclusion": "选 C。二级结论在小题里可以一步秒杀，但要记住适用前提是椭圆。"
+      }
+    ]
   },
   {
     "id": "math-conic-focus26",
@@ -185,8 +307,13 @@
       "直接写 x²/a+y²/b=1，忘了对半轴平方。",
       "把焦点 (-2,0) 中的负号带进 c（距离量 c 必须取正）。"
     ],
-    "prerequisites": ["axes"],
-    "errorTags": ["conic.geometry", "conic.setup"],
+    "prerequisites": [
+      "axes"
+    ],
+    "errorTags": [
+      "conic.geometry",
+      "conic.setup"
+    ],
     "example": {
       "prompt": "横放的标准椭圆左焦点 (-2,0)，离心率 e=1/2，求标准方程中的 x² 与 y² 分母。",
       "steps": [
@@ -197,7 +324,10 @@
       "answer": "a²=16，b²=12（方程 x²/16+y²/12=1）",
       "check": {
         "kind": "ellipse_b2_from_ce",
-        "params": { "c": 2, "e": 0.5 },
+        "params": {
+          "c": 2,
+          "e": 0.5
+        },
         "expected": 12
       }
     },
@@ -222,7 +352,11 @@
         "condition": "已知椭圆的焦点坐标与离心率 $e$，且已知焦点在哪条坐标轴上。",
         "conclusion": "$c=|OF|$，$a=\\frac{c}{e}$，$b^2=a^2-c^2$。三步就能把方程写出来。",
         "proof": "焦点到中心 $O$ 的距离就是 $c$，取绝对值，恒为正。由离心率定义 $e=\\frac{c}{a}$ 得 $a=\\frac{c}{e}$。最后把 $a$、$c$ 代入 $a^2=b^2+c^2$，得 $b^2=a^2-c^2$。",
-        "formulas": ["c=|OF|", "a=\\frac{c}{e}", "b^2=a^2-c^2"]
+        "formulas": [
+          "c=|OF|",
+          "a=\\frac{c}{e}",
+          "b^2=a^2-c^2"
+        ]
       },
       {
         "kind": "rule",
@@ -245,10 +379,30 @@
           "由 $b^2=a^2-c^2=16-4=12$。"
         ],
         "answer": "$a^2=16$，$b^2=12$，方程为 $\\frac{x^2}{16}+\\frac{y^2}{12}=1$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "椭圆第三定义（中点对称两顶点斜率积定值）",
+        "condition": "$A,B$ 为椭圆关于原点对称的任意两点（常取长轴两端点），$P$ 为椭圆上异于 $A,B$ 的点，且斜率均存在。",
+        "conclusion": "两条连线的斜率之积恒为 $-\\frac{b^2}{a^2}=e^2-1$（焦点在 $x$ 轴上）。",
+        "formulas": [
+          "k_{PA}\\cdot k_{PB} = -\\frac{b^2}{a^2} = e^2 - 1"
+        ],
+        "proof": "设 $P(x_0,y_0),A(x_1,y_1),B(-x_1,-y_1)$，由点在椭圆上相减得 $\\frac{x_0^2-x_1^2}{a^2}+\\frac{y_0^2-y_1^2}{b^2}=0$，整理即得 $\\frac{y_0-y_1}{x_0-x_1}\\cdot\\frac{y_0+y_1}{x_0+x_1}=-\\frac{b^2}{a^2}$。"
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "ellipse", "a": 4, "c": 2 }
+    "labPreset": {
+      "curve": "ellipse",
+      "a": 4,
+      "c": 2
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
   },
   {
     "id": "math-conic-point24",
@@ -268,8 +422,13 @@
     "commonMistakes": [
       "忘记对代入点的纵坐标平方（例如 y=1/2b 时纵坐标项是 1/4 而不是 1/2）。"
     ],
-    "prerequisites": ["focus26"],
-    "errorTags": ["conic.setup", "conic.geometry"],
+    "prerequisites": [
+      "focus26"
+    ],
+    "errorTags": [
+      "conic.setup",
+      "conic.geometry"
+    ],
     "example": {
       "prompt": "横放的标准椭圆过 (0,2) 和 (3,1)，求 a²。",
       "steps": [
@@ -280,7 +439,11 @@
       "answer": "a²=12",
       "check": {
         "kind": "ellipse_a2_from_point",
-        "params": { "b": 2, "px": 3, "py": 1 },
+        "params": {
+          "b": 2,
+          "px": 3,
+          "py": 1
+        },
         "expected": 12
       }
     },
@@ -289,7 +452,9 @@
         "kind": "definition",
         "title": "定义 · 点在椭圆上意味着什么",
         "body": "点 $P(x_0,y_0)$ 在椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 上，等价于把这个点的坐标代入后等号成立。代入后左边小于 1 表示点在里面，大于 1 表示点在外面。所以“曲线上的点”本质上是一条现成的方程。",
-        "formulas": ["\\frac{x_0^2}{a^2}+\\frac{y_0^2}{b^2}=1"]
+        "formulas": [
+          "\\frac{x_0^2}{a^2}+\\frac{y_0^2}{b^2}=1"
+        ]
       },
       {
         "kind": "lab",
@@ -302,7 +467,10 @@
         "condition": "已知椭圆经过两个点，且长轴方向未知。",
         "conclusion": "设 $mx^2+ny^2=1$（$m>0$、$n>0$、$m\\ne n$），把两个点分别代入得到关于 $m$、$n$ 的方程组。解出后 $m=\\frac{1}{a^2}$、$n=\\frac{1}{b^2}$，比较 $m$ 与 $n$ 的大小即可判断焦点在哪条轴上。",
         "proof": "长轴方向未知时，先猜“焦点在 $x$ 轴”或“焦点在 $y$ 轴”都可能漏解或算错。写成 $mx^2+ny^2=1$ 把两种情况一起包含进来：由方程可化为 $\\frac{x^2}{1/m}+\\frac{y^2}{1/n}=1$，右端为 1，与标准方程逐项比较即得 $a^2$、$b^2$ 分别是两者中较大与较小的那个。",
-        "formulas": ["mx^2+ny^2=1", "m=\\frac{1}{a^2},\\quad n=\\frac{1}{b^2}"]
+        "formulas": [
+          "mx^2+ny^2=1",
+          "m=\\frac{1}{a^2},\\quad n=\\frac{1}{b^2}"
+        ]
       },
       {
         "kind": "rule",
@@ -324,10 +492,29 @@
           "交叉相乘得 $a^2=12$。"
         ],
         "answer": "$a^2=12$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "统一设法（免分类焦点位置）",
+        "condition": "题目只说“椭圆/双曲线经过两点 $P,Q$”，未指明焦点在 $x$ 轴还是 $y$ 轴。",
+        "conclusion": "可设统一方程 $mx^2+ny^2=1$（椭圆要求 $m>0,n>0,m\\ne n$；双曲线要求 $mn<0$），直接代两点解二元一次方程组，免去分类讨论。",
+        "formulas": [
+          "mx^2 + ny^2 = 1"
+        ]
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "ellipse", "a": 3.46, "c": 2.83 }
+    "labPreset": {
+      "curve": "ellipse",
+      "a": 3.46,
+      "c": 2.83
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
   },
   {
     "id": "math-conic-corner25",
@@ -348,8 +535,13 @@
     "commonMistakes": [
       "把 a²+b²=20 且 b²=a²/4 算成 b²=5（漏算了 b² 自身占 1 份，总共 5 份）。"
     ],
-    "prerequisites": ["point24"],
-    "errorTags": ["conic.geometry", "conic.setup"],
+    "prerequisites": [
+      "point24"
+    ],
+    "errorTags": [
+      "conic.geometry",
+      "conic.setup"
+    ],
     "example": {
       "prompt": "横放的标准椭圆离心率 e=2√2/3，下顶点到右顶点距离为 √10，求 a² 与 b²。",
       "steps": [
@@ -360,7 +552,11 @@
       "answer": "a²=9，b²=1",
       "check": {
         "kind": "ellipse_corner",
-        "params": { "dist2": 10, "e2_num": 8, "e2_den": 9 },
+        "params": {
+          "dist2": 10,
+          "e2_num": 8,
+          "e2_den": 9
+        },
         "expected": 9
       }
     },
@@ -369,7 +565,10 @@
         "kind": "definition",
         "title": "定义 · 四个顶点里能读出哪些量",
         "body": "焦点在 $x$ 轴上的椭圆有四个顶点：长轴端点 $(\\pm a,0)$、短轴端点 $(0,\\pm b)$。中心 $O$ 到右顶点是 $a$，到下顶点是 $b$，到焦点是 $c$。把下顶点 $A(0,-b)$ 与右顶点 $B(a,0)$ 连起来，这条斜线不是半轴，而是一个直角三角形的斜边。",
-        "formulas": ["A(0,-b),\\quad B(a,0)", "|AB|^2=a^2+b^2"]
+        "formulas": [
+          "A(0,-b),\\quad B(a,0)",
+          "|AB|^2=a^2+b^2"
+        ]
       },
       {
         "kind": "lab",
@@ -382,7 +581,10 @@
         "condition": "椭圆焦点在 $x$ 轴上，$A(0,-b)$ 是下顶点，$B(a,0)$ 是右顶点。",
         "conclusion": "$|AB|^2=a^2+b^2$，并且 $\\frac{b^2}{a^2}=1-e^2$。两条式子合起来，就能用“顶点距离 + 离心率”反求 $a^2$ 与 $b^2$。",
         "proof": "三角形 $AOB$ 在 $O$ 处是直角，两条直角边分别为 $|OA|=b$ 与 $|OB|=a$，由勾股定理得 $|AB|^2=a^2+b^2$。另一方面 $e^2=\\frac{c^2}{a^2}=\\frac{a^2-b^2}{a^2}=1-\\frac{b^2}{a^2}$，移项即得 $\\frac{b^2}{a^2}=1-e^2$。",
-        "formulas": ["|AB|^2=a^2+b^2", "\\frac{b^2}{a^2}=1-e^2"]
+        "formulas": [
+          "|AB|^2=a^2+b^2",
+          "\\frac{b^2}{a^2}=1-e^2"
+        ]
       },
       {
         "kind": "rule",
@@ -407,7 +609,15 @@
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "ellipse", "a": 3, "c": 2.83 }
+    "labPreset": {
+      "curve": "ellipse",
+      "a": 3,
+      "c": 2.83
+    },
+    "levels": [
+      "L1",
+      "L2"
+    ]
   },
   {
     "id": "math-conic-hyper",
@@ -430,8 +640,12 @@
       "沿用椭圆公式写成 c²=a²-b² 或 e<1。",
       "把实轴长 2a 与虚轴长 2b 的比忘平方就直接加 1。"
     ],
-    "prerequisites": ["axes"],
-    "errorTags": ["conic.geometry"],
+    "prerequisites": [
+      "axes"
+    ],
+    "errorTags": [
+      "conic.geometry"
+    ],
     "example": {
       "prompt": "双曲线虚轴长是实轴长的 √7 倍，求 e²。",
       "steps": [
@@ -441,7 +655,9 @@
       "answer": "e²=8（e=2√2）",
       "check": {
         "kind": "hyper_e2",
-        "params": { "ratio2": 7 },
+        "params": {
+          "ratio2": 7
+        },
         "expected": 8
       }
     },
@@ -466,7 +682,10 @@
         "condition": "双曲线实轴长 $2a$、虚轴长 $2b$、焦距 $2c$，且 $c^2=a^2+b^2$。",
         "conclusion": "$e=\\frac{c}{a}=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}>1$。因此只要知道两轴之比，就能直接算出离心率，不必分别求出轴长。",
         "proof": "把 $c^2=a^2+b^2$ 两边同除以 $a^2$，得 $\\frac{c^2}{a^2}=1+\\frac{b^2}{a^2}$，即 $e^2=1+\\left(\\frac{b}{a}\\right)^2$。因为 $b>0$，右边大于 1，所以 $e>1$。又 $2b$ 与 $2a$ 的比就是 $b$ 与 $a$ 的比，题目给轴长之比时两个 2 可以直接约掉。",
-        "formulas": ["c^2=a^2+b^2", "e^2=1+\\left(\\frac{b}{a}\\right)^2"]
+        "formulas": [
+          "c^2=a^2+b^2",
+          "e^2=1+\\left(\\frac{b}{a}\\right)^2"
+        ]
       },
       {
         "kind": "rule",
@@ -487,10 +706,90 @@
           "由 $e^2=1+\\left(\\frac{b}{a}\\right)^2=1+7=8$。"
         ],
         "answer": "$e^2=8$，即 $e=2\\sqrt{2}$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "双曲线渐近线、离心率与焦点三角形面积",
+        "condition": "双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a>0,b>0)$，$\\theta=\\angle F_1PF_2$。",
+        "conclusion": "离心率 $e=\\sqrt{1+\\frac{b^2}{a^2}}>1$，渐近线斜率 $\\pm\\frac{b}{a}=\\pm\\sqrt{e^2-1}$；焦点到渐近线的距离恒为 $b$；焦点三角形面积 $S=\\frac{b^2}{\\tan(\\theta/2)}$。",
+        "formulas": [
+          "e = \\sqrt{1 + \\frac{b^2}{a^2}}",
+          "d(F,\\text{渐近线}) = b",
+          "S_{\\triangle PF_1F_2} = \\frac{b^2}{\\tan(\\theta/2)}"
+        ],
+        "proof": "由点到直线距离公式，$F(c,0)$ 到 $bx-ay=0$ 的距离为 $\\frac{|bc|}{\\sqrt{a^2+b^2}}=\\frac{bc}{c}=b$。"
+      },
+      {
+        "kind": "counterexample",
+        "level": "L2",
+        "title": "混淆椭圆与双曲线的 $a,b,c$ 大小关系",
+        "claim": "双曲线中 $a$ 一定大于 $b$，且 $a^2=b^2+c^2$。",
+        "flaw": "双曲线最大量是 $c$（不是 $a$），$a$ 与 $b$ 可以任意大小比较。",
+        "example": "双曲线 $\\frac{x^2}{1}-\\frac{y^2}{9}=1$ 中 $a=1<b=3$，且 $c=\\sqrt{1+9}=\\sqrt{10}$。"
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "hyperbola", "a": 2, "c": 3 }
+    "labPreset": {
+      "curve": "hyperbola",
+      "a": 2,
+      "c": 3
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "examItems": [
+      {
+        "id": "conic-2025-nj1-q3",
+        "year": 2025,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2025 新高考Ⅰ卷 · 第3题",
+        "level": "L1",
+        "prompt": "若双曲线 $C$ 的虚轴长是实轴长的 $\\sqrt{7}$ 倍，则 $C$ 的离心率为",
+        "options": [
+          "$2$",
+          "$\\sqrt{7}$",
+          "$\\sqrt{8}/2$",
+          "$2\\sqrt{2}$"
+        ],
+        "answer": [
+          3
+        ],
+        "hint": "虚轴长 $2b$、实轴长 $2a$，把 $b=\\sqrt{7}a$ 代入 $e=\\sqrt{1+(b/a)^2}$。",
+        "steps": [
+          "由题意 $2b=\\sqrt{7}\\cdot 2a$，即 $\\frac{b}{a}=\\sqrt{7}$。",
+          "双曲线中 $c^2=a^2+b^2$，所以 $e=\\frac{c}{a}=\\sqrt{1+\\left(\\frac{b}{a}\\right)^2}=\\sqrt{1+7}=\\sqrt{8}=2\\sqrt{2}$。"
+        ],
+        "conclusion": "选 D。注意双曲线离心率公式中间是加号，不要写成椭圆的减号。"
+      },
+      {
+        "id": "conic-js-hyp-asym",
+        "year": 2024,
+        "region": "江苏模拟改编",
+        "sourceType": "adapted",
+        "label": "江苏模拟改编 · 离心率与渐近线",
+        "level": "L2",
+        "prompt": "已知双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a>0,b>0)$ 的离心率为 $\\frac{5}{3}$，则其渐近线方程为",
+        "options": [
+          "$y=\\pm\\frac{3}{4}x$",
+          "$y=\\pm\\frac{4}{3}x$",
+          "$y=\\pm\\frac{3}{5}x$",
+          "$y=\\pm\\frac{5}{4}x$"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "焦点在 $x$ 轴上时，渐近线斜率为 $\\pm\\frac{b}{a}=\\pm\\sqrt{e^2-1}$。",
+        "steps": [
+          "由 $e=\\frac{5}{3}$ 得 $\\frac{b^2}{a^2}=e^2-1=\\frac{25}{9}-1=\\frac{16}{9}$。",
+          "因此 $\\frac{b}{a}=\\frac{4}{3}$，渐近线方程为 $y=\\pm\\frac{4}{3}x$。"
+        ],
+        "conclusion": "选 B。记住口诀：令标准方程右侧的 $1$ 改为 $0$，解出的直线就是渐近线。"
+      }
+    ]
   },
   {
     "id": "math-conic-standard",
@@ -511,8 +810,13 @@
     "commonMistakes": [
       "看到 4x²-9y²=1 直接把 a² 读成 4、b² 读成 9，导致 b²/a² 倒置。"
     ],
-    "prerequisites": ["hyper"],
-    "errorTags": ["conic.setup", "conic.geometry"],
+    "prerequisites": [
+      "hyper"
+    ],
+    "errorTags": [
+      "conic.setup",
+      "conic.geometry"
+    ],
     "example": {
       "prompt": "双曲线 4x²-9y²=1，求 b²/a²。",
       "steps": [
@@ -523,7 +827,10 @@
       "answer": "b²/a²=4/9",
       "check": {
         "kind": "hyper_std_ratio",
-        "params": { "m": 4, "n": 9 },
+        "params": {
+          "m": 4,
+          "n": 9
+        },
         "expected": 0.4444444444
       }
     },
@@ -532,7 +839,9 @@
         "kind": "definition",
         "title": "定义 · 标准型与一般型",
         "body": "双曲线的标准型要求右端恰好是 1，左端是两个平方项相减。$mx^2$ 与 $\\frac{x^2}{1/m}$ 是同一个式子，所以在 $mx^2-ny^2=1$ 里，两个分母其实是 $\\frac{1}{m}$ 与 $\\frac{1}{n}$，而不是 $m$ 与 $n$。",
-        "formulas": ["mx^2-ny^2=1\\iff \\frac{x^2}{1/m}-\\frac{y^2}{1/n}=1"]
+        "formulas": [
+          "mx^2-ny^2=1\\iff \\frac{x^2}{1/m}-\\frac{y^2}{1/n}=1"
+        ]
       },
       {
         "kind": "lab",
@@ -573,7 +882,15 @@
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "hyperbola", "a": 2.5, "c": 3.5 }
+    "labPreset": {
+      "curve": "hyperbola",
+      "a": 2.5,
+      "c": 3.5
+    },
+    "levels": [
+      "L1",
+      "L2"
+    ]
   },
   {
     "id": "math-conic-parabola",
@@ -596,8 +913,13 @@
       "把 y²=12x 的焦点误写成 (6,0)（忘了再除以 2）。",
       "把 x²=12y 的焦点误放在 x 轴上。"
     ],
-    "prerequisites": ["balance"],
-    "errorTags": ["conic.geometry", "conic.setup"],
+    "prerequisites": [
+      "balance"
+    ],
+    "errorTags": [
+      "conic.geometry",
+      "conic.setup"
+    ],
     "example": {
       "prompt": "抛物线 x²=12y 的焦点纵坐标是多少？",
       "steps": [
@@ -607,7 +929,9 @@
       "answer": "(0, 3)",
       "check": {
         "kind": "parabola_focus",
-        "params": { "twoP": 12 },
+        "params": {
+          "twoP": 12
+        },
         "expected": 3
       }
     },
@@ -632,7 +956,10 @@
         "condition": "抛物线 $y^2=2px$（$p>0$），$P(x,y)$ 是曲线上一点，$F\\left(\\frac{p}{2},0\\right)$。",
         "conclusion": "$|PF|=x+\\frac{p}{2}$，正是 $P$ 到准线 $x=-\\frac{p}{2}$ 的距离。这是抛物线最常用的计算式。",
         "proof": "由两点间距离公式，$|PF|^2=\\left(x-\\frac{p}{2}\\right)^2+y^2$。把 $y^2=2px$ 代进去，展开得 $x^2-px+\\frac{p^2}{4}+2px=x^2+px+\\frac{p^2}{4}=\\left(x+\\frac{p}{2}\\right)^2$。因为 $x\\ge 0$，取正平方根得 $|PF|=x+\\frac{p}{2}$，与到准线的距离完全相同。",
-        "formulas": ["|PF|=x+\\frac{p}{2}", "d(P,\\text{准线})=x+\\frac{p}{2}"]
+        "formulas": [
+          "|PF|=x+\\frac{p}{2}",
+          "d(P,\\text{准线})=x+\\frac{p}{2}"
+        ]
       },
       {
         "kind": "rule",
@@ -654,10 +981,86 @@
           "由 $2p=12$ 得 $p=6$，焦点纵坐标为 $\\frac{p}{2}=3$。"
         ],
         "answer": "焦点为 $(0,3)$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "抛物线焦点弦四条高频二级结论",
+        "condition": "抛物线 $y^2=2px\\ (p>0)$，过焦点 $F(\\frac{p}{2},0)$ 的弦 $AB$ 倾角为 $\\alpha$，$A(x_1,y_1),B(x_2,y_2)$。",
+        "conclusion": "① $x_1x_2=\\frac{p^2}{4}$，$y_1y_2=-p^2$；② $|AB|=x_1+x_2+p=\\frac{2p}{\\sin^2\\alpha}$；③ $\\frac{1}{|AF|}+\\frac{1}{|BF|}=\\frac{2}{p}$；④ 以 $AB$ 为直径的圆与准线相切。",
+        "formulas": [
+          "x_1x_2=\\frac{p^2}{4},\\quad y_1y_2=-p^2",
+          "|AB|=x_1+x_2+p=\\frac{2p}{\\sin^2\\alpha}",
+          "\\frac{1}{|AF|}+\\frac{1}{|BF|}=\\frac{2}{p}"
+        ],
+        "proof": "设直线 $x=ty+\\frac{p}{2}$ 代入 $y^2=2px$ 得 $y^2-2pty-p^2=0$，故 $y_1y_2=-p^2$，$x_1x_2=\\frac{(y_1y_2)^2}{4p^2}=\\frac{p^2}{4}$。再由焦半径定义 $|AF|=x_1+\\frac{p}{2}$ 得弦长与倒数和结论。"
       }
     ],
     "labMode": "focus-eccentricity",
-    "labPreset": { "curve": "parabola", "p": 2 }
+    "labPreset": {
+      "curve": "parabola",
+      "p": 2
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "examItems": [
+      {
+        "id": "conic-2022-nj1-q11",
+        "year": 2022,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "adapted",
+        "label": "2022 新高考Ⅰ卷 · 第11题（多选节选改编）",
+        "level": "L3",
+        "prompt": "（多选）已知 $O$ 为坐标原点，点 $A(1,1)$ 在抛物线 $C:x^2=2py\\ (p>0)$ 上，过点 $B(0,-1)$ 的直线交 $C$ 于 $P,Q$ 两点，下列说法正确的有",
+        "options": [
+          "$C$ 的准线为 $y=-1$",
+          "直线 $AB$ 与 $C$ 相切",
+          "直线 $x^2=y$ 与 $y=2x-1$ 只有一个交点 $A(1,1)$",
+          "抛物线 $C$ 的焦点为 $\\left(0,\\frac{1}{4}\\right)$"
+        ],
+        "answer": [
+          1,
+          2,
+          3
+        ],
+        "hint": "先由 $A(1,1)$ 求出 $p=\\frac12$，再逐项验证准线、焦点与切线。",
+        "steps": [
+          "把 $A(1,1)$ 代入 $x^2=2py$ 得 $2p=1\\implies p=\\frac12$，抛物线为 $x^2=y$。",
+          "A 错：准线为 $y=-\\frac{p}{2}=-\\frac{1}{4}$，不是 $y=-1$。",
+          "D 对：焦点坐标为 $\\left(0,\\frac{p}{2}\\right)=\\left(0,\\frac{1}{4}\\right)$。",
+          "B、C 对：直线 $AB$ 过 $(1,1)$ 与 $(0,-1)$，方程为 $y=2x-1$；联立 $x^2=y$ 得 $x^2-2x+1=(x-1)^2=0$，判别式为 $0$，相切且唯一交点为 $A(1,1)$。"
+        ],
+        "conclusion": "选 BCD。开口向上的标准型 $x^2=2py$，切记先求 $p$ 再算准线 $y=-p/2$。"
+      },
+      {
+        "id": "conic-gd-focus-chord",
+        "year": 2025,
+        "region": "广东模拟改编",
+        "sourceType": "adapted",
+        "label": "广东模拟改编 · 抛物线焦点弦",
+        "level": "L3",
+        "prompt": "过抛物线 $y^2=4x$ 的焦点 $F$ 作直线交抛物线于 $A(x_1,y_1),B(x_2,y_2)$ 两点，则 $x_1x_2+y_1y_2$ 的值为",
+        "options": [
+          "$-5$",
+          "$-3$",
+          "$3$",
+          "$5$"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "设过焦点的直线为 $x=ty+1$，联立消元后用韦达定理与二级结论。",
+        "steps": [
+          "抛物线 $y^2=4x$ 的 $p=2$，焦点 $F(1,0)$。",
+          "设直线 $x=ty+1$，代入 $y^2=4x$ 得 $y^2-4ty-4=0$，由韦达定理 $y_1y_2=-4$。",
+          "于是 $x_1x_2=\\frac{y_1^2y_2^2}{16}=\\frac{16}{16}=1$，故 $x_1x_2+y_1y_2=1-4=-3$。"
+        ],
+        "conclusion": "选 B。记住抛物线焦点弦定值：$x_1x_2=\\frac{p^2}{4}$，$y_1y_2=-p^2$。"
+      }
+    ]
   },
   {
     "id": "math-conic-lineConic",
@@ -680,8 +1083,13 @@
       "展开 4(kx+m)² 时漏掉交叉项 8kmx。",
       "写完韦达定理就往下算弦长或定值，忘记先验 Δ>0。"
     ],
-    "prerequisites": ["focus26"],
-    "errorTags": ["conic.setup", "conic.discriminant"],
+    "prerequisites": [
+      "focus26"
+    ],
+    "errorTags": [
+      "conic.setup",
+      "conic.discriminant"
+    ],
     "example": {
       "prompt": "椭圆 x²/4+y²/3=1 与直线 y=x+m 联立，求 Δ 表达式及相切时的 m²。",
       "steps": [
@@ -692,7 +1100,11 @@
       "answer": "Δ=48(7-m²)，相切时 m²=7",
       "check": {
         "kind": "ellipse_line_m2",
-        "params": { "a2": 4, "b2": 3, "k": 1 },
+        "params": {
+          "a2": 4,
+          "b2": 3,
+          "k": 1
+        },
         "expected": 7
       }
     },
@@ -701,7 +1113,10 @@
         "kind": "definition",
         "title": "定义 · 位置关系与方程的根",
         "body": "把直线方程 $y=kx+m$ 代入椭圆方程，消去 $y$ 后得到一个关于 $x$ 的一元二次方程。每个实根对应直线与椭圆的一个公共点，所以“直线与椭圆有几个公共点”与“方程有几个实根”是同一个问题。",
-        "formulas": ["3x^2+4y^2=12,\\; y=kx+m", "Ax^2+Bx+C=0"]
+        "formulas": [
+          "3x^2+4y^2=12,\\; y=kx+m",
+          "Ax^2+Bx+C=0"
+        ]
       },
       {
         "kind": "lab",
@@ -714,7 +1129,10 @@
         "condition": "联立消元后得到 $Ax^2+Bx+C=0$，且二次项系数 $A\\ne 0$。",
         "conclusion": "$\\Delta=B^2-4AC>0$ 时相交于两点；$\\Delta=0$ 时相切，只有一个公共点；$\\Delta<0$ 时相离，没有公共点。",
         "proof": "直线方程对每个 $x$ 给出唯一的 $y$，所以公共点与方程实根一一对应。一元二次方程实根个数由判别式决定：$\\Delta>0$ 有两个不等实根，$\\Delta=0$ 有两个相等实根（几何上是同一个切点），$\\Delta<0$ 没有实根。若 $A=0$，方程退化成一次方程，只有一个交点，必须单独讨论。",
-        "formulas": ["\\Delta=B^2-4AC", "\\Delta>0\\iff \\text{相交两点}"]
+        "formulas": [
+          "\\Delta=B^2-4AC",
+          "\\Delta>0\\iff \\text{相交两点}"
+        ]
       },
       {
         "kind": "rule",
@@ -737,10 +1155,28 @@
           "相切时 $\\Delta=0$，解得 $m^2=7$。"
         ],
         "answer": "$\\Delta=48(7-m^2)$，相切时 $m^2=7$"
+      },
+      {
+        "kind": "counterexample",
+        "level": "L3",
+        "title": "忽略二次项系数为零的退化交点",
+        "claim": "直线与双曲线/抛物线“只有一个公共点”等价于联立后 $\\Delta=0$。",
+        "flaw": "当联立后二次项系数 $A=0$ 时方程退化为一次方程，同样只有一个公共点（但不是相切）。",
+        "example": "直线 $y=x+1$ 平行于双曲线 $x^2-y^2=1$ 的渐近线 $y=x$，联立得 $-2x-1=0$，仅有一个交点却不满足 $\\Delta=0$。"
       }
     ],
     "labMode": "line-ellipse",
-    "labPreset": { "a2": 4, "b2": 3, "k": 1, "m": 0 }
+    "labPreset": {
+      "a2": 4,
+      "b2": 3,
+      "k": 1,
+      "m": 0
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
   },
   {
     "id": "math-conic-vietaChord",
@@ -765,8 +1201,13 @@
       "写两根之和 -B/A 时漏掉负号。",
       "把 (x₁-x₂)² 错写成 (x₁+x₂)²-2x₁x₂。"
     ],
-    "prerequisites": ["lineConic"],
-    "errorTags": ["conic.vietaChord", "conic.discriminant"],
+    "prerequisites": [
+      "lineConic"
+    ],
+    "errorTags": [
+      "conic.vietaChord",
+      "conic.discriminant"
+    ],
     "example": {
       "prompt": "斜率 k=1 的直线与椭圆相交，联立得 x₁+x₂=4，x₁x₂=3，求弦长 |AB|。",
       "steps": [
@@ -776,7 +1217,11 @@
       "answer": "2√2",
       "check": {
         "kind": "vieta_chord",
-        "params": { "k": 1, "sum": 4, "prod": 3 },
+        "params": {
+          "k": 1,
+          "sum": 4,
+          "prod": 3
+        },
         "expected": 2.8284271247
       }
     },
@@ -785,7 +1230,9 @@
         "kind": "definition",
         "title": "定义 · 韦达定理（根与系数的关系）",
         "body": "若一元二次方程 $Ax^2+Bx+C=0$（$A\\ne 0$、$\\Delta>0$）的两个根是 $x_1$、$x_2$，则 $x_1+x_2=-\\frac{B}{A}$、$x_1x_2=\\frac{C}{A}$。解析几何里我们常常不需要真的求出两个交点坐标，只要知道它们的和与积，就能算出长度、面积与斜率关系，这就是“设而不求”。",
-        "formulas": ["x_1+x_2=-\\frac{B}{A},\\quad x_1x_2=\\frac{C}{A}"]
+        "formulas": [
+          "x_1+x_2=-\\frac{B}{A},\\quad x_1x_2=\\frac{C}{A}"
+        ]
       },
       {
         "kind": "lab",
@@ -809,7 +1256,9 @@
         "condition": "直线 $y=kx+m$ 与曲线交于 $A$、$B$，原点为 $O$。",
         "conclusion": "$S_{\\triangle OAB}=\\frac{1}{2}|m|\\,|x_1-x_2|$。系数 $\\sqrt{1+k^2}$ 会互相抵消，所以面积比弦长更好算。",
         "proof": "把 $|AB|$ 当底，$O$ 到直线 $y=kx+m$ 的距离当高：$d=\\frac{|m|}{\\sqrt{1+k^2}}$。于是 $S=\\frac{1}{2}|AB|\\cdot d=\\frac{1}{2}\\sqrt{1+k^2}|x_1-x_2|\\cdot\\frac{|m|}{\\sqrt{1+k^2}}=\\frac{1}{2}|m||x_1-x_2|$，两个 $\\sqrt{1+k^2}$ 恰好约掉。",
-        "formulas": ["S_{\\triangle OAB}=\\frac{1}{2}|m|\\,|x_1-x_2|"]
+        "formulas": [
+          "S_{\\triangle OAB}=\\frac{1}{2}|m|\\,|x_1-x_2|"
+        ]
       },
       {
         "kind": "rule",
@@ -831,10 +1280,57 @@
           "再乘斜率因子 $\\sqrt{1+k^2}=\\sqrt{2}$，得 $|AB|=2\\sqrt{2}$。"
         ],
         "answer": "$|AB|=2\\sqrt{2}$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "点差法求椭圆中点弦斜率",
+        "condition": "弦 $AB$ 的中点为 $M(x_0,y_0)$（非原点），且直线 $AB$ 斜率存在。",
+        "conclusion": "在椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 中，有 $k_{AB}\\cdot k_{OM}=-\\frac{b^2}{a^2}$；在双曲线中为 $+\\frac{b^2}{a^2}$。",
+        "formulas": [
+          "k_{AB}\\cdot\\frac{y_0}{x_0} = -\\frac{b^2}{a^2}"
+        ],
+        "proof": "将 $A,B$ 坐标代入椭圆方程相减，利用 $x_1+x_2=2x_0, y_1+y_2=2y_0$ 即可。注意求出直线后必须回代验证点 $M$ 在椭圆内部（双曲线需验证 $\\Delta>0$）。"
       }
     ],
     "labMode": "line-ellipse",
-    "labPreset": { "a2": 4, "b2": 3, "k": 1, "m": 1 }
+    "labPreset": {
+      "a2": 4,
+      "b2": 3,
+      "k": 1,
+      "m": 1
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "examItems": [
+      {
+        "id": "conic-zj-midpoint",
+        "year": 2025,
+        "region": "浙江模拟改编",
+        "sourceType": "adapted",
+        "label": "浙江模拟改编 · 点差法中点弦",
+        "level": "L3",
+        "prompt": "在椭圆 $\\frac{x^2}{16}+\\frac{y^2}{9}=1$ 中，以点 $M(2,1)$ 为中点的弦所在直线的斜率为",
+        "options": [
+          "$-\\frac{9}{8}$",
+          "$\\frac{9}{8}$",
+          "$-\\frac{8}{9}$",
+          "$-\\frac{3}{4}$"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "使用点差法二级结论 $k_{AB}\\cdot\\frac{y_0}{x_0}=-\\frac{b^2}{a^2}$，并检验 $M$ 在椭圆内部。",
+        "steps": [
+          "先检验：$\\frac{2^2}{16}+\\frac{1^2}{9}=\\frac{1}{4}+\\frac{1}{9}=\\frac{13}{36}<1$，点 $M(2,1)$ 确实在椭圆内部，弦存在。",
+          "由点差法结论 $k_{AB}=-\\frac{b^2x_0}{a^2y_0}=-\\frac{9\\times 2}{16\\times 1}=-\\frac{9}{8}$。"
+        ],
+        "conclusion": "选 A。使用点差法一定要养成“先验点在椭圆内（保证 $\\Delta>0$）”的习惯。"
+      }
+    ]
   },
   {
     "id": "math-conic-conicFixed",
@@ -856,8 +1352,13 @@
       "化简 y=kx+2k-1 时写错符号，把定点 (-2,-1) 误读成 (2,-1)。",
       "证定值时只算了特殊值 k=0，没有给出一般化消参步骤。"
     ],
-    "prerequisites": ["vietaChord"],
-    "errorTags": ["conic.invariant", "conic.vietaChord"],
+    "prerequisites": [
+      "vietaChord"
+    ],
+    "errorTags": [
+      "conic.invariant",
+      "conic.vietaChord"
+    ],
     "example": {
       "prompt": "求直线 y=kx+2k-1 所过的定点，并计算椭圆 x²/4+y²/3=1 中过中心弦对应的斜率积定值 -b²/a²。",
       "steps": [
@@ -868,7 +1369,10 @@
       "answer": "定点 (-2,-1)，斜率积定值 -3/4",
       "check": {
         "kind": "slope_prod",
-        "params": { "a2": 4, "b2": 3 },
+        "params": {
+          "a2": 4,
+          "b2": 3
+        },
         "expected": -0.75
       }
     },
@@ -877,7 +1381,9 @@
         "kind": "definition",
         "title": "定义 · 直线系与定点",
         "body": "含参数 $k$ 的直线 $y=k(x-x_0)+y_0$ 无论 $k$ 取何值都经过点 $(x_0,y_0)$，这样的点叫定点。一般地把方程整理成 $k\\cdot A(x,y)+B(x,y)=0$：只要令 $A(x,y)=0$ 且 $B(x,y)=0$，这两条曲线的公共点就是直线族恒过的定点，与 $k$ 无关。",
-        "formulas": ["k\\cdot A(x,y)+B(x,y)=0\\Rightarrow A(x,y)=0,\\; B(x,y)=0"]
+        "formulas": [
+          "k\\cdot A(x,y)+B(x,y)=0\\Rightarrow A(x,y)=0,\\; B(x,y)=0"
+        ]
       },
       {
         "kind": "lab",
@@ -890,7 +1396,9 @@
         "condition": "$A$、$B$ 是椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 上关于原点对称的两点，$P$ 是椭圆上任意一点，且 $PA$、$PB$ 的斜率都存在。",
         "conclusion": "$k_{PA}\\cdot k_{PB}=-\\frac{b^2}{a^2}$。这是一个与点的位置无关的定值，形如 $-\\frac{3}{4}$ 的结果就是这么来的。",
         "proof": "设 $A(x_0,y_0)$、$P(x_1,y_1)$，则 $B(-x_0,-y_0)$。两点都在椭圆上，所以 $\\frac{x_1^2}{a^2}+\\frac{y_1^2}{b^2}=1$ 与 $\\frac{x_0^2}{a^2}+\\frac{y_0^2}{b^2}=1$。两式相减，把平方差分解，得 $\\frac{(x_1-x_0)(x_1+x_0)}{a^2}+\\frac{(y_1-y_0)(y_1+y_0)}{b^2}=0$。整理成 $\\frac{(y_1-y_0)(y_1+y_0)}{(x_1-x_0)(x_1+x_0)}=-\\frac{b^2}{a^2}$。左边正是 $k_{PA}$ 与 $k_{PB}$ 的乘积，因为 $k_{PB}=\\frac{y_1+y_0}{x_1+x_0}$。",
-        "formulas": ["k_{PA}\\cdot k_{PB}=-\\frac{b^2}{a^2}"]
+        "formulas": [
+          "k_{PA}\\cdot k_{PB}=-\\frac{b^2}{a^2}"
+        ]
       },
       {
         "kind": "rule",
@@ -912,9 +1420,30 @@
           "椭圆中 $a^2=4$、$b^2=3$，所以斜率积定值为 $-\\frac{3}{4}$。"
         ],
         "answer": "定点 $(-2,-1)$，斜率积定值 $-\\frac{3}{4}$"
+      },
+      {
+        "kind": "corollary",
+        "level": "L3",
+        "title": "定点问题的“设参—归类—令系数为零”通法",
+        "condition": "动直线族 $l: y=kx+m$ 随参数 $k$ 变化，或题目满足某种斜率/向量约束。",
+        "conclusion": "化简约束得出 $k$ 与 $m$ 的一次关系（如 $m=ak+b$），代回直线得 $y-b=a(x+\\dots)$，从而恒过定点；若为二次关系，优先检查是否可因式分解出不含参数的公因式。",
+        "formulas": [
+          "(x-x_0)k + (y-y_0) = 0 \\implies (x_0,y_0)"
+        ]
       }
     ],
     "labMode": "fixed-invariant",
-    "labPreset": { "a2": 4, "b2": 3, "fx": -2, "fy": -1, "k": 0.5 }
+    "labPreset": {
+      "a2": 4,
+      "b2": 3,
+      "fx": -2,
+      "fy": -1,
+      "k": 0.5
+    },
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ]
   }
 ]

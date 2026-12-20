@@ -29,6 +29,9 @@ import {courseUrl} from './navigation'
 import {getEffectiveTier,readProfile} from './adaptive/profile'
 import {ProfilePanel} from './adaptive/ProfilePanel'
 import {CompanionPanel} from './companion/CompanionPanel'
+import {getKnowledgeByLesson} from './platform/knowledge'
+import {LessonArticle} from './components/LessonArticle'
+import {ExamPractice} from './components/ExamPractice'
 function Chapter({link}:{link:(id:string)=>void}){
  const [i,go]=useState(()=>{try{return Math.min(10,Math.max(0,Number(storage.getItem('normal-step'))||0))}catch{return 0}})
  const step=sample.steps[i]
@@ -63,6 +66,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const choose=(n:number,id='')=>{if(at!==n){apply(0);setPath(-1)}
  select(n);open(id);if(id)remember(id);try{if(id)storage.setItem('foundation-last',id);storage.setItem('trial-stage',String(n))}catch{}window.scrollTo(0,0)}
  const m=mods[active]
+ const modCard=m?getKnowledgeByLesson(active):undefined
  const link=(id:string)=>{
  const n=groups.findIndex(g=>g.some(([,ids])=>ids.includes(id)))
  if(n<0)return
@@ -87,7 +91,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   return ok?{id,stage,name,sub}:null
  }).filter(Boolean) as {id:string;stage:number;name:string;sub:string}[])):[]
  return <div className="trial"><header><div className="top wrap"><div className="brand"><Mark/>{BRAND.name}</div>{active?<button onClick={()=>choose(at)}><ArrowLeft size={16}/>课程目录</button>:<small>{BRAND.subtitle}</small>}<button type="button" className="outline-open" onClick={()=>openOutline(true)} aria-haspopup="dialog"><ListTree size={17}/>全书总目录</button></div></header>
- <main>{foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge><ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button onClick={()=>choose(at)}>返回目录</button></article>:<>
+ <main>{foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button onClick={()=>choose(at)}>返回目录</button></article>:<>
  <button type="button" className="outline-cta" onClick={()=>openOutline(true)} aria-haspopup="dialog">
   <b><ListTree size={18}/>全书总目录 · {outlineTotal} 节</b>
   <small>按知识模块聚合全书课时，可搜索、可只看含实验室的课，点一下直接进入。</small>
@@ -118,7 +122,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const old=list.find(l=>l.id===id),t=mods[id]
  const u=foundations[id]||units[id];const body=<><div><b>{t?.[0]||old?.title||u?.name||sample.name}</b><small>{t?.[1]||old?.tip||u?.aim||'2025 年第 17 题首问 · 整题 15 分，首问未单列'}</small>{u&&<small className="examtag">{u.exam}</small>}{badge(id)&&<small className="saved">{badge(id)}</small>}</div><ChevronRight size={17}/></>
  return old?<a key={id} data-item={id} href={old.url}>{body}</a>:<button key={id} data-item={id} onClick={()=>choose(at,id)}>{body}</button>})}</section>})}
- <p className="note">选用 2024—2026 年真题。整题分值仅供参考，同一道题的分数不重复计算。阅读进度不代表掌握。建议始终用同一浏览器打开同一份文件。</p>
+ <p className="note">选用 2022—2026 年真题及江浙粤模拟改编题。按「知识章节 × L1/L2/L3 深度」学习，允许随时看解析；仅未看解析独立答对计为「已过关」。建议始终用同一浏览器打开同一份文件。</p>
  <ProfilePanel onJump={link}/>
  <BackupPanel/>
  <details><summary>高中多学科知识体系路线（数学已开放 · 物化生预留）</summary><div style={{display:'grid',gap:6,marginTop:6}}>{Object.values(SUBJECTS).map(s=><div key={s.id} style={{fontSize:'0.84rem',padding:'6px 8px',borderRadius:8,background:s.enabled?'#eef7f3':'#f4f6f8'}}><strong>{s.name}</strong> · {s.statusText}<br/><small>{s.description}</small></div>)}</div></details>

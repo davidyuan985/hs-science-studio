@@ -5,7 +5,7 @@ import {units} from './units'
 import {courses} from './content'
 
 const format='shijie-progress'
-const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1','companion-chat-v1',
+const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1','companion-chat-v1','exam-v1',
  ...Array.from({length:5},(_,i)=>'lesson-path-'+i),
  ...Object.keys(foundations).map(id=>'base-v1-'+id),
  ...Object.keys(units).map(id=>'level-progress-'+id)]
@@ -32,7 +32,7 @@ function validateLocal(key:string,s:unknown){
   const parsed=JSON.parse(s)
   check(dict(parsed))
   const tier=(v:unknown)=>typeof v==='string'&&['foundation','consolidation','challenge'].includes(v)
-  const tagKey=(k:string)=>['conic.geometry','conic.setup','conic.discriminant','conic.vietaChord','conic.invariant'].includes(k)
+  const tagKey=(k:string)=>['conic.geometry','conic.setup','conic.discriminant','conic.vietaChord','conic.invariant','sets.operation','sets.inclusion','sets.logic'].includes(k)
   for(const [k,val] of Object.entries(parsed)){
    if(k==='tierOverride')check(tier(val))
    else if(k==='lastWrongTag')check(typeof val==='string'&&tagKey(val))
@@ -58,6 +58,18 @@ function validateLocal(key:string,s:unknown){
    for(const item of list){
     check(dict(item)&&(item.role==='user'||item.role==='assistant')&&typeof item.content==='string')
    }
+  }
+  return
+ }
+ if(key==='exam-v1'){
+  const parsed=JSON.parse(s)
+  check(dict(parsed))
+  const entries=Object.entries(parsed)
+  check(entries.length<=500)
+  const statusOk=(v:unknown)=>typeof v==='string'&&['unseen','review','mastered'].includes(v)
+  for(const [eid,rec] of entries){
+   check(/^[\w.-]{1,100}$/.test(eid))
+   fields(rec,{status:statusOk,viewedSolution:bool,attempts:v=>int(v,1e6),lastAt:v=>int(v,8640000000000000)})
   }
   return
  }

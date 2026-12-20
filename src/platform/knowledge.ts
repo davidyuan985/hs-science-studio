@@ -1,7 +1,11 @@
 import conicCards from '../../content/knowledge/math/conics/cards.json'
+import setCards from '../../content/knowledge/math/sets/cards.json'
 import type { KnowledgeCard, SubjectId } from './schema'
 
-export const knowledgeCards: KnowledgeCard[] = conicCards as unknown as KnowledgeCard[]
+export const knowledgeCards: KnowledgeCard[] = [
+  ...(setCards as unknown as KnowledgeCard[]),
+  ...(conicCards as unknown as KnowledgeCard[]),
+]
 
 const byLesson = new Map<string, KnowledgeCard>()
 const byId = new Map<string, KnowledgeCard>()

@@ -1,0 +1,785 @@
+[
+  {
+    "id": "math-sets-sets",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "sets",
+    "title": "交集与并集 · 两条区间怎么叠",
+    "chapter": "集合与常用逻辑 · 交集与并集",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "A\\cap B = \\{x \\mid x\\in A \\text{ 且 } x\\in B\\}",
+      "A\\cup B = \\{x \\mid x\\in A \\text{ 或 } x\\in B\\}",
+      "|A\\cup B| = |A|+|B|-|A\\cap B|",
+      "A\\cup B\\cup C\\ \\text{的容斥}: |A|+|B|+|C|-|A\\cap B|-|B\\cap C|-|C\\cap A|+|A\\cap B\\cap C|"
+    ],
+    "intuition": "在数轴上把两个集合各涂一条：交集只留被两条都盖住的公共段，并集把至少被盖过一次的地方全部涂上（维恩图里就是两圆重叠的那块、以及两圆的整体）。",
+    "boundaries": [
+      "交集的“且”和并集的“或”只对元素本身而言；“或”包含“两者都成立”的情形，不能读成“二选一”。",
+      "端点法则（交集取严、并集取宽）只在同一个数轴上比较连续区间时使用；打散成多段的并集必须写成分段形式。",
+      "容斥原理只适用于有限集合（元素个数有限），“个数”不能对无限集直接用。"
+    ],
+    "commonMistakes": [
+      "把“或”当成“不能同时成立”，漏掉交集里的元素。",
+      "端点开闭凭感觉写：$1<x<3$ 与 $x\\ge 1$ 的交集写成 $1\\le x<3$，把不属于 A 的 $1$ 放进来了。",
+      "容斥原理符号记混，三个集合时漏掉“加回三者的公共部分”。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["sets.operation"],
+    "example": {
+      "prompt": "设 $A=\\{x\\mid x^2-2x-3<0\\}$，$B=\\{x\\mid x\\ge 1\\}$，求 $A\\cap B$ 与 $A\\cup B$。",
+      "steps": [
+        "化简 $A$：$x^2-2x-3<0 \\iff (x-3)(x+1)<0 \\iff -1<x<3$，即 $A=(-1,3)$。",
+        "$B=[1,+\\infty)$。两条叠放，重叠部分是同时满足 $x\\ge 1$ 与 $x<3$ 的 $x$，由交集取严得 $A\\cap B=[1,3)$。",
+        "并集取宽：$-1<x<3$ 与 $x\\ge 1$ 合起来盖住所有 $x>-1$，由并集取宽得 $A\\cup B=(-1,+\\infty)$。"
+      ],
+      "answer": "$A\\cap B=[1,3)$，$A\\cup B=(-1,+\\infty)$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 交集、并集与元素个数",
+        "body": "由所有既属于 $A$ 又属于 $B$ 的元素组成的集合叫 $A$ 与 $B$ 的交集，记作 $A\\cap B$；由所有属于 $A$ 或属于 $B$ 的元素组成的集合叫并集，记作 $A\\cup B$。这里的“或”指至少满足一个，两者同时满足的元素也在其中。若 $A$ 是有限集，$|A|$ 表示它的元素个数；元素列举型与不等式描述型都要先化成看得见的形式再比。",
+        "formulas": [
+          "A\\cap B = \\{x \\mid x\\in A \\text{ 且 } x\\in B\\}",
+          "A\\cup B = \\{x \\mid x\\in A \\text{ 或 } x\\in B\\}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 交并运算的运算律",
+        "condition": "设 $A,B,C$ 为任意集合。",
+        "conclusion": "交换律 $A\\cap B=B\\cap A$，$A\\cup B=B\\cup A$；结合律 $(A\\cap B)\\cap C=A\\cap(B\\cap C)$，$(A\\cup B)\\cup C=A\\cup(B\\cup C)$；分配律 $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$，$A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$；还有 $A\\cap\\varnothing=\\varnothing$，$A\\cup\\varnothing=A$，$A\\cap A=A\\cup A=A$。",
+        "proof": "集合相等只需验证两边“元素属于的条件”等价。以分配律为例：$x\\in A\\cap(B\\cup C)$ 等价于 $x\\in A$ 且（$x\\in B$ 或 $x\\in C$）；这个条件等价于（$x\\in A$ 且 $x\\in B$）或（$x\\in A$ 且 $x\\in C$），也就是 $x\\in(A\\cap B)\\cup(A\\cap C)$。其余各律同理逐条比对即可。",
+        "formulas": [
+          "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)",
+          "A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 容斥原理：先加总，再扣掉多算的",
+        "condition": "设 $A,B,C$ 都是有限集合，$|A|$ 表示元素个数。",
+        "conclusion": "两个集合：$|A\\cup B|=|A|+|B|-|A\\cap B|$。三个集合：$|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|B\\cap C|-|C\\cap A|+|A\\cap B\\cap C|$。",
+        "proof": "数“数了几次”。$|A|+|B|$ 对并集中每个元素按它属于哪几个集合来计数：只属于一个集合的被数 $1$ 次，属于 $A\\cap B$ 的被数 $2$ 次，而并集里每个元素只应数 $1$ 次，所以多数的部分恰好是 $|A\\cap B|$，减去即得。三集合时：只属于一个集合的数 $1$ 次（对）；属于恰好两个集合的数 $3$ 次（含在最前面的 $|A|+|B|+|C|$ 里），减去三个两两交集时被减 $2$ 次，剩 $1$ 次（对）；属于 $A\\cap B\\cap C$ 的数先数 $3$ 次、再被三个两两交集各减 $1$ 次变成 $0$ 次，而它本该算 $1$ 次，所以最后把 $|A\\cap B\\cap C|$ 加回来。",
+        "formulas": [
+          "|A\\cup B|=|A|+|B|-|A\\cap B|",
+          "|A\\cup B\\cup C|=|A|+|B|+|C|-|A\\cap B|-|B\\cap C|-|C\\cap A|+|A\\cap B\\cap C|"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 交集取严、并集取宽（不等式端点的取法）",
+        "condition": "设 $A=\\{x\\mid a_1\\le x\\le b_1\\}$，$B=\\{x\\mid a_2\\le x\\le b_2\\}$ 是两条闭区间（开区间同样按“门槛更严/更宽”判断，只是端点开闭要单独验）。",
+        "conclusion": "交集要两边都满足：左端点取更靠右的那条、右端点取更靠左的那条，$A\\cap B=\\{x\\mid \\max(a_1,a_2)\\le x\\le \\min(b_1,b_2)\\}$，若 $\\max(a_1,a_2)>\\min(b_1,b_2)$ 则交集为空集。并集只要一边满足：门槛放宽，$A\\cup B=\\{x\\mid \\min(a_1,a_2)\\le x\\le \\max(b_1,b_2)\\}$。口诀就是“交集取严、并集取宽”。",
+        "proof": "$x\\in A\\cap B \\iff$（$x\\ge a_1$ 且 $x\\ge a_2$）且（$x\\le b_1$ 且 $x\\le b_2$）。而“同向不等式取严”是：$x\\ge a_1$ 与 $x\\ge a_2$ 同时成立当且仅当 $x\\ge\\max(a_1,a_2)$；$x\\le b_1$ 与 $x\\le b_2$ 同时成立当且仅当 $x\\le\\min(b_1,b_2)$。并集是“至少一个成立”，$x\\ge a_1$ 或 $x\\ge a_2$ 等价于 $x\\ge\\min(a_1,a_2)$，$x\\le b_1$ 或 $x\\le b_2$ 等价于 $x\\le\\max(b_1,b_2)$。",
+        "formulas": [
+          "A\\cap B=\\{x\\mid \\max(a_1,a_2)\\le x\\le \\min(b_1,b_2)\\}",
+          "A\\cup B=\\{x\\mid \\min(a_1,a_2)\\le x\\le \\max(b_1,b_2)\\}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 交集为空不等于其中一个是空集",
+        "claim": "若 $A\\cap B=\\varnothing$，则 $A=\\varnothing$ 或 $B=\\varnothing$。",
+        "flaw": "错在把“没有公共元素”读成了“没有元素”。两个都有元素、但互不相交的集合非常常见。",
+        "example": "取 $A=\\{1\\}$，$B=\\{2\\}$：两者都只有一个元素且非空，但 $A\\cap B=\\varnothing$。区间型的例子：$A=\\{x\\mid x<0\\}$，$B=\\{x\\mid x>0\\}$，交集也是空集。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 并集不能把断口填平",
+        "claim": "若 $A=\\{x\\mid -1<x<2\\}$，$B=\\{x\\mid 2<x<5\\}$，则 $A\\cup B=\\{x\\mid -1<x<5\\}$。",
+        "flaw": "错在把两条区间之间的断点吞掉了。并集只收录真正属于某个集合的元素，$x=2$ 既不小于 $2$、又不大于 $2$，两边都不属于，必须留出缺口。",
+        "example": "逐个检验：$x=2$ 时 $2<2$ 不成立，$x\\notin A$；$2>2$ 不成立，$x\\notin B$。所以正确答案是 $(-1,2)\\cup(2,5)$，必须写成分段形式。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求交集、并集的三步",
+        "steps": [
+          "化简集合：把 $\\{x\\mid x^2-2x-3<0\\}$ 这类描述先解成明确区间 $(-1,3)$；列举型直接列全元素，注意有没有先算出来再筛选。",
+          "叠放到同一张数轴上：交集只留被两条都盖住的部分；并集把盖过的全部涂上。列举型就逐个元素代入两个条件检验。",
+          "定端点开闭：把端点值代回原不等式，能用等号取闭、不能用取开；并集断开时写成两段的并。"
+        ],
+        "warning": "端点是最常见的丢分点：$1<x<3$ 与 $x\\ge 1$ 的交集是 $1<x<3$（左端开），不是 $1\\le x<3$，因为 $1$ 不属于 $A$。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 一元二次不等式的交集与并集",
+        "prompt": "设 $A=\\{x\\mid x^2-2x-3<0\\}$，$B=\\{x\\mid x\\ge 1\\}$，求 $A\\cap B$ 与 $A\\cup B$。",
+        "steps": [
+          "$x^2-2x-3<0 \\iff (x-3)(x+1)<0 \\iff -1<x<3$，所以 $A=(-1,3)$；$B=[1,+\\infty)$。",
+          "交集取严：左端点取更靠右的 $1$（$1\\in B$，所以取闭），右端点取更靠左的 $3$（$3\\notin A$，所以取开），得 $A\\cap B=[1,3)$。",
+          "并集取宽：左端点取更靠左的 $-1$、右端向右伸到 $+\\infty$，得 $A\\cup B=(-1,+\\infty)$。"
+        ],
+        "answer": "$A\\cap B=[1,3)$，$A\\cup B=(-1,+\\infty)$",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用容斥原理求同时参加的人数",
+        "prompt": "某班 50 人，参加数学竞赛的有 28 人，参加物理竞赛的有 23 人，两项都没参加的有 10 人，求两项都参加的人数。",
+        "steps": [
+          "至少参加一项的人数为 $|A\\cup B|=50-10=40$。",
+          "代入 $|A\\cup B|=|A|+|B|-|A\\cap B|$，得 $40=28+23-|A\\cap B|$。",
+          "解得 $|A\\cap B|=28+23-40=11$。"
+        ],
+        "answer": "11 人",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-sets-sets-gaokao-2022",
+        "year": 2022,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2022 新高考Ⅰ卷 · 第1题",
+        "level": "L1",
+        "prompt": "已知集合 $M = \\{x \\mid \\sqrt{x} < 4\\}$，$N = \\{x \\mid 3x \\ge 1\\}$，则 $M \\cap N = $",
+        "options": [
+          "$\\{x \\mid 0 \\le x < 2\\}$",
+          "$\\{x \\mid \\frac{1}{3} \\le x < 2\\}$",
+          "$\\{x \\mid 3 \\le x < 16\\}$",
+          "$\\{x \\mid \\frac{1}{3} \\le x < 16\\}$"
+        ],
+        "answer": [3],
+        "hint": "先把 $\\sqrt{x}$ 的定义域写出来，再两边平方。",
+        "steps": [
+          "$\\sqrt{x}$ 有意义要求 $x\\ge 0$；两边都是非负数，平方得 $x<16$，所以 $M=[0,16)$。",
+          "$3x\\ge 1$ 得 $x\\ge \\frac{1}{3}$，所以 $N=[\\frac{1}{3},+\\infty)$。",
+          "交集取严：左端取更靠右的 $\\frac{1}{3}$（闭），右端取更靠左的 $16$（开），得 $M\\cap N=\\{x\\mid \\frac{1}{3}\\le x<16\\}$。"
+        ],
+        "conclusion": "选 D。注意 $x\\ge 0$ 这个来自根号的定义域条件，漏掉它会把 $M$ 写成 $x<16$。"
+      },
+      {
+        "id": "math-sets-sets-gaokao-2023",
+        "year": 2023,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2023 新高考Ⅰ卷 · 第1题",
+        "level": "L1",
+        "prompt": "已知集合 $M = \\{-2, -1, 0, 1, 2\\}$，$N = \\{x \\mid x^2 - x - 6 \\ge 0\\}$，则 $M \\cap N = $",
+        "options": [
+          "$\\{-2, -1, 0, 1\\}$",
+          "$\\{0, 1, 2\\}$",
+          "$\\{-2\\}$",
+          "$\\{2\\}$"
+        ],
+        "answer": [2],
+        "hint": "先把 $x^2-x-6\\ge 0$ 解成 $x\\le -2$ 或 $x\\ge 3$，再逐个代 $M$ 里的数。",
+        "steps": [
+          "$x^2-x-6\\ge 0 \\iff (x-3)(x+2)\\ge 0$，解得 $x\\le -2$ 或 $x\\ge 3$，即 $N=(-\\infty,-2]\\cup[3,+\\infty)$。",
+          "逐个检验 $M$ 中元素：$(-2)^2-(-2)-6=4+2-6=0\\ge 0$ 成立；$-1$ 时 $1+1-6=-4<0$，$0$ 时 $-6<0$，$1$ 时 $-6<0$，$2$ 时 $4-2-6=-4<0$，都不成立。",
+          "只有 $-2$ 同时在两个集合里，所以 $M\\cap N=\\{-2\\}$。"
+        ],
+        "conclusion": "选 C。列举型集合求交集就是“逐个代入筛选”，不要凭 $M$ 里负数多就选含负数的选项。"
+      },
+      {
+        "id": "math-sets-sets-gaokao-2024",
+        "year": 2024,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2024 新高考Ⅰ卷 · 第1题",
+        "level": "L2",
+        "prompt": "已知集合 $A = \\{x \\mid -5 < x^3 < 5\\}$，$B = \\{-3, -1, 0, 2, 3\\}$，则 $A \\cap B = $",
+        "options": [
+          "$\\{-1, 0\\}$",
+          "$\\{2, 3\\}$",
+          "$\\{-3, -1, 0\\}$",
+          "$\\{-1, 0, 2\\}$"
+        ],
+        "answer": [0],
+        "hint": "$x\\mapsto x^3$ 在 $\\mathbb{R}$ 上单调递增，可以直接开立方，也可以把 $B$ 的元素逐个立方后比范围。",
+        "steps": [
+          "$x^3$ 在 $\\mathbb{R}$ 上单调递增，$-5<x^3<5 \\iff -\\sqrt[3]{5}<x<\\sqrt[3]{5}$；由 $1<\\sqrt[3]{5}<2$ 得 $A$ 大致是 $(-1.71,1.71)$。",
+          "逐个立方检验 $B$：$(-3)^3=-27\\notin(-5,5)$，$3^3=27\\notin(-5,5)$，$2^3=8\\notin(-5,5)$；$(-1)^3=-1\\in(-5,5)$，$0^3=0\\in(-5,5)$。",
+          "所以 $A\\cap B=\\{-1,0\\}$。"
+        ],
+        "conclusion": "选 A。关键在于 $-\\sqrt[3]{5}$ 与 $\\sqrt[3]{5}$ 的估值：只要求出它落在 $1$ 与 $2$ 之间就够筛选了。"
+      }
+    ]
+  },
+  {
+    "id": "math-sets-complement",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "complement",
+    "title": "补集 · 全集里剩下的那些",
+    "chapter": "集合与常用逻辑 · 全集与补集",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\complement_U A = \\{x \\mid x\\in U \\text{ 且 } x\\notin A\\}",
+      "\\complement_U(A\\cup B) = \\complement_U A \\cap \\complement_U B",
+      "\\complement_U(A\\cap B) = \\complement_U A \\cup \\complement_U B",
+      "\\complement_U(\\complement_U A)=A,\\quad |\\complement_U A|=|U|-|A|"
+    ],
+    "intuition": "维恩图里先画一个大圈 $U$ 代表全集，在圈内挖掉 $A$ 这块，剩下那个环状区域就是补集；所以补集永远“外面还有一层圈”，脱离了全集它没有意义。",
+    "boundaries": [
+      "补集必须先确定全集 $U$：同一个 $A$，在 $U=\\{1,2,3\\}$ 里和在 $U=\\mathbb{R}$ 里的补集完全不同。",
+      "不等式描述的集合取补集要把“$\\le$”换成“$>$”，端点开闭必须逐个检验，不能只把符号反过来。",
+      "德·摩根律里的 $\\complement_U$ 必须是同一个全集 $U$；两式方向不同（并的补是补的交、交的补是补的并），不可混用。"
+    ],
+    "commonMistakes": [
+      "求补集时不管全集，直接把 $A$ 里的元素删掉就交卷。",
+      "端点漏检：$A=\\{x\\mid x\\le 1\\}$ 的补集写成 $\\{x\\mid x<1\\}$，把本属于 $A$ 的 $1$ 又放进来了。",
+      "把德·摩根律记成 $\\complement_U(A\\cup B)=\\complement_U A\\cup\\complement_U B$（忘了并交互换）。"
+    ],
+    "prerequisites": ["sets"],
+    "errorTags": ["sets.operation"],
+    "example": {
+      "prompt": "设全集 $U=\\mathbb{R}$，$A=\\{x\\mid x^2-4\\le 0\\}$，求 $\\complement_U A$。",
+      "steps": [
+        "解 $A$：$x^2-4\\le 0 \\iff (x-2)(x+2)\\le 0 \\iff -2\\le x\\le 2$，即 $A=[-2,2]$，两端都取到。",
+        "在 $U=\\mathbb{R}$ 中挖掉 $[-2,2]$：留下的 $x$ 满足 $x<-2$ 或 $x>2$。",
+        "检验端点：$x=-2$ 与 $x=2$ 都属于 $A$，所以补集在 $-2$、$2$ 处是开的，得 $\\complement_U A=(-\\infty,-2)\\cup(2,+\\infty)$。"
+      ],
+      "answer": "$\\complement_U A=\\{x\\mid x<-2 \\text{ 或 } x>2\\}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 全集与补集",
+        "body": "如果一个集合含有所要研究的所有元素，就称它为全集，记作 $U$。若 $A\\subseteq U$，则 $U$ 中所有不属于 $A$ 的元素组成的集合叫 $A$ 在 $U$ 中的补集，记作 $\\complement_U A$。补集是“相对于全集”的概念：全集换了，补集就换了。",
+        "formulas": [
+          "\\complement_U A = \\{x \\mid x\\in U \\text{ 且 } x\\notin A\\}",
+          "A\\subseteq U \\Rightarrow A\\cup\\complement_U A=U,\\ A\\cap\\complement_U A=\\varnothing"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 补集的基本运算律",
+        "condition": "设全集为 $U$，$A,B\\subseteq U$。",
+        "conclusion": "$A\\cup\\complement_U A=U$，$A\\cap\\complement_U A=\\varnothing$；$A\\subseteq B \\iff \\complement_U B\\subseteq\\complement_U A$；当全集 $U$ 为有限集时，$|\\complement_U A|=|U|-|A|$。",
+        "proof": "$U$ 中任一元素要么属于 $A$、要么不属于 $A$，两者恰好居其一，所以并集是 $U$、交集是空集。包含关系：若 $A\\subseteq B$，取 $x\\in\\complement_U B$，则 $x\\notin B$，若 $x\\in A$ 就有 $x\\in B$ 矛盾，所以 $x\\notin A$ 即 $x\\in\\complement_U A$；反向同理。个数式：$U$ 被分成不相交的两块 $A$ 与 $\\complement_U A$，把两块的个数加起来就是 $|U|$。",
+        "formulas": [
+          "A\\subseteq B \\iff \\complement_U B\\subseteq \\complement_U A",
+          "|\\complement_U A|=|U|-|A|"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 德·摩根律（并交互换、逐取补）",
+        "condition": "设全集为 $U$，$A,B\\subseteq U$。",
+        "conclusion": "$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$；$\\complement_U(A\\cap B)=\\complement_U A\\cup\\complement_U B$。也就是说：补集“穿进括号”时，并要变成交、交要变成并。",
+        "proof": "用元素等价式验证第一条：$x\\in\\complement_U(A\\cup B)\\iff x\\in U$ 且 $x\\notin A\\cup B\\iff x\\in U$ 且（$x\\notin A$ 且 $x\\notin B$）$\\iff$（$x\\in U$ 且 $x\\notin A$）且（$x\\in U$ 且 $x\\notin B$）$\\iff x\\in\\complement_U A\\cap\\complement_U B$。第二条同理：$x\\notin A\\cap B$ 即“$x$ 不满足 $x\\in A$ 且 $x\\in B$”，按否定的规则变成“$x\\notin A$ 或 $x\\notin B$”，对应补集的并。",
+        "formulas": [
+          "\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B",
+          "\\complement_U(A\\cap B)=\\complement_U A\\cup\\complement_U B"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 对合律与补集个数公式",
+        "condition": "设全集为 $U$，$A\\subseteq U$，且 $U$ 为有限集。",
+        "conclusion": "对合律：$\\complement_U(\\complement_U A)=A$（补两次回到自己）；个数公式：$|\\complement_U A|=|U|-|A|$，进而 $|U|=|A|+|\\complement_U A|$。",
+        "proof": "对合律：$x\\in\\complement_U(\\complement_U A)\\iff x\\in U$ 且 $x\\notin\\complement_U A$；而 $x\\notin\\complement_U A$ 说的是“$x$ 不属于 $A$ 在 $U$ 中的补集”，对 $U$ 中的元素这等价于 $x\\in A$，所以两边元素完全相同。个数公式：$U$ 的元素按是否属于 $A$ 分成两类，$A$ 与 $\\complement_U A$ 不重不漏，个数相加即得。",
+        "formulas": [
+          "\\complement_U(\\complement_U A)=A",
+          "|U|=|A|+|\\complement_U A|"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 补集离不开全集",
+        "claim": "求 $A=\\{1,2\\}$ 的补集，就是把 $1$、$2$ 删掉，剩多少与全集无关。",
+        "flaw": "错在忽略 $\\complement_U A$ 里的下标 $U$。补集是在给定全集里取剩下的部分，全集变了，答案就变了。",
+        "example": "取 $U=\\{1,2,3,4\\}$ 时 $\\complement_U A=\\{3,4\\}$；若把全集换成 $U=\\mathbb{Z}$，则 $\\complement_U A=\\{x\\in\\mathbb{Z}\\mid x\\ne 1,\\ x\\ne 2\\}$，是无限集，元素个数都不是同一回事。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 端点不能跟着符号一起翻",
+        "claim": "设 $U=\\mathbb{R}$，若 $A=\\{x\\mid x\\le 1\\}$，则 $\\complement_U A=\\{x\\mid x<1\\}$。",
+        "flaw": "错在只把“$\\le$”改成“$<$”却不检验端点。$x=1$ 满足 $x\\le 1$，属于 $A$，它没有资格出现在补集里。",
+        "example": "检验端点 $x=1$：$1\\le 1$ 成立，所以 $1\\in A$，它不能出现在补集里。正确结果是 $\\complement_U A=\\{x\\mid x>1\\}$——拿掉 $1$ 之后，剩下的恰好是严格大于 $1$ 的所有实数；若写成 $x<1$ 则是把方向也搞错了。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求补集的三步",
+        "steps": [
+          "先写全集：看清题目给的是 $\\mathbb{R}$、整数集还是某个有限列举集，全集不同答案就不同。",
+          "把 $A$ 解成明确形式：不等式解成区间，列举集列全元素。",
+          "在全集里取反并检验端点：把 $A$ 的区间从全集里挖掉，端点值代回 $A$ 的条件，属于 $A$ 就在补集里取开，不属于就取闭。"
+        ],
+        "warning": "有限全集时可以直接用 $|\\complement_U A|=|U|-|A|$ 数个数；无限集的补集不能写“个数”。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 不等式集合的补集",
+        "prompt": "设全集 $U=\\mathbb{R}$，$A=\\{x\\mid x^2-4\\le 0\\}$，求 $\\complement_U A$。",
+        "steps": [
+          "解 $A$：$(x-2)(x+2)\\le 0 \\iff -2\\le x\\le 2$，即 $A=[-2,2]$。",
+          "在 $\\mathbb{R}$ 中取反：$x<-2$ 或 $x>2$。",
+          "检验端点：$\\pm 2$ 都在 $A$ 里，所以补集在两点处取开，得 $\\complement_U A=(-\\infty,-2)\\cup(2,+\\infty)$。"
+        ],
+        "answer": "$\\complement_U A=\\{x\\mid x<-2 \\text{ 或 } x>2\\}$",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用德·摩根律求交集型补集",
+        "prompt": "设全集 $U=\\mathbb{R}$，$A=\\{x\\mid x<1\\}$，$B=\\{x\\mid x\\ge 3\\}$，求 $\\complement_U(A\\cup B)$。",
+        "steps": [
+          "用德·摩根律：$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$。",
+          "分别求补：$\\complement_U A=\\{x\\mid x\\ge 1\\}=[1,+\\infty)$，$\\complement_U B=\\{x\\mid x<3\\}=(-\\infty,3)$。",
+          "取交集（取严）：$[1,+\\infty)\\cap(-\\infty,3)=[1,3)$。也可直接算 $A\\cup B=(-\\infty,1)\\cup[3,+\\infty)$ 再取反，结果一致。"
+        ],
+        "answer": "$\\complement_U(A\\cup B)=\\{x\\mid 1\\le x<3\\}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-sets-complement-gaokao-2025",
+        "year": 2025,
+        "region": "新高考Ⅰ卷",
+        "sourceType": "gaokao",
+        "label": "2025 新高考Ⅰ卷 · 第2题",
+        "level": "L1",
+        "prompt": "设全集 $U = \\{x \\mid x\\text{ 是小于 } 9 \\text{ 的正整数}\\}$，集合 $A = \\{1, 3, 5\\}$，则 $\\complement_U A$ 中元素的个数为",
+        "options": ["$2$", "$3$", "$5$", "$8$"],
+        "answer": [2],
+        "hint": "先数清全集有几个元素，再用“全集个数减 $A$ 的个数”。",
+        "steps": [
+          "全集 $U=\\{1,2,3,4,5,6,7,8\\}$，共 $8$ 个元素（注意“小于 $9$”不含 $9$，“正整数”不含 $0$）。",
+          "$\\complement_U A=\\{2,4,6,7,8\\}$，共 $5$ 个，也可由 $|U|-|A|=8-3=5$ 直接得到。"
+        ],
+        "conclusion": "选 C。漏掉 $0$ 或多算 $9$ 都会把全集的个数搞错。"
+      },
+      {
+        "id": "math-sets-complement-adapted-guangdong",
+        "year": 2025,
+        "region": "广东模拟改编",
+        "sourceType": "adapted",
+        "label": "广东模拟改编 · 德·摩根律配不等式补集",
+        "level": "L2",
+        "prompt": "设全集 $U=\\mathbb{R}$，集合 $A=\\{x\\mid x<1\\}$，$B=\\{x\\mid x\\ge 3\\}$，则 $\\complement_U(A\\cup B)=$",
+        "options": [
+          "$\\{x\\mid 1\\le x<3\\}$",
+          "$\\{x\\mid 1<x\\le 3\\}$",
+          "$\\{x\\mid x\\le 1 \\text{ 或 } x>3\\}$",
+          "$\\{x\\mid 1\\le x\\le 3\\}$"
+        ],
+        "answer": [0],
+        "hint": "$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$，先去补再取交可以少算一步。",
+        "steps": [
+          "由德·摩根律，$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$。",
+          "$\\complement_U A=\\{x\\mid x\\ge 1\\}$，$\\complement_U B=\\{x\\mid x<3\\}$。",
+          "交集取严：$x\\ge 1$ 且 $x<3$，得 $\\{x\\mid 1\\le x<3\\}$。检验端点：$1\\notin A$ 故 $1$ 在补集中（闭），$3\\in B$ 故 $3$ 不在补集中（开）。"
+        ],
+        "conclusion": "选 A。选项 D 把右端也取了闭，等于把 $3$ 也算进去，而 $3\\in A\\cup B$。"
+      },
+      {
+        "id": "math-sets-complement-adapted-zhejiang",
+        "year": 2025,
+        "region": "浙江模拟改编",
+        "sourceType": "adapted",
+        "label": "浙江模拟改编 · 含参补集与端点检验",
+        "level": "L3",
+        "prompt": "设全集 $U=\\mathbb{R}$，集合 $A=\\{x\\mid x^2-2x-3\\le 0\\}$，$B=\\{x\\mid x\\ge a\\}$。若 $B\\subseteq \\complement_U A$，则实数 $a$ 的取值范围是",
+        "options": ["$a>3$", "$a\\ge 3$", "$a\\ge -1$", "$a>-1$"],
+        "answer": [0],
+        "hint": "$B$ 是向右无限延伸的射线，要整条落在补集里，只能落到补集的右半边去，然后单独检验 $a=3$。",
+        "steps": [
+          "解 $A$：$x^2-2x-3\\le 0 \\iff (x-3)(x+1)\\le 0 \\iff -1\\le x\\le 3$，所以 $A=[-1,3]$。",
+          "$\\complement_U A=\\{x\\mid x<-1 \\text{ 或 } x>3\\}=(-\\infty,-1)\\cup(3,+\\infty)$。$B=[a,+\\infty)$ 向右无限延伸，不可能落进左半边 $(-\\infty,-1)$，所以只能 $B\\subseteq(3,+\\infty)$，即 $a>3$。",
+          "检验端点 $a=3$：此时 $B=[3,+\\infty)$，而 $3\\in A$，故 $3\\notin\\complement_U A$，包含关系不成立，所以 $a=3$ 必须舍去，答案 $a>3$。"
+        ],
+        "conclusion": "选 A。含参补集题的胜负手就在端点：先按 $a\\ge 3$ 算，再把 $a=3$ 代回去检验一次。"
+      }
+    ]
+  },
+  {
+    "id": "math-sets-subset",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "subset",
+    "title": "子集 · 空集是最大的陷阱",
+    "chapter": "集合与常用逻辑 · 子集与包含",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "A\\subseteq B \\iff \\forall x\\in A,\\ x\\in B",
+      "A\\subseteq B \\iff A\\cap B=A \\iff A\\cup B=B",
+      "\\text{含 } n \\text{ 个元素的集合：子集 } 2^n,\\ \\text{真子集 } 2^n-1,\\ \\text{非空真子集 } 2^n-2",
+      "\\varnothing\\subseteq A,\\quad A\\subseteq A"
+    ],
+    "intuition": "把 $A$、$B$ 都画在数轴上：$A\\subseteq B$ 就是 $A$ 的每一段都被 $B$ 盖住，$B$ 必须比 $A$ 更“宽”；空集没有任何元素，它“什么都能装进去”，所以永远是子集。",
+    "boundaries": [
+      "空集是任何集合的子集，是任何非空集合的真子集；讨论含参 $B\\subseteq A$ 时必须先单独考虑 $B=\\varnothing$。",
+      "子集个数公式要求集合元素互异且个数已确定为 $n$；“$2^n$ 个子集”包括空集 $\\varnothing$ 和集合本身。",
+      "元素与集合之间用 $\\in$ / $\\notin$，集合与集合之间用 $\\subseteq$ / $\\subsetneq$ / $=$，两类符号不能混写。"
+    ],
+    "commonMistakes": [
+      "含参题直接解不等式，漏掉“$B=\\varnothing$ 时包含关系自动成立”这一支。",
+      "把真子集个数记成 $2^n$，或把非空真子集个数写成 $2^n-1$（少减了集合本身）。",
+      "写 $\\varnothing\\in A$ 而不是 $\\varnothing\\subseteq A$；$\\varnothing$ 是集合，不是元素。"
+    ],
+    "prerequisites": ["sets"],
+    "errorTags": ["sets.inclusion", "sets.operation"],
+    "example": {
+      "prompt": "写出 $A=\\{1,2,3\\}$ 的子集、真子集、非空真子集的个数，并说明 $\\varnothing$ 与 $A$ 各自算在哪一类。",
+      "steps": [
+        "$A$ 有 $n=3$ 个元素，子集个数为 $2^3=8$（含 $\\varnothing$ 与 $A$ 本身）。",
+        "真子集要排除 $A$ 本身，个数为 $2^3-1=7$；其中仍含 $\\varnothing$。",
+        "非空真子集要排除 $\\varnothing$ 与 $A$，个数为 $2^3-2=6$。"
+      ],
+      "answer": "子集 8 个，真子集 7 个，非空真子集 6 个"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 子集、真子集与集合相等",
+        "body": "若集合 $A$ 的每一个元素都属于集合 $B$，就称 $A$ 是 $B$ 的子集，记作 $A\\subseteq B$，读作 $A$ 包含于 $B$。若 $A\\subseteq B$ 且 $A\\ne B$（即 $B$ 中至少有一个元素不属于 $A$），称 $A$ 是 $B$ 的真子集，记作 $A\\subsetneq B$。若 $A\\subseteq B$ 且 $B\\subseteq A$，则 $A=B$。不含任何元素的集合叫空集 $\\varnothing$，它规定为任何集合的子集。",
+        "formulas": [
+          "A\\subseteq B \\iff \\forall x\\in A,\\ x\\in B",
+          "A=B \\iff A\\subseteq B \\text{ 且 } B\\subseteq A"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 子集关系的传递性与空集的双重身份",
+        "condition": "设 $A,B,C$ 为任意集合。",
+        "conclusion": "传递性：$A\\subseteq B$ 且 $B\\subseteq C \\Rightarrow A\\subseteq C$。空集：$\\varnothing\\subseteq A$ 恒成立；若 $A\\ne\\varnothing$，则 $\\varnothing\\subsetneq A$。自反性：$A\\subseteq A$。补集的对应关系：$A\\subseteq B\\iff\\complement_U B\\subseteq\\complement_U A$。",
+        "proof": "传递性：任取 $x\\in A$，由 $A\\subseteq B$ 得 $x\\in B$，再由 $B\\subseteq C$ 得 $x\\in C$，于是 $A$ 的每个元素都在 $C$ 中。空集：$\\varnothing\\subseteq A$ 的意思是“$\\varnothing$ 的每个元素都属于 $A$”，而 $\\varnothing$ 没有元素，条件空真成立，所以它恒成立；当 $A$ 有元素时，$A$ 有元素不在 $\\varnothing$ 里，故 $\\varnothing\\ne A$，是真子集。",
+        "formulas": [
+          "A\\subseteq B,\\ B\\subseteq C \\Rightarrow A\\subseteq C",
+          "\\varnothing\\subseteq A"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 子集个数公式",
+        "condition": "设集合 $A$ 有 $n$ 个互不相同的元素（$n\\in\\mathbb{N}$）。",
+        "conclusion": "子集个数 $2^n$；真子集个数 $2^n-1$；非空真子集个数 $2^n-2$；非空子集个数 $2^n-1$。",
+        "proof": "造子集就是“对 $A$ 的每一个元素做一次决定：取或不取”。$n$ 个元素各有 $2$ 种选择，彼此独立，由分步乘法计数原理共 $2^n$ 种取法，每一种取法都唯一确定一个子集，其中包括“全不取”得到 $\\varnothing$ 和“全取”得到 $A$ 本身。真子集排除 $A$ 本身，得 $2^n-1$；非空真子集再排除 $\\varnothing$，得 $2^n-2$。",
+        "formulas": [
+          "\\text{子集}: 2^n",
+          "\\text{真子集}: 2^n-1",
+          "\\text{非空真子集}: 2^n-2"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 包含关系的三种等价说法",
+        "condition": "设 $A,B\\subseteq U$，全集为 $U$。",
+        "conclusion": "$A\\subseteq B \\iff A\\cap B=A \\iff A\\cup B=B$。同理 $B\\subseteq A \\iff A\\cap B=B \\iff A\\cup B=A$。",
+        "proof": "先证 $A\\subseteq B\\Rightarrow A\\cap B=A$：在 $A\\subseteq B$ 下，$x\\in A$ 就有 $x\\in B$，故 $x\\in A\\Rightarrow x\\in A\\cap B$，又 $A\\cap B\\subseteq A$ 恒成立，两向都有，得 $A\\cap B=A$。再证 $A\\cap B=A\\Rightarrow A\\cup B=B$：$A=A\\cap B\\subseteq B$，于是 $A\\cup B\\subseteq B$，而 $B\\subseteq A\\cup B$ 恒成立，得 $A\\cup B=B$。最后 $A\\cup B=B\\Rightarrow A\\subseteq B$：任取 $x\\in A$，有 $x\\in A\\cup B=B$，得证。三句话首尾相接，构成闭环。",
+        "formulas": [
+          "A\\subseteq B \\iff A\\cap B=A \\iff A\\cup B=B"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 空集是任何集合的子集",
+        "claim": "若 $A\\subseteq B$，则 $A$ 必为非空集合。",
+        "flaw": "错在忘了 $\\varnothing$。定义里 $A\\subseteq B$ 只要求“$A$ 的每个元素都在 $B$ 里”，$A$ 没有元素时这句话空真成立，所以 $\\varnothing$ 与 $B$ 的包含关系与 $B$ 的内容无关。",
+        "example": "取 $A=\\varnothing$，$B=\\{1\\}$：$A\\subseteq B$ 成立，但 $A$ 是空集。含参题里这直接决定答案：$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$ 当 $m<2$ 时是空集，此时 $B\\subseteq A$ 恒成立。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 含参 B⊆A 直接解不等式会漏掉一整支",
+        "claim": "设 $A=\\{x\\mid -2\\le x\\le 5\\}$，$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$，由 $B\\subseteq A$ 只需解 $m+1\\ge -2$ 且 $2m-1\\le 5$，得 $2\\le m\\le 3$。",
+        "flaw": "错在默认 $B\\ne\\varnothing$ 就直接列端点不等式。列 $m+1\\ge -2$、$2m-1\\le 5$ 之前必须先假设 $m+1\\le 2m-1$（即 $m\\ge 2$），而 $m<2$ 时 $B$ 是空集，$\\varnothing\\subseteq A$ 同样成立，被整支漏掉了。",
+        "example": "取 $m=1$：$B=\\{x\\mid 2\\le x\\le 1\\}=\\varnothing\\subseteq A$ 成立，但 $m=1$ 不在 $2\\le m\\le 3$ 里。正确做法是分两支：$m<2$ 时 $B=\\varnothing$ 成立；$m\\ge 2$ 时解得 $2\\le m\\le 3$。合并得 $m\\le 3$。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 含参“B⊆A”的三步",
+        "steps": [
+          "先判空集：把 $B$ 的上下限比较一次（如 $m+1>2m-1$），凡是让 $B=\\varnothing$ 的参数全都自动符合要求，单独写成一支。",
+          "再列不等式：$B\\ne\\varnothing$ 时，把 $B$ 的两个端点分别与 $A$ 的端点比较——左端点不小于 $A$ 的左端点、右端点不大于 $A$ 的右端点，方向不能反。",
+          "最后验端点并求并集：把等号处的参数代回原集合，确认 $B$ 真的被 $A$ 盖住（等号取到还是取不到），再把两支的参数范围取并集。"
+        ],
+        "warning": "若题目要求的是 $B\\subsetneq A$（真包含），还要额外排除“$B=A$”那个参数值；$B\\subseteq A$ 则不用排除。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 子集、真子集、非空真子集的个数",
+        "prompt": "求 $A=\\{1,2,3\\}$ 的子集、真子集、非空真子集的个数。",
+        "steps": [
+          "$n=3$，子集个数 $2^3=8$（含 $\\varnothing$ 与 $A$）。",
+          "真子集排除 $A$ 本身：$2^3-1=7$。",
+          "非空真子集还要排除 $\\varnothing$：$2^3-2=6$。"
+        ],
+        "answer": "子集 8 个，真子集 7 个，非空真子集 6 个",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 含参包含关系（必须讨论空集）",
+        "prompt": "已知 $A=\\{x\\mid -3\\le x\\le 5\\}$，$B=\\{x\\mid 2m-1\\le x\\le m+3\\}$，若 $B\\subseteq A$，求实数 $m$ 的取值范围。",
+        "steps": [
+          "讨论 $B=\\varnothing$：$2m-1>m+3 \\iff m>4$，此时 $B=\\varnothing\\subseteq A$ 成立，所以 $m>4$ 可取。",
+          "讨论 $B\\ne\\varnothing$：需 $m\\le 4$，且整段落入 $[-3,5]$——左端 $2m-1\\ge -3$ 得 $m\\ge -1$，右端 $m+3\\le 5$ 得 $m\\le 2$，合并得 $-1\\le m\\le 2$。",
+          "检验并合并：$m=-1$ 时 $B=[-3,2]\\subseteq A$，$m=2$ 时 $B=[3,5]\\subseteq A$，端点都成立；与第一支取并，得 $m\\in[-1,2]\\cup(4,+\\infty)$。"
+        ],
+        "answer": "$m\\in[-1,2]\\cup(4,+\\infty)$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-sets-subset-adapted-jiangsu",
+        "year": 2025,
+        "region": "江苏模拟改编",
+        "sourceType": "adapted",
+        "label": "江苏模拟改编 · 含参 B⊆A 的空集陷阱",
+        "level": "L3",
+        "prompt": "已知集合 $A=\\{x\\mid -2\\le x\\le 5\\}$，$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$，若 $B\\subseteq A$，则实数 $m$ 的取值范围是",
+        "options": ["$m\\le 3$", "$2\\le m\\le 3$", "$m\\le 2$", "$-3\\le m\\le 3$"],
+        "answer": [0],
+        "hint": "先问一句：$B$ 会不会是空集？$m+1>2m-1$ 时 $B=\\varnothing$，包含关系自动成立。",
+        "steps": [
+          "第一支 $B=\\varnothing$：$m+1>2m-1 \\iff m<2$，此时 $B=\\varnothing\\subseteq A$ 恒成立，所以 $m<2$ 全部满足。",
+          "第二支 $B\\ne\\varnothing$：需 $m\\ge 2$，且 $m+1\\ge -2$（即 $m\\ge -3$）、$2m-1\\le 5$（即 $m\\le 3$）同时成立，得 $2\\le m\\le 3$。",
+          "两支取并：$m<2$ 或 $2\\le m\\le 3$，即 $m\\le 3$。检验端点 $m=3$ 时 $B=[4,5]\\subseteq A$ 成立；$m=2$ 时 $B=\\{3\\}\\subseteq A$ 成立。"
+        ],
+        "conclusion": "选 A。选项 B（$2\\le m\\le 3$）正是漏掉空集那一支的结果，$m=0$ 这类值就把它否掉了。"
+      },
+      {
+        "id": "math-sets-subset-adapted-zhejiang",
+        "year": 2025,
+        "region": "浙江模拟改编",
+        "sourceType": "adapted",
+        "label": "浙江模拟改编 · 容斥原理配子集个数",
+        "level": "L3",
+        "prompt": "已知集合 $A=\\{1,2,3,4,5\\}$，$B=\\{4,5,6\\}$，则 $A\\cup B$ 的真子集个数为",
+        "options": ["$63$", "$64$", "$31$", "$32$"],
+        "answer": [0],
+        "hint": "先用容斥原理算出 $|A\\cup B|$，再用真子集个数 $2^n-1$。",
+        "steps": [
+          "$A\\cap B=\\{4,5\\}$，所以 $|A\\cap B|=2$。",
+          "容斥原理：$|A\\cup B|=|A|+|B|-|A\\cap B|=5+3-2=6$（也可直接看出 $A\\cup B=\\{1,2,3,4,5,6\\}$）。",
+          "真子集个数 $2^6-1=64-1=63$。"
+        ],
+        "conclusion": "选 A。选 B 是把“真子集”当成了“子集”，多算了集合本身。"
+      }
+    ]
+  },
+  {
+    "id": "math-sets-logicUse",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "logicUse",
+    "title": "充分必要条件 · 小范围推大范围",
+    "chapter": "集合与常用逻辑 · 充分条件与量词",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "p\\Rightarrow q \\iff A\\subseteq B\\quad(A=\\{x\\mid p(x)\\},\\ B=\\{x\\mid q(x)\\})",
+      "\\neg(\\forall x\\in M,\\ p(x)) \\iff \\exists x\\in M,\\ \\neg p(x)",
+      "\\neg(\\exists x\\in M,\\ p(x)) \\iff \\forall x\\in M,\\ \\neg p(x)",
+      "p\\Rightarrow q \\iff \\neg q \\Rightarrow \\neg p"
+    ],
+    "intuition": "把满足 $p$ 的 $x$ 收进集合 $A$、满足 $q$ 的收进集合 $B$：$A$ 整个塞得进 $B$（小范围推大范围）时，$p$ 就是 $q$ 的充分条件；反过来 $B$ 塞进 $A$ 时，$p$ 只是 $q$ 的必要条件。",
+    "boundaries": [
+      "“小范围推大范围”的前提是两个条件都写成同一个变量（或同一组变量）的集合；变量不同不能直接套。",
+      "判充分必要必须先定清谁是谁：问“$p$ 是 $q$ 的什么条件”时看的是 $p$ 相对于 $q$ 的位置（$p\\Rightarrow q$ 为充分），问“$p$ 的一个充分条件是 $q$”时方向正好反过来。",
+      "量词命题的否定只改量词、否结论，定义域（如 $x\\in\\mathbb{R}$）保持不变；求“$\\exists$ 型命题为真”的参数范围时，要注意它的否定是“$\\forall$ 型为假”。"
+    ],
+    "commonMistakes": [
+      "把 $a>b \\Rightarrow a^2>b^2$ 当成普适结论（$a=1,b=-2$ 立刻打脸）。",
+      "否定全称命题时只否定结论、不改量词，写出 $\\forall x\\in\\mathbb{R},\\ x^2<0$ 这种既不真也不符合条件的答案。",
+      "含参“$p$ 是 $q$ 的必要不充分条件”只列 $B\\subseteq A$，忘了还要排除 $B=A$（那会变成充要）。"
+    ],
+    "prerequisites": ["subset", "complement"],
+    "errorTags": ["sets.logic", "sets.inclusion"],
+    "example": {
+      "prompt": "设 $a\\in\\mathbb{R}$，判断 $p:\\ a>1$ 是 $q:\\ a^2>1$ 的什么条件。",
+      "steps": [
+        "写出集合：$A=\\{a\\mid a>1\\}=(1,+\\infty)$，$B=\\{a\\mid a^2>1\\}=(-\\infty,-1)\\cup(1,+\\infty)$。",
+        "$A\\subseteq B$，所以 $p\\Rightarrow q$，$p$ 是 $q$ 的充分条件。",
+        "$A\\ne B$（取 $a=-2$：$-2\\in B$ 但 $-2\\notin A$，说明 $q\\nRightarrow p$），所以 $p$ 不是 $q$ 的必要条件。"
+      ],
+      "answer": "$p$ 是 $q$ 的充分不必要条件"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 充分条件、必要条件与全称、存在量词",
+        "body": "若 $p\\Rightarrow q$（$p$ 成立必有 $q$ 成立），则称 $p$ 是 $q$ 的充分条件，$q$ 是 $p$ 的必要条件；若 $p\\Rightarrow q$ 且 $q\\Rightarrow p$，则称 $p$ 是 $q$ 的充分必要条件（充要条件），记作 $p\\iff q$。若 $p\\Rightarrow q$ 但 $q\\nRightarrow p$，叫充分不必要；若 $q\\Rightarrow p$ 但 $p\\nRightarrow q$，叫必要不充分；两向都不成立叫既不充分也不必要。含“所有”“任意”的命题叫全称命题，记作 $\\forall x\\in M,\\ p(x)$；含“存在”“至少有一个”的叫存在量词命题，记作 $\\exists x\\in M,\\ p(x)$。",
+        "formulas": [
+          "p\\Rightarrow q:\\ p \\text{ 是 } q \\text{ 的充分条件},\\ q \\text{ 是 } p \\text{ 的必要条件}",
+          "p\\iff q \\iff (p\\Rightarrow q \\text{ 且 } q\\Rightarrow p)"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 原命题与逆否命题等价",
+        "condition": "设 $p,q$ 是两个命题。",
+        "conclusion": "$p\\Rightarrow q$，$q\\Rightarrow p$（逆命题），$\\neg p\\Rightarrow\\neg q$（否命题），$\\neg q\\Rightarrow\\neg p$（逆否命题）。其中原命题与逆否命题同真同假；逆命题与否命题同真同假。于是 $p\\Rightarrow q \\iff \\neg q\\Rightarrow\\neg p$。",
+        "proof": "用集合看最清楚：设 $A=\\{x\\mid p(x)\\}$，$B=\\{x\\mid q(x)\\}$，全集为 $U$。$p\\Rightarrow q$ 就是 $A\\subseteq B$，取补集后 $\\complement_U B\\subseteq\\complement_U A$，而 $\\complement_U A$ 正是 $\\neg p$ 的解集、$\\complement_U B$ 正是 $\\neg q$ 的解集，所以等价于 $\\neg q\\Rightarrow\\neg p$。（一般命题不做集合化时，可用真值表逐行比：$p\\Rightarrow q$ 唯一为假的情形是 $p$ 真 $q$ 假，此时 $\\neg q$ 真、$\\neg p$ 假，逆否命题也恰好为假，其余三行都为真，故两命题真值恒同。）",
+        "formulas": [
+          "p\\Rightarrow q \\iff \\neg q \\Rightarrow \\neg p"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 集合包含法判充要（小范围推大范围）",
+        "condition": "设 $A=\\{x\\mid p(x)\\}$，$B=\\{x\\mid q(x)\\}$，两者都是同一全集下的集合。",
+        "conclusion": "$A\\subseteq B$（小范围推大范围）$\\iff p\\Rightarrow q \\iff p$ 是 $q$ 的充分条件；于是 $A\\subsetneq B \\iff p$ 是 $q$ 的充分不必要条件；$B\\subsetneq A \\iff p$ 是 $q$ 的必要不充分条件；$A=B \\iff p$ 与 $q$ 互为充要条件；$A\\nsubseteq B$ 且 $B\\nsubseteq A \\iff$ 既不充分也不必要。",
+        "proof": "由定义，$p\\Rightarrow q$ 意为“使 $p$ 成立的 $x$ 一定使 $q$ 成立”，正是 $A$ 的每个元素都在 $B$ 中，即 $A\\subseteq B$。四个“什么条件”的说法分别对应 $A\\subseteq B$ 与 $B\\subseteq A$ 成立/不成立的四种组合：只有 $A\\subseteq B$ 成立（且 $B\\nsubseteq A$，即 $A\\subsetneq B$）为充分不必要；只有 $B\\subseteq A$ 成立（$B\\subsetneq A$）为必要不充分；两者都成立即 $A=B$，为充要；都不成立则既不充分也不必要。",
+        "formulas": [
+          "A\\subsetneq B \\Rightarrow p \\text{ 是 } q \\text{ 的充分不必要条件}",
+          "B\\subsetneq A \\Rightarrow p \\text{ 是 } q \\text{ 的必要不充分条件}",
+          "A=B \\Rightarrow p \\iff q"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 量词否定口诀与含参端点",
+        "condition": "设 $M$ 为给定范围，$p(x)$ 是关于 $x$ 的结论部分。",
+        "conclusion": "否定口诀：改量词（$\\forall$ 与 $\\exists$ 互换）、否结论、范围 $M$ 不动。即 $\\neg(\\forall x\\in M,\\ p(x))\\iff \\exists x\\in M,\\ \\neg p(x)$；$\\neg(\\exists x\\in M,\\ p(x))\\iff \\forall x\\in M,\\ \\neg p(x)$。含参应用：若“$p$ 是 $q$ 的必要不充分条件”求参数，则解 $B\\subsetneq A$，即先解 $B\\subseteq A$ 再把 $B=A$ 的那个参数值剔除；端点处要把参数代回原集合逐个检验。",
+        "proof": "量词否定：$\\forall x\\in M,\\ p(x)$ 为假，意为“$M$ 中存在一个元素使 $p(x)$ 不成立”，也就是 $\\exists x\\in M,\\ \\neg p(x)$；同理 $\\exists x\\in M,\\ p(x)$ 为假意为“$M$ 中每个元素都使 $p(x)$ 不成立”，即 $\\forall x\\in M,\\ \\neg p(x)$。含参端点：$B\\subseteq A$ 且 $B\\ne A$ 恰好就是真包含 $B\\subsetneq A$（$B\\subseteq A$ 还要求集合本身确定，故空集这一支需单独看），因此“把 $B=A$ 的解剔掉”就是把充要的情形排除掉。",
+        "formulas": [
+          "\\neg(\\forall x\\in M,\\ p(x)) \\iff \\exists x\\in M,\\ \\neg p(x)",
+          "\\neg(\\exists x\\in M,\\ p(x)) \\iff \\forall x\\in M,\\ \\neg p(x)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 平方不改符号，但会骗人",
+        "claim": "若 $a>b$，则 $a^2>b^2$。",
+        "flaw": "错在把“平方”当成了保不等式方向的运算。$x\\mapsto x^2$ 在负数一段上是减函数，只有 $a>b>0$ 时才能平方；一般地还要看绝对值大小。",
+        "example": "取 $a=1$，$b=-2$：$a>b$ 成立，但 $a^2=1<4=b^2$，结论不成立。改成 $a>b>0$ 后结论才成立（此时 $a^2-b^2=(a-b)(a+b)>0$）。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 否定全称命题不能只否结论",
+        "claim": "命题 $\\forall x\\in\\mathbb{R},\\ x^2+1>0$ 的否定是 $\\forall x\\in\\mathbb{R},\\ x^2+1\\le 0$。",
+        "flaw": "错在只否了结论、没改量词。原命题说的是“每个 $x$ 都行”，它的否定必须是“至少有一个 $x$ 不行”，量词要从 $\\forall$ 换成 $\\exists$。",
+        "example": "正确否定为 $\\exists x\\in\\mathbb{R},\\ x^2+1\\le 0$。再看真假：原命题为真（$x^2+1\\ge 1>0$），其否定为假。错写的 $\\forall x\\in\\mathbb{R},\\ x^2+1\\le 0$ 虽然也是假命题，但它说的是“每个 $x$ 都让结论不成立”，既不是原命题的否定，也不与 $\\neg p$ 等价，不能拿它充当答案。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 判充要、求参数的三步",
+        "steps": [
+          "把条件翻译成集合：$A=\\{x\\mid p(x)\\}$，$B=\\{x\\mid q(x)\\}$，先把两个集合解成明确区间。",
+          "看谁包含谁：$A\\subseteq B$ 则 $p$ 充分；$B\\subseteq A$ 则 $p$ 必要；两者兼有则充要；都不成立则既不充分也不必要。含参时把包含关系翻译成端点不等式，写完后逐端点代回检验。",
+          "含参题再问一句：是真包含还是包含？若题说“必要不充分条件”，要解 $B\\subsetneq A$，把 $B=A$ 的解剔掉；若遇到 $B$ 可能为空集，先单独处理空集那一支。"
+        ],
+        "warning": "方向最容易反：题目说“$p$ 是 $q$ 的必要不充分条件”，意思是 $q\\Rightarrow p$（$B\\subseteq A$）而 $p\\nRightarrow q$，不要写成 $A\\subseteq B$。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用集合法判充分必要",
+        "prompt": "设 $a\\in\\mathbb{R}$，判断 $p:\\ a>1$ 是 $q:\\ a^2>1$ 的什么条件。",
+        "steps": [
+          "$A=\\{a\\mid a>1\\}=(1,+\\infty)$；$a^2>1\\iff a>1$ 或 $a<-1$，$B=(-\\infty,-1)\\cup(1,+\\infty)$。",
+          "$A\\subseteq B$，所以 $p\\Rightarrow q$，$p$ 是 $q$ 的充分条件。",
+          "$B\\nsubseteq A$（取 $a=-2\\in B$ 而 $-2\\notin A$），所以 $q\\nRightarrow p$，$p$ 不是 $q$ 的必要条件。"
+        ],
+        "answer": "$p$ 是 $q$ 的充分不必要条件",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 存在量词命题为真的参数范围",
+        "prompt": "若命题 $\\exists x\\in\\mathbb{R},\\ x^2+ax+1<0$ 是真命题，求实数 $a$ 的取值范围。",
+        "steps": [
+          "把存在量词命题翻译成图像语言：二次函数 $y=x^2+ax+1$（开口向上）的图像上至少有一个点落在 $x$ 轴下方，等价于它的最小值小于 $0$。",
+          "最小值 $\\frac{4-a^2}{4}<0 \\iff a^2>4 \\iff a<-2$ 或 $a>2$。（也可用判别式：方程 $x^2+ax+1=0$ 有两个不等实根 $\\iff \\Delta=a^2-4>0$。）",
+          "检验边界：$a=2$ 时 $x^2+2x+1=(x+1)^2\\ge 0$，不等式无解，所以 $a=\\pm 2$ 必须排除。"
+        ],
+        "answer": "$a<-2$ 或 $a>2$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-sets-logicUse-adapted-jiangsu",
+        "year": 2025,
+        "region": "江苏模拟改编",
+        "sourceType": "adapted",
+        "label": "江苏模拟改编 · 平方与不等式的充分必要判断",
+        "level": "L2",
+        "prompt": "设 $a,b\\in\\mathbb{R}$，则“$a^2>b^2$”是“$a>b$”的",
+        "options": [
+          "充分不必要条件",
+          "必要不充分条件",
+          "充要条件",
+          "既不充分也不必要条件"
+        ],
+        "answer": [3],
+        "hint": "两个方向各找一个反例：负数会让平方比较与本身比较方向相反。",
+        "steps": [
+          "先看充分性 $p\\Rightarrow q$（$p:\\ a^2>b^2$，$q:\\ a>b$）：取 $a=-2$，$b=1$，则 $a^2=4>1=b^2$，$p$ 成立但 $a<b$，$q$ 不成立，所以 $p\\nRightarrow q$，不充分。",
+          "再看必要性 $q\\Rightarrow p$：取 $a=1$，$b=-2$，则 $a>b$ 成立，但 $a^2=1<4=b^2$，$p$ 不成立，所以 $q\\nRightarrow p$，不必要。",
+          "两向都不成立，故为既不充分也不必要条件。（若把条件补成 $a>b>0$，则 $a^2-b^2=(a-b)(a+b)>0$ 恒成立，$a>b$ 与 $a^2>b^2$ 互为充要；同理 $a,b>0$ 时 $a>b$ 与 $\\ln a>\\ln b$ 也互为充要，因为 $y=\\ln x$ 在 $(0,+\\infty)$ 上单调递增。）"
+        ],
+        "conclusion": "选 D。缺了“$a,b>0$”这个前提，平方和取对数都不是与大小关系等价的操作。"
+      },
+      {
+        "id": "math-sets-logicUse-adapted-guangdong",
+        "year": 2025,
+        "region": "广东模拟改编",
+        "sourceType": "adapted",
+        "label": "广东模拟改编 · 必要不充分条件求参数",
+        "level": "L2",
+        "prompt": "已知 $p:\\ x\\in A$，$q:\\ x\\in B$，其中 $A=\\{x\\mid x^2-2x-8\\le 0\\}$，$B=\\{x\\mid 1-m\\le x\\le 1+m\\}$（$m>0$）。若 $p$ 是 $q$ 的必要不充分条件，则实数 $m$ 的取值范围是",
+        "options": ["$0<m<3$", "$0<m\\le 3$", "$m\\le 3$", "$0<m<2$"],
+        "answer": [0],
+        "hint": "$p$ 是 $q$ 的必要条件意味着 $q\\Rightarrow p$，即 $B\\subseteq A$；“不充分”还要再排除 $B=A$。",
+        "steps": [
+          "解 $A$：$x^2-2x-8\\le 0\\iff (x-4)(x+2)\\le 0$，得 $A=[-2,4]$；$B=[1-m,1+m]$ 且 $m>0$。",
+          "$p$ 是 $q$ 的必要不充分条件 $\\iff B\\subsetneq A$。由 $B\\subseteq A$ 需 $1-m\\ge -2$ 且 $1+m\\le 4$，两式都给出 $m\\le 3$，结合 $m>0$ 得 $0<m\\le 3$。",
+          "再排除 $B=A$ 的情形：当 $m=3$ 时 $B=[-2,4]=A$，此时 $p$ 与 $q$ 等价，是充要条件，不合题意，故舍去 $m=3$。最终 $0<m<3$。"
+        ],
+        "conclusion": "选 A。选 B 就是只解了 $B\\subseteq A$ 而忘了剔除“充要”的那个端点。"
+      },
+      {
+        "id": "math-sets-logicUse-adapted-zhejiang",
+        "year": 2025,
+        "region": "浙江模拟改编",
+        "sourceType": "adapted",
+        "label": "浙江模拟改编 · 全称命题的否定与真假",
+        "level": "L3",
+        "prompt": "已知命题 $p:\\ \\forall x\\in\\mathbb{R},\\ x^2+2x+3>0$，则 $p$ 的否定为",
+        "options": [
+          "$\\exists x\\in\\mathbb{R},\\ x^2+2x+3\\le 0$",
+          "$\\exists x\\in\\mathbb{R},\\ x^2+2x+3<0$",
+          "$\\forall x\\in\\mathbb{R},\\ x^2+2x+3\\le 0$",
+          "$\\exists x\\in\\mathbb{R},\\ x^2+2x+3>0$"
+        ],
+        "answer": [0],
+        "hint": "口诀：改量词、否结论、范围不动。“$>$”的否定是“$\\le$”，不是“$<$”。",
+        "steps": [
+          "按否定口诀：全称量词 $\\forall$ 改为存在量词 $\\exists$，结论 $x^2+2x+3>0$ 的否定是 $x^2+2x+3\\le 0$，范围 $x\\in\\mathbb{R}$ 保持不动，得 $\\exists x\\in\\mathbb{R},\\ x^2+2x+3\\le 0$。",
+          "顺便判真假：$x^2+2x+3=(x+1)^2+2\\ge 2>0$ 对一切实数成立，所以原命题 $p$ 为真命题，它的否定是假命题（$\\le 0$ 无解）。",
+          "排除干扰项：B 把结论否定成“$<$”，漏了“$=$”这一种可能；C 没改量词（那是原命题的否命题型错误写法）；D 既没改量词方向也没否结论。"
+        ],
+        "conclusion": "选 A。否定全称命题必须同时改量词、否结论，两者缺一不可。"
+      }
+    ]
+  }
+]

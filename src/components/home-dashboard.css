@@ -1175,6 +1175,167 @@ html[data-theme="dark"] .trial .leaf svg[viewBox="0 0 340 220"] {
   gap: 5px;
   white-space: nowrap;
 }
+
+/* ═══ 视觉巡检补全的暗色模式修复（全部 8 项） ═══ */
+
+/* 1. .pathway 当前激活步骤按钮：暗色下保持墨绿高亮，不变白 */
+html[data-theme="dark"] .trial .leaf .pathway button[aria-pressed="true"] {
+  background: #166b56;
+  border: 1px solid #2ea07b;
+  color: #ffffff;
+}
+
+/* 2. 吉祥物提示卡片（.mascot-card / p.clue） */
+html[data-theme="dark"] .trial .leaf .mascot-card {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .mascot-say,
+html[data-theme="dark"] .trial .leaf .mascot-meta b {
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf p.clue {
+  background: #161b22;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+}
+
+/* 3. 原题直看折叠面板（.walkthrough） */
+html[data-theme="dark"] .trial .leaf .walkthrough,
+html[data-theme="dark"] .trial .leaf .wt-card,
+html[data-theme="dark"] .trial .leaf .wt-step {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .walkthrough > summary {
+  color: #79c0ff;
+  background: #161b22;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+html[data-theme="dark"] .trial .leaf .wt-stem,
+html[data-theme="dark"] .trial .leaf .wt-ans {
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .leaf .wt-ans {
+  background: #161b22;
+  border: 1px solid #30363d;
+}
+html[data-theme="dark"] .trial .leaf .wt-badge,
+html[data-theme="dark"] .trial .leaf .wt-tag {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+}
+html[data-theme="dark"] .trial .leaf .wt-tag.on {
+  background: #166b56;
+  border-color: #2ea07b;
+  color: #fff;
+}
+
+/* 4. 覆盖 .focus [role=status]:not(:empty) 对 .ep-stat 的米黄底污染 */
+html[data-theme="dark"] .trial .leaf .ep-stat,
+.trial .leaf .ep .ep-stat {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+html[data-theme="dark"] .trial .leaf .ep-stat {
+  color: #9da7b3;
+}
+
+/* 5. AI 伴读学伴抽屉（.companion-drawer）全暗色 */
+html[data-theme="dark"] .companion-drawer {
+  background: #0d1117;
+  color: #e6edf3;
+  border-left: 1px solid #30363d;
+}
+html[data-theme="dark"] .companion-head,
+html[data-theme="dark"] .companion-tabs,
+html[data-theme="dark"] .companion-input-row {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .companion-head-title strong,
+html[data-theme="dark"] .companion-head-title b { color: #e6edf3; }
+html[data-theme="dark"] .companion-head-title small { color: #8b949e; }
+html[data-theme="dark"] .companion-icon-btn,
+html[data-theme="dark"] .companion-pill,
+html[data-theme="dark"] .companion-tabs button:not([aria-selected="true"]),
+html[data-theme="dark"] .companion-quick-prompts button,
+html[data-theme="dark"] .companion-sources,
+html[data-theme="dark"] .companion-notes-box,
+html[data-theme="dark"] .companion-turn,
+html[data-theme="dark"] .studio-card,
+html[data-theme="dark"] .studio-flashcard,
+html[data-theme="dark"] .studio-btn,
+html[data-theme="dark"] .studio-mind-node {
+  background: #161b22;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .companion-sources summary { color: #79c0ff; }
+html[data-theme="dark"] .companion-quick-prompts button:not(:disabled):hover,
+html[data-theme="dark"] .companion-icon-btn:not(:disabled):hover,
+html[data-theme="dark"] .studio-btn:not(:disabled):hover {
+  background: #21262d;
+  border-color: #58a6ff;
+  color: #ffffff;
+}
+html[data-theme="dark"] .companion-status-note {
+  background: #2a2112;
+  border-color: #6b4e1b;
+  color: #f2cc60;
+}
+html[data-theme="dark"] .companion-input-row input,
+html[data-theme="dark"] .companion-input-row textarea,
+html[data-theme="dark"] .companion-notes-box textarea {
+  background: #0d1117;
+  border-color: #30363d;
+  color: #e6edf3;
+}
+
+/* 6. 单选圆圈 .ep-mark 在暗色下改为深底细边（选中才亮绿） */
+html[data-theme="dark"] .trial .ep-opt .ep-mark {
+  background: #0d1117;
+  border-color: #484f58;
+  color: #ffffff;
+}
+html[data-theme="dark"] .trial .ep-opt[aria-pressed="true"] .ep-mark,
+html[data-theme="dark"] .trial .ep-opt.ep-opt-correct .ep-mark {
+  background: #166b56;
+  border-color: #2ea07b;
+  color: #ffffff;
+}
+
+/* 7. ProfilePanel 与 BackupPanel 内按钮暗色化 */
+html[data-theme="dark"] .trial .profile-panel button,
+html[data-theme="dark"] .trial .backup button,
+html[data-theme="dark"] .trial .backup input[type="file"]::file-selector-button {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  border-radius: 9px;
+  padding: 6px 12px;
+}
+html[data-theme="dark"] .trial .profile-panel button:not(:disabled):hover,
+html[data-theme="dark"] .trial .backup button:not(:disabled):hover {
+  background: #30363d;
+  border-color: #58a6ff;
+  color: #fff;
+}
+
+/* 8. .la-lab 的「实验室」徽章不折行 */
+.la-block .la-tag {
+  white-space: nowrap;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  padding: 2px 9px;
+}
 html[data-theme="dark"] .trial .hd-foot-note {
   color: #8b949e;
 }

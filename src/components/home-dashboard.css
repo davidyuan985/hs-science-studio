@@ -964,6 +964,46 @@ html[data-theme="dark"] .trial > header .brand,
 html[data-theme="dark"] .trial > header small {
   color: #e6edf3;
 }
+.trial > header .brand {
+  gap: 8px;
+}
+.trial > header small {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 13px;
+  color: #5c7373;
+  white-space: nowrap;
+}
+html[data-theme="dark"] .trial > header small {
+  color: #8b949e;
+}
+/* 让 HomeDashboard 内的卡片、按钮、标题彻底不受全局 trial.css 干扰 */
+.trial .hd .hd-hero,
+.trial .hd .hd-stats,
+.trial .hd .hd-search-box,
+.trial .hd .hd-section {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+}
+.trial .hd .hd-card {
+  width: 100%;
+  display: grid;
+  text-align: left;
+  border-top: 1px solid var(--hd-border-soft);
+}
+.trial .hd .hd-chip,
+.trial .hd .hd-filter,
+.trial .hd .hd-route-step,
+.trial .hd .hd-route-all,
+.trial .hd .hd-back {
+  width: auto;
+}
+.trial .hd h3 {
+  color: var(--hd-text);
+}
 html[data-theme="dark"] .trial > header button:not(.outline-open) {
   background: #161b22;
   border: 1px solid #30363d;

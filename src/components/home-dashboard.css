@@ -1094,6 +1094,16 @@ html[data-theme="dark"] .trial .leaf .la-flaw,
 html[data-theme="dark"] .trial .leaf .la-counter {
   color: #c9d1d9;
 }
+html[data-theme="dark"] .trial .leaf .la-head {
+  background: transparent;
+  border-bottom: 1px solid #30363d;
+}
+html[data-theme="dark"] .trial .leaf .la-head small { color: #9da7b3; }
+html[data-theme="dark"] .trial .leaf .la-head h2 { color: #e6edf3; }
+html[data-theme="dark"] .trial .leaf .formula,
+html[data-theme="dark"] .trial .leaf .katex {
+  color: #e6edf3;
+}
 html[data-theme="dark"] .trial .leaf .la-formulas .formula {
   background: #161b22;
   border-color: #30363d;

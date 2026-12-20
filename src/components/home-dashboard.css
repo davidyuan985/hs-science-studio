@@ -1185,13 +1185,15 @@ html[data-theme="dark"] .trial .leaf .pathway button[aria-pressed="true"] {
   color: #ffffff;
 }
 
-/* 2. 吉祥物提示卡片（.mascot-card / p.clue） */
-html[data-theme="dark"] .trial .leaf .mascot-card {
+/* 2. 吉祥物提示卡片（.mascot / .mascot-card / p.clue） */
+html[data-theme="dark"] .trial .leaf .mascot,
+html[data-theme="dark"] .trial .leaf .mascot-card,
+html[data-theme="dark"] .trial .leaf .mascot-say {
   background: #0d1117;
-  border: 1px solid #30363d;
+  border-color: #30363d;
   color: #e6edf3;
 }
-html[data-theme="dark"] .trial .leaf .mascot-say,
+html[data-theme="dark"] .trial .leaf .mascot-meta,
 html[data-theme="dark"] .trial .leaf .mascot-meta b {
   color: #e6edf3;
 }

@@ -2,6 +2,7 @@ import {aliases,hotKeys,firstQuestions,groups,paths,mods} from './catalogData'
 import {BackupPanel} from './BackupPanel'
 import {CatalogPicker} from './CatalogPicker'
 import {storage} from './storage'
+import {Text} from './ui'
 import {useEffect,useMemo,useState} from 'react'
 import {ChevronRight,ArrowLeft,BookOpen,ListTree,Sun,Moon} from 'lucide-react'
 import {Normal} from './Normal'
@@ -81,7 +82,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const n=groups.findIndex(g=>g.some(([,ids])=>ids.includes(id)))
  if(n<0)return
  const old=list.find(l=>l.id===id)
- if(old){choose(n);location.href=old.url}else choose(n,id)
+ if(old&&!getKnowledgeByLesson(id)?.sections?.length){choose(n);location.href=old.url}else choose(n,id)
  }
  // 「全书总目录」收录全书课时，可能点到当前档位之外：能切档位就切，否则按 URL 直接进入
  const jump=(id:string)=>{
@@ -101,7 +102,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   return ok?{id,stage,name,sub}:null
  }).filter(Boolean) as {id:string;stage:number;name:string;sub:string}[])):[]
  return <div className="trial"><header><div className="top wrap"><div className="brand" onClick={()=>{choose(at);setSelectedModuleId(null)}} style={{cursor:'pointer'}}><Mark/>{BRAND.name}</div>{active?<button onClick={()=>choose(at)}><ArrowLeft size={16}/>返回模块</button>:<small>{todayLabel||BRAND.subtitle}</small>}<button type="button" className="theme-toggle" onClick={toggleTheme} aria-label={theme==='dark'?'切换到亮色主题':'切换到暗色主题'} title={theme==='dark'?'切换到亮色主题':'切换到暗色主题'}>{theme==='dark'?<Sun size={17}/>:<Moon size={17}/>}</button><button type="button" className="outline-open" onClick={()=>openOutline(true)} aria-haspopup="dialog"><ListTree size={17}/>全书总目录</button></div></header>
- <main>{foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button onClick={()=>choose(at)}>返回目录</button></article>:<>
+ <main>{foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button onClick={()=>choose(at)}>返回目录</button></article>:active&&getKnowledgeByLesson(active)?(()=>{const card=getKnowledgeByLesson(active)!;const old=list.find(l=>l.id===active);return <article className="leaf"><small>{(card.levels??['L1','L2','L3']).join(' / ')}　·　{card.chapter}</small><h1>{card.title}</h1><p><Text text={card.intuition}/></p>{card.sections?.length?<LessonArticle card={card} renderLab={()=>null}/>:null}{card.examItems?.length?<ExamPractice items={card.examItems}/>:null}{old&&<a className="jump" href={old.url}>打开互动图像旧版页 →</a>}<button onClick={()=>choose(at)}>返回目录</button></article>})():<>
  <HomeDashboard
   modules={modules}
   selectedModuleId={selectedModuleId}

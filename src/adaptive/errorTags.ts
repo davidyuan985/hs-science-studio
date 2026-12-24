@@ -97,6 +97,30 @@ export const CONIC_ERROR_TAGS: Record<ErrorTagId, ErrorTagMeta> = {
     description: '平移伸缩顺序混淆、辅助角象限出错、边角互化范围遗漏、锐角三角形限制忘验。',
     remedyLessonId: 'wave',
   },
+  'solid.spatial': {
+    id: 'solid.spatial',
+    subject: 'math',
+    label: '立体几何空间证明、法向量与外接球',
+    shortLabel: '立体几何',
+    description: '线面平行漏写“不在面内”、二面角锐钝判断错误、法向量算错或外接球球心定位失误。',
+    remedyLessonId: 'vecNormal',
+  },
+  'prob.model': {
+    id: 'prob.model',
+    subject: 'math',
+    label: '概率统计建模、分布列与条件概率',
+    shortLabel: '概率统计',
+    description: '排列组合重复/遗漏计数、二项与超几何混淆、条件概率分母搞错或独立/互斥混用。',
+    remedyLessonId: 'conditional',
+  },
+  'vec.algebra': {
+    id: 'vec.algebra',
+    subject: 'math',
+    label: '平面向量与复数运算',
+    shortLabel: '向量复数',
+    description: '向量夹角起点未对齐、数量积与投影混淆、复数虚部误带 i 或分母实数化符号出错。',
+    remedyLessonId: 'vector',
+  },
 }
 
 export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
@@ -139,6 +163,27 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   addition: ['trig.transform'],
   cosine: ['trig.transform'],
   area: ['trig.transform'],
+  parallel: ['solid.spatial'],
+  normal: ['solid.spatial'],
+  vecCoord: ['solid.spatial'],
+  vecNormal: ['solid.spatial'],
+  distance: ['solid.spatial'],
+  angle: ['solid.spatial'],
+  circumSphere: ['solid.spatial'],
+  dataTable: ['prob.model'],
+  classicProb: ['prob.model'],
+  counting: ['prob.model'],
+  expectVal: ['prob.model'],
+  normalDist: ['prob.model'],
+  chiSquare: ['prob.model'],
+  conditional: ['prob.model'],
+  basis: ['vec.algebra'],
+  vector: ['vec.algebra'],
+  complex: ['vec.algebra'],
+  squareI: ['vec.algebra'],
+  divideI: ['vec.algebra'],
+  main: ['func.core'],
+  transfer: ['func.core'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

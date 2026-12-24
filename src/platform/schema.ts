@@ -19,6 +19,9 @@ export type ErrorTagId =
   | 'deriv.analysis'
   | 'seq.method'
   | 'trig.transform'
+  | 'solid.spatial'
+  | 'prob.model'
+  | 'vec.algebra'
 
 export type ErrorTagMeta = {
   id: ErrorTagId

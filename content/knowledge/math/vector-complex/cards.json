@@ -1,0 +1,831 @@
+[
+  {
+    "id": "math-vec-basis",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "basis",
+    "title": "平面向量基本定理 · 两根基底撑起整个平面",
+    "chapter": "平面向量与复数 · 平面向量基本定理与共线",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\vec a=\\lambda_1\\vec e_1+\\lambda_2\\vec e_2\\quad(\\vec e_1,\\vec e_2\\text{ 不共线，系数唯一})",
+      "\\vec b\\parallel\\vec a\\ (\\vec a\\ne\\vec 0)\\iff \\exists\\lambda\\in\\mathbb R,\\ \\vec b=\\lambda\\vec a",
+      "\\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}\\ \\text{时}:\\ P\\in\\text{直线 }AB\\iff \\lambda+\\mu=1",
+      "\\lambda+\\mu=k\\ \\Rightarrow\\ P\\in l_k\\parallel AB,\\quad d(O,l_k)=|k|\\cdot d(O,AB)"
+    ],
+    "intuition": "把 \\vec e_1,\\vec e_2 想成两根歪着的坐标轴：平面里任何箭头都能沿着这两根轴各走一段凑出来，而且走法唯一；共线就是两根轴压成一根的退化情形。系数和 \\lambda+\\mu 则是“离直线 AB 有多远”的刻度：和为 1 恰好在直线 AB 上，和为 2 就落到 AB 外面那条平行线上（等和线），距离正好是两倍。",
+    "boundaries": [
+      "基底必须不共线（\\vec e_1\\ne\\vec 0,\\ \\vec e_2\\ne\\vec 0 且不同向反向），否则分解不唯一，定理失效。",
+      "系数和为 1 的结论只在“起点相同（同一个 O）+ 两个固定端点 A、B + O 不在直线 AB 上（保证分解唯一）”时使用；题目给 \\overrightarrow{AP}=x\\overrightarrow{AB}+y\\overrightarrow{AC} 这类起点不统一的式子，要先统一起点。",
+      "共线向量定理 \\vec b=\\lambda\\vec a 必须写明 \\vec a\\ne\\vec 0：零向量与任何向量都算共线，但此时 \\lambda 可能不存在或不唯一。",
+      "等和线里 d(O,l_k)=|k|d(O,AB) 的“距离比”只谈绝对值；k<0 时点在 O 的另一侧，k 的正负表示在哪一侧，不表示远近。"
+    ],
+    "commonMistakes": [
+      "看到 \\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB} 就断言三点共线，忘了检验 \\lambda+\\mu 是否等于 1。",
+      "把“系数和为 1”记成“\\lambda=\\mu”或“\\lambda\\mu=1”；也常把 \\lambda>0,\\mu>0 的“在线段内部”与“在直线上”混说。",
+      "用共线定理设 \\vec b=\\lambda\\vec a 时不检验 \\vec a=\\vec 0 的退化情形，含参题因此丢解或多解。",
+      "三点共线时忘记检查端点重合（\\lambda=0 或 \\mu=0 对应 P 与 A 或 B 重合）。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["vec.algebra"],
+    "example": {
+      "prompt": "设 O 为平面内一点，\\overrightarrow{OA}=\\vec a,\\ \\overrightarrow{OB}=\\vec b（\\vec a,\\vec b 不共线），点 P 满足 \\overrightarrow{OP}=2\\vec a+t\\vec b。若 A、B、P 三点共线，求 t 与 \\overrightarrow{AP}。",
+      "steps": [
+        "三点共线用系数和：\\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB} 且 \\lambda+\\mu=1 \\iff P 在直线 AB 上。这里 \\lambda=2,\\ \\mu=t，所以 2+t=1，得 t=-1。",
+        "代回得 \\overrightarrow{OP}=2\\vec a-\\vec b。",
+        "求 \\overrightarrow{AP}=\\overrightarrow{OP}-\\overrightarrow{OA}=(2\\vec a-\\vec b)-\\vec a=\\vec a-\\vec b=\\overrightarrow{BA}，方向确实沿直线 AB，与“共线”的结论互验一致。"
+      ],
+      "answer": "t=-1，\\overrightarrow{AP}=\\vec a-\\vec b"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 基底、共线向量与共线的向量写法",
+        "body": "平面内两个不共线的向量 \\vec e_1,\\vec e_2 叫一组基底，\\vec a=x\\vec e_1+y\\vec e_2 叫 \\vec a 关于这组基底的分解，系数 x,y 叫坐标。方向相同或相反、或至少有一个是零向量的两个向量叫共线向量（也叫平行向量）。判断共线有三种常用写法：成比例式 \\vec b=\\lambda\\vec a、同一终点式 \\overrightarrow{AB}\\parallel\\overrightarrow{AC}，以及系数和式 \\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}。",
+        "formulas": [
+          "\\vec a=x\\vec e_1+y\\vec e_2\\quad(\\vec e_1,\\vec e_2\\text{ 不共线})",
+          "\\vec b\\parallel\\vec a\\ (\\vec a\\ne\\vec 0)\\iff \\vec b=\\lambda\\vec a",
+          "\\overrightarrow{AB}=x\\vec e_1+y\\vec e_2,\\ \\overrightarrow{AC}=x'\\vec e_1+y'\\vec e_2\\ \\Rightarrow\\ (\\overrightarrow{AB}\\parallel\\overrightarrow{AC}\\iff xy'-x'y=0)"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 平面向量基本定理与共线向量定理",
+        "condition": "设 \\vec e_1,\\vec e_2 是平面内两个不共线的向量，\\vec a 是该平面内任一向量；另设 \\vec a\\ne\\vec 0。",
+        "conclusion": "存在唯一的一对实数 \\lambda_1,\\lambda_2，使 \\vec a=\\lambda_1\\vec e_1+\\lambda_2\\vec e_2；唯一性完全依赖“\\vec e_1,\\vec e_2 不共线”。共线向量定理：\\vec b\\parallel\\vec a\\iff 存在唯一实数 \\lambda 使 \\vec b=\\lambda\\vec a。",
+        "proof": "存在性：取一点 O，作 \\overrightarrow{OA}=\\vec e_1,\\ \\overrightarrow{OB}=\\vec e_2,\\ \\overrightarrow{OP}=\\vec a。过 P 作 OB 的平行线交直线 OA 于 M，过 P 作 OA 的平行线交直线 OB 于 N，则四边形 OMPN 是平行四边形，\\overrightarrow{OP}=\\overrightarrow{OM}+\\overrightarrow{ON}；又 \\overrightarrow{OM}\\parallel\\vec e_1,\\ \\overrightarrow{ON}\\parallel\\vec e_2，由共线可写成 \\overrightarrow{OM}=\\lambda_1\\vec e_1,\\ \\overrightarrow{ON}=\\lambda_2\\vec e_2，即得分解。唯一性：若 \\lambda_1\\vec e_1+\\lambda_2\\vec e_2=\\lambda_1'\\vec e_1+\\lambda_2'\\vec e_2，则 (\\lambda_1-\\lambda_1')\\vec e_1=-(\\lambda_2-\\lambda_2')\\vec e_2；若某个系数不为 0，就能把 \\vec e_1 用 \\vec e_2 线性表示，与不共线矛盾，故两个差都为 0。共线定理：若 \\vec b=\\lambda\\vec a（\\lambda\\ne 0），则 \\vec b 与 \\vec a 同向或反向，共线；\\lambda=0 时 \\vec b=\\vec 0 也共线。反之若 \\vec b\\parallel\\vec a\\ne\\vec 0，同向取 \\lambda=|\\vec b|/|\\vec a|、反向取 -|\\vec b|/|\\vec a|，\\vec b=\\vec 0 时取 \\lambda=0，唯一性由“\\vec a\\ne\\vec 0 时 (\\lambda-\\lambda')\\vec a=\\vec 0\\Rightarrow\\lambda=\\lambda'”得到。",
+        "formulas": [
+          "\\vec a=\\lambda_1\\vec e_1+\\lambda_2\\vec e_2",
+          "\\vec b\\parallel\\vec a\\ (\\vec a\\ne\\vec 0)\\iff \\vec b=\\lambda\\vec a"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 三点共线：系数和为 1",
+        "condition": "设 O 为平面内一点，A、B 是平面内两个不同点且 O 不在直线 AB 上，点 P 满足 \\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}。",
+        "conclusion": "P、A、B 三点共线 \\iff \\lambda+\\mu=1。再加正负约束：\\lambda>0,\\ \\mu>0,\\ \\lambda+\\mu=1 \\iff P 在线段 AB 内部（不含端点）；\\mu=0 \\iff P=A，\\lambda=0 \\iff P=B。",
+        "proof": "先看充分性：若 \\lambda+\\mu=1，则 1-\\lambda=\\mu，于是 \\overrightarrow{AP}=\\overrightarrow{OP}-\\overrightarrow{OA}=(\\lambda-1)\\overrightarrow{OA}+\\mu\\overrightarrow{OB}=-\\mu\\overrightarrow{OA}+\\mu\\overrightarrow{OB}=\\mu(\\overrightarrow{OB}-\\overrightarrow{OA})=\\mu\\overrightarrow{AB}，即 \\overrightarrow{AP}\\parallel\\overrightarrow{AB}，两向量又有公共点 A，所以 P 在直线 AB 上。必要性：若 P 在直线 AB 上，设 \\overrightarrow{AP}=t\\overrightarrow{AB}=t\\overrightarrow{OB}-t\\overrightarrow{OA}，则 \\overrightarrow{OP}=\\overrightarrow{OA}+t\\overrightarrow{OB}-t\\overrightarrow{OA}=(1-t)\\overrightarrow{OA}+t\\overrightarrow{OB}，系数之和 (1-t)+t=1。线段内部：由 \\overrightarrow{AP}=t\\overrightarrow{AB} 得 \\overrightarrow{OP}=\\overrightarrow{OA}+t(\\overrightarrow{OB}-\\overrightarrow{OA})=(1-t)\\overrightarrow{OA}+t\\overrightarrow{OB}，比较系数得 \\lambda=1-t,\\ \\mu=t，故 P 在线段 AB 内部 \\iff 0<t<1 \\iff \\lambda>0 \\text{ 且 } \\mu>0（此时自动满足 \\lambda+\\mu=1）。",
+        "formulas": [
+          "\\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB},\\ A,B,P\\text{ 共线}\\iff \\lambda+\\mu=1"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 等和线：系数和是“离 AB 有几倍远”的刻度",
+        "condition": "设 O 不在直线 AB 上，P 满足 \\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}，记 k=\\lambda+\\mu。",
+        "conclusion": "固定 k 时，所有这样的点 P 落在一条与 AB 平行的定直线 l_k 上（k=1 就是直线 AB 本身，k=0 是过 O 且平行于 AB 的直线），称 l_k 为等和线；且 d(O,l_k)=|k|\\cdot d(O,AB)。k>0 时 l_k 与直线 AB 在 O 的同侧，k<0 时 l_k 在 O 的异侧（此时 O 夹在 l_k 与 AB 之间）。",
+        "proof": "设 \\lambda+\\mu=k\\ne 0，令 \\lambda'=\\lambda/k,\\ \\mu'=\\mu/k，则 \\lambda'+\\mu'=1，由三点共线的二级结论，点 Q=\\lambda'\\overrightarrow{OA}+\\mu'\\overrightarrow{OB} 落在直线 AB 上；而 \\overrightarrow{OP}=k(\\lambda'\\overrightarrow{OA}+\\mu'\\overrightarrow{OB})=k\\overrightarrow{OQ}，说明 P 是 Q 在以 O 为中心、比值为 k 的位似下的像。位似把整条直线 AB 映成与它平行的直线 l_k，并且每一点到 O 的距离都乘上 |k|，故 d(O,l_k)=|k|d(O,AB)；k<0 时位似比为负，像落在 O 的另一侧。k=0 时 \\mu=-\\lambda，\\overrightarrow{OP}=\\lambda(\\overrightarrow{OA}-\\overrightarrow{OB})=\\lambda\\overrightarrow{BA}，正是过 O 平行于 AB 的直线。",
+        "formulas": [
+          "\\lambda+\\mu=k\\Rightarrow P\\in l_k\\parallel AB",
+          "d(O,l_k)=|k|\\cdot d(O,AB)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 系数和不是 1 就不在直线 AB 上",
+        "claim": "若 \\overrightarrow{OP}=2\\overrightarrow{OA}-3\\overrightarrow{OB}，则 P、A、B 三点共线。",
+        "flaw": "错在把“起点相同、端点恰是 A 与 B”当成了共线的充分条件，忘了检验系数和。共线的判据是系数和等于 1，这里 2+(-3)=-1\\ne 1。",
+        "example": "取 O 为原点，A(1,0)、B(0,1)，则 P=2(1,0)-3(0,1)=(2,-3)。直线 AB 的方程是 x+y=1，而 P 满足 2+(-3)=-1\\ne 1，故 P 不在 AB 上；事实上 k=-1，P 落在与 AB 平行、位于 O 另一侧的等和线 x+y=-1 上，且 d(O,l_{-1})=|-1|\\cdot d(O,AB)。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 共线定理漏掉零向量这个前提",
+        "claim": "若 \\vec a 与 \\vec b 共线，则存在唯一实数 \\lambda 使 \\vec b=\\lambda\\vec a。",
+        "flaw": "错在忘了 \\vec a=\\vec 0 的退化情形：此时 \\lambda\\vec a 恒等于 \\vec 0，与 \\vec b 取什么无关，\\lambda 既不唯一，也可能根本不存在。",
+        "example": "取 \\vec a=\\vec 0,\\ \\vec b=\\vec 0：任意 \\lambda\\in\\mathbb R 都满足 \\vec b=\\lambda\\vec a，\\lambda 不唯一；取 \\vec a=\\vec 0,\\ \\vec b=(1,0)：零向量按定义与任何向量共线，但 \\lambda\\vec a=(0,0)\\ne(1,0)，\\lambda 不存在。所以定理必须写成 \\vec b\\parallel\\vec a\\ (\\vec a\\ne\\vec 0)。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 判共线、定系数的三步",
+        "steps": [
+          "统一起点：把要判共线的向量写成同一个起点出发的形式（如 \\overrightarrow{AB},\\overrightarrow{AC}），或把已知式整理成 \\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB}。",
+          "用判据：同一组基底下的成比例式看坐标比 xy'-x'y=0；三点共线形式看系数和 \\lambda+\\mu 是否等于 1；由 \\lambda+\\mu 的数值还能直接读出点在等和线 l_k 上的位置信息。",
+          "查退化与范围：检查零向量、端点重合（\\lambda=0 或 \\mu=0），需要判断“线段内/延长线上”时看系数正负，最后回代验算一次。"
+        ],
+        "warning": "\\lambda+\\mu=1 是“三点共线”，不是“三点在同一条已知线段上”：\\lambda,\\mu 都正才在线段内部，一正一负在延长线上，两个都负或都大于 1 会跑到 AB 之外，别把范围写错。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用基底分解表示向量",
+        "prompt": "在 \\triangle ABC 中，D 是 BC 的中点，E 是 AD 的中点，设 \\overrightarrow{AB}=\\vec a,\\ \\overrightarrow{AC}=\\vec b，用 \\vec a,\\vec b 表示 \\overrightarrow{BE}。",
+        "steps": [
+          "选基底：\\overrightarrow{AB}=\\vec a 与 \\overrightarrow{AC}=\\vec b 不共线，可以作为一组基底，之后所有向量都往这两个方向上拆。",
+          "D 是 BC 中点：\\overrightarrow{AD}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})=\\frac12\\vec a+\\frac12\\vec b。",
+          "E 是 AD 中点：\\overrightarrow{AE}=\\frac12\\overrightarrow{AD}=\\frac14\\vec a+\\frac14\\vec b。",
+          "\\overrightarrow{BE}=\\overrightarrow{AE}-\\overrightarrow{AB}=\\frac14\\vec a+\\frac14\\vec b-\\vec a=-\\frac34\\vec a+\\frac14\\vec b。"
+        ],
+        "answer": "\\overrightarrow{BE}=-\\frac34\\vec a+\\frac14\\vec b",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用等和线读系数和的几何含义",
+        "prompt": "在 \\triangle ABC 中，\\overrightarrow{AB}=\\vec a,\\ \\overrightarrow{AC}=\\vec b，点 P 满足 \\overrightarrow{AP}=\\frac13\\vec a+\\frac13\\vec b。直线 AP 交 BC 于 D，求 \\frac{AP}{AD}，并说明系数和 \\frac23 的几何含义。",
+        "steps": [
+          "以 A 为起点看等和线：A 自己对应 k=0（过 A 平行于 BC 的直线），直线 BC 上的点系数和为 1，而 P 的系数和 k=\\frac13+\\frac13=\\frac23。",
+          "求交点 D：直线 AP 上的点与 \\vec a+\\vec b（\\frac13\\vec a+\\frac13\\vec b 的方向）成比例，BC 上的点写成 \\mu\\vec a+(1-\\mu)\\vec b，两者同向要求 \\mu=1-\\mu，得 \\mu=\\frac12，即 D 是 BC 的中点，\\overrightarrow{AD}=\\frac12\\vec a+\\frac12\\vec b。",
+          "\\overrightarrow{AP}=\\frac13(\\vec a+\\vec b)=\\frac23\\cdot\\frac12(\\vec a+\\vec b)=\\frac23\\overrightarrow{AD}，所以 \\frac{AP}{AD}=\\frac23。",
+          "几何含义：k=\\frac23 说明 P 在等和线 l_{2/3} 上，d(A,l_{2/3})=\\frac23 d(A,BC)，于是 P 到 BC 的距离是 A 到 BC 距离的 1-\\frac23=\\frac13。"
+        ],
+        "answer": "\\frac{AP}{AD}=\\frac23；系数和 \\frac23 表示 P 在等和线 l_{2/3} 上，P 到 BC 的距离等于 A 到 BC 距离的 \\frac13",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-vec-basis-adapted-2025",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 重心与三点共线的系数和",
+        "level": "L3",
+        "prompt": "设 G 是 \\triangle ABC 的重心，若 \\overrightarrow{AG}=x\\overrightarrow{AB}+y\\overrightarrow{AC}，则 x+y=",
+        "options": ["$\\frac13$", "$\\frac23$", "$1$", "$\\frac43$"],
+        "answer": [1],
+        "hint": "重心在中线靠顶点一侧的三分之二处，先写成中线的形式再拆成 $\\overrightarrow{AB},\\overrightarrow{AC}$。",
+        "steps": [
+          "重心 G 在中线 AM（M 为 BC 中点）上，且 AG=\\frac23 AM，而 M 满足 \\overrightarrow{AM}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})。",
+          "所以 \\overrightarrow{AG}=\\frac23\\cdot\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})=\\frac13\\overrightarrow{AB}+\\frac13\\overrightarrow{AC}，即 x=y=\\frac13。",
+          "故 x+y=\\frac23。几何意义：G 不在边 BC 上（BC 上的点是系数和为 1 的等和线），它落在 k=\\frac23 的等和线上，到 BC 的距离是 A 到 BC 距离的 \\frac13，与重心的位置一致。"
+        ],
+        "conclusion": "选 B。系数和为 1 才在直线 BC 上，重心和的是 \\frac23，正好对应“重心到 BC 的距离是高的三分之一”。"
+      }
+    ]
+  },
+  {
+    "id": "math-vec-vector",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "vector",
+    "title": "向量数量积 · 投影、极化恒等式与最值",
+    "chapter": "平面向量与复数 · 向量数量积、投影与最值",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=x_1x_2+y_1y_2",
+      "\\vec b\\ \\text{在}\\ \\vec a\\ \\text{上的投影}=\\frac{\\vec a\\cdot\\vec b}{|\\vec a|},\\quad \\text{投影向量}=\\frac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a",
+      "\\vec a\\cdot\\vec b=\\frac{(\\vec a+\\vec b)^2-(\\vec a-\\vec b)^2}{4}",
+      "\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac14|AB|^2\\quad(M\\text{ 为 }AB\\text{ 中点})",
+      "\\cos\\theta=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}\\ (\\vec a,\\vec b\\ne\\vec 0)"
+    ],
+    "intuition": "数量积是“一条向量的长度 × 另一条在它身上的有向投影长度”：投影落在正方向取正、落在反方向取负、垂直时为 0，所以两个向量的“乘积”可能是负数。极化恒等式把点积翻译成距离：\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=PM^2-\\frac{AB^2}{4}，于是“点积的最值”就变成了“点 P 到中点 M 的距离的最值”，圆上、线段上的距离最值可以直接套用。",
+    "boundaries": [
+      "投影是有向的量：\\frac{\\vec a\\cdot\\vec b}{|\\vec a|} 可正可负可为零；“投影”是数，“投影向量”是 \\frac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a，两者不能混说。",
+      "\\vec a\\cdot\\vec b>0 只能说明夹角是锐角或 0 角（同向），判定“锐角”必须再排除同向共线。",
+      "极化恒等式的几何形式要求 M 恰为 AB 的中点，且只有 |AB| 为定值时才能把最值问题真正转成距离最值。",
+      "数量积不满足结合律（(\\vec a\\cdot\\vec b)\\vec c\\ne\\vec a(\\vec b\\cdot\\vec c)），也不满足消去律：\\vec a\\cdot\\vec b=\\vec a\\cdot\\vec c 推不出 \\vec b=\\vec c。",
+      "建系法的前提是图形里有明确的直角与已知长度（矩形、正方形、正三角形的高、已给坐标）；动点要写清参数范围，否则最值会取到不该取的位置。"
+    ],
+    "commonMistakes": [
+      "极化恒等式的符号写反：把 -\\frac14|AB|^2 写成 +\\frac14|AB|^2。",
+      "由 \\vec a\\cdot\\vec b>0 直接判锐角，漏掉同向共线的 0 角。",
+      "求 |\\vec a+\\vec b| 时直接写 |\\vec a|+|\\vec b|，忘了中间还有 2\\vec a\\cdot\\vec b，结果偏大。",
+      "建系后坐标算错：把 \\vec a\\cdot\\vec b 写成 x_1y_2+x_2y_1，或把余弦的符号处理反了。"
+    ],
+    "prerequisites": ["basis"],
+    "errorTags": ["vec.algebra"],
+    "example": {
+      "prompt": "已知 |\\vec a|=1,\\ |\\vec b|=2,\\ \\vec a\\cdot\\vec b=1，求 |\\vec a+\\vec b|、|\\vec a-\\vec b|，并由此验证极化恒等式。",
+      "steps": [
+        "先看夹角与投影：\\cos\\theta=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}=\\frac{1}{2}，故 \\theta=60^\\circ；\\vec b 在 \\vec a 上的投影为 \\frac{\\vec a\\cdot\\vec b}{|\\vec a|}=1。",
+        "|\\vec a+\\vec b|^2=\\vec a^2+2\\vec a\\cdot\\vec b+\\vec b^2=1+2+4=7，所以 |\\vec a+\\vec b|=\\sqrt7。",
+        "|\\vec a-\\vec b|^2=\\vec a^2-2\\vec a\\cdot\\vec b+\\vec b^2=1-2+4=3，所以 |\\vec a-\\vec b|=\\sqrt3。",
+        "极化恒等式验证：\\frac{(\\vec a+\\vec b)^2-(\\vec a-\\vec b)^2}{4}=\\frac{7-3}{4}=1=\\vec a\\cdot\\vec b。"
+      ],
+      "answer": "|\\vec a+\\vec b|=\\sqrt7,\\ |\\vec a-\\vec b|=\\sqrt3，且 \\frac{7-3}{4}=\\vec a\\cdot\\vec b=1"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 数量积、夹角与投影",
+        "body": "两个非零向量 \\vec a,\\vec b 的夹角 \\theta\\in[0,\\pi]，是把它们平移到同一起点后所成的角；当 \\vec a\\cdot\\vec b=0 时夹角为直角 \\theta=\\frac{\\pi}{2}。数量积定义为 \\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta，在坐标形式下 \\vec a=(x_1,y_1),\\vec b=(x_2,y_2) 时等于 x_1x_2+y_1y_2。\\vec b 在 \\vec a 方向上的投影是数 \\frac{\\vec a\\cdot\\vec b}{|\\vec a|}，对应的投影向量是 \\frac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a。零向量与任何向量的数量积为 0。",
+        "formulas": [
+          "\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=x_1x_2+y_1y_2",
+          "\\vec a\\cdot\\vec a=|\\vec a|^2,\\quad \\vec a\\perp\\vec b\\iff\\vec a\\cdot\\vec b=0",
+          "\\text{投影}=\\frac{\\vec a\\cdot\\vec b}{|\\vec a|}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 数量积的运算律与基本性质",
+        "condition": "设 \\vec a,\\vec b,\\vec c 为平面向量，\\lambda\\in\\mathbb R。",
+        "conclusion": "交换律 \\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a；对加法的分配律 (\\vec a+\\vec b)\\cdot\\vec c=\\vec a\\cdot\\vec c+\\vec b\\cdot\\vec c；数乘结合 (\\lambda\\vec a)\\cdot\\vec b=\\lambda(\\vec a\\cdot\\vec b)；|\\vec a\\cdot\\vec b|\\le|\\vec a||\\vec b|（等号当且仅当共线）。非零向量的夹角满足 \\cos\\theta=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}，由此得垂直判据 \\vec a\\perp\\vec b\\iff\\vec a\\cdot\\vec b=0。",
+        "proof": "坐标法最直接：设 \\vec a=(x_1,y_1),\\ \\vec b=(x_2,y_2),\\ \\vec c=(x_3,y_3)，则 \\vec a\\cdot\\vec b=x_1x_2+y_1y_2=x_2x_1+y_2y_1=\\vec b\\cdot\\vec a（实数乘法可交换），分配律由 \\vec a+\\vec b=(x_1+x_2,y_1+y_2) 展开即得，数乘结合由 (\\lambda x_1)x_2+(\\lambda y_1)y_2=\\lambda(x_1x_2+y_1y_2) 得到。不等式：|\\vec a\\cdot\\vec b|=|\\vec a||\\vec b||\\cos\\theta|\\le|\\vec a||\\vec b|，因为 |\\cos\\theta|\\le 1，等号当 |\\cos\\theta|=1 即 \\theta=0 或 \\pi，也就是共线时成立。垂直：\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=0 在非零向量下等价于 \\cos\\theta=0，即 \\theta=\\frac{\\pi}{2}。",
+        "formulas": [
+          "(\\vec a+\\vec b)\\cdot\\vec c=\\vec a\\cdot\\vec c+\\vec b\\cdot\\vec c",
+          "|\\vec a\\cdot\\vec b|\\le|\\vec a||\\vec b|",
+          "\\vec a\\perp\\vec b\\iff\\vec a\\cdot\\vec b=0"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 极化恒等式：把点积换成到中点的距离平方",
+        "condition": "设 \\vec a,\\vec b 为任意向量；或设 A、B 为定点，M 为线段 AB 的中点，P 为平面内任一点。",
+        "conclusion": "向量形式：\\vec a\\cdot\\vec b=\\frac{(\\vec a+\\vec b)^2-(\\vec a-\\vec b)^2}{4}=\\frac{|\\vec a+\\vec b|^2-|\\vec a-\\vec b|^2}{4}。几何形式：\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac14|AB|^2，当 |AB| 为定值时，点积只随 |PM| 变化。",
+        "proof": "向量形式：令 \\vec p=\\frac{\\vec a+\\vec b}{2},\\ \\vec q=\\frac{\\vec a-\\vec b}{2}，则 \\vec a=\\vec p+\\vec q,\\ \\vec b=\\vec p-\\vec q，于是 \\vec a\\cdot\\vec b=(\\vec p+\\vec q)\\cdot(\\vec p-\\vec q)=|\\vec p|^2-|\\vec q|^2=\\frac{(\\vec a+\\vec b)^2}{4}-\\frac{(\\vec a-\\vec b)^2}{4}。几何形式：M 为 AB 中点，则 \\overrightarrow{MA}=-\\overrightarrow{MB} 且 |\\overrightarrow{MA}|=\\frac12|AB|，拆成 \\overrightarrow{PA}=\\overrightarrow{PM}+\\overrightarrow{MA},\\ \\overrightarrow{PB}=\\overrightarrow{PM}+\\overrightarrow{MB}=\\overrightarrow{PM}-\\overrightarrow{MA}，相乘得 \\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|\\overrightarrow{PM}|^2-|\\overrightarrow{MA}|^2=|PM|^2-\\frac14|AB|^2。",
+        "formulas": [
+          "\\vec a\\cdot\\vec b=\\frac{|\\vec a+\\vec b|^2-|\\vec a-\\vec b|^2}{4}",
+          "\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac14|AB|^2"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 建系法：把几何问题翻译成坐标函数",
+        "condition": "图形中有明确的直角关系与已知长度（矩形、正方形、正三角形的高、已给坐标），或已给出垂直的两条直线作为坐标轴。",
+        "conclusion": "取互相垂直的两条直线为 x 轴、y 轴，记 \\vec i,\\vec j 为单位正交基底，任一向量 \\vec a=(x_1,y_1),\\ \\vec b=(x_2,y_2)，则 \\vec a\\cdot\\vec b=x_1x_2+y_1y_2，|\\vec a|=\\sqrt{x_1^2+y_1^2}，\\vec a\\perp\\vec b\\iff x_1x_2+y_1y_2=0。动点用参数或坐标 (t,0) 表示后，数量积化成关于 t 的二次函数或含 t 的距离式，最值问题变成配方或用距离最值处理。",
+        "proof": "由 \\vec i\\cdot\\vec i=\\vec j\\cdot\\vec j=1,\\ \\vec i\\cdot\\vec j=0，把 \\vec a=x_1\\vec i+y_1\\vec j,\\ \\vec b=x_2\\vec i+y_2\\vec j 代入并利用分配律展开：\\vec a\\cdot\\vec b=x_1x_2(\\vec i\\cdot\\vec i)+(x_1y_2+x_2y_1)(\\vec i\\cdot\\vec j)+y_1y_2(\\vec j\\cdot\\vec j)=x_1x_2+y_1y_2。取 \\vec b=\\vec a 得 |\\vec a|^2=x_1^2+y_1^2。动点坐标化后，数量积是 (t,y) 的二次式，配方即得最值；也可配合极化恒等式写成距离平方减常数，用“几何最值”判定取等位置。",
+        "formulas": [
+          "\\vec a\\cdot\\vec b=x_1x_2+y_1y_2,\\quad |\\vec a|=\\sqrt{x_1^2+y_1^2}",
+          "\\vec a\\perp\\vec b\\iff x_1x_2+y_1y_2=0"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 数量积为正不等于夹角为锐角",
+        "claim": "若 \\vec a\\cdot\\vec b>0，则 \\vec a 与 \\vec b 的夹角是锐角。",
+        "flaw": "错在漏掉 \\theta=0 这个边界。夹角范围是 [0,\\pi]，\\theta=0 时 \\cos\\theta=1>0，但 0 角不是锐角。",
+        "example": "取 \\vec a=(1,0),\\ \\vec b=(2,0)：\\vec a\\cdot\\vec b=2>0，但两向量同向，夹角为 0。正确的充要条件要写成：\\vec a,\\vec b 夹角为锐角 \\iff \\vec a\\cdot\\vec b>0 且 \\vec a,\\vec b 不同向（等价于 x_1x_2+y_1y_2>0 且 x_1y_2-x_2y_1\\ne 0）。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 极化恒等式里的点必须是中点",
+        "claim": "对任意点 P 与任意点 M，都有 \\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac14|AB|^2。",
+        "flaw": "错在把 M 当成随便一个点。推导中用了 \\overrightarrow{MA}=-\\overrightarrow{MB} 与 |\\overrightarrow{MA}|=\\frac12|AB|，只有 M 为 AB 中点时才成立。",
+        "example": "取 A(0,0),\\ B(2,0),\\ P(0,1)。左边 \\overrightarrow{PA}\\cdot\\overrightarrow{PB}=(0,-1)\\cdot(2,-1)=1。若误取 M=A(0,0)：右边 |PM|^2-\\frac14|AB|^2=1-1=0\\ne 1，不成立；换成真正的中点 M(1,0)：右边 |PM|^2-1=(1+1)-1=1，与左边相等。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求数量积最值的三步",
+        "steps": [
+          "选路：图形规则（有直角、有坐标）优先建系，写坐标算 \\vec a\\cdot\\vec b=x_1x_2+y_1y_2；出现“PA·PB”这类共端点的点积，优先用极化恒等式换成 |PM|^2-\\frac14|AB|^2。",
+          "化简：把动点用一个参数或坐标 (t,0) 表示，写出数量积的表达式（二次函数、含参距离或含三角的式子），并写清参数范围。",
+          "取最值：坐标法配方（注意范围）；极化恒等式则写成“|PM|^2-常数”，用点到线段、点到圆的最大最小距离判定：圆上动点 P 到定点的距离在 \\big||OM|-r\\big| 与 |OM|+r 之间（O 为圆心、r 为半径），线段上的动点则要先看垂足是否落在线段内。"
+        ],
+        "warning": "极化恒等式的最值完全由 |PM| 决定，所以千万别在取最值时忘记动点范围：点在线段上时最短距离是“到直线的垂距”（垂足要落在线段内）或到端点的距离，不能一律用垂距。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 投影与数量积的计算",
+        "prompt": "已知 |\\vec a|=2,\\ |\\vec b|=3,\\ \\vec a 与 \\vec b 的夹角为 120^\\circ，求 \\vec a\\cdot\\vec b、\\vec b 在 \\vec a 上的投影，以及 \\vec a\\cdot(2\\vec a-\\vec b)。",
+        "steps": [
+          "\\vec a\\cdot\\vec b=2\\times 3\\times\\cos120^\\circ=6\\times\\left(-\\frac12\\right)=-3。",
+          "\\vec b 在 \\vec a 上的投影为 \\frac{\\vec a\\cdot\\vec b}{|\\vec a|}=\\frac{-3}{2}=-\\frac32，负号表示投影落在 \\vec a 的反方向上（钝角）。",
+          "\\vec a\\cdot(2\\vec a-\\vec b)=2\\vec a^2-\\vec a\\cdot\\vec b=2\\times 4-(-3)=11。"
+        ],
+        "answer": "\\vec a\\cdot\\vec b=-3，投影为 -\\frac32，\\vec a\\cdot(2\\vec a-\\vec b)=11",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 极化恒等式求点积最小值",
+        "prompt": "正三角形 ABC 的边长为 2，P 是边 BC 上的动点（含端点），求 \\overrightarrow{PA}\\cdot\\overrightarrow{PB} 的最小值。",
+        "steps": [
+          "用极化恒等式：设 M 为 AB 的中点，则 \\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-\\frac14|AB|^2=|PM|^2-1。问题变成求 |PM| 的最小值。",
+          "建系：以 BC 为 x 轴、BC 中点为原点，得 B(-1,0),\\ C(1,0),\\ A(0,\\sqrt3)，于是 M\\left(-\\frac12,\\frac{\\sqrt3}{2}\\right)，它到直线 BC 的距离为 \\frac{\\sqrt3}{2}>0，垂足 \\left(-\\frac12,0\\right) 落在线段 BC 内。",
+          "所以 |PM|\\ge\\frac{\\sqrt3}{2}，|PM|^2\\ge\\frac34，\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\ge\\frac34-1=-\\frac14，当 P 为垂足 \\left(-\\frac12,0\\right) 时取等。",
+          "坐标复核：设 P(t,0),\\ t\\in[-1,1]，\\overrightarrow{PA}=(-t,\\sqrt3),\\ \\overrightarrow{PB}=(-1-t,0)，点积 =t(1+t)=t^2+t=\\left(t+\\frac12\\right)^2-\\frac14\\ge-\\frac14，t=-\\frac12 时取等，与几何结论一致。"
+        ],
+        "answer": "最小值为 -\\frac14，此时 P 是 BC 上横坐标为 -\\frac12 的点（到 M 的垂足）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-vec-vector-adapted-2025",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 极化恒等式配圆上动点",
+        "level": "L3",
+        "prompt": "正方形 ABCD 的边长为 2，点 P 在以 A 为圆心、1 为半径的圆上运动，则 \\overrightarrow{PB}\\cdot\\overrightarrow{PD} 的最大值为",
+        "options": ["$1+2\\sqrt2$", "$2\\sqrt2$", "$3+2\\sqrt2$", "$2$"],
+        "answer": [0],
+        "hint": "B、D 都是定点，取 BD 的中点 M 用极化恒等式，再看 P 到 M 的最远距离。",
+        "steps": [
+          "建系：A(0,0),\\ B(2,0),\\ C(2,2),\\ D(0,2)，BD 的中点 M=(1,1)，|BD|=2\\sqrt2，故 \\frac14|BD|^2=2。",
+          "极化恒等式：\\overrightarrow{PB}\\cdot\\overrightarrow{PD}=|PM|^2-\\frac14|BD|^2=|PM|^2-2。",
+          "P 在以 A 为圆心、半径为 1 的圆上，|AM|=\\sqrt{1^2+1^2}=\\sqrt2，所以 |PM|\\le|AM|+1=\\sqrt2+1（当 P 在射线 AM 上时取等），|PM|^2\\le(\\sqrt2+1)^2=3+2\\sqrt2。",
+          "故 \\overrightarrow{PB}\\cdot\\overrightarrow{PD}\\le 3+2\\sqrt2-2=1+2\\sqrt2。"
+        ],
+        "conclusion": "选 A。极化恒等式把点积换成 |PM|^2-2，圆上点到定点的最远距离就是 |AM|+r，取等位置在射线 AM 与圆的交点处。"
+      }
+    ]
+  },
+  {
+    "id": "math-vec-complex",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "complex",
+    "title": "复数概念 · 共轭、模与复平面上的圆",
+    "chapter": "平面向量与复数 · 复数概念、共轭与模",
+    "stage": 0,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "z=a+bi\\ (a,b\\in\\mathbb R),\\quad \\bar z=a-bi",
+      "|z|=\\sqrt{a^2+b^2},\\quad z\\bar z=|z|^2",
+      "z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|>0,\\ \\theta=\\arg z",
+      "|z-z_0|=r\\ (r>0)\\iff z\\text{ 的轨迹是以 }z_0\\text{ 为圆心、}r\\text{ 为半径的圆}",
+      "\\big||z_1|-|z_2|\\big|\\le|z_1\\pm z_2|\\le|z_1|+|z_2|"
+    ],
+    "intuition": "复数就是把平面上的点 (a,b) 打包成一个符号 a+bi：共轭是沿实轴翻折，模是到原点的距离，|z-z_0| 是两点间距离。认出这一层，“|z-2|=1 是什么图形”就变成“到点 (2,0) 距离为 1 的点集”，也就是圆；三角形式则是把同一个箭头写成“长度 + 方向”，为乘除的几何意义铺路。",
+    "boundaries": [
+      "|z|^2=a^2+b^2 是一个实数，z^2=(a^2-b^2)+2abi 一般还是复数；z\\bar z=|z|^2，而 \\overline{z^2}=\\bar z^2，两条不能互换。",
+      "两个复数不能比较大小（只有虚部为 0、即都是实数时才有大小）；“纯虚数”要求实部为 0 且虚部不为 0，0 不是纯虚数。",
+      "三角形式 z=r(\\cos\\theta+i\\sin\\theta) 要求 r>0，且同一个 \\theta 同时配上 \\cos 与 \\sin；辐角不唯一（相差 2\\pi 的整数倍），通常取主辐角 \\theta\\in(-\\pi,\\pi]。",
+      "|z-z_1|=|z-z_2| 表示线段 z_1z_2 的垂直平分线，不是圆；|z-z_0|=r 才是圆，|z-z_0|\\le r 是圆盘。",
+      "用三角形不等式求 |z| 最值时，取等要求 z-z_0 与 z_0 同向或反向，必须回头确认取等的点确实在题设图形上。"
+    ],
+    "commonMistakes": [
+      "把 |z|^2 写成 z^2，或把 |z_1+z_2| 直接展开成 |z_1|+|z_2|。",
+      "化轨迹时漏掉平移：|z-i|=2 应写 x^2+(y-1)^2=4，常写成 x^2+y^2=4。",
+      "三角形式里辐角取错：把 -1+i 写成 \\sqrt2\\left(\\cos\\frac\\pi4+i\\sin\\frac\\pi4\\right)，正确主辐角是 \\frac{3\\pi}4。",
+      "认为纯虚数包含 0（把 0 当作纯虚数），或认为复数可以像实数一样比大小。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["vec.algebra"],
+    "example": {
+      "prompt": "已知复数 z=2-2\\sqrt3 i。求它的实部与虚部、共轭 \\bar z、模 |z| 与三角形式，并说明它在复平面内对应的点在第几象限。",
+      "steps": [
+        "实部为 2、虚部为 -2\\sqrt3，对应点 (2,-2\\sqrt3)，在第四象限。",
+        "共轭只改虚部符号：\\bar z=2+2\\sqrt3 i。",
+        "|z|=\\sqrt{2^2+(-2\\sqrt3)^2}=\\sqrt{4+12}=4；也可用 z\\bar z=2^2+12=16 得 |z|=4。",
+        "取 \\cos\\theta=\\frac24=\\frac12,\\ \\sin\\theta=\\frac{-2\\sqrt3}{4}=-\\frac{\\sqrt3}{2}，得主辐角 \\theta=-\\frac\\pi3，所以 z=4\\left(\\cos\\left(-\\frac\\pi3\\right)+i\\sin\\left(-\\frac\\pi3\\right)\\right)。"
+      ],
+      "answer": "实部 2、虚部 -2\\sqrt3；\\bar z=2+2\\sqrt3 i；|z|=4；z=4\\left(\\cos\\left(-\\frac\\pi3\\right)+i\\sin\\left(-\\frac\\pi3\\right)\\right)；位于第四象限"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 复数、复平面、共轭与模",
+        "body": "形如 z=a+bi（a,b\\in\\mathbb R）的数叫复数，a 叫实部，b 叫虚部；b=0 时是实数，b\\ne 0 时叫虚数，a=0 且 b\\ne 0 时叫纯虚数。两个复数相等当且仅当实部、虚部分别相等。复数 z=a+bi 与复平面内的点 (a,b)、平面向量 \\overrightarrow{OZ} 一一对应。把虚部换成相反数得到的 \\bar z=a-bi 叫 z 的共轭复数，|z|=\\sqrt{a^2+b^2} 叫 z 的模（即点 (a,b) 到原点的距离）。",
+        "formulas": [
+          "z=a+bi\\ (a,b\\in\\mathbb R),\\quad \\bar z=a-bi",
+          "|z|=\\sqrt{a^2+b^2},\\quad z\\bar z=|z|^2",
+          "a+bi=c+di\\iff a=c\\text{ 且 }b=d"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 共轭与模的运算性质",
+        "condition": "设 z,z_1,z_2\\in\\mathbb C，z_2\\ne 0。",
+        "conclusion": "\\overline{z_1\\pm z_2}=\\bar z_1\\pm\\bar z_2；\\overline{z_1z_2}=\\bar z_1\\bar z_2；\\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\frac{\\bar z_1}{\\bar z_2}；\\overline{\\bar z}=z；z\\bar z=|z|^2；|z_1z_2|=|z_1||z_2|；\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}；|\\bar z|=|z|。几何上 |z_1-z_2| 等于复平面上 z_1、z_2 两点之间的距离。",
+        "proof": "取 z=a+bi，则 z\\bar z=(a+bi)(a-bi)=a^2-b^2i^2=a^2+b^2=|z|^2 为实数。加法：设 z_1=a_1+b_1i,\\ z_2=a_2+b_2i，则 \\overline{z_1+z_2}=\\overline{(a_1+a_2)+(b_1+b_2)i}=(a_1+a_2)-(b_1+b_2)i=\\bar z_1+\\bar z_2；乘法同理，\\overline{z_1z_2}=\\overline{(a_1a_2-b_1b_2)+(a_1b_2+a_2b_1)i}=(a_1a_2-b_1b_2)-(a_1b_2+a_2b_1)i，而 \\bar z_1\\bar z_2=(a_1-b_1i)(a_2-b_2i) 展开得同一式。模的乘法：|z_1z_2|^2=(z_1z_2)\\overline{(z_1z_2)}=(z_1\\bar z_1)(z_2\\bar z_2)=|z_1|^2|z_2|^2，两边开方（模非负）得 |z_1z_2|=|z_1||z_2|；商的结论由 z_1=z_2\\left(\\frac{z_1}{z_2}\\right) 取模得到。距离：|z_1-z_2|=|(a_1-a_2)+(b_1-b_2)i|=\\sqrt{(a_1-a_2)^2+(b_1-b_2)^2}，正是两点间的距离公式。",
+        "formulas": [
+          "\\overline{z_1z_2}=\\bar z_1\\bar z_2,\\quad |z_1z_2|=|z_1||z_2|",
+          "z\\bar z=|z|^2,\\quad |z_1-z_2|=\\text{两点间距离}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 复数三角形式与乘除的几何意义",
+        "condition": "设 z_1=r_1(\\cos\\theta_1+i\\sin\\theta_1),\\ z_2=r_2(\\cos\\theta_2+i\\sin\\theta_2)，其中 r_1,r_2>0。",
+        "conclusion": "z 的三角形式是 z=r(\\cos\\theta+i\\sin\\theta)，其中 r=|z| 是模、\\theta=\\arg z 是辐角；乘法：z_1z_2=r_1r_2\\big(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\big)（模相乘、角相加）；除法：\\frac{z_1}{z_2}=\\frac{r_1}{r_2}\\big(\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)\\big)（模相除、角相减）；乘方（棣莫弗）：z^n=r^n(\\cos n\\theta+i\\sin n\\theta)。",
+        "proof": "把两个三角形式直接相乘并用分配律展开：z_1z_2=r_1r_2\\big[(\\cos\\theta_1\\cos\\theta_2-\\sin\\theta_1\\sin\\theta_2)+i(\\sin\\theta_1\\cos\\theta_2+\\cos\\theta_1\\sin\\theta_2)\\big]。括号里的实部正是 \\cos(\\theta_1+\\theta_2) 的展开式，虚部正是 \\sin(\\theta_1+\\theta_2) 的展开式（正弦和角公式），于是 z_1z_2=r_1r_2\\big(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\big)，几何含义就是“长度相乘、方向角相加”。除法：先算 \\frac{1}{z_2}=\\frac{\\bar z_2}{|z_2|^2}=\\frac{r_2(\\cos\\theta_2-i\\sin\\theta_2)}{r_2^2}=\\frac{1}{r_2}\\big(\\cos(-\\theta_2)+i\\sin(-\\theta_2)\\big)，再用乘法结论得模除、角减。乘方对 n 用数学归纳法：n=1 显然；若对 n 成立，则 z^{n+1}=z^n\\cdot z=r^nr\\big(\\cos(n\\theta+\\theta)+i\\sin(n\\theta+\\theta)\\big)。",
+        "formulas": [
+          "z=r(\\cos\\theta+i\\sin\\theta)",
+          "r_1(\\cos\\theta_1+i\\sin\\theta_1)\\cdot r_2(\\cos\\theta_2+i\\sin\\theta_2)=r_1r_2(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2))",
+          "z^n=r^n(\\cos n\\theta+i\\sin n\\theta)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 轨迹圆、圆盘与垂直平分线（模的几何翻译）",
+        "condition": "设 z\\in\\mathbb C，z_0,z_1,z_2 为固定复数（z_1\\ne z_2），r>0。",
+        "conclusion": "|z-z_0|=r \\iff 以 z_0 对应点为圆心、r 为半径的圆；|z-z_0|\\le r \\iff 该圆的内部连同圆周（圆盘）；|z-z_1|=|z-z_2| \\iff 线段 z_1z_2 的垂直平分线；|z-z_0|=|z| \\iff 原点到 z_0 连线的中垂线。配合三角形不等式，若 z 在圆 |z-z_0|=r 上，则 |z| 的最大值为 |z_0|+r、最小值为 \\big||z_0|-r\\big|。",
+        "proof": "设 z=x+yi,\\ z_0=a+bi，则 z-z_0=(x-a)+(y-b)i，|z-z_0|=\\sqrt{(x-a)^2+(y-b)^2}。两边平方：|z-z_0|=r\\iff(x-a)^2+(y-b)^2=r^2，正是圆的标准方程；取 \\le 得圆盘。|z-z_1|=|z-z_2| 平方后得到 (x-a_1)^2+(y-b_1)^2=(x-a_2)^2+(y-b_2)^2，二次项 x^2,y^2 全部抵消，剩下的是关于 x,y 的一次方程，即一条直线；由定义“到两定点距离相等”，它就是线段 z_1z_2 的垂直平分线。最值：|z|=|(z-z_0)+z_0|\\le|z-z_0|+|z_0|=r+|z_0|，当 z-z_0 与 z_0 同向且模为 r 时取等；同理 |z|=|z_0+(z-z_0)|\\ge\\big||z_0|-|z-z_0|\\big|=\\big||z_0|-r\\big|，反向时取等。",
+        "formulas": [
+          "|z-z_0|=r\\iff (x-a)^2+(y-b)^2=r^2",
+          "|z-z_1|=|z-z_2|\\iff \\text{线段 }z_1z_2\\text{ 的垂直平分线}",
+          "z\\text{ 在圆 }|z-z_0|=r\\text{ 上}:\\ |z|_{\\max}=|z_0|+r,\\ |z|_{\\min}=\\big||z_0|-r\\big|"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · |z|^2 不是 z^2",
+        "claim": "对任意复数 z，都有 |z|^2=z^2。",
+        "flaw": "错在把“模的平方”当成“复数的平方”。|z|^2=z\\bar z 用的是一对共轭相乘（实数），而 z^2=z\\cdot z 一般还是复数。",
+        "example": "取 z=1+i：|z|^2=1^2+1^2=2，而 z^2=(1+i)^2=2i，2\\ne 2i。只有当 z 是实数时才有 z^2=|z|^2；对一切复数成立的是 z\\bar z=|z|^2。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 到两定点距离相等不是圆",
+        "claim": "方程 |z-1|=|z-i| 在复平面内表示一个圆。",
+        "flaw": "错在把“两个距离相等”读成“距离为定值”。到两个定点距离相等的点集是这两点连线的垂直平分线，只有距离等于定值才是圆。",
+        "example": "设 z=x+yi 代入：\\sqrt{(x-1)^2+y^2}=\\sqrt{x^2+(y-1)^2}，平方展开得 x^2-2x+1+y^2=x^2+y^2-2y+1，即 x=y，是一条直线（(1,0) 与 (0,1) 两点连线的中垂线）。若条件改成 |z-i|=1，才是以 (0,1) 为圆心、1 为半径的圆。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 复平面轨迹与模最值的三步",
+        "steps": [
+          "设代数形式：令 z=x+yi（x,y\\in\\mathbb R），把条件全翻译成 x,y 的语言（|z|=\\sqrt{x^2+y^2}，|z-z_0| 写成两点距离）。",
+          "识别图形：|z-z_0|=r 是圆、|z-z_0|\\le r 是圆盘、|z-z_1|=|z-z_2| 是垂直平分线；条件里出现多个模就看是不是“到定点距离 = 定值”。",
+          "算最值并验证取等：用 \\big||z|-|z_0|\\big|\\le|z-z_0|\\le|z|+|z_0|，或直接用几何（圆上到原点最远/最近的点在圆心与原点连线的延长线上），最后确认取等点确实满足原条件。"
+        ],
+        "warning": "三角形式里的 \\theta 必须同时满足 \\cos\\theta=\\frac a{|z|} 与 \\sin\\theta=\\frac b{|z|} 两个等式：只用 \\tan\\theta 定角会丢掉象限信息，务必结合点 (a,b) 所在象限选主辐角。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 共轭与模的运算性质",
+        "prompt": "已知 z_1=1+2i,\\ z_2=3-i，求 |z_1+z_2|、|z_1z_2| 与 \\overline{z_1z_2}，并用 |z_1||z_2| 校验。",
+        "steps": [
+          "z_1+z_2=4+i，|z_1+z_2|=\\sqrt{16+1}=\\sqrt{17}。",
+          "z_1z_2=(1+2i)(3-i)=3-i+6i-2i^2=3+5i+2=5+5i，故 |z_1z_2|=\\sqrt{25+25}=5\\sqrt2。",
+          "共轭：\\overline{z_1z_2}=5-5i，也等于 \\bar z_1\\bar z_2=(1-2i)(3+i)=3+i-6i-2i^2=5-5i，一致。",
+          "校验：|z_1||z_2|=\\sqrt5\\cdot\\sqrt{10}=\\sqrt{50}=5\\sqrt2=|z_1z_2|，与模的乘法性质相符。"
+        ],
+        "answer": "|z_1+z_2|=\\sqrt{17},\\ |z_1z_2|=5\\sqrt2,\\ \\overline{z_1z_2}=5-5i",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 轨迹圆与 |z| 的最值",
+        "prompt": "已知复数 z 满足 |z-3+4i|=2，求 z 对应的轨迹，以及 |z| 的最大值与最小值。",
+        "steps": [
+          "把条件改写成标准形式 |z-(3-4i)|=2，所以轨迹是以 z_0=3-4i 对应的点 (3,-4) 为圆心、2 为半径的圆。",
+          "圆心到原点距离 |z_0|=\\sqrt{9+16}=5>2，原点在圆外。",
+          "最大值：|z|=|(z-z_0)+z_0|\\le|z-z_0|+|z_0|=2+5=7，当 z-z_0 与 z_0 同向（z 取圆心到原点方向上的交点）时取等。",
+          "最小值：|z|\\ge\\big||z_0|-|z-z_0|\\big|=5-2=3，当 z-z_0 指向原点一侧时取等。"
+        ],
+        "answer": "轨迹为以 (3,-4) 为圆心、2 为半径的圆；|z|_{\\max}=7,\\ |z|_{\\min}=3",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-vec-complex-adapted-2025",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 轨迹圆上 |z| 的最大值",
+        "level": "L3",
+        "prompt": "已知复数 z 满足 |z-1-i|=1，则 |z| 的最大值为",
+        "options": ["$\\sqrt2-1$", "$\\sqrt2$", "$\\sqrt2+1$", "$2$"],
+        "answer": [2],
+        "hint": "先认出条件表示一个圆，再用 |z|=|(z-z_0)+z_0|\\le|z-z_0|+|z_0|。",
+        "steps": [
+          "条件 |z-(1+i)|=1 表示以 (1,1) 为圆心、1 为半径的圆，圆心到原点距离 |1+i|=\\sqrt2。",
+          "三角形不等式：|z|=|(z-(1+i))+(1+i)|\\le|z-(1+i)|+|1+i|=1+\\sqrt2。",
+          "取等条件：z-(1+i) 与 1+i 同向且模为 1，即 z=(1+i)\\left(1+\\frac{1}{\\sqrt2}\\right)，这个点在圆上，故最大值确实能取到。",
+          "所以 |z|_{\\max}=\\sqrt2+1（同时可得 |z|_{\\min}=\\sqrt2-1）。"
+        ],
+        "conclusion": "选 C。圆心到原点的距离 \\sqrt2 加上半径 1 就是最远距离；漏掉三角形不等式而直接用 |z|=1 会误选 B。"
+      }
+    ]
+  },
+  {
+    "id": "math-vec-squareI",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "squareI",
+    "title": "复数乘法 · i 的周期与旋转 90°",
+    "chapter": "平面向量与复数 · 复数乘法与 i 的周期性",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "i^2=-1,\\quad i^3=-i,\\quad i^4=1,\\quad i^{4k+r}=i^r\\ (k\\in\\mathbb Z,\\ r\\in\\{0,1,2,3\\})",
+      "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
+      "(1+i)^2=2i,\\quad (1-i)^2=-2i,\\quad \\frac{1+i}{1-i}=i,\\quad \\frac1i=-i",
+      "i\\cdot(a+bi)=-b+ai\\quad(\\text{绕原点逆时针旋转 }90^\\circ,\\ \\text{长度不变})",
+      "r_1(\\cos\\theta_1+i\\sin\\theta_1)\\cdot r_2(\\cos\\theta_2+i\\sin\\theta_2)=r_1r_2\\big(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\big)"
+    ],
+    "intuition": "把 i 当成“逆时针转 90° 的开关”：乘一次 i 转 90°，乘两次 i^2=-1 就是转 180°（方向反过来），乘四次 i^4=1 转满 360° 回到原位——这就是 i 的周期性的几何来源。一般的复数乘法 = 长度相乘 + 角度相加：乘 (1+i) 就是“转 45° 并把长度拉长 \\sqrt2 倍”，所以 (1+i)^2 恰好转 180°、长度加倍，正好是 2i。",
+    "boundaries": [
+      "i^{4k+r}=i^r 中的 r 取 0,1,2,3 里的余数，k 为整数；指数很大时先算指数除以 4 的余数，不是除以 2。",
+      "乘 i 是逆时针 90°、乘 -i 是顺时针 90°、乘 -1 是旋转 180°；乘 (1+i) 是转 45° 并伸长 \\sqrt2 倍，不能当成 90°。",
+      "复数的平方要按多项式展开：(a+bi)^2=a^2-b^2+2abi，不是 a^2+b^2；只有实数才满足 z^2=|z|^2，对一般的复数成立的是 z\\bar z=|z|^2。",
+      "“乘 i 等于旋转 90°”只适用于绕原点旋转；绕其他点旋转要先平移、再旋转、再平移回去。",
+      "复数满足交换律、结合律与对加法的分配律，但复数之间不能比大小（只有虚部都为 0 的实数情形才可以）。"
+    ],
+    "commonMistakes": [
+      "把 i^2 写成 1，或把 (1+i)^2 算成 1+i^2=0（丢掉中间的交叉项 2i）。",
+      "把 (1-i)^2 也算成 2i（符号搞反：应为 -2i）。",
+      "求 i^{2025} 时用错周期：2025=4\\times 506+1，结果是 i，不是 -1 或 1。",
+      "把乘 (1+i) 说成“旋转 90°”，或把旋转 90° 说成“乘 1+i”。"
+    ],
+    "prerequisites": ["complex"],
+    "errorTags": ["vec.algebra"],
+    "example": {
+      "prompt": "计算 (1+i)^{2025}，并说明结果对应的点在复平面内的位置。",
+      "steps": [
+        "熟悉 (1+i)^2=1+2i+i^2=2i，于是 (1+i)^{2024}=\\big((1+i)^2\\big)^{1012}=(2i)^{1012}=2^{1012}i^{1012}。",
+        "用周期降幂：1012=4\\times 253，故 i^{1012}=i^{4\\times 253}=\\big(i^4\\big)^{253}=1。",
+        "所以 (1+i)^{2025}=(1+i)^{2024}\\cdot(1+i)=2^{1012}(1+i)。",
+        "对应的点为 (2^{1012},2^{1012})，在第一象限的直线 y=x 上；用模校验 |(1+i)^{2025}|=(\\sqrt2)^{2025}=2^{1012}\\sqrt2=2^{1012}|1+i|，一致。"
+      ],
+      "answer": "(1+i)^{2025}=2^{1012}(1+i)，对应点在第一象限的直线 y=x 上"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 复数乘法与 i 的幂",
+        "body": "规定 (a+bi)(c+di)=(ac-bd)+(ad+bc)i，也就是按多项式展开后把 i^2 换成 -1。由此得到 i 的幂周期：i^1=i,\\ i^2=-1,\\ i^3=-i,\\ i^4=1，之后每 4 次循环一次，即 i^{4k+r}=i^r。记 z=r(\\cos\\theta+i\\sin\\theta) 为三角形式，则乘法表现为“模相乘、辐角相加”：z_1z_2=r_1r_2\\big(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\big)。特别地，乘 i 就是把点绕原点逆时针旋转 90°。",
+        "formulas": [
+          "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
+          "i^{4k+r}=i^r\\ (k\\in\\mathbb Z,\\ r\\in\\{0,1,2,3\\})",
+          "i(\\cos\\theta+i\\sin\\theta)=\\cos\\left(\\theta+\\frac\\pi2\\right)+i\\sin\\left(\\theta+\\frac\\pi2\\right)"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 复数乘法的运算律与几何意义",
+        "condition": "设 z_1,z_2,z_3\\in\\mathbb C。",
+        "conclusion": "交换律 z_1z_2=z_2z_1；结合律 (z_1z_2)z_3=z_1(z_2z_3)；对加法的分配律 z_1(z_2+z_3)=z_1z_2+z_1z_3；1 是单位元。几何意义：z_1z_2 的模为 |z_1||z_2|、辐角为 \\arg z_1+\\arg z_2（差 2\\pi 的整数倍），即“先伸缩再旋转”。由此 \\overline{z_1z_2}=\\bar z_1\\bar z_2，且 |z_1z_2|=|z_1||z_2|。",
+        "proof": "运算律把 z=a+bi 逐项展开即可验证，例如交换律：(a_1+b_1i)(a_2+b_2i)=(a_1a_2-b_1b_2)+(a_1b_2+a_2b_1)i，交换下标 1、2 后两括号都不变（实数的乘法交换）。几何意义：设 z_j=r_j(\\cos\\theta_j+i\\sin\\theta_j)，展开乘积并用和角公式得 z_1z_2=r_1r_2\\big(\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\big)，所以 |z_1z_2|=r_1r_2=|z_1||z_2|，辐角为 \\theta_1+\\theta_2。交换律在几何上就是“角度相加与长度相乘都可换序”：先转再拉长与先拉长再转，落到同一个点。",
+        "formulas": [
+          "|z_1z_2|=|z_1||z_2|,\\quad \\arg(z_1z_2)=\\arg z_1+\\arg z_2",
+          "z_1(z_2+z_3)=z_1z_2+z_1z_3"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 常用必背速算式：(1\\pm i)^2=\\pm 2i 与 i 的降幂",
+        "condition": "设 n\\in\\mathbb N^*，z 为复数。",
+        "conclusion": "(1+i)^2=2i，\\ (1-i)^2=-2i；\\frac{1+i}{1-i}=i，\\ \\frac{1-i}{1+i}=-i；\\frac1i=-i，\\ \\frac{1}{1+i}=\\frac{1-i}{2}。高次幂：\\big((1\\pm i)^2\\big)^n=(\\pm 2i)^n=(\\pm 2)^n i^n，指数一次砍半，再用 i 的周期定符号；i^{4k+r}=i^r。",
+        "proof": "(1+i)^2=1+2i+i^2=1+2i-1=2i；把 i 换成 -i 得 (1-i)^2=1-2i+i^2=-2i。商的化简：\\frac{1+i}{1-i}=\\frac{(1+i)^2}{(1-i)(1+i)}=\\frac{2i}{2}=i，\\frac{1-i}{1+i}=\\frac{(1-i)^2}{2}=\\frac{-2i}{2}=-i。倒数：\\frac1i=\\frac{1\\cdot(-i)}{i\\cdot(-i)}=\\frac{-i}{1}=-i，\\frac{1}{1+i}=\\frac{1-i}{(1+i)(1-i)}=\\frac{1-i}{2}。降幂：由 (1\\pm i)^2=\\pm 2i，得 (1+i)^{2n}=(2i)^n=2^n i^n，再按 n 除以 4 的余数定 i^n 的值。",
+        "formulas": [
+          "(1+i)^2=2i,\\quad (1-i)^2=-2i",
+          "\\frac{1+i}{1-i}=i,\\quad \\frac1i=-i",
+          "(1+i)^{2n}=2^n i^n"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 乘 i 就是绕原点逆时针旋转 90°",
+        "condition": "设 z=x+yi（x,y\\in\\mathbb R），对应点 Z(x,y)；O 为原点。",
+        "conclusion": "iz=-y+xi，对应点 (-y,x)：绕原点逆时针旋转 90° 且长度不变（|iz|=|z|）。类似地 -iz 是顺时针 90°，-z 是旋转 180°，\\frac{z}{i}=-iz 也是顺时针 90°。一般地，乘 z_0=r_0(\\cos\\theta_0+i\\sin\\theta_0) 的效果是：绕原点逆时针转 \\theta_0、长度乘 r_0；乘 (1+i) 就是转 45° 并放大 \\sqrt2 倍。绕点 A（对应复数 a）旋转 90° 的公式是 z\\mapsto a+i(z-a)。",
+        "proof": "直接乘开：iz=i(x+yi)=xi+yi^2=-y+xi，所以点 (x,y) 被送到 (-y,x)。与原向量作内积：(-y,x)\\cdot(x,y)=-xy+xy=0，故两向量垂直；模：|iz|=\\sqrt{y^2+x^2}=|z|，长度不变。方向用特殊值定：z=1 时 iz=i，把 (1,0) 送到 (0,1)，是逆时针 90°，所以对所有 z 都是逆时针 90°（旋转角与 z 无关）。三角形式同上：iz=r\\big(\\cos(\\theta+\\frac\\pi2)+i\\sin(\\theta+\\frac\\pi2)\\big)。乘 (1+i)：|1+i|=\\sqrt2,\\ \\arg(1+i)=\\frac\\pi4，由乘法几何意义得“转 45° 并放大 \\sqrt2 倍”。绕 A 旋转：先平移把 A 移到原点（z-a），旋转 90°（i(z-a)），再平移回去（+a）。",
+        "formulas": [
+          "iz=-y+xi,\\quad (x,y)\\mapsto(-y,x)",
+          "|iz|=|z|,\\quad iz\\perp z",
+          "z\\mapsto a+i(z-a)\\ (\\text{绕 }A\\text{ 逆时针 }90^\\circ)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 复数平方不是模的平方",
+        "claim": "对任意 a,b\\in\\mathbb R，有 (a+bi)^2=a^2+b^2。",
+        "flaw": "错在用完全平方把中间项丢了，也混淆了“复数的平方”和“模的平方”。正确展开是 a^2-b^2+2abi。",
+        "example": "取 a=b=1：(1+i)^2=1+2i+i^2=2i，而 a^2+b^2=2，两者并不相等（2i 是虚数、2 是实数）。虽然它们的模确实相等（|2i|=2），但“模相等”不等于“复数相等”，不能写成 (1+i)^2=2。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 乘 (1+i) 不是旋转 90°",
+        "claim": "复数乘法中，乘 (1+i) 相当于把点绕原点逆时针旋转 90°。",
+        "flaw": "错在把 1+i 当成单位复数 i。转 90° 的“开关”是 i（模 1、辐角 90°）；1+i 的模是 \\sqrt2、辐角是 45°，它对应“转 45° 并放大 \\sqrt2 倍”。",
+        "example": "取 z=1：i\\cdot 1=i，对应点从 (1,0) 到 (0,1)，恰好逆时针 90° 且长度不变；而 (1+i)\\cdot 1=1+i，对应点从 (1,0) 到 (1,1)，方向只转了 45°，长度从 1 变成 \\sqrt2。要转 90° 必须乘 i 或 -i。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 复数乘方与旋转的三步",
+        "steps": [
+          "先化简底数：底数是 i、-i、1\\pm i 或能写成三角形式时先化简，用 (1+i)^2=2i 这样的一步把指数砍半。",
+          "再用周期降幂：i^{4k+r}=i^r，把指数按除以 4 的余数归类；系数（如 2^n）与 i 的幂分开算，最后合起来。",
+          "最后校验：用 |z^n|=|z|^n 检查结果的模，用“乘 i 转 90°、乘 (1+i) 转 45° 且放大 \\sqrt2 倍”检查辐角，两条都对才算算对。"
+        ],
+        "warning": "(1\\pm i)^2 的符号是最容易掉分的地方：底数是 1+i 得 2i，底数是 1-i 得 -2i；指数砍半时那个 2^n 不能忘。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · i 的周期与旋转 90°",
+        "prompt": "计算 i^{2025}+i^{2026}+i^{2027}+i^{2028}，并求把点 z_0=3-i 绕原点逆时针旋转 90° 后对应的复数。",
+        "steps": [
+          "按除以 4 的余数降幂：2025=4\\times 506+1，故 i^{2025}=i^1=i；同理 i^{2026}=i^2=-1,\\ i^{2027}=i^3=-i,\\ i^{2028}=i^4=1。",
+          "四项相加：i+(-1)+(-i)+1=0。这不是巧合：连续四个 i 的整数次幂之和恒为 0。",
+          "旋转 90° 就是乘 i：i(3-i)=3i-i^2=1+3i，即点 (3,-1) 被送到 (1,3)。",
+          "校验：原向量 (3,-1)、像向量 (1,3) 的内积 3\\times 1+(-1)\\times 3=0，两向量垂直；模都是 \\sqrt{10}，长度没变，确实是逆时针旋转 90°。"
+        ],
+        "answer": "和为 0；旋转后对应的复数为 1+3i",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用 (1\\pm i)^2 处理高次幂",
+        "prompt": "计算 z=(1+i)^{10}+(1-i)^{10}。",
+        "steps": [
+          "(1+i)^2=2i，所以 (1+i)^{10}=\\big((1+i)^2\\big)^5=(2i)^5=2^5 i^5=32i（因为 i^5=i^{4+1}=i）。",
+          "(1-i)^2=-2i，所以 (1-i)^{10}=\\big((1-i)^2\\big)^5=(-2i)^5=(-2)^5 i^5=-32i。",
+          "相加得 z=32i-32i=0。",
+          "校验：两项互为共轭（(1-i)^{10}=\\overline{(1+i)^{10}}），一个复数和它的共轭相加，结果必为纯实部；这里实部为 0，所以和为 0。"
+        ],
+        "answer": "z=0",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-vec-squareI-adapted-2025",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · i 的周期配 (1+i)^2=2i",
+        "level": "L3",
+        "prompt": "若复数 z=i^{2025}+(1+i)^2，则 |z|=",
+        "options": ["$1$", "$2$", "$3$", "$\\sqrt5$"],
+        "answer": [2],
+        "hint": "两项分别用 i 的周期和 (1+i)^2=2i 化简，再求模。",
+        "steps": [
+          "降幂：2025=4\\times 506+1，所以 i^{2025}=i^{4\\times 506+1}=i^1=i。",
+          "(1+i)^2=1+2i+i^2=2i。",
+          "合并：z=i+2i=3i，落在虚轴上，实部 0、虚部 3。",
+          "求模：|z|=|3i|=3。"
+        ],
+        "conclusion": "选 C。两个 L3 速算式各用一次：(1+i)^2=2i 与 i^{4k+r}=i^r；写作 3i 后模就是虚部的绝对值。"
+      }
+    ]
+  },
+  {
+    "id": "math-vec-divideI",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "divideI",
+    "title": "复数除法 · 分母实数化与虚根成对",
+    "chapter": "平面向量与复数 · 复数除法与分母实数化",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\frac{z_1}{z_2}=\\frac{z_1\\bar z_2}{z_2\\bar z_2}=\\frac{z_1\\bar z_2}{|z_2|^2}\\quad(z_2\\ne 0)",
+      "\\frac{a+bi}{c+di}=\\frac{(ac+bd)+(bc-ad)i}{c^2+d^2}",
+      "\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|},\\quad \\arg\\frac{z_1}{z_2}=\\arg z_1-\\arg z_2",
+      "\\frac{1}{i}=-i,\\quad \\frac{1}{1+i}=\\frac{1-i}{2},\\quad \\frac{1+i}{1-i}=i",
+      "ax^2+bx+c=0\\ (a,b,c\\in\\mathbb R,\\ \\Delta<0)\\Rightarrow x=\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}"
+    ],
+    "intuition": "复数除法的核心动作叫“分母实数化”：分子分母同乘分母的共轭，分母变成 |z_2|^2（一个正实数），虚数单位就被赶到分子上去了——和实数里把 \\frac{1}{\\sqrt2} 有理化成 \\frac{\\sqrt2}{2} 是同一个思路。几何上除法是乘法的逆运算：长度相除、角度相减，所以 |z_1/z_2| 可以一步读出，不必先算出商。",
+    "boundaries": [
+      "分母必须非零（z_2\\ne 0）；同乘的必须是分母的共轭 \\bar z_2=c-di，而且分子分母都要乘，不能只乘分母。",
+      "\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|} 只给出模，不给出方向；要定方向还要看辐角相减。这个分配律只对乘除成立，对加法不成立：|z_1+z_2|\\ne|z_1|+|z_2|。",
+      "“虚根成对”的前提是三项系数 a,b,c 全为实数；系数含虚数时，取共轭会连方程一起改掉，共轭根不一定还是根。",
+      "实系数方程 \\Delta<0 时在实数范围内无解，但在复数范围内有一对共轭虚根，不能写“方程无解”。",
+      "共轭虚根之积 x_1x_2=\\frac ca>0，因此一对共轭虚根的实部与虚部满足 \\left(\\frac{b}{2a}\\right)^2+\\frac{-\\Delta}{4a^2}=\\frac ca，可用来快速校验。"
+    ],
+    "commonMistakes": [
+      "分子分母同乘共轭时忘给分子乘，或者把共轭写成 c+di。",
+      "把 (c+di)(c-di) 算成 c^2-d^2（正确是 c^2+d^2，因为 -d^2i^2=+d^2）。",
+      "把 \\frac1i 写成 i（正确是 -i）。",
+      "由实系数方程的一个虚根求方程时漏掉“共轭虚根也是根”，只用一个根去解 p,q 导致少一个条件。",
+      "韦达定理符号写错：x_1+x_2=-\\frac ba,\\ x_1x_2=\\frac ca（不是 -\\frac ca）。"
+    ],
+    "prerequisites": ["complex", "squareI"],
+    "errorTags": ["vec.algebra"],
+    "example": {
+      "prompt": "计算 \\frac{2+i}{1-2i}，并求它的模与共轭。",
+      "steps": [
+        "分母 1-2i\\ne 0，它的共轭是 1+2i，于是分子分母同乘 1+2i。",
+        "分子：(2+i)(1+2i)=2+4i+i+2i^2=2+5i-2=5i。",
+        "分母：(1-2i)(1+2i)=1-(2i)^2=1+4=5（用 (c+di)(c-di)=c^2+d^2 一步到位）。",
+        "所以 \\frac{2+i}{1-2i}=\\frac{5i}{5}=i，模为 |i|=1，共轭为 \\bar i=-i。"
+      ],
+      "answer": "\\frac{2+i}{1-2i}=i，模为 1，共轭为 -i"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 复数除法与分母实数化",
+        "body": "设 z_2\\ne 0，满足 z_2z=z_1 的复数 z 叫 z_1 除以 z_2 的商，记作 \\frac{z_1}{z_2}。求商的标准动作是分母实数化：分子分母同乘分母的共轭 \\bar z_2，把分母变成正实数 |z_2|^2，即 \\frac{z_1}{z_2}=\\frac{z_1\\bar z_2}{|z_2|^2}。写成代数形式 \\frac{a+bi}{c+di}=\\frac{(ac+bd)+(bc-ad)i}{c^2+d^2}，其中分母 c^2+d^2 一定是正数。",
+        "formulas": [
+          "\\frac{z_1}{z_2}=\\frac{z_1\\bar z_2}{z_2\\bar z_2}=\\frac{z_1\\bar z_2}{|z_2|^2}",
+          "\\frac{a+bi}{c+di}=\\frac{(ac+bd)+(bc-ad)i}{c^2+d^2}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 模与共轭在乘除下的分配律",
+        "condition": "设 z_1,z_2,z_3\\in\\mathbb C，z_2\\ne 0。",
+        "conclusion": "|z_1z_2|=|z_1||z_2|，\\ \\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}；\\overline{z_1z_2}=\\bar z_1\\bar z_2，\\ \\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\frac{\\bar z_1}{\\bar z_2}；又 \\left(\\frac{z_1}{z_2}\\right)\\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\left|\\frac{z_1}{z_2}\\right|^2。注意这些分配律只对乘除成立，对加减不成立。",
+        "proof": "乘法：|z_1z_2|^2=(z_1z_2)\\overline{(z_1z_2)}=(z_1\\bar z_1)(z_2\\bar z_2)=|z_1|^2|z_2|^2，两边开方（模非负）得 |z_1z_2|=|z_1||z_2|。除法：由 z_1=z_2\\cdot\\frac{z_1}{z_2} 两边取模，得 |z_1|=|z_2|\\left|\\frac{z_1}{z_2}\\right|，而 z_2\\ne 0 时 |z_2|>0，除过去得 \\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}。商的共轭：由 z_1=z_2\\cdot z 两边取共轭得 \\bar z_1=\\bar z_2\\bar z，故 \\bar z=\\frac{\\bar z_1}{\\bar z_2}，即 \\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\frac{\\bar z_1}{\\bar z_2}。加减不成立的反例：z_1=1,\\ z_2=-1 时 |z_1+z_2|=0\\ne 1+1。",
+        "formulas": [
+          "\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}",
+          "\\overline{\\left(\\frac{z_1}{z_2}\\right)}=\\frac{\\bar z_1}{\\bar z_2}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 模长分配律与辐角相减（三角形式的除法）",
+        "condition": "设 z_1=r_1(\\cos\\theta_1+i\\sin\\theta_1),\\ z_2=r_2(\\cos\\theta_2+i\\sin\\theta_2)，其中 r_1>0,\\ r_2>0。",
+        "conclusion": "\\frac{z_1}{z_2}=\\frac{r_1}{r_2}\\big(\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)\\big)。即商的模等于模之商 \\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}，商的辐角等于辐角之差 \\arg\\frac{z_1}{z_2}=\\arg z_1-\\arg z_2（差 2\\pi 的整数倍）。特别地 \\frac{1}{z}=\\frac{\\bar z}{|z|^2}，其模为 \\frac{1}{|z|}，辐角为 -\\arg z。",
+        "proof": "先算倒数：\\frac{1}{z_2}=\\frac{\\bar z_2}{|z_2|^2}=\\frac{r_2(\\cos\\theta_2-i\\sin\\theta_2)}{r_2^2}=\\frac{1}{r_2}\\big(\\cos(-\\theta_2)+i\\sin(-\\theta_2)\\big)，模为 \\frac{1}{r_2}、辐角为 -\\theta_2（三角形式里 \\cos 是偶函数、\\sin 是奇函数）。再与 z_1 相乘，用乘法的“模相乘、角相加”：\\frac{z_1}{z_2}=r_1\\cdot\\frac{1}{r_2}\\big(\\cos(\\theta_1+(-\\theta_2))+i\\sin(\\theta_1+(-\\theta_2))\\big)=\\frac{r_1}{r_2}\\big(\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)\\big)。于是模为 \\frac{r_1}{r_2}=\\frac{|z_1|}{|z_2|}、辐角为 \\theta_1-\\theta_2，结论得证。",
+        "formulas": [
+          "\\frac{z_1}{z_2}=\\frac{r_1}{r_2}\\big(\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)\\big)",
+          "\\frac{1}{z}=\\frac{\\bar z}{|z|^2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 实系数一元二次方程：虚根成对与韦达定理",
+        "condition": "设 a,b,c\\in\\mathbb R,\\ a\\ne 0，方程 ax^2+bx+c=0 在复数范围内的两根为 x_1,x_2。",
+        "conclusion": "若 \\Delta=b^2-4ac<0，则方程有一对共轭虚根 x_{1,2}=\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}，即 x_1=\\bar x_2；\\Delta\\ge 0 时两根为实数。无论哪种情形都有韦达定理 x_1+x_2=-\\frac ba,\\ x_1x_2=\\frac ca，且这两个值都是实数。反过来：已知一个虚根 x_0，则 \\bar x_0 是另一根，方程可写成 a(x-x_0)(x-\\bar x_0)=0。",
+        "proof": "\\Delta<0 时把 \\sqrt\\Delta 写成 i\\sqrt{|\\Delta|}=i\\sqrt{-\\Delta}，代入求根公式得 x_{1,2}=\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}：两根实部同为 -\\frac{b}{2a}、虚部互为相反数，故 x_1=\\bar x_2。韦达定理：由 ax^2+bx+c=a(x-x_1)(x-x_2)=ax^2-a(x_1+x_2)x+ax_1x_2 比较系数得 x_1+x_2=-\\frac ba,\\ x_1x_2=\\frac ca。验证虚根情形：x_1+x_2=\\frac{-b+i\\sqrt{-\\Delta}}{2a}+\\frac{-b-i\\sqrt{-\\Delta}}{2a}=-\\frac ba；x_1x_2=\\left(\\frac{-b}{2a}\\right)^2-\\left(\\frac{i\\sqrt{-\\Delta}}{2a}\\right)^2=\\frac{b^2}{4a^2}+\\frac{-\\Delta}{4a^2}=\\frac{b^2-\\Delta}{4a^2}=\\frac{4ac}{4a^2}=\\frac ca，都是实数，与“共轭虚根成对”互相印证。",
+        "formulas": [
+          "\\Delta<0:\\ x=\\frac{-b\\pm i\\sqrt{-\\Delta}}{2a}",
+          "x_1+x_2=-\\frac ba,\\quad x_1x_2=\\frac ca"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · \\Delta<0 不等于“方程没有根”",
+        "claim": "若实系数一元二次方程 x^2+bx+c=0 的判别式 \\Delta<0，则方程无解。",
+        "flaw": "错在把“无实根”写成“无解”。在复数范围内任何实系数一元二次方程都有根；\\Delta<0 时恰有一对共轭虚根。",
+        "example": "取 x^2-2x+5=0：\\Delta=4-20=-16<0，实数范围内确实没有根，但复数根是 x=\\frac{2\\pm i\\sqrt{16}}{2}=1\\pm 2i。检验：两根之和 (1+2i)+(1-2i)=2=-\\frac ba，两根之积 (1+2i)(1-2i)=1+4=5=\\frac ca，与韦达定理、虚根成对的结论都吻合。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 系数含虚数时“虚根成对”失效",
+        "claim": "只要方程里出现虚数，它的两个根也一定互为共轭。",
+        "flaw": "错在把实系数方程才成立的共轭根定理当成普遍规律。系数不是实数时，取共轭会把系数本身也改掉，得到的是另一个方程。",
+        "example": "看 x^2-ix=0：提出 x 得 x(x-i)=0，两根为 x=0 与 x=i。i 的共轭是 -i，但把 -i 代回：(-i)^2-i(-i)=-1-1=-2\\ne 0，它不是根。所以“虚根成对”必须写在“三项系数全为实数”的前提下。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 复数除法的三步",
+        "steps": [
+          "看清分母：写成 c+di 的形式并确认 c+di\\ne 0，它的共轭是 c-di（只改虚部符号）。",
+          "分子分母同乘 c-di：分母直接用 (c+di)(c-di)=c^2+d^2 一步到位，不要展开硬算；分子用分配律乘开并立刻把 i^2 换成 -1。",
+          "整理成 a+bi：实部虚部分别合并；需要模或辐角时直接用 \\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}、辐角相减，与代数结果互验。"
+        ],
+        "warning": "同乘共轭时分子分母都要乘；算完必须用 i^2=-1 收尾。分母算出 c^2-d^2 是最典型的错，正确的是 c^2+d^2（总为正，可用它自查）。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由虚根还原实系数方程",
+        "prompt": "已知实系数一元二次方程 x^2+px+q=0 的一个根是 1+2i（p,q\\in\\mathbb R），求另一个根以及 p、q 的值。",
+        "steps": [
+          "因为三项系数全是实数，虚根成对出现，所以另一个根必为共轭复数 1-2i。",
+          "韦达定理：x_1+x_2=(1+2i)+(1-2i)=2=-p，得 p=-2。",
+          "x_1x_2=(1+2i)(1-2i)=1+4=5=q，得 q=5。",
+          "校验：x^2-2x+5=0 的 \\Delta=4-20=-16<0，代入求根公式 x=\\frac{2\\pm 4i}{2}=1\\pm 2i，与题设一致。"
+        ],
+        "answer": "另一根为 1-2i；p=-2,\\ q=5",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 模长分配律求商",
+        "prompt": "已知 z_1=2\\left(\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\right),\\ z_2=\\sqrt2\\left(\\cos\\frac\\pi{12}+i\\sin\\frac\\pi{12}\\right)，求 \\frac{z_1}{z_2}（写成三角形式与代数形式）。",
+        "steps": [
+          "模：\\left|\\frac{z_1}{z_2}\\right|=\\frac{|z_1|}{|z_2|}=\\frac{2}{\\sqrt2}=\\sqrt2。",
+          "辐角：\\arg\\frac{z_1}{z_2}=\\arg z_1-\\arg z_2=\\frac\\pi3-\\frac\\pi{12}=\\frac{4\\pi-\\pi}{12}=\\frac\\pi4，已是主辐角。",
+          "所以 \\frac{z_1}{z_2}=\\sqrt2\\left(\\cos\\frac\\pi4+i\\sin\\frac\\pi4\\right)=\\sqrt2\\left(\\frac{\\sqrt2}{2}+\\frac{\\sqrt2}{2}i\\right)=1+i。",
+          "代数校验：z_2=\\frac{\\sqrt3+1}{2}+\\frac{\\sqrt3-1}{2}i，而 (1+i)z_2=\\frac{\\sqrt3+1-(\\sqrt3-1)}{2}+\\frac{\\sqrt3+1+\\sqrt3-1}{2}i=1+\\sqrt3 i=z_1，说明商确实是 1+i。"
+        ],
+        "answer": "\\frac{z_1}{z_2}=\\sqrt2\\left(\\cos\\frac\\pi4+i\\sin\\frac\\pi4\\right)=1+i",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-vec-divideI-adapted-2025",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 分母实数化配实系数方程虚根成对",
+        "level": "L3",
+        "prompt": "已知复数 z=\\frac{1+i}{1-i}，若 1+z 是关于 x 的实系数一元二次方程 x^2+px+q=0 的一个根，则 p、q 的值为",
+        "options": ["$p=-2,\\ q=2$", "$p=2,\\ q=-2$", "$p=-2,\\ q=-2$", "$p=2,\\ q=2$"],
+        "answer": [0],
+        "hint": "先把 z 分母实数化，再由实系数方程的虚根成对，用韦达定理定 p、q。",
+        "steps": [
+          "分母实数化：z=\\frac{1+i}{1-i}=\\frac{(1+i)^2}{(1-i)(1+i)}=\\frac{2i}{2}=i，所以 1+z=1+i。",
+          "系数全为实数，虚根成对：另一个根是 1+i 的共轭 1-i。",
+          "韦达定理：两根之和 (1+i)+(1-i)=2=-p，故 p=-2；两根之积 (1+i)(1-i)=1+1=2=q。",
+          "校验：方程为 x^2-2x+2=0，\\Delta=4-8=-4<0，根为 \\frac{2\\pm 2i}{2}=1\\pm i，与题设一致。"
+        ],
+        "conclusion": "选 A。两个 L3 结论连着用：分母实数化算出 z=i，再由实系数方程虚根成对配韦达定理；若误把根写成 1+i 的相反数 -1-i，p、q 的符号会全部搞反。"
+      }
+    ]
+  }
+]

@@ -32,7 +32,7 @@ function validateLocal(key:string,s:unknown){
   const parsed=JSON.parse(s)
   check(dict(parsed))
   const tier=(v:unknown)=>typeof v==='string'&&['foundation','consolidation','challenge'].includes(v)
-  const tagKey=(k:string)=>['conic.geometry','conic.setup','conic.discriminant','conic.vietaChord','conic.invariant','sets.operation','sets.inclusion','sets.logic','func.core','deriv.analysis','seq.method','trig.transform'].includes(k)
+  const tagKey=(k:string)=>['conic.geometry','conic.setup','conic.discriminant','conic.vietaChord','conic.invariant','sets.operation','sets.inclusion','sets.logic','func.core','deriv.analysis','seq.method','trig.transform','solid.spatial','prob.model','vec.algebra'].includes(k)
   for(const [k,val] of Object.entries(parsed)){
    if(k==='tierOverride')check(tier(val))
    else if(k==='lastWrongTag')check(typeof val==='string'&&tagKey(val))

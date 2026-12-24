@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "math-solid-parallel",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "parallel",
+    "title": "线面平行与面面平行 · 先在面里找条平行的线，再把两个面降级成两条交线",
+    "chapter": "立体几何 · 线面平行与面面平行的判定",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "a\\not\\subset\\alpha,\\ b\\subset\\alpha,\\ a\\parallel b \\Rightarrow a\\parallel\\alpha",
+      "a\\parallel\\alpha,\\ a\\subset\\beta,\\ \\alpha\\cap\\beta=b \\Rightarrow a\\parallel b",
+      "a\\subset\\alpha,\\ b\\subset\\alpha,\\ a\\cap b=P,\\ a\\parallel\\beta,\\ b\\parallel\\beta \\Rightarrow \\alpha\\parallel\\beta",
+      "\\alpha\\parallel\\beta,\\ a\\subset\\alpha \\Rightarrow a\\parallel\\beta",
+      "\\alpha\\parallel\\beta,\\ \\gamma\\cap\\alpha=a,\\ \\gamma\\cap\\beta=b \\Rightarrow a\\parallel b"
+    ],
+    "intuition": "线面平行说白了就是“这条线整个儿漂在平面外，一点也没扎进去”。可是“没有公共点”没法直接算，于是把它换成一件看得见的事：在平面里找一条和它平行的线。这条线九成靠三角形中位线或平行四边形的对边造出来。面面平行再往上升一级：在第一个平面里找两条相交直线，分别平行于第二个平面。整条链子是线线平行 → 线面平行 → 面面平行，反过来用性质定理就一层层往下走。",
+    "boundaries": [
+      "线面平行判定定理里的两个包含关系不能省：必须 $b\\subset\\alpha$ 且 $a\\not\\subset\\alpha$。少了 $a\\not\\subset\\alpha$，$a$ 可能整条躺在 $\\alpha$ 里。",
+      "面面平行判定必须是“两条相交直线”：两条平行直线都平行于另一个平面时，两平面照样可能相交。",
+      "线面平行不能直接推出线线平行，要先用性质定理造出辅助平面：$a\\parallel\\alpha$，$a\\subset\\beta$，$\\alpha\\cap\\beta=b$ 才有 $a\\parallel b$。",
+      "平行的传递性对平面要说清 $\\alpha\\ne\\gamma$：平行于同一个平面的两个不同平面互相平行。"
+    ],
+    "commonMistakes": [
+      "证完 $a\\parallel b$、$b\\subset\\alpha$ 就直接写 $a\\parallel\\alpha$，漏掉 $a\\not\\subset\\alpha$。",
+      "中位线取错点：在 $\\triangle PBD$ 里应该用 $BD$ 的中点（也就是平行四边形对角线的交点），而不是随手取一个中点。",
+      "面面平行判定只写两条平行线分别平行于另一平面。",
+      "从“线线平行”一步跳到“面面平行”，中间缺了线面平行的桥。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$、$F$ 分别是 $AB$、$BC$ 的中点，求证 $EF\\parallel$ 平面 $A_1C_1D$。",
+      "steps": [
+        "在 $\\triangle ABC$ 中，$E$、$F$ 分别是 $AB$、$BC$ 的中点，由中位线定理得 $EF\\parallel AC$。",
+        "正方体中 $AA_1\\parallel CC_1$ 且 $AA_1=CC_1$，故 $AA_1C_1C$ 是平行四边形，于是 $AC\\parallel A_1C_1$。",
+        "由平行的传递性得 $EF\\parallel A_1C_1$；而 $A_1C_1\\subset$ 平面 $A_1C_1D$，$EF\\not\\subset$ 平面 $A_1C_1D$（$EF$ 在底面内，平面 $A_1C_1D$ 只与底面交于过 $D$ 的直线），由线面平行判定定理得 $EF\\parallel$ 平面 $A_1C_1D$。"
+      ],
+      "answer": "$EF\\parallel$ 平面 $A_1C_1D$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 线面平行、面面平行与“没有公共点”",
+        "body": "直线 $a$ 与平面 $\\alpha$ 没有公共点时，称 $a$ 与 $\\alpha$ 平行，记作 $a\\parallel\\alpha$；两个平面 $\\alpha$、$\\beta$ 没有公共点时，称它们互相平行，记作 $\\alpha\\parallel\\beta$。核心是“没有公共点”：$a\\parallel\\alpha$ 要求 $a$ 上每一点都不在 $\\alpha$ 内，所以 $a\\subset\\alpha$ 与 $a\\parallel\\alpha$ 是两种完全不同的位置关系，不能混用。同理，一条线若与平面有且只有一个公共点，就是相交（$a\\cap\\alpha=P$）。线面关系一共三种：$a\\subset\\alpha$、$a\\cap\\alpha=P$、$a\\parallel\\alpha$，证明平行之前先确认排除前两种。",
+        "formulas": [
+          "a\\parallel\\alpha \\iff a\\cap\\alpha=\\varnothing",
+          "\\alpha\\parallel\\beta \\iff \\alpha\\cap\\beta=\\varnothing"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 线面平行判定定理与面面平行判定定理",
+        "condition": "设 $a,b$ 是两条直线，$\\alpha,\\beta$ 是两个平面。",
+        "conclusion": "线面平行判定：若 $a\\not\\subset\\alpha$，$b\\subset\\alpha$，$a\\parallel b$，则 $a\\parallel\\alpha$。面面平行判定：若 $a\\subset\\alpha$，$b\\subset\\alpha$，$a\\cap b=P$，$a\\parallel\\beta$，$b\\parallel\\beta$，则 $\\alpha\\parallel\\beta$。",
+        "proof": "线面平行判定用反证法：若 $a$ 与 $\\alpha$ 不平行，又 $a\\not\\subset\\alpha$，则 $a$ 与 $\\alpha$ 恰有一个公共点 $Q$。由 $a\\parallel b$ 知 $a$、$b$ 共面，记该平面为 $\\gamma$（$\\gamma\\ne\\alpha$，因为 $a\\subset\\gamma$ 而 $a\\not\\subset\\alpha$）。于是 $Q\\in a\\subset\\gamma$ 且 $Q\\in\\alpha$，即 $Q\\in\\gamma\\cap\\alpha$；而 $b\\subset\\alpha$ 且 $b\\subset\\gamma$，故 $\\gamma\\cap\\alpha=b$（两平面相交只有一条交线），得 $Q\\in b$，即 $a$ 与 $b$ 有公共点，与 $a\\parallel b$ 矛盾，所以 $a\\parallel\\alpha$。面面平行判定：若 $\\alpha\\cap\\beta=l$，则由 $a\\parallel\\beta$、$a\\subset\\alpha$、$\\alpha\\cap\\beta=l$ 及性质定理得 $a\\parallel l$，同理 $b\\parallel l$，于是 $a\\parallel b$，与 $a\\cap b=P$ 矛盾，故 $\\alpha\\parallel\\beta$。",
+        "formulas": [
+          "a\\not\\subset\\alpha,\\ b\\subset\\alpha,\\ a\\parallel b \\Rightarrow a\\parallel\\alpha",
+          "a\\subset\\alpha,\\ b\\subset\\alpha,\\ a\\cap b=P,\\ a\\parallel\\beta,\\ b\\parallel\\beta \\Rightarrow \\alpha\\parallel\\beta"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 平行的下行通道：性质定理（把面和线换回线线）",
+        "condition": "设 $a\\subset\\alpha$，$\\alpha\\cap\\beta=l$，$\\gamma$ 是第三个平面。",
+        "conclusion": "① 若 $a\\parallel\\beta$，则 $a\\parallel l$。② 若 $\\alpha\\parallel\\beta$，$\\gamma\\cap\\alpha=a$，$\\gamma\\cap\\beta=b$，则 $a\\parallel b$。③ 若 $\\alpha\\parallel\\beta$ 且 $a\\subset\\alpha$，则 $a\\parallel\\beta$。④ 若 $\\alpha\\ne\\gamma$ 且 $\\alpha\\parallel\\beta$、$\\beta\\parallel\\gamma$，则 $\\alpha\\parallel\\gamma$。",
+        "proof": "① $a\\parallel\\beta$ 指 $a$ 与 $\\beta$ 无公共点，而 $l\\subset\\beta$，所以 $a$ 与 $l$ 无公共点；$a$、$l$ 都在平面 $\\alpha$ 内，同一平面内不相交的两条直线平行，故 $a\\parallel l$。② $\\alpha\\parallel\\beta$ 使 $\\alpha$ 与 $\\beta$ 无公共点，而 $a\\subset\\alpha$、$b\\subset\\beta$，故 $a$、$b$ 无公共点；又 $a$、$b$ 都在 $\\gamma$ 内，所以 $a\\parallel b$。③ 由 $\\alpha\\parallel\\beta$ 得 $\\alpha\\cap\\beta=\\varnothing$，而 $a\\subset\\alpha$，故 $a$ 上每点都不在 $\\beta$ 内，即 $a\\parallel\\beta$。④ 用平面法向量一句话说清（法向量的定义见 vecNormal 卡）：两平面平行（不重合）当且仅当它们的法向量平行。由 $\\alpha\\parallel\\beta$ 得 $\\vec n_\\alpha\\parallel\\vec n_\\beta$，由 $\\gamma\\parallel\\beta$ 得 $\\vec n_\\gamma\\parallel\\vec n_\\beta$，故 $\\vec n_\\alpha\\parallel\\vec n_\\gamma$，即 $\\alpha$ 与 $\\gamma$ 平行或重合；又 $\\alpha\\ne\\gamma$，所以 $\\alpha\\parallel\\gamma$。纯几何的说法是“过平面外一点有且只有一个平面与已知平面平行”：过 $P$ 作两条分别平行于 $\\beta$ 内两条相交直线的直线，二者确定的平面平行于 $\\beta$，且换一种做法得到的必是同一张平面。",
+        "formulas": [
+          "a\\parallel\\beta,\\ a\\subset\\alpha,\\ \\alpha\\cap\\beta=l \\Rightarrow a\\parallel l",
+          "\\alpha\\parallel\\beta,\\ \\gamma\\cap\\alpha=a,\\ \\gamma\\cap\\beta=b \\Rightarrow a\\parallel b"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 平行四边形的向量判据（构造平行线的第二把工具）",
+        "condition": "设 $A,B,C,D$ 是空间中四点，且 $\\overrightarrow{AB}=\\overrightarrow{DC}$。",
+        "conclusion": "则 $A,B,C,D$ 共面，四边形 $ABCD$ 是平行四边形，从而 $\\overrightarrow{AD}=\\overrightarrow{BC}$（即 $AD\\parallel BC$ 且 $AD=BC$），并且两条对角线 $AC$、$BD$ 互相平分。写法上要盯住方向：$\\overrightarrow{AB}=\\overrightarrow{DC}$ 才是平行四边形，写成 $\\overrightarrow{AB}=\\overrightarrow{CD}$ 属于“交叉”情形，不是平行四边形。",
+        "proof": "由 $\\overrightarrow{AB}=\\overrightarrow{DC}$ 得 $\\overrightarrow{AD}=\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CD}=\\overrightarrow{DC}+\\overrightarrow{BC}+\\overrightarrow{CD}=\\overrightarrow{BC}$（最后一步用 $\\overrightarrow{DC}+\\overrightarrow{CD}=\\vec 0$）。所以 $AD$ 与 $BC$ 平行且等长，四点共面，$ABCD$ 是平行四边形。对角线的中点：$AC$ 的中点为 $\\frac{A+C}{2}$，$BD$ 的中点为 $\\frac{B+D}{2}$；由 $B-A=C-D$（即 $\\overrightarrow{AB}=\\overrightarrow{DC}$）得 $A+C=B+D$，所以两个中点重合。",
+        "formulas": [
+          "\\overrightarrow{AB}=\\overrightarrow{DC} \\Rightarrow \\overrightarrow{AD}=\\overrightarrow{BC}",
+          "\\overrightarrow{AB}=\\overrightarrow{DC} \\Rightarrow \\frac{A+C}{2}=\\frac{B+D}{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 少了 $a\\not\\subset\\alpha$，线面平行就是假的",
+        "claim": "若 $a\\parallel b$，$b\\subset\\alpha$，则 $a\\parallel\\alpha$。",
+        "flaw": "漏了 $a\\not\\subset\\alpha$。$a\\parallel b$ 只说明 $a$ 与 $b$ 没有公共点，而 $a$ 完全可能整条躺在 $\\alpha$ 内（此时它当然与 $b$ 无公共点）。",
+        "example": "在正方体 $ABCD-A_1B_1C_1D_1$ 中取 $\\alpha=$ 平面 $ABCD$、$a=AB$、$b=DC$：$AB\\parallel DC$ 且 $DC\\subset\\alpha$，但 $AB\\subset\\alpha$，正确写法是 $AB\\subset\\alpha$，不是 $AB\\parallel\\alpha$。同一图形里换成 $\\alpha=$ 平面 $A_1B_1C_1D_1$、$a=AB$、$b=A_1B_1$：此时 $AB\\not\\subset\\alpha$ 与 $b\\subset\\alpha$ 都成立，才可以下 $AB\\parallel$ 平面 $A_1B_1C_1D_1$。可见“线在内还是线在外”决定了结论能不能用。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 两条平行线都平行于另一平面，推不出面面平行",
+        "claim": "若 $a\\subset\\alpha$，$b\\subset\\alpha$，$a\\parallel\\beta$，$b\\parallel\\beta$，则 $\\alpha\\parallel\\beta$。",
+        "flaw": "缺了“两条直线相交”这一条。若 $a\\parallel b$，这两条线只锁住了平面内的一个方向，此时平面还能绕着这个方向转到与 $\\beta$ 相交。",
+        "example": "在正方体 $ABCD-A_1B_1C_1D_1$ 中取 $\\beta=$ 平面 $ABCD$，$\\alpha=$ 平面 $ADD_1A_1$。取 $a=A_1D_1$，再取 $M$、$N$ 分别为 $AA_1$、$DD_1$ 的中点，令 $b=MN$。则 $a$、$b$ 都在 $\\alpha$ 内，且都与 $\\beta$ 无公共点（$a\\parallel AD$，$b\\parallel AD$），所以 $a\\parallel\\beta$、$b\\parallel\\beta$ 都成立；但 $\\alpha\\cap\\beta=AD\\ne\\varnothing$，两平面相交。补上“$a\\cap b=P$”之后结论才成立。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 证平行的四步脚手架",
+        "steps": [
+          "翻译目标：要证 $a\\parallel\\alpha$，就在 $\\alpha$ 内点出一条候选线 $b$；要证 $\\alpha\\parallel\\beta$，就在 $\\alpha$ 内找两条相交直线分别平行于 $\\beta$。",
+          "造平行线（两条主力路径）：① 三角形中位线——取中点，得“平行 + 半长”；② 平行四边形对边——用 $\\overrightarrow{AB}=\\overrightarrow{DC}$（一组对边平行且相等）或对角线互相平分来定平行四边形。",
+          "写全条件：线面平行三件套 $b\\subset\\alpha$、$a\\not\\subset\\alpha$、$a\\parallel b$；面面平行四件套 $a\\subset\\alpha$、$b\\subset\\alpha$、$a\\cap b=P$、$a\\parallel\\beta$、$b\\parallel\\beta$。",
+          "收尾定层次：线线平行先升到线面平行，再升到面面平行；反向使用时按性质定理逐层降（$\\alpha\\parallel\\beta$ 先降成 $a\\parallel\\beta$，再降成 $a\\parallel l$）。"
+        ],
+        "warning": "最常见丢分不是算错，而是条件写不全：只写 $a\\parallel b$、$b\\subset\\alpha$ 就下 $a\\parallel\\alpha$（漏 $a\\not\\subset\\alpha$），或面面平行判定漏写 $a\\cap b=P$。另外“线在面内”这条要主动说明 $\\because a\\not\\subset\\alpha$，阅卷时这是给分点。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 四棱锥中用中位线造出线面平行",
+        "prompt": "在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是平行四边形，$E$ 是 $PD$ 的中点，求证 $PB\\parallel$ 平面 $AEC$。",
+        "steps": [
+          "取 $AC$ 的中点 $O$，连接 $EO$。因为 $ABCD$ 是平行四边形，对角线互相平分，所以 $O$ 同时也是 $BD$ 的中点。",
+          "在 $\\triangle PBD$ 中，$E$ 是 $PD$ 的中点、$O$ 是 $BD$ 的中点，所以 $EO$ 是中位线，得 $EO\\parallel PB$。",
+          "说明包含关系：$EO\\subset$ 平面 $AEC$（$E$、$O$ 都在平面 $AEC$ 内）。再说明 $PB\\not\\subset$ 平面 $AEC$：若 $PB\\subset$ 平面 $AEC$，则 $P$ 在平面 $AEC$ 内，而 $E$ 是 $PD$ 的中点，故 $D=2E-P$ 也在平面 $AEC$ 内，于是 $A,C,D$ 都在平面 $AEC$ 内，而 $A,C,D$ 不共线，平面 $AEC$ 就是底面 $ABCD$，与 $P$ 在底面外矛盾。",
+          "由线面平行判定定理得 $PB\\parallel$ 平面 $AEC$。"
+        ],
+        "answer": "$PB\\parallel$ 平面 $AEC$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-parallel-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 平行判定的条件辨析",
+        "level": "L2",
+        "prompt": "设 $m,n$ 是两条不同直线，$\\alpha,\\beta$ 是两个不同平面，则下列命题正确的是",
+        "options": [
+          "若 $m\\parallel n$，$n\\subset\\alpha$，则 $m\\parallel\\alpha$",
+          "若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$",
+          "若 $m\\subset\\alpha$，$n\\subset\\alpha$，$m\\cap n=P$，且 $m\\parallel\\beta$，$n\\parallel\\beta$，则 $\\alpha\\parallel\\beta$",
+          "若 $\\alpha\\parallel\\beta$，$m\\subset\\alpha$，$n\\subset\\beta$，则 $m\\parallel n$"
+        ],
+        "answer": [2],
+        "hint": "逐个检查“条件是否写全”：线面平行缺不缺 $m\\not\\subset\\alpha$，面面平行有没有“两条相交直线”。",
+        "steps": [
+          "A 错：漏了 $m\\not\\subset\\alpha$。正方体中取 $n=DC\\subset$ 平面 $ABCD$、$m=AB$，则 $m\\parallel n$，但 $m\\subset\\alpha$，不是 $m\\parallel\\alpha$。",
+          "B 错：两条线都平行于同一平面时，它们可以相交。正方体中 $A_1B_1$ 与 $B_1C_1$ 都与平面 $ABCD$ 没有公共点（都平行于它），但两者相交于 $B_1$。更一般地，分别在两个平行于 $\\alpha$ 的不同平面内取方向不同的两条线，它们还会异面。",
+          "C 对：这正是面面平行判定定理，$m$、$n$ 在 $\\alpha$ 内且相交，各自平行于 $\\beta$，故 $\\alpha\\parallel\\beta$。",
+          "D 错：分别在两个平行平面内的两条线可以异面（如 $A_1B_1$ 与 $BC$），不一定平行。"
+        ],
+        "conclusion": "选 C。平行类选择题的胜负手几乎都在条件完整性：见“$m\\parallel\\alpha$”先找有没有“不在面内”，见“面面平行”先找有没有“相交”。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-normal",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "normal",
+    "title": "线面垂直与面面垂直 · 一条线立起来，两个面互相撑住",
+    "chapter": "立体几何 · 线面垂直与面面垂直的判定",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "l\\perp\\alpha \\iff l\\perp a\\ \\ (\\forall a\\subset\\alpha)",
+      "m\\subset\\alpha,\\ n\\subset\\alpha,\\ m\\cap n=P,\\ l\\perp m,\\ l\\perp n \\Rightarrow l\\perp\\alpha",
+      "l\\perp\\alpha,\\ a\\subset\\alpha \\Rightarrow l\\perp a",
+      "l\\perp\\alpha,\\ l\\subset\\beta \\Rightarrow \\beta\\perp\\alpha",
+      "\\alpha\\perp\\beta,\\ \\alpha\\cap\\beta=l,\\ a\\subset\\alpha,\\ a\\perp l \\Rightarrow a\\perp\\beta",
+      "PA\\perp\\alpha\\ \\text{于}\\ A,\\ O\\in\\alpha,\\ l\\subset\\alpha:\\ l\\perp AO \\iff l\\perp PO"
+    ],
+    "intuition": "把线面垂直想成一根杆子直立在平面上：只要它能同时垂直于平面里两条相交的线，就垂直于平面里所有线——因为这两条相交直线给平面定了两个独立方向，别的方向都是它们的组合。三垂线定理则是把空间里的垂直翻译成纸面上的垂直：斜线 $PO$ 垂直于平面内一条直线，当且仅当它在这个平面内的射影 $AO$ 垂直于这条直线。于是“空间问题压到底面解决”有了正式渠道。",
+    "boundaries": [
+      "判定 $l\\perp\\alpha$ 必须垂直于平面内两条相交直线；两条平行线不够（它们只代表一个方向）。",
+      "写判定时要交代三件事：$m\\subset\\alpha$、$n\\subset\\alpha$、$m\\cap n=P$，缺一条的逻辑都不通。",
+      "三垂线定理的前提是 $PA\\perp\\alpha$（$A$ 是垂足，$AO$ 是射影、$O$ 是斜足），没落实这个前提就不能把斜线 $PO$ 与平面内的线直接比较。",
+      "面面垂直性质定理四个条件缺一不可：$\\alpha\\perp\\beta$、$\\alpha\\cap\\beta=l$、$a\\subset\\alpha$、$a\\perp l$。"
+    ],
+    "commonMistakes": [
+      "认为 $l$ 垂直于平面内“无数条”直线就垂直于该平面（那无数条可能互相平行）。",
+      "三垂线定理里把斜线 $PO$ 和射影 $AO$ 弄反，或忘了先写 $PA\\perp\\alpha$。",
+      "由 $\\alpha\\perp\\beta$ 直接断言 $\\alpha$ 内任一条直线都垂直于 $\\beta$。",
+      "面面垂直判定忘写 $l\\subset\\beta$：线不在这个平面内，得不出两面垂直。"
+    ],
+    "prerequisites": ["parallel"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，求证 $AC\\perp$ 平面 $BDD_1B_1$。",
+      "steps": [
+        "底面 $ABCD$ 是正方形，对角线互相垂直，所以 $AC\\perp BD$。",
+        "$DD_1\\perp$ 平面 $ABCD$，而 $AC\\subset$ 平面 $ABCD$，由线面垂直的性质得 $DD_1\\perp AC$。",
+        "$BD\\cap DD_1=D$，且 $BD$、$DD_1$ 都在平面 $BDD_1B_1$ 内，由线面垂直判定定理得 $AC\\perp$ 平面 $BDD_1B_1$。"
+      ],
+      "answer": "$AC\\perp$ 平面 $BDD_1B_1$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 线面垂直、射影与面面垂直",
+        "body": "如果直线 $l$ 与平面 $\\alpha$ 内的任意一条直线都垂直，就称 $l$ 与 $\\alpha$ 互相垂直，记作 $l\\perp\\alpha$，$l$ 叫做 $\\alpha$ 的垂线，交点叫垂足。从平面外一点 $P$ 向 $\\alpha$ 作垂线，垂足为 $A$，则 $A$ 是 $P$ 在 $\\alpha$ 内的射影；若 $O\\in\\alpha$ 是斜线 $PO$ 的斜足，则 $AO$ 就是斜线 $PO$ 在 $\\alpha$ 内的射影，这条 $AO$ 正是三垂线定理的主角。两个平面相交所成的二面角是直角时称两平面互相垂直，记作 $\\alpha\\perp\\beta$。注意 $l\\perp\\alpha$ 是线面关系，$l\\perp a$ 是线线关系，两者不能互相替代。",
+        "formulas": [
+          "l\\perp\\alpha \\iff l\\perp a\\ \\ (\\forall a\\subset\\alpha)",
+          "O\\in\\alpha,\\ PA\\perp\\alpha\\ \\text{于}\\ A \\Rightarrow AO\\ \\text{是斜线}\\ PO\\ \\text{在}\\ \\alpha\\ \\text{内的射影}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 线面垂直的判定与性质、面面垂直的判定与性质",
+        "condition": "设 $l,m,n$ 是直线，$\\alpha,\\beta$ 是平面。",
+        "conclusion": "判定：$m\\subset\\alpha$，$n\\subset\\alpha$，$m\\cap n=P$，$l\\perp m$，$l\\perp n \\Rightarrow l\\perp\\alpha$。性质：$l\\perp\\alpha$，$a\\subset\\alpha \\Rightarrow l\\perp a$。面面垂直判定：$l\\perp\\alpha$，$l\\subset\\beta \\Rightarrow \\beta\\perp\\alpha$。面面垂直性质：$\\alpha\\perp\\beta$，$\\alpha\\cap\\beta=l$，$a\\subset\\alpha$，$a\\perp l \\Rightarrow a\\perp\\beta$。",
+        "proof": "线面垂直判定（用向量的语言最清楚）：设 $m,n$ 的方向向量为 $\\vec u,\\vec v$，$l$ 的方向向量为 $\\vec w$。由 $l\\perp m$、$l\\perp n$ 得 $\\vec w\\cdot\\vec u=0$、$\\vec w\\cdot\\vec v=0$。因 $m\\cap n=P$，$\\vec u,\\vec v$ 不共线，平面 $\\alpha$ 内任一方向都可写成 $s\\vec u+t\\vec v$，于是 $\\vec w\\cdot(s\\vec u+t\\vec v)=0$，即 $l$ 垂直于 $\\alpha$ 内任意直线，故 $l\\perp\\alpha$。面面垂直判定：设 $l\\subset\\beta$、$l\\perp\\alpha$，在 $\\alpha$ 内过 $l$ 与 $\\alpha$ 的交点作 $a\\perp$ 交线，则 $l\\perp a$，故 $\\alpha$ 与 $\\beta$ 所成二面角的平面角为直角，即 $\\beta\\perp\\alpha$。面面垂直性质：在 $\\beta$ 内过 $a$ 与 $l$ 的交点 $Q$ 作 $b\\perp l$；由 $\\alpha\\perp\\beta$ 知二面角 $a-l-b$ 的平面角为 $90^\\circ$，故 $a\\perp b$；又已知 $a\\perp l$，且 $b\\cap l=Q$、$b,l\\subset\\beta$，所以 $a\\perp\\beta$。",
+        "formulas": [
+          "m\\subset\\alpha,\\ n\\subset\\alpha,\\ m\\cap n=P,\\ l\\perp m,\\ l\\perp n \\Rightarrow l\\perp\\alpha",
+          "l\\perp\\alpha,\\ l\\subset\\beta \\Rightarrow \\beta\\perp\\alpha"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 三垂线定理及其逆定理（空间垂直压到底面）",
+        "condition": "设 $PO$ 是平面 $\\alpha$ 的斜线，$O\\in\\alpha$ 是斜足，$PA\\perp\\alpha$ 于 $A$（$A\\ne O$），直线 $l\\subset\\alpha$。",
+        "conclusion": "$l\\perp AO \\iff l\\perp PO$。也就是说：平面内一条直线若垂直于斜线的射影，就垂直于这条斜线；若垂直于斜线，就垂直于它的射影。其中 $PA$ 是垂线、$PO$ 是斜线、$AO$ 是射影，三条线构成“三垂线”。",
+        "proof": "先证 $l\\perp AO\\Rightarrow l\\perp PO$：由 $PA\\perp\\alpha$ 与 $l\\subset\\alpha$ 得 $PA\\perp l$；又 $l\\perp AO$，且 $PA\\cap AO=A$、$PA,AO\\subset$ 平面 $PAO$，故 $l\\perp$ 平面 $PAO$。而 $PO\\subset$ 平面 $PAO$，由线面垂直的性质得 $l\\perp PO$。再证 $l\\perp PO\\Rightarrow l\\perp AO$：同样由 $PA\\perp\\alpha$ 得 $PA\\perp l$，又 $l\\perp PO$ 且 $PA\\cap PO=P$、$PA,PO\\subset$ 平面 $PAO$，故 $l\\perp$ 平面 $PAO$，于是 $l\\perp AO$。",
+        "formulas": [
+          "PA\\perp\\alpha,\\ l\\subset\\alpha,\\ l\\perp AO \\Rightarrow l\\perp PO",
+          "PA\\perp\\alpha,\\ l\\subset\\alpha,\\ l\\perp PO \\Rightarrow l\\perp AO"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 垂直关系的转化链条（可以双向走的四级台阶）",
+        "condition": "设 $l,m,n$ 是直线，$\\alpha,\\beta$ 是平面。",
+        "conclusion": "① 线面 $\\Rightarrow$ 线线：$l\\perp\\alpha$，$a\\subset\\alpha \\Rightarrow l\\perp a$。② 线线 $\\Rightarrow$ 线面：$l\\perp m$，$l\\perp n$，$m\\cap n=P$，$m,n\\subset\\alpha \\Rightarrow l\\perp\\alpha$。③ 线面 $\\Rightarrow$ 面面：$l\\perp\\alpha$，$l\\subset\\beta \\Rightarrow \\beta\\perp\\alpha$。④ 面面 $\\Rightarrow$ 线面：$\\alpha\\perp\\beta$，$\\alpha\\cap\\beta=l$，$a\\subset\\alpha$，$a\\perp l \\Rightarrow a\\perp\\beta$。⑤ 垂直转平行：$m\\perp\\alpha$，$n\\perp\\alpha \\Rightarrow m\\parallel n$；同理 $\\alpha\\perp l$，$\\beta\\perp l \\Rightarrow \\alpha\\parallel\\beta$。",
+        "proof": "①③④即上面的性质与判定定理。②用向量：$\\vec w\\cdot\\vec u=\\vec w\\cdot\\vec v=0$ 且 $\\vec u,\\vec v$ 不共线张成平面内所有方向。⑤证 $m\\parallel n$：设 $m\\perp\\alpha$ 于 $A$，$n\\perp\\alpha$ 于 $B$；把 $n$ 平移到过 $A$ 得 $n'\\parallel n$ 且 $n'\\perp\\alpha$。若 $m$ 与 $n'$ 不重合，它们确定一个平面 $\\delta$，$\\delta$ 与 $\\alpha$ 交于直线 $l$（因 $m,n'$ 不平行于 $\\alpha$，$\\delta$ 不平行于 $\\alpha$）。$m\\perp\\alpha$ 给出 $m\\perp l$，$n'\\perp\\alpha$ 给出 $n'\\perp l$；但 $m$、$n'$、$l$ 都在 $\\delta$ 内，而平面内过同一点 $A$ 只有一条直线垂直于 $l$，故 $m=n'$，即 $m\\parallel n$。",
+        "formulas": [
+          "m\\perp\\alpha,\\ n\\perp\\alpha \\Rightarrow m\\parallel n",
+          "\\alpha\\perp\\beta,\\ \\alpha\\cap\\beta=l,\\ a\\subset\\alpha,\\ a\\perp l \\Rightarrow a\\perp\\beta"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 垂直于平面内两条平行线，不等于垂直于这个平面",
+        "claim": "若 $l\\perp m$，$l\\perp n$，$m\\subset\\alpha$，$n\\subset\\alpha$，则 $l\\perp\\alpha$。",
+        "flaw": "少了 $m\\cap n=P$。$m\\parallel n$ 时它们只给平面一个方向，$l$ 只要垂直于这个方向就够了，完全不必垂直于整个平面。",
+        "example": "正方体 $ABCD-A_1B_1C_1D_1$（棱长 2）中取 $\\alpha=$ 平面 $A_1B_1CD$，$l=AB$，$m=A_1D$，$n=B_1C$。建系得 $A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$C(2,2,0)$、$A_1(0,0,2)$、$B_1(2,0,2)$，则 $\\overrightarrow{AB}=(2,0,0)$，$\\overrightarrow{A_1D}=(0,2,-2)$，$\\overrightarrow{B_1C}=(0,2,-2)$，点积都是 $0$，所以 $AB\\perp A_1D$、$AB\\perp B_1C$；但平面 $A_1B_1CD$ 的法向量是 $(0,1,1)$，与 $\\overrightarrow{AB}=(2,0,0)$ 不平行，$AB$ 并不垂直于该平面。整张反例的破口就在 $A_1D\\parallel B_1C$。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 两面垂直，不等于一个面内每条线都垂直于另一个面",
+        "claim": "若 $\\alpha\\perp\\beta$，$a\\subset\\alpha$，则 $a\\perp\\beta$。",
+        "flaw": "面面垂直性质定理还要求 $a\\perp l$（$l=\\alpha\\cap\\beta$）。面内那些“歪着”的线并不垂直于另一个面。",
+        "example": "正方体 $ABCD-A_1B_1C_1D_1$ 中取 $\\alpha=$ 平面 $ABCD$，$\\beta=$ 平面 $ABB_1A_1$，两者交于 $AB$ 且确实互相垂直（因为 $BC\\subset\\alpha$ 且 $BC\\perp\\beta$）。但取 $a=AC\\subset\\alpha$：$\\beta$ 的法向量为 $(0,1,0)$，而 $\\overrightarrow{AC}=(2,2,0)$ 与 $(0,1,0)$ 不平行，故 $AC$ 不垂直于 $\\beta$（也可直接检验：$\\overrightarrow{AC}\\cdot\\overrightarrow{AB}=4\\ne0$，$AC$ 与 $\\beta$ 内的 $AB$ 都不垂直）。真正垂直于 $\\beta$ 的是 $AD$、$BC$ 这类与交线 $AB$ 垂直的线。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 证垂直的三步走法",
+        "steps": [
+          "挑骨架：要证 $l\\perp\\alpha$，先在 $\\alpha$ 内点出两条有交点的线（优先选正方形对角线、矩形邻边、底面已有的高、题设给出的直角）。",
+          "逐条证垂直：把每条“线线垂直”的来源写清楚——正方形/矩形的邻边、已知 $PA\\perp$ 底面、勾股定理的逆定理、或上一步得到的面面垂直性质。",
+          "交代齐全再下结论：两条线都在面内、有交点、$l$ 各垂直于它们；得 $l\\perp\\alpha$ 后再用 $l\\subset\\beta$ 升到面面垂直。",
+          "需要“垂直于底面的判断”时，用三垂线定理：先写 $PA\\perp\\alpha$、$A$ 为垂足、$AO$ 为射影，再把空间中的垂直化为底面上的 $l\\perp AO$。"
+        ],
+        "warning": "三垂线定理最容易漏前提 $PA\\perp\\alpha$；面面垂直性质最容易漏 $a\\perp l$。另外“垂直于同一直线的两条直线互相平行”只在它们都垂直于同一平面时才成立，别在平面内乱用。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 正方形底面 + 侧棱垂直底面的双段证明",
+        "prompt": "在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是正方形，$PA\\perp$ 平面 $ABCD$。求证：(1) $BD\\perp$ 平面 $PAC$；(2) 平面 $PBD\\perp$ 平面 $PAC$。",
+        "steps": [
+          "底面 $ABCD$ 是正方形，两条对角线互相垂直，所以 $BD\\perp AC$。",
+          "$PA\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$，由线面垂直的性质得 $PA\\perp BD$。",
+          "$AC\\cap PA=A$，且 $AC$、$PA$ 都在平面 $PAC$ 内，由线面垂直判定定理得 $BD\\perp$ 平面 $PAC$。",
+          "又 $BD\\subset$ 平面 $PBD$，由面面垂直判定定理（一条线垂直于一个面且含在另一个面内）得平面 $PBD\\perp$ 平面 $PAC$。"
+        ],
+        "answer": "(1) $BD\\perp$ 平面 $PAC$；(2) 平面 $PBD\\perp$ 平面 $PAC$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-normal-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 正方体中的三垂线定理",
+        "level": "L2",
+        "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$O$ 为底面 $ABCD$ 的中心，则下列直线中与 $A_1O$ 垂直的是",
+        "options": [
+          "$BD$",
+          "$AC$",
+          "$A_1B$",
+          "$B_1C$"
+        ],
+        "answer": [0],
+        "hint": "先找 $A_1O$ 在底面的射影（就是 $AO$，也就是 $AC$ 所在直线），再用三垂线定理。",
+        "steps": [
+          "几何看法：$AA_1\\perp$ 平面 $ABCD$，$A$ 是 $A_1$ 的射影，所以 $AO$（即 $AC$ 所在直线）是 $A_1O$ 在底面的射影。底面是正方形，故 $BD\\perp AC$，即 $BD\\perp AO$；由三垂线定理得 $BD\\perp A_1O$。",
+          "坐标核对：设棱长为 $2$，$A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$A_1(0,0,2)$，底面中心 $O(1,1,0)$，则 $\\overrightarrow{A_1O}=(1,1,-2)$，$\\overrightarrow{BD}=(-2,2,0)$，点积 $-2+2+0=0$。",
+          "排除其余：$\\overrightarrow{AC}=(2,2,0)$，点积 $2+2=4\\ne0$；$\\overrightarrow{A_1B}=(2,0,-2)$，点积 $2+0+4=6\\ne0$；$\\overrightarrow{B_1C}=(0,2,-2)$，点积 $0+2+4=6\\ne0$。"
+        ],
+        "conclusion": "选 A。关键在于认出射影：$A_1O$ 的射影就是底面对角线 $AC$，底面正方形给出 $BD\\perp AC$，三垂线定理一步到位。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-vecCoord",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "vecCoord",
+    "title": "空间直角坐标系 · 建系只为让每个点都能说话",
+    "chapter": "立体几何 · 空间直角坐标系与建系策略",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\overrightarrow{AB}=(x_2-x_1,\\ y_2-y_1,\\ z_2-z_1)",
+      "|\\overrightarrow{AB}|=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}",
+      "\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2,\\qquad \\cos\\langle\\vec a,\\vec b\\rangle=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}",
+      "\\text{中点 } M\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)",
+      "\\text{底面非直角：}A(0,0,0),\\ B(a,0,0),\\ D(b\\cos\\theta,\\ b\\sin\\theta,\\ 0)"
+    ],
+    "intuition": "建系是把几何关系翻译成坐标运算：先找三条两两垂直的线当坐标轴，剩下的点全部靠“沿 $x$、$y$、$z$ 各走几步”写出来。底面不是直角图形（$60^\\circ$ 菱形、等腰梯形、正三角形）时，把底面当 $xOy$ 平面，边长按 $\\cos\\theta$、$\\sin\\theta$ 拆成横竖两个分量——斜底面建系的全部秘密就这一句。",
+    "boundaries": [
+      "三个坐标轴必须两两垂直，并且要写出建系声明：以谁为原点、哪三条直线为 $x,y,z$ 轴（缺这句后面坐标就没有依据）。",
+      "底面是非直角图形（$60^\\circ$ 菱形、正三角形、等腰梯形）时不能把边长直接当坐标，必须用三角函数分解。",
+      "建系前提是题目里的垂直关系真实存在（$PA\\perp$ 底面、直棱柱侧棱垂直于底面等）；斜棱柱的侧棱不垂直于底面，$z$ 轴只能取底面的垂线。",
+      "向量的坐标是“终点坐标减起点坐标”，不是两点坐标相加；线段长度是模长。",
+      "建系后必须自检：算出的模长与已知长度是否一致、关键直角处的点积是否为零。"
+    ],
+    "commonMistakes": [
+      "把 $60^\\circ$ 菱形的 $D$ 直接写成 $(0,a,0)$（默认 $AB\\perp AD$）。",
+      "只写坐标不写建系声明，导致答案没有依据。",
+      "斜棱柱里把 $z$ 轴取在侧棱上（侧棱与底面不垂直，坐标全错）。",
+      "求出负坐标就不敢用，或把两点坐标相加当成向量坐标。"
+    ],
+    "prerequisites": ["normal"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，棱长为 $2$，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建立空间直角坐标系，写出各顶点坐标，并求 $\\overrightarrow{BD_1}$ 与 $|\\overrightarrow{BD_1}|$。",
+      "steps": [
+        "三个坐标轴两两垂直，沿轴走多少就写多少：$A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$C(2,2,0)$、$A_1(0,0,2)$、$B_1(2,0,2)$、$D_1(0,2,2)$、$C_1(2,2,2)$。",
+        "向量是终点减起点：$\\overrightarrow{BD_1}=D_1-B=(0,2,2)-(2,0,0)=(-2,2,2)$。",
+        "模长 $|\\overrightarrow{BD_1}|=\\sqrt{(-2)^2+2^2+2^2}=2\\sqrt3$。检验：体对角线长应是棱长的 $\\sqrt3$ 倍，$2\\sqrt3$ 对得上。"
+      ],
+      "answer": "$\\overrightarrow{BD_1}=(-2,2,2)$，$|\\overrightarrow{BD_1}|=2\\sqrt3$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 空间直角坐标系、点的坐标与向量的坐标",
+        "body": "在空间中取一点 $O$ 作原点，过 $O$ 作三条两两垂直的数轴 $x,y,z$（通常使 $x,y,z$ 成右手系），就建立了空间直角坐标系。空间任一点 $P$ 唯一对应一组有序实数组 $(x,y,z)$ 使 $\\overrightarrow{OP}=x\\vec i+y\\vec j+z\\vec k$，这组数就是 $P$ 的坐标。两点 $A(x_1,y_1,z_1)$、$B(x_2,y_2,z_2)$ 定出的向量 $\\overrightarrow{AB}=(x_2-x_1,y_2-y_1,z_2-z_1)$，它的长度就是两点距离。三点注意：原点坐标是 $(0,0,0)$；落在某条坐标轴上的点只有对应的一个坐标非零；落在坐标平面上的点对应的那个坐标为零。",
+        "formulas": [
+          "\\overrightarrow{AB}=(x_2-x_1,\\ y_2-y_1,\\ z_2-z_1)",
+          "|\\overrightarrow{AB}|=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 坐标运算与几何关系的坐标翻译",
+        "condition": "设 $\\vec a=(x_1,y_1,z_1)$，$\\vec b=(x_2,y_2,z_2)$。",
+        "conclusion": "$\\vec a\\pm\\vec b=(x_1\\pm x_2,y_1\\pm y_2,z_1\\pm z_2)$，$\\lambda\\vec a=(\\lambda x_1,\\lambda y_1,\\lambda z_1)$；$\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2$，$|\\vec a|=\\sqrt{x_1^2+y_1^2+z_1^2}$，$\\cos\\langle\\vec a,\\vec b\\rangle=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$；$\\vec a\\parallel\\vec b \\iff \\vec a=\\lambda\\vec b$（$\\vec b\\ne\\vec 0$）；$\\vec a\\perp\\vec b \\iff x_1x_2+y_1y_2+z_1z_2=0$。",
+        "proof": "数量积的坐标式由分配律展开：$\\vec a\\cdot\\vec b=(x_1\\vec i+y_1\\vec j+z_1\\vec k)\\cdot(x_2\\vec i+y_2\\vec j+z_2\\vec k)$，用 $\\vec i\\cdot\\vec i=\\vec j\\cdot\\vec j=\\vec k\\cdot\\vec k=1$ 与 $\\vec i\\cdot\\vec j=\\vec j\\cdot\\vec k=\\vec k\\cdot\\vec i=0$，交叉项全部消失，只剩 $x_1x_2+y_1y_2+z_1z_2$。模长由 $|\\vec a|^2=\\vec a\\cdot\\vec a=x_1^2+y_1^2+z_1^2$ 开方得；夹角余弦由数量积的定义 $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\langle\\vec a,\\vec b\\rangle$ 直接解出；垂直条件即 $\\vec a\\cdot\\vec b=0$。",
+        "formulas": [
+          "\\vec a\\cdot\\vec b=x_1x_2+y_1y_2+z_1z_2",
+          "\\vec a\\perp\\vec b \\iff x_1x_2+y_1y_2+z_1z_2=0"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 非正交底面的建系分解（菱形、正三角形、等腰梯形）",
+        "condition": "以 $A$ 为原点、$AB$ 所在直线为 $x$ 轴、底面为 $xOy$ 平面建系；底面内 $|AB|=a$，$|AD|=b$，$\\angle BAD=\\theta$；若还有 $PA\\perp$ 底面且 $|PA|=h$。",
+        "conclusion": "$B(a,0,0)$，$D(b\\cos\\theta,\\ b\\sin\\theta,\\ 0)$，$C\\big(a+b\\cos\\theta,\\ b\\sin\\theta,\\ 0\\big)$（由 $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$ 得），$P(0,0,h)$。特别地，边长 $a$ 的 $60^\\circ$ 菱形（$\\angle BAD=60^\\circ$）中 $D\\left(\\frac a2,\\frac{\\sqrt3 a}{2},0\\right)$、$C\\left(\\frac{3a}{2},\\frac{\\sqrt3 a}{2},0\\right)$。",
+        "proof": "在底面内过 $D$ 作 $DH\\perp x$ 轴于 $H$。由直角三角形 $AHD$（$\\angle DAH=\\theta$）得 $AH=b\\cos\\theta$、$DH=b\\sin\\theta$；而 $H$、$D$ 都在底面（$xOy$ 平面）内，$DH\\parallel y$ 轴，故 $D$ 的坐标为 $(b\\cos\\theta,\\ b\\sin\\theta,\\ 0)$。再由向量加法 $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$，坐标对应相加得 $C(a+b\\cos\\theta,\\ b\\sin\\theta,\\ 0)$。$P$ 在 $z$ 轴上距原点 $h$，故 $P(0,0,h)$。检验：$|AD|=\\sqrt{b^2\\cos^2\\theta+b^2\\sin^2\\theta}=b$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=ab\\cos\\theta$，故 $\\cos\\angle BAD=\\frac{ab\\cos\\theta}{a\\cdot b}=\\cos\\theta$，与题设一致。",
+        "formulas": [
+          "D(b\\cos\\theta,\\ b\\sin\\theta,\\ 0),\\qquad C(a+b\\cos\\theta,\\ b\\sin\\theta,\\ 0)",
+          "\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 建系后的三条自检与常用点坐标",
+        "condition": "建系完成后，设已知长度为 $l$、已知直角为 $\\vec u\\perp\\vec v$、已知中点为 $M$。",
+        "conclusion": "自检三条：① 长度检验 $|\\overrightarrow{AB}|$ 是否等于已知长度；② 垂直检验 $\\vec u\\cdot\\vec v=0$ 是否成立；③ 比例检验 中点 $M=\\frac{A+B}{2}$、分点 $P=\\frac{A+\\lambda B}{1+\\lambda}$ 是否落在应有位置。常用坐标：中点 $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)$，$\\triangle ABC$ 的重心 $\\left(\\frac{x_A+x_B+x_C}{3},\\frac{y_A+y_B+y_C}{3},\\frac{z_A+z_B+z_C}{3}\\right)$。",
+        "proof": "中点：$\\overrightarrow{OM}=\\frac12(\\overrightarrow{OA}+\\overrightarrow{OB})$，坐标即两坐标的平均；重心：由 $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec 0$ 与 $\\overrightarrow{OG}=\\frac13(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$ 得。自检的合理性：点在同一个坐标系里只有一个坐标，若某个点的坐标写错，那么至少有一条已知长度或一个已知直角会对不上——长度与直角是题目给定的事实，一旦与坐标冲突，必是坐标错。",
+        "formulas": [
+          "M\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)",
+          "|\\overrightarrow{AB}|\\ \\text{与已知长度核对},\\qquad \\vec u\\cdot\\vec v=0\\ \\text{与已知直角核对}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · $60^\\circ$ 菱形的第四个顶点不是 $(0,a,0)$",
+        "claim": "底面 $ABCD$ 是边长为 $2$ 的菱形，$\\angle BAD=60^\\circ$。以 $A$ 为原点、$AB$ 为 $x$ 轴建系，则可取 $D(0,2,0)$。",
+        "flaw": "把 $AB$ 与 $AD$ 当成垂直的两条边了。$\\angle BAD=60^\\circ$ 意味着 $AD$ 与 $x$ 轴成 $60^\\circ$，它在 $x$ 方向上有分量，$y$ 轴上不可能只走 $2$。",
+        "example": "正确写法：$D=(2\\cos60^\\circ,\\ 2\\sin60^\\circ,\\ 0)=(1,\\sqrt3,0)$。检验：$|AD|=\\sqrt{1^2+3}=2$ ✓；$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=(2,0,0)\\cdot(1,\\sqrt3,0)=2$，于是 $\\cos\\angle BAD=\\frac{2}{2\\times2}=\\frac12$，得 $\\angle BAD=60^\\circ$ ✓。若硬写 $D(0,2,0)$，则 $\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=0$，算出 $\\angle BAD=90^\\circ$，与题设冲突，这就是自检的作用。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 斜棱柱不能拿侧棱当 $z$ 轴",
+        "claim": "在三棱柱 $ABC-A_1B_1C_1$ 中，侧棱 $AA_1$ 与底面成 $60^\\circ$，可以取 $AA_1$ 所在直线为 $z$ 轴建系。",
+        "flaw": "$z$ 轴必须垂直于 $xOy$ 平面，也就是必须与底面内每条直线都垂直。侧棱与底面成 $60^\\circ\\ne90^\\circ$，取它作 $z$ 轴时底面三个顶点根本不在 $xOy$ 平面上。",
+        "example": "正确做法：过 $A$ 作底面的垂线作为 $z$ 轴，设 $|AA_1|=2$，则 $A_1$ 的坐标由“水平分量 $2\\cos60^\\circ=1$、竖直分量 $2\\sin60^\\circ=\\sqrt3$”给出，即 $A_1=(\\cos\\varphi,\\ \\sin\\varphi,\\ \\sqrt3)$（其中 $\\varphi$ 由 $AA_1$ 在底面的射影方向决定）；此时方能保证 $A,B,C$ 的 $z$ 坐标为 $0$、$A_1$ 的 $z$ 坐标为 $\\sqrt3$。检验：$|AA_1|=\\sqrt{1+3}=2$ ✓，$A_1$ 到底面的距离为 $\\sqrt3=2\\sin60^\\circ$ ✓，与“侧棱与底面成 $60^\\circ$”一致。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 建系五步（含坐标自检）",
+        "steps": [
+          "找直角骨架：在题设里找三条两两垂直的线（$PA\\perp$ 底面、底面是正方形/矩形、直棱柱的侧棱垂直于底面），把它们的交点定为原点。",
+          "定轴并写声明：两条底面直角边放 $x$、$y$ 轴，垂线放 $z$ 轴；写一句“以 $A$ 为原点，$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建立空间直角坐标系”。",
+          "逐个写点：原点 $(0,0,0)$；轴上的点只有一个非零坐标；底面内的点 $z=0$；非直角底面的顶点按 $\\cos\\theta$、$\\sin\\theta$ 拆分量。",
+          "自检三条：模长与已知长度对得上吗；已知直角处的点积是 $0$ 吗；中点或等分点落在应有的位置吗。",
+          "进入运算：写方向向量、求法向量、算角与距离。"
+        ],
+        "warning": "最大的坑是斜底面：$60^\\circ$ 菱形的 $D$ 是 $\\big(|AD|\\cos60^\\circ,|AD|\\sin60^\\circ,0\\big)=\\left(\\frac{|AD|}{2},\\frac{\\sqrt3|AD|}{2},0\\right)$，不是 $(0,|AD|,0)$。第二个坑是建系声明不写，坐标成了无源之水。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 正三角形底面的直三棱柱建系与夹角",
+        "prompt": "在三棱柱 $ABC-A_1B_1C_1$ 中，底面 $ABC$ 是边长为 $2$ 的正三角形，$AA_1\\perp$ 平面 $ABC$，$AA_1=3$。建系写出各顶点坐标，并求直线 $A_1B$ 与 $AC_1$ 所成角的余弦值。",
+        "steps": [
+          "建系声明：以 $A$ 为原点，$AB$ 所在直线为 $x$ 轴，底面内过 $A$ 且垂直于 $AB$ 的直线为 $y$ 轴，$AA_1$ 所在直线为 $z$ 轴。于是 $A(0,0,0)$、$B(2,0,0)$；正三角形 $ABC$ 中 $C$ 的横坐标为 $2\\cos60^\\circ=1$、纵坐标为 $2\\sin60^\\circ=\\sqrt3$，故 $C(1,\\sqrt3,0)$；再由 $AA_1=3$ 得 $A_1(0,0,3)$、$C_1(1,\\sqrt3,3)$。",
+          "自检：$|AC|=\\sqrt{1+3}=2$ ✓，$|BC|=\\sqrt{(2-1)^2+3}=2$ ✓，$|AA_1|=3$ ✓。",
+          "求向量与模长：$\\overrightarrow{A_1B}=(2,0,-3)$，$|\\overrightarrow{A_1B}|=\\sqrt{4+9}=\\sqrt{13}$；$\\overrightarrow{AC_1}=(1,\\sqrt3,3)$，$|\\overrightarrow{AC_1}|=\\sqrt{1+3+9}=\\sqrt{13}$。",
+          "点积 $\\overrightarrow{A_1B}\\cdot\\overrightarrow{AC_1}=2\\times1+0\\times\\sqrt3+(-3)\\times3=2-9=-7$。异面直线所成角取余弦的绝对值：$\\cos\\theta=\\frac{|-7|}{\\sqrt{13}\\cdot\\sqrt{13}}=\\frac{7}{13}$。"
+        ],
+        "answer": "$\\cos\\theta=\\frac{7}{13}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-vecCoord-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 菱形底面建系与坐标自检",
+        "level": "L3",
+        "prompt": "在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的菱形，$\\angle ABC=60^\\circ$，$PA\\perp$ 底面 $ABCD$ 且 $PA=2$。以 $A$ 为原点，$AB$ 所在直线为 $x$ 轴，底面内过 $A$ 且垂直于 $AB$ 的直线为 $y$ 轴，$AP$ 所在直线为 $z$ 轴建立空间直角坐标系，则点 $C$ 的坐标是",
+        "options": [
+          "$(1,\\sqrt3,0)$",
+          "$(3,\\sqrt3,0)$",
+          "$(1,\\sqrt3,2)$",
+          "$(2,2,0)$"
+        ],
+        "answer": [0],
+        "hint": "$\\angle ABC=60^\\circ$ 时菱形的钝角在 $A$ 处，即 $\\angle BAD=120^\\circ$——先定准 $AD$ 的方向，再加向量。",
+        "steps": [
+          "由 $AB=BC=2$ 且 $\\angle ABC=60^\\circ$，$\\triangle ABC$ 是正三角形，故 $\\angle BAC=60^\\circ$，$|AC|=2$。",
+          "$C$ 在底面内所以 $z=0$；由 $|AC|=2$、$\\angle BAC=60^\\circ$ 得 $C(2\\cos60^\\circ,\\ 2\\sin60^\\circ,\\ 0)=(1,\\sqrt3,0)$。也可用向量：$\\angle BAD=120^\\circ$ 给出 $\\overrightarrow{AD}=(-1,\\sqrt3,0)$，$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}=(2,0,0)+(-1,\\sqrt3,0)=(1,\\sqrt3,0)$。",
+          "自检：$|AC|=\\sqrt{1+3}=2$，与正三角形边长相符 ✓；$\\overrightarrow{BA}=(-2,0,0)$、$\\overrightarrow{BC}=(-1,\\sqrt3,0)$，$\\cos\\angle ABC=\\frac{2}{2\\times2}=\\frac12$，$\\angle ABC=60^\\circ$ ✓。"
+        ],
+        "conclusion": "选 A。选项 B $(3,\\sqrt3,0)$ 是把 $\\angle BAD$ 误当 $60^\\circ$（即误把 $\\angle ABC$ 当 $120^\\circ$）算出来的；选项 C 的 $z$ 坐标错在把底面点写出了高度。写完坐标用边长回代检验，这类错当场就能抓住。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-vecNormal",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "vecNormal",
+    "title": "空间法向量 · 一次叉乘拿下整个平面",
+    "chapter": "立体几何 · 平面的法向量与速算",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\vec n\\perp\\alpha \\iff \\vec n\\perp a\\ \\text{且}\\ \\vec n\\perp b\\quad(a\\cap b=P,\\ a,b\\subset\\alpha)",
+      "\\vec n=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)\\quad(\\vec u=(x_1,y_1,z_1),\\ \\vec v=(x_2,y_2,z_2))",
+      "\\vec n\\cdot\\overrightarrow{AB}=0,\\qquad \\vec n\\cdot\\overrightarrow{AC}=0",
+      "\\lambda\\vec n\\ (\\lambda\\ne0)\\ \\text{都是}\\ \\alpha\\ \\text{的法向量}",
+      "\\alpha:\\ ax+by+cz=d,\\quad (a,b,c)\\ \\text{为法向量},\\ d=\\vec n\\cdot\\overrightarrow{OA}\\ (A\\in\\alpha)"
+    ],
+    "intuition": "平面里两条不共线的方向（就是两条相交直线）一旦确定，垂直于它们俩的那个方向就唯一了——这就是法向量。求解的方程组 $\\vec n\\cdot\\vec u=0$、$\\vec n\\cdot\\vec v=0$ 是两个方程三个未知数，有无穷多组解，但只要抓出一组就够用。叉乘行列式正是这个方程组的“答案”：把两个向量的坐标交叉相乘再相减，第一分发出去就是法向量，比自己设 $(x,y,z)$ 列方程快得多。",
+    "boundaries": [
+      "取的两个向量必须不共线：三点共线或两点重合时叉乘得零向量，$(0,0,0)$ 不是法向量。",
+      "叉乘第二个分量是 $z_1x_2-x_1z_2$，顺序与第一、第三个分量相反，漏掉这个“反号”是最高频的错误。",
+      "法向量不唯一（差非零实数倍），答案写 $(1,1,1)$ 或 $(-3,-3,-3)$ 都对，但它必须真的与平面内两个向量点积为零。",
+      "法向量只决定平面的方向，不决定位置：还要一个平面上的点（或常数 $d$）才能写出平面方程。"
+    ],
+    "commonMistakes": [
+      "把叉乘写成逐项相乘 $\\vec n=(x_1x_2,y_1y_2,z_1z_2)$，这样得到的向量根本不垂直于平面。",
+      "第二个分量忘记交换顺序，算出的法向量与正确结果只差一个分量的符号。",
+      "设 $\\vec n=(x,y,z)$ 列方程组时，联立后忘记自由给一个分量赋值，得到的是参数形式，用不上。",
+      "算出法向量后不验算点积，把错的法向量带进后面的夹角、距离计算。"
+    ],
+    "prerequisites": ["vecCoord"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点，$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系。求平面 $A_1BD$ 的一个法向量，并写出该平面的方程。",
+      "steps": [
+        "写坐标：$A_1(0,0,2)$、$B(2,0,0)$、$D(0,2,0)$。取同起点的两个向量：$\\overrightarrow{BA_1}=(-2,0,2)$，$\\overrightarrow{BD}=(-2,2,0)$。",
+        "叉乘：$\\vec n=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)=(0\\times0-2\\times2,\\ 2\\times(-2)-(-2)\\times0,\\ (-2)\\times2-0\\times(-2))=(-4,-4,-4)$，约简取 $\\vec n=(1,1,1)$。",
+        "验算两个点积：$\\vec n\\cdot\\overrightarrow{BA_1}=1\\times(-2)+1\\times0+1\\times2=0$ ✓；$\\vec n\\cdot\\overrightarrow{BD}=1\\times(-2)+1\\times2+1\\times0=0$ ✓。",
+        "写平面方程：$d=\\vec n\\cdot\\overrightarrow{OA_1}=0+0+2=2$，故平面 $A_1BD$ 为 $x+y+z=2$。代三个点回验：$A_1$ 得 $2$ ✓，$B$ 得 $2$ ✓，$D$ 得 $2$ ✓。"
+      ],
+      "answer": "$\\vec n=(1,1,1)$（或任何非零实数倍），平面方程 $x+y+z=2$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 平面的法向量",
+        "body": "如果向量 $\\vec n$ 所在的直线垂直于平面 $\\alpha$，就称 $\\vec n$ 是平面 $\\alpha$ 的法向量。等价的说法是：$\\vec n$ 与 $\\alpha$ 内任意一条直线的方向向量都垂直，即 $\\vec n\\cdot\\vec u=0$ 对 $\\alpha$ 内所有方向 $\\vec u$ 成立。几点要记住：法向量只依赖平面的方向，与长度无关，$\\lambda\\vec n$（$\\lambda\\ne0$）全是同一个平面的法向量；一个平面有无穷多个法向量，但方向只有两个（互为反向）。特别地，坐标平面 $xOy$ 的法向量是 $(0,0,1)$，$yOz$ 的法向量是 $(1,0,0)$，$zOx$ 的法向量是 $(0,1,0)$。",
+        "formulas": [
+          "\\vec n\\perp\\alpha \\iff \\vec n\\perp a\\ \\text{且}\\ \\vec n\\perp b\\quad(a\\cap b=P,\\ a,b\\subset\\alpha)",
+          "\\lambda\\vec n\\ (\\lambda\\ne0)\\ \\text{都是}\\ \\alpha\\ \\text{的法向量}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 法向量的存在唯一性（及矩阵形式的方程组）",
+        "condition": "设 $\\alpha$ 是由点 $A$ 与两个不共线方向 $\\vec u=(x_1,y_1,z_1)$、$\\vec v=(x_2,y_2,z_2)$ 确定的平面。",
+        "conclusion": "方程组 $\\begin{cases}x_1x+y_1y+z_1z=0\\\\ x_2x+y_2y+z_2z=0\\end{cases}$ 的解集恰好是 $\\{\\lambda\\vec n_0\\mid \\lambda\\in\\mathbb R\\}$，其中 $\\vec n_0=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)\\ne\\vec 0$ 且方向不依赖 $\\vec u,\\vec v$ 的取法；因此平面 $\\alpha$ 的法向量存在，且只差一个非零实数倍。",
+        "proof": "先验证 $\\vec n_0$ 满足方程：$\\vec u\\cdot\\vec n_0=x_1(y_1z_2-z_1y_2)+y_1(z_1x_2-x_1z_2)+z_1(x_1y_2-y_1x_2)$。展开后 $x_1y_1z_2$ 与 $-x_1y_1z_2$ 抵消、$-x_1z_1y_2$ 与 $x_1z_1y_2$ 抵消、$y_1z_1x_2$ 与 $-y_1z_1x_2$ 抵消，剩 $0$；同理 $\\vec v\\cdot\\vec n_0=0$。再说明 $\\vec n_0\\ne\\vec 0$：若 $\\vec n_0=\\vec 0$，则两个方程组的三个二阶子式全为零，即 $\\vec u,\\vec v$ 的各分量成比例，$\\vec u=\\mu\\vec v$（或其中一个为零向量），与“不共线”矛盾。于是 $\\vec n_0$ 就是这个齐次线性方程组的非零解；两个独立方程、三个未知数的解空间维数是 $3-2=1$，所以全部解是 $\\lambda\\vec n_0$。至于 $\\vec u,\\vec v$ 换成另一组不共线方向，解空间仍是同一张平面的法方向，故法向量只差实数倍。",
+        "formulas": [
+          "\\vec n_0=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)",
+          "\\alpha:\\ \\vec n\\cdot(\\overrightarrow{OP}-\\overrightarrow{OA})=0"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 叉乘速算法与“约简 + 双点积验算”",
+        "condition": "设平面上不共线三点给出 $\\vec u=(x_1,y_1,z_1)$、$\\vec v=(x_2,y_2,z_2)$。",
+        "conclusion": "记叉乘 $\\vec u\\times\\vec v=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)$，则 $\\vec n=\\vec u\\times\\vec v$ 是法向量，并且：① 约简：除以三个分量的最大公因数，再把首个非零分量化为正数（只影响方向符号与大小，不影响正确性）；② 验算：$\\vec n\\cdot\\vec u=0$ 且 $\\vec n\\cdot\\vec v=0$ 必须同时成立；③ 若 $\\vec n=\\vec 0$，说明 $\\vec u\\parallel\\vec v$，必须换点重新取向量。",
+        "proof": "叉乘是法向量的理由已在上面定理里逐项抵消验证 $\\vec u\\cdot(\\vec u\\times\\vec v)=\\vec v\\cdot(\\vec u\\times\\vec v)=0$，由不共线知它非零。三条操作的必要性：约简不改变解集（$\\lambda\\ne0$），但能让后面的模长与点积变小、少出错；验算两项点积是把“法向量”的定义直接拿来当检验——只要有一个不为零，则叉乘过程必有一处交叉相乘写错（最常见是第二个分量忘了反号）；$\\vec n=\\vec 0$ 时 $\\vec u,\\vec v$ 共线，此时两向量只给出一个方向，确定的平面不唯一，当然给不出法向量。",
+        "formulas": [
+          "\\vec u\\times\\vec v=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)",
+          "\\vec n\\cdot\\vec u=0,\\quad \\vec n\\cdot\\vec v=0"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 平面的点法式方程与缺项平面（含“平行方向”速查）",
+        "condition": "设平面 $\\alpha$ 的法向量为 $\\vec n=(a,b,c)$，且点 $A(x_0,y_0,z_0)\\in\\alpha$；平面 $\\beta$ 的法向量为 $\\vec n'=(a',b',c')$。",
+        "conclusion": "① 点法式：$\\alpha:\\ a(x-x_0)+b(y-y_0)+c(z-z_0)=0$，展开即 $ax+by+cz=d$，$d=\\vec n\\cdot\\overrightarrow{OA}$；$\\alpha$ 过原点 $\\iff d=0$。② 垂直：$\\alpha\\perp\\beta \\iff \\vec n\\cdot\\vec n'=0$；平行：$\\alpha\\parallel\\beta\\ (\\alpha\\ne\\beta) \\iff \\vec n=\\lambda\\vec n'$ 且 $d\\ne\\lambda d'$；共面重合 $\\iff \\vec n=\\lambda\\vec n'$ 且 $d=\\lambda d'$。③ 缺项速查：法向量缺 $z$ 分量（如 $(a,b,0)$）的平面平行于 $z$ 轴；法向量为 $(0,0,c)$ 的平面平行于 $xOy$ 面。",
+        "proof": "① $P\\in\\alpha\\iff\\overrightarrow{AP}\\perp\\vec n\\iff \\vec n\\cdot(\\overrightarrow{OP}-\\overrightarrow{OA})=0\\iff ax+by+cz=\\vec n\\cdot\\overrightarrow{OA}$。② 两平面的法向量夹角关系决定平面夹角：$\\vec n\\cdot\\vec n'=0$ 时二面角为直角，故两平面垂直（详见 angle 卡）。平行情形：方向一致（$\\vec n=\\lambda\\vec n'$）使两平面平行或重合，代入同一点即可由 $d=\\lambda d'$ 还是 $d\\ne\\lambda d'$ 区分。③ 由 $\\vec n\\cdot(0,0,1)=0$ 得 $z$ 轴方向与 $\\vec n$ 垂直，$z$ 轴方向平行于平面 $\\alpha$，故 $\\alpha\\parallel z$ 轴。",
+        "formulas": [
+          "\\alpha:\\ a(x-x_0)+b(y-y_0)+c(z-z_0)=0",
+          "\\alpha\\perp\\beta \\iff \\vec n\\cdot\\vec n'=0"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 逐项相乘不是叉乘",
+        "claim": "平面上取两条边的向量 $\\vec u=(x_1,y_1,z_1)$、$\\vec v=(x_2,y_2,z_2)$，则 $\\vec n=(x_1x_2,\\ y_1y_2,\\ z_1z_2)$ 是法向量。",
+        "flaw": "逐项相乘（同位置相乘）得到的向量与 $\\vec u,\\vec v$ 毫无垂直关系。叉乘是“交叉相乘再相减”，第一、第三分量偶数位相减，第二分量顺序相反。",
+        "example": "正方体棱长 $2$ 中平面 $A_1BD$：$\\overrightarrow{BA_1}=(-2,0,2)$，$\\overrightarrow{BD}=(-2,2,0)$。逐项相乘得 $(4,0,0)$，检验：$(4,0,0)\\cdot\\overrightarrow{BD}=-8\\ne0$，它根本不垂直于 $BD$，不是法向量。正确叉乘：$(0\\times0-2\\times2,\\ 2\\times(-2)-(-2)\\times0,\\ (-2)\\times2-0\\times(-2))=(-4,-4,-4)$，约简得 $(1,1,1)$；检验 $(1,1,1)\\cdot\\overrightarrow{BA_1}=0$、$(1,1,1)\\cdot\\overrightarrow{BD}=0$ 双双成立。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 三点共线时叉乘得零向量",
+        "claim": "只要在一个平面上取三个点 $A,B,C$，写 $\\overrightarrow{AB}\\times\\overrightarrow{AC}$ 就能得到法向量。",
+        "flaw": "三个点必须不共线。共线时 $\\overrightarrow{AB}\\parallel\\overrightarrow{AC}$，叉乘结果 $(0,0,0)$ 是零向量，而零向量与任何向量点积都是 $0$，形式上“验算通过”，但它不代表任何方向。",
+        "example": "取 $A(0,0,0)$、$B(2,0,0)$、$C(4,0,0)$：$\\overrightarrow{AB}=(2,0,0)$，$\\overrightarrow{AC}=(4,0,0)$，叉乘得 $(0\\times0-0\\times0,\\ 0\\times4-2\\times0,\\ 2\\times0-0\\times4)=(0,0,0)$。注意此时 $\\vec n\\cdot\\overrightarrow{AB}=0$ 竟然也成立，光看验算会漏判。判别办法是看叉乘结果本身是否为零向量；一旦为零，立刻换一个不与 $A,B$ 共线的点 $C'$（如正方体中的 $D(0,2,0)$）重算，$\\overrightarrow{AB}\\times\\overrightarrow{AD}=(2,0,0)\\times(0,2,0)=(0,0,4)$，约简为 $(0,0,1)$——那是 $xOy$ 面的法向量，正是过 $A,B,D$ 三点的底面。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求法向量四步（含验算）",
+        "steps": [
+          "在平面上取三个不共线的点，同起点写出两个向量 $\\vec u=(x_1,y_1,z_1)$、$\\vec v=(x_2,y_2,z_2)$（同起点能让点积验算更直观）。",
+          "交叉相乘：第一分量去掉 $x$，做 $y_1z_2-z_1y_2$；第二分量去掉 $y$，注意顺序反转为 $z_1x_2-x_1z_2$；第三分量去掉 $z$，做 $x_1y_2-y_1x_2$。",
+          "约简：三个分量除以最大公因数，并把首个非零分量化为正数；若结果是 $(0,0,0)$，说明两点取错（共线），回到第 1 步换点。",
+          "双点积验算：分别算 $\\vec n\\cdot\\vec u$ 与 $\\vec n\\cdot\\vec v$，都必须为 $0$；两个都过才进入下一步（求夹角、距离、二面角）。"
+        ],
+        "warning": "第二分量的符号是最高频丢分点：正确的是 $z_1x_2-x_1z_2$。若写成 $x_1z_2-z_1x_2$，整个法向量第二分量反号，那么后面的二面角余弦、点面距离都会跟着错。花十秒验算两个点积，能挡掉这类错误。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 含 $60^\\circ$ 底面的四棱锥求法向量",
+        "prompt": "在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的菱形且 $\\angle ABC=60^\\circ$，$PA\\perp$ 平面 $ABCD$，$PA=2$。以 $A$ 为原点、$AB$ 为 $x$ 轴、底面内过 $A$ 垂直于 $AB$ 的直线为 $y$ 轴、$AP$ 为 $z$ 轴建系，求平面 $PCD$ 的一个法向量。",
+        "steps": [
+          "写坐标：$\\angle ABC=60^\\circ$ 说明 $\\angle BAD=120^\\circ$，故 $\\overrightarrow{AD}=(2\\cos120^\\circ,2\\sin120^\\circ,0)=(-1,\\sqrt3,0)$，$\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}=(1,\\sqrt3,0)$。于是 $A(0,0,0)$、$B(2,0,0)$、$C(1,\\sqrt3,0)$、$D(-1,\\sqrt3,0)$、$P(0,0,2)$。",
+          "自检：$|AD|=\\sqrt{1+3}=2$ ✓，$|AC|=\\sqrt{1+3}=2$ ✓（$\\triangle ABC$ 正三角形），与题设一致。",
+          "取平面 $PCD$ 上的两个向量：$\\overrightarrow{DC}=(2,0,0)$，$\\overrightarrow{PC}=(1,\\sqrt3,-2)$。",
+          "叉乘：$\\vec n=(0\\times(-2)-0\\times\\sqrt3,\\ 0\\times1-2\\times(-2),\\ 2\\times\\sqrt3-0\\times1)=(0,4,2\\sqrt3)$，约简取 $(0,2,\\sqrt3)$。",
+          "验算：$(0,2,\\sqrt3)\\cdot(2,0,0)=0$ ✓；$(0,2,\\sqrt3)\\cdot(1,\\sqrt3,-2)=0+2\\sqrt3-2\\sqrt3=0$ ✓。法向量为 $(0,2,\\sqrt3)$（或其非零实数倍）。"
+        ],
+        "answer": "$\\vec n=(0,2,\\sqrt3)$（任何非零实数倍均可）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-vecNormal-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 正方体中对角面的法向量",
+        "level": "L3",
+        "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建立空间直角坐标系，则平面 $A_1B_1CD$ 的一个法向量是",
+        "options": [
+          "$(0,1,-1)$",
+          "$(0,1,1)$",
+          "$(1,1,0)$",
+          "$(0,0,1)$"
+        ],
+        "answer": [1],
+        "hint": "先把四个顶点的坐标写出来（注意 $C$ 在底面 $z=0$ 上），再用两个向量交叉相乘，最后做双点积验算。",
+        "steps": [
+          "坐标：$A_1(0,0,2)$、$B_1(2,0,2)$、$C(2,2,0)$、$D(0,2,0)$。取 $\\overrightarrow{A_1B_1}=(2,0,0)$，$\\overrightarrow{A_1D}=(0,2,-2)$。",
+          "叉乘：$(0\\times(-2)-0\\times2,\\ 0\\times0-2\\times(-2),\\ 2\\times2-0\\times0)=(0,4,4)$，约简为 $(0,1,1)$。",
+          "验算：$(0,1,1)\\cdot(2,0,0)=0$ ✓；$(0,1,1)\\cdot(0,2,-2)=2-2=0$ ✓。顺带看出该平面方程为 $y+z=2$，四个顶点代入都得 $2$。",
+          "排除：$(0,1,-1)$ 与 $(0,2,-2)$ 的点积为 $0+2+2=4\\ne0$，错在第二分量反号；$(1,1,0)$ 与 $(2,0,0)$ 点积为 $2\\ne0$；$(0,0,1)$ 与 $(0,2,-2)$ 点积为 $-2\\ne0$。"
+        ],
+        "conclusion": "选 B。这个对角面的法向量只涉及 $y,z$ 两个分量，说明该平面平行于 $x$ 轴方向——因为 $A_1B_1\\parallel AB$ 就在面内。选项 A 正是第二分量反号的高频错解，用双点积验算一眼就能排掉。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-distance",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "distance",
+    "title": "空间距离 · 法向量投影与等体积，两条通道互相当裁判",
+    "chapter": "立体几何 · 点面距、线面距与面面距",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}\\quad(P\\ \\text{为平面外一点},\\ A\\in\\alpha,\\ \\vec n\\ \\text{为}\\ \\alpha\\ \\text{的法向量})",
+      "d(l,\\alpha)=d(P,\\alpha)\\quad(l\\parallel\\alpha,\\ P\\in l)",
+      "d(\\alpha,\\beta)=d(P,\\beta)\\quad(\\alpha\\parallel\\beta,\\ P\\in\\alpha)",
+      "h=\\frac{3V}{S}\\quad(\\text{等体积法，}V\\ \\text{是以所求距离为高的体积})",
+      "V_{\\text{四面体}}=\\frac16\\left|(\\overrightarrow{AB}\\times\\overrightarrow{AC})\\cdot\\overrightarrow{AD}\\right|"
+    ],
+    "intuition": "点到平面的距离就是斜线段在法方向上的“影子长度”。斜线段 $\\overrightarrow{AP}$ 往法向量 $\\vec n$ 上一投影，点积 $\\vec n\\cdot\\overrightarrow{AP}$ 量出“沿法方向走了多远”，再除以 $|\\vec n|$ 换成真正的长度。等体积法是另一条完全不含法向量的通道：同一个四面体用不同顶点—底面算两遍体积，未知的高就被解出来。两条通道互不依赖，正好拿来做彼此裁判。",
+    "boundaries": [
+      "矢量投影公式里的 $A$ 必须是平面上的点，$P$ 是平面外的点，方向是 $\\overrightarrow{AP}=P-A$；分子取绝对值，分母 $|\\vec n|$ 绝不能漏。",
+      "法向量未约简也可以，但 $\\vec n$ 与 $|\\vec n|$ 必须出自同一个 $\\vec n$；若把 $\\vec n$ 简化了却忘了同步简化 $|\\vec n|$，结果必错。",
+      "线面距、面面距的使用前提是“平行”：$l\\parallel\\alpha$ 或 $\\alpha\\parallel\\beta$，否则线上/面上各点到另一面的距离不相等。",
+      "异面直线间距离不在这两个转化里：需要同时垂直于两条直线的公共法向量，题目通常给特殊结构（如公垂线段落在某个平面内）。",
+      "等体积法里底面与顶点必须配套：以 $P$ 为顶点时，底面只能是不含 $P$ 的那个三角面。"
+    ],
+    "commonMistakes": [
+      "漏除 $|\\vec n|$：把 $|\\vec n\\cdot\\overrightarrow{AP}|$ 直接当距离（法向量未单位化时必错）。",
+      "方向写反：用 $\\overrightarrow{PA}$ 而点积为负时忘记取绝对值。",
+      "等体积法里选的底面和顶点不配套，把某个面的面积乘了不相干的高。",
+      "把“平行”的前提忘掉，直接对相交的线面用线面距。"
+    ],
+    "prerequisites": ["vecNormal"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系，求点 $A$ 到平面 $A_1BD$ 的距离。",
+      "steps": [
+        "坐标：$A_1(0,0,2)$、$B(2,0,0)$、$D(0,2,0)$，$A(0,0,0)$。由 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 叉乘得 $\\vec n=(-4,-4,-4)$，约简为 $(1,1,1)$，$|\\vec n|=\\sqrt3$；验算：$(1,1,1)\\cdot(-2,0,2)=0$ ✓，$(1,1,1)\\cdot(-2,2,0)=0$ ✓。平面方程为 $x+y+z=2$。",
+        "通道 A（法向量投影）：取平面上的点 $A_1(0,0,2)$，则 $\\overrightarrow{A_1A}=(0,0,-2)$，$\\vec n\\cdot\\overrightarrow{A_1A}=-2$，故 $d=\\frac{|-2|}{\\sqrt3}=\\frac{2\\sqrt3}{3}$。",
+        "通道 B（等体积）：四面体 $A_1-ABD$ 中，以 $A_1$ 为顶点、$\\triangle ABD$ 为底面：$S_{\\triangle ABD}=\\frac12\\times2\\times2=2$，高 $AA_1=2$，故 $V=\\frac13\\times2\\times2=\\frac43$。反过来以 $A$ 为顶点、$\\triangle A_1BD$ 为底面：$A_1B=A_1D=BD=2\\sqrt2$，是正三角形，$S_{\\triangle A_1BD}=\\frac{\\sqrt3}{4}\\times(2\\sqrt2)^2=2\\sqrt3$。",
+        "由 $\\frac43=\\frac13\\times2\\sqrt3\\times d$ 解得 $d=\\frac{4}{2\\sqrt3}=\\frac{2\\sqrt3}{3}$，与通道 A 一致。"
+      ],
+      "answer": "$d=\\frac{2\\sqrt3}{3}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 点面距、线面距、面面距与它们各自的转化",
+        "body": "点 $P$ 到平面 $\\alpha$ 的距离，是 $P$ 与 $\\alpha$ 内各点距离的最小值，也等于线段 $PP_0$ 的长，其中 $P_0$ 是 $P$ 在 $\\alpha$ 内的射影（垂足）。若直线 $l\\parallel\\alpha$，则 $l$ 上各点到 $\\alpha$ 的距离都相等，这个公共值叫 $l$ 到 $\\alpha$ 的距离；若两个平面 $\\alpha\\parallel\\beta$，则 $\\alpha$ 上各点到 $\\beta$ 的距离都相等，这个公共值叫两平面的距离。所以三类距离其实只有一种算法：点面距；线面距与面面距都靠“在线上/面上取一个方便的点”化归为点面距。若 $l$ 与 $\\alpha$ 相交（$l\\not\\parallel\\alpha$），就不存在“线面距”这个说法——距离只能是 $0$。",
+        "formulas": [
+          "d(l,\\alpha)=d(P,\\alpha)\\quad(l\\parallel\\alpha,\\ P\\in l)",
+          "d(\\alpha,\\beta)=d(P,\\beta)\\quad(\\alpha\\parallel\\beta,\\ P\\in\\alpha)"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 点面距的法向量投影公式",
+        "condition": "设平面 $\\alpha$ 的法向量为 $\\vec n\\ne\\vec 0$，$A\\in\\alpha$，$P$ 是空间中任意一点。",
+        "conclusion": "$d(P,\\alpha)=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}$。写成坐标形式：$\\vec n=(a,b,c)$，$A(x_0,y_0,z_0)$，$P(x_1,y_1,z_1)$ 时 $d=\\frac{|a(x_1-x_0)+b(y_1-y_0)+c(z_1-z_0)|}{\\sqrt{a^2+b^2+c^2}}$。",
+        "proof": "设 $P_0$ 是 $P$ 在 $\\alpha$ 内的射影，则 $P_0A\\subset\\alpha$ 且 $PP_0\\perp\\alpha$，所以 $\\overrightarrow{P_0A}\\perp\\vec n$、$\\overrightarrow{PP_0}\\parallel\\vec n$ 且 $|PP_0|=d(P,\\alpha)$。把 $\\overrightarrow{AP}$ 拆成 $\\overrightarrow{AP_0}+\\overrightarrow{P_0P}$，与 $\\vec n$ 作点积：$\\vec n\\cdot\\overrightarrow{AP}=\\vec n\\cdot\\overrightarrow{AP_0}+\\vec n\\cdot\\overrightarrow{P_0P}=0+\\vec n\\cdot\\overrightarrow{P_0P}$。由于 $\\overrightarrow{P_0P}\\parallel\\vec n$，右端等于 $\\pm|\\vec n|\\,|PP_0|$，取绝对值即 $|\\vec n\\cdot\\overrightarrow{AP}|=|\\vec n|\\,d(P,\\alpha)$，整理得所要的公式。注意这个证明顺便说明了为什么必须除以 $|\\vec n|$：点积量的是“法方向的投影 × 法向量长度”。",
+        "formulas": [
+          "d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}",
+          "d=\\frac{|a(x_1-x_0)+b(y_1-y_0)+c(z_1-z_0)|}{\\sqrt{a^2+b^2+c^2}}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 等体积法与混合积体积公式（不依赖法向量的一条腿）",
+        "condition": "设四面体 $ABCD$ 的三条棱向量为 $\\overrightarrow{AB},\\overrightarrow{AC},\\overrightarrow{AD}$，它任意一个顶点到对面的距离为 $h$，该对面的面积为 $S$。",
+        "conclusion": "① 等体积法：$V=\\frac13Sh=\\frac13S'h'$，同一个体积用两套“顶点—底面”算两遍，未知的高由 $h=\\frac{3V}{S}$ 解出。② 混合积公式：$V_{ABCD}=\\frac16\\left|(\\overrightarrow{AB}\\times\\overrightarrow{AC})\\cdot\\overrightarrow{AD}\\right|$，于是点到面距可直接写 $h=\\frac{|(\\overrightarrow{AB}\\times\\overrightarrow{AC})\\cdot\\overrightarrow{AD}|}{|\\overrightarrow{AB}\\times\\overrightarrow{AC}|}$。",
+        "proof": "① 体积公式 $V=\\frac13Sh$ 对同一个四面体取不同顶点成立，两式相等即得 $h=\\frac{3V}{S}$。② 记 $\\vec n=\\overrightarrow{AB}\\times\\overrightarrow{AC}$，则 $|\\vec n|=2S_{\\triangle ABC}$（叉乘模长等于两向量张成的平行四边形面积）。以 $\\triangle ABC$ 为底、$D$ 为顶点，由①中的投影公式（此处法向量就是 $\\vec n$）得高 $h=\\frac{|\\vec n\\cdot\\overrightarrow{AD}|}{|\\vec n|}$，所以 $V=\\frac13S_{\\triangle ABC}h=\\frac13\\cdot\\frac{|\\vec n|}{2}\\cdot\\frac{|\\vec n\\cdot\\overrightarrow{AD}|}{|\\vec n|}=\\frac16|\\vec n\\cdot\\overrightarrow{AD}|$。两式合并正是混合积公式，同时也是上面 $h$ 的表达式。",
+        "formulas": [
+          "h=\\frac{3V}{S},\\qquad V=\\frac13Sh",
+          "V_{ABCD}=\\frac16\\left|(\\overrightarrow{AB}\\times\\overrightarrow{AC})\\cdot\\overrightarrow{AD}\\right|"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 线面距、面面距的“距离恒定”与选点技巧",
+        "condition": "设 $l\\parallel\\alpha$，$l$ 上任意两点 $Q_1,Q_2$；设 $\\alpha\\parallel\\beta$，$\\alpha$ 上任意两点 $R_1,R_2$。",
+        "conclusion": "① 距离与点的位置无关：$d(Q_1,\\alpha)=d(Q_2,\\alpha)$，因为 $\\vec n\\cdot\\overrightarrow{Q_1Q_2}=0$（$\\overrightarrow{Q_1Q_2}\\parallel l\\parallel\\alpha$，故垂直于 $\\vec n$）；同理 $d(R_1,\\beta)=d(R_2,\\beta)$。② 选点三原则：优先取坐标简单的点（原点、坐标轴上的顶点、中点、$z=0$ 的底面点）；平面上的点与目标点要各取一个，方向取 $\\overrightarrow{AP}=P-A$；取完后检查 $\\vec n\\cdot\\overrightarrow{AP}\\ne0$——若等于 $0$，说明两点都在平面内，距离是 $0$，取点失败。",
+        "proof": "① 对任意 $Q_1,Q_2\\in l$ 与平面上的点 $A$：$\\vec n\\cdot\\overrightarrow{AQ_2}=\\vec n\\cdot\\overrightarrow{AQ_1}+\\vec n\\cdot\\overrightarrow{Q_1Q_2}$。由于 $\\overrightarrow{Q_1Q_2}$ 的方向就是 $l$ 的方向，而 $l\\parallel\\alpha$ 意味着 $l$ 的方向垂直于 $\\vec n$，故 $\\vec n\\cdot\\overrightarrow{Q_1Q_2}=0$，于是 $|\\vec n\\cdot\\overrightarrow{AQ_1}|=|\\vec n\\cdot\\overrightarrow{AQ_2}|$，除以 $|\\vec n|$ 得两个距离相等。面面平行情形同理（$\\overrightarrow{R_1R_2}$ 在 $\\alpha$ 内，垂直于 $\\beta$ 的法向量）。② 只是运算经验：坐标越简单，点积与模长的计算越不容易出错。",
+        "formulas": [
+          "\\vec n\\cdot\\overrightarrow{Q_1Q_2}=0\\ \\Rightarrow\\ d(Q_1,\\alpha)=d(Q_2,\\alpha)",
+          "d(l,\\alpha)=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}\\quad(P\\in l,\\ A\\in\\alpha)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 忘了除以 $|\\vec n|$",
+        "claim": "平面 $\\alpha$ 的法向量为 $\\vec n$，$A\\in\\alpha$，则点 $P$ 到 $\\alpha$ 的距离 $d=|\\vec n\\cdot\\overrightarrow{AP}|$。",
+        "flaw": "点积量的是“法向投影乘以法向量的长度”。只有 $|\\vec n|=1$（单位法向量）时它才等于距离；一般情形必须除以 $|\\vec n|$。",
+        "example": "正方体棱长 $2$ 中平面 $A_1BD$ 的法向量取 $\\vec n=(2,2,2)$（没有约简），$A_1(0,0,2)$、$A(0,0,0)$，$\\overrightarrow{A_1A}=(0,0,-2)$。错解：$|\\vec n\\cdot\\overrightarrow{A_1A}|=|{-4}|=4$。正解：$d=\\frac{4}{|\\vec n|}=\\frac{4}{\\sqrt{12}}=\\frac{2\\sqrt3}{3}$。若先把法向量约简为 $(1,1,1)$，则点积为 $-2$、$|\\vec n|=\\sqrt3$，得 $\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}$，两法一致——说明只要 $\\vec n$ 与 $|\\vec n|$ 配套，结果与是否约简无关。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 等体积法的底面与顶点必须配套",
+        "claim": "求点到平面的距离时，用 $h=\\frac{3V}{S}$，其中 $V$ 随便算、$S$ 取四面体任意一个面的面积都行。",
+        "flaw": "$V=\\frac13Sh$ 里的 $S$ 与 $h$ 是一套的：$S$ 必须是“不含所求那个顶点”的面，$h$ 才是该顶点到这个面的距离。底面取错，解出的“高”不是目标距离。",
+        "example": "四面体 $A_1-ABD$（正方体棱长 $2$）：$V=\\frac13\\times S_{\\triangle ABD}\\times AA_1=\\frac13\\times2\\times2=\\frac43$。若想求 $A$ 到平面 $A_1BD$ 的距离，底面必须取 $\\triangle A_1BD$（$S=2\\sqrt3$），得 $d=\\frac{3\\times\\frac43}{2\\sqrt3}=\\frac{2\\sqrt3}{3}$ ✓。若错误地拿 $\\triangle ABD$ 当底面（$S=2$），算式变成 $d=\\frac{3\\times\\frac43}{2}=2$，这个 $2$ 其实是 $A_1$ 到平面 $ABD$（即底面 $ABCD$）的距离 $AA_1$，不是所求。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求距离的双通道与互检",
+        "steps": [
+          "化归：把线面距、面面距都化为点面距——线上取一个点（$l\\parallel\\alpha$），或面上取一个点（$\\alpha\\parallel\\beta$）；先确认平行关系再动手。",
+          "通道 A（法向量投影）：建系 → 求法向量（叉乘并验算）→ 取面上的点 $A$ 与目标点 $P$ → $d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}$，记住除以 $|\\vec n|$ 与取绝对值。",
+          "通道 B（等体积）：用同一个四面体的两套顶点—底面算体积，$h=\\frac{3V}{S}$；若三棱锥有墙角结构，可先用 $V=\\frac16|(\\overrightarrow{AB}\\times\\overrightarrow{AC})\\cdot\\overrightarrow{AD}|$ 一步算体积。",
+          "互检与整理：两条通道的结果应当完全一致；写出最简形式（分母有理化，如 $\\frac{2\\sqrt3}{3}$ 而不是 $\\frac{2}{\\sqrt3}$），并检查单位与合理性（距离不可能超过图形中最长的线段）。"
+        ],
+        "warning": "三条最容易丢分的地方：① 漏除 $|\\vec n|$；② 等体积法的底面与顶点不配套；③ 把在平面内的点当成平面外的点（此时距离应为 $0$）。写完答案用另一条通道验一遍，几乎可以挡住全部这三类错。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 线面距化归为点面距（双通道验算）",
+        "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，$E$ 是 $AA_1$ 的中点。判断直线 $BE$ 与平面 $A_1BD$ 是否平行；若不平行，求点 $E$ 到平面 $A_1BD$ 的距离。",
+        "steps": [
+          "先查平行性：建系得 $A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$A_1(0,0,2)$、$E(0,0,1)$。平面 $A_1BD$ 过 $A_1$、$B$、$D$ 三点，故 $B$ 在平面内；而 $E(0,0,1)$ 代入平面方程 $x+y+z=2$ 得 $1\\ne2$，$E$ 不在平面内。所以 $BE$ 与该平面相交于点 $B$，线面距不存在（只能是 $0$），题目改为求点 $E$ 到平面 $A_1BD$ 的距离。",
+          "求法向量并写平面：由 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 叉乘得 $(-4,-4,-4)$，约简 $\\vec n=(1,1,1)$，$|\\vec n|=\\sqrt3$；平面方程为 $x+y+z=2$。",
+          "通道 A（法向量投影）：取平面上的点 $A_1(0,0,2)$，则 $\\overrightarrow{A_1E}=(0,0,-1)$，$\\vec n\\cdot\\overrightarrow{A_1E}=-1$，故 $d=\\frac{|-1|}{\\sqrt3}=\\frac{\\sqrt3}{3}$。",
+          "通道 B（等体积）：四面体 $E-A_1BD$ 的体积用混合积一步算，$\\overrightarrow{A_1B}=(2,0,-2)$、$\\overrightarrow{A_1D}=(0,2,-2)$、$\\overrightarrow{A_1E}=(0,0,-1)$，叉乘 $(2,0,-2)\\times(0,2,-2)=(4,4,4)$，$V=\\frac16|(4,4,4)\\cdot(0,0,-1)|=\\frac46=\\frac23$。而底面 $\\triangle A_1BD$ 是边长 $2\\sqrt2$ 的正三角形，$S=\\frac{\\sqrt3}{4}\\times8=2\\sqrt3$。",
+          "由 $h=\\frac{3V}{S}=\\frac{3\\times\\frac23}{2\\sqrt3}=\\frac{2}{2\\sqrt3}=\\frac{\\sqrt3}{3}$，与通道 A 完全一致。"
+        ],
+        "answer": "$d=\\frac{\\sqrt3}{3}$（此时 $BE$ 与该平面相交，不存在线面距）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-distance-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 正方体中点到平面的距离",
+        "level": "L3",
+        "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，$E$ 是 $AA_1$ 的中点，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系，则点 $E$ 到平面 $A_1BD$ 的距离是",
+        "options": [
+          "$\\frac{2\\sqrt3}{3}$",
+          "$\\sqrt3$",
+          "$\\frac{\\sqrt3}{3}$",
+          "$\\frac{\\sqrt3}{2}$"
+        ],
+        "answer": [2],
+        "hint": "先求平面 $A_1BD$ 的法向量（约简为 $(1,1,1)$），再用 $d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}$；别忘了除以 $\\sqrt3$。",
+        "steps": [
+          "$A_1(0,0,2)$、$B(2,0,0)$、$D(0,2,0)$、$E(0,0,1)$。由叉乘 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 得 $\\vec n=(-4,-4,-4)$，约简为 $(1,1,1)$，$|\\vec n|=\\sqrt3$；平面方程为 $x+y+z=2$。",
+          "取平面上一点 $A_1(0,0,2)$，$\\overrightarrow{A_1E}=(0,0,-1)$，$\\vec n\\cdot\\overrightarrow{A_1E}=-1$。",
+          "$d=\\frac{|-1|}{\\sqrt3}=\\frac{\\sqrt3}{3}$。",
+          "等体积核验：四面体 $E A_1BD$ 的体积用混合积一步算出，$\\overrightarrow{A_1B}=(2,0,-2)$、$\\overrightarrow{A_1D}=(0,2,-2)$、$\\overrightarrow{A_1E}=(0,0,-1)$，$(2,0,-2)\\times(0,2,-2)=(4,4,4)$，故 $V=\\frac16|(4,4,4)\\cdot(0,0,-1)|=\\frac46=\\frac23$；又 $S_{\\triangle A_1BD}=2\\sqrt3$（边长 $2\\sqrt2$ 的正三角形），于是 $d=\\frac{3V}{S}=\\frac{3\\cdot\\frac23}{2\\sqrt3}=\\frac{1}{\\sqrt3}=\\frac{\\sqrt3}{3}$ ✓。"
+        ],
+        "conclusion": "选 C。选项 A $\\frac{2\\sqrt3}{3}$ 是点 $A(0,0,0)$ 到该平面的距离（$z=0$ 比 $E$ 的 $z=1$ 更远），选它说明把 $E$ 的坐标写成了 $(0,0,0)$；选项 D 多除了一个 $2$。等体积法独立核验，两个数对得上才算稳。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-angle",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "angle",
+    "title": "空间角 · 线线角取绝对值、线面角取正弦、二面角要判锐钝",
+    "chapter": "立体几何 · 异面直线所成角、线面角与二面角",
+    "stage": 4,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\cos\\theta=\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a||\\vec b|}\\qquad(\\text{异面直线所成角},\\ \\theta\\in(0,\\frac{\\pi}{2}])",
+      "\\sin\\theta=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}\\qquad(\\text{线面角},\\ \\theta\\in[0,\\frac{\\pi}{2}])",
+      "|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}\\qquad(\\text{二面角},\\ \\theta\\in[0,\\pi])",
+      "\\cos\\theta=\\frac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}\\qquad(\\vec u\\perp l,\\ \\vec v\\perp l,\\ \\text{同点出发指向各自半平面})",
+      "\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC\\qquad(\\text{最小角定理})"
+    ],
+    "intuition": "三种角的向量公式看着像三个不同的式子，其实都是“投影”一件事：两条直线的角，是把一个方向投影到另一个方向上（除以两个模长，取绝对值把反向的钝角折回锐角）；线面角是斜线与它的射影的角，法向量与直线的夹角是它的余角，所以出现 $\\sin$；二面角是两个法向量的夹角或它的补角，绝对值给出锐角那一个，符号得靠几何观察来定。所以真正的活只有一件：算出 $|\\cos\\theta|$ 或 $\\sin\\theta$，然后判断锐钝。",
+    "boundaries": [
+      "异面直线所成角的范围是 $(0,\\frac{\\pi}{2}]$，所以一定要取绝对值；算出负数不是错，忘了折回锐角才是错。",
+      "线面角用 $\\sin$，用的是直线的方向向量与平面的法向量；若误用 $\\cos$，得到的是这条线与“法线”的夹角，与所求互余。",
+      "二面角的范围是 $[0,\\pi]$，可以是钝角；向量公式只给出 $|\\cos\\theta|$，锐钝必须另有依据。",
+      "二面角必须说明是哪两个半平面：同一个棱两个“侧面”成的角，例如 $A_1-BD-A$ 与 $A_1-BD-C$ 互为补角。",
+      "求线面角时若直线与平面平行或在平面内，角为 $0$；若垂直，角为 $\\frac{\\pi}{2}$，这两种情形公式给出 $\\sin\\theta=0$ 或 $1$，可以自动覆盖。"
+    ],
+    "commonMistakes": [
+      "把二面角的法向量夹角直接当二面角，把钝角写成锐角（漏判锐钝）。",
+      "线面角写成 $\\cos\\theta=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}$，把余角的正弦当余弦。",
+      "异面直线所成角求出 $\\cos=-\\frac{\\sqrt3}{3}$ 直接当答案，没有取绝对值折回锐角。",
+      "二面角顶点写在错误的半平面上（写 $A_1-BD-A$ 却按 $A_1-BD-C$ 算），结果差一个负号。"
+    ],
+    "prerequisites": ["vecNormal"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系，求二面角 $A_1-BD-A$ 的余弦值。",
+      "steps": [
+        "坐标：$A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$A_1(0,0,2)$。平面 $A_1BD$ 的法向量由 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 叉乘得 $(-4,-4,-4)$，约简 $\\vec n_1=(1,1,1)$；底面 $ABD$ 是 $z=0$，法向量 $\\vec n_2=(0,0,1)$。",
+        "先算绝对值：$|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\frac{1}{\\sqrt3\\times1}=\\frac{\\sqrt3}{3}$。",
+        "判锐钝（几何观察法）：取 $BD$ 的中点 $O(1,1,0)$。在底面内过 $O$ 作垂直于 $BD$ 且指向半平面 $BD-A$ 的向量 $\\vec u=\\overrightarrow{OA}=(-1,-1,0)$（检验 $\\vec u\\cdot\\overrightarrow{BD}=(-1)(-2)+(-1)(2)+0=0$ ✓）；在半平面 $BD-A_1$ 内过 $O$ 作垂直于 $BD$ 的向量 $\\vec v=\\overrightarrow{OA_1}=(-1,-1,2)$（检验 $\\vec v\\cdot\\overrightarrow{BD}=2-2+0=0$ ✓）。",
+        "$\\vec u\\cdot\\vec v=1+1+0=2>0$，所以这个二面角是锐角。于是 $\\cos\\theta=\\frac{\\sqrt3}{3}$（即 $\\theta\\approx54.7^\\circ$）。"
+      ],
+      "answer": "$\\cos\\theta=\\frac{\\sqrt3}{3}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 三种空间角及各自的取值范围",
+        "body": "① 异面直线所成角：过空间任一点分别作两条异面直线的平行线，所成的锐角或直角叫这两条异面直线所成的角，范围 $(0,\\frac{\\pi}{2}]$（两条直线平行时按 $0$ 处理，一般题目不把平行线写成“异面”）。② 直线与平面所成角：直线与平面相交但不垂直时，斜线上一点与斜足所成线段（斜线）和它在平面内的射影所成的锐角；直线与平面平行或在平面内时为 $0$，直线垂直于平面时为 $\\frac{\\pi}{2}$，范围 $[0,\\frac{\\pi}{2}]$。③ 二面角：从一条直线（棱 $l$）出发的两个半平面所成的图形，棱上一点 $O$ 在两半平面内分别作 $OA\\perp l$、$OB\\perp l$，则 $\\angle AOB$ 是二面角的平面角，范围 $[0,\\pi]$。三者共同点：角都在“垂直于棱”或“投影—斜线”这个框架里构造。",
+        "formulas": [
+          "\\theta_{\\text{线线}}\\in(0,\\frac{\\pi}{2}],\\qquad \\theta_{\\text{线面}}\\in[0,\\frac{\\pi}{2}],\\qquad \\theta_{\\text{二面角}}\\in[0,\\pi]",
+          "\\text{二面角 }\\ \\alpha-l-\\beta:\\ O\\in l,\\ OA\\perp l,\\ OB\\perp l\\ \\Rightarrow\\ \\angle AOB\\ \\text{为其平面角}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 三种角的向量公式（一个绝对值、一个正弦、一个绝对值加判号）",
+        "condition": "设两直线方向向量 $\\vec a,\\vec b$；直线方向向量 $\\vec a$ 与平面法向量 $\\vec n$；两半平面的法向量 $\\vec n_1,\\vec n_2$，棱方向为 $\\vec l$，并在棱上同一点分别作 $\\vec u\\perp\\vec l$（在第一个半平面内）、$\\vec v\\perp\\vec l$（在第二个半平面内）。",
+        "conclusion": "异面直线所成角：$\\cos\\theta=\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a||\\vec b|}$。线面角：$\\sin\\theta=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}$。二面角：$|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}$，且 $\\cos\\theta=\\frac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}$（此式带符号，直接给出锐钝）。",
+        "proof": "线线角：平移使两直线交于一点，$\\cos\\angle(\\vec a,\\vec b)=\\frac{\\vec a\\cdot\\vec b}{|\\vec a||\\vec b|}$；因所成角取锐角或直角，故取绝对值。线面角：设直线方向与平面所成角为 $\\theta$，则它与法向量夹角为 $\\frac{\\pi}{2}-\\theta$，于是 $\\sin\\theta=\\cos(\\frac{\\pi}{2}-\\theta)=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}$；也可这样看：把 $\\vec a$ 分解为沿平面方向的分量 $\\vec a_{\\parallel}$ 与垂直于平面的分量 $\\vec a_{\\perp}$，则 $|\\vec a_{\\perp}|=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec n|}$ 是它在法方向上的长度，而 $\\sin\\theta=\\frac{|\\vec a_{\\perp}|}{|\\vec a|}$。二面角：把图形投影到与棱垂直的平面内，两个半平面在那里各变成一条从交点出发的射线（方向 $\\vec u,\\vec v$），而 $\\vec n_1,\\vec n_2$ 各垂直于自己的半平面、因而垂直于棱，也落在该平面内；在这个二维平面里 $\\vec n_i$ 是把对应的射线转 $90^\\circ$ 得到的，故 $\\vec u$ 与 $\\vec v$ 的夹角与 $\\vec n_1$ 与 $\\vec n_2$ 的夹角相等或互补，所以 $|\\cos\\theta|$ 由法向量夹角余弦的绝对值给出，而符号由 $\\vec u\\cdot\\vec v$ 决定。",
+        "formulas": [
+          "\\cos\\theta=\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a||\\vec b|}",
+          "\\sin\\theta=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}",
+          "|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 二面角锐钝的三条判别法（几何观察法为主）",
+        "condition": "设二面角 $\\alpha-l-\\beta$，$\\vec u,\\vec v$ 是在棱上同一点出发、分别在两个半平面内垂直于棱的向量；设 $A\\in\\alpha$（$A$ 在半平面内，$A\\notin l$），$H$ 是 $A$ 向 $\\beta$ 所在平面所作垂线的垂足。",
+        "conclusion": "① 法向量法：先算 $|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}$，再由下两条定符号。② 平面角向量法（最可靠）：$\\cos\\theta=\\frac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}$，$\\vec u\\cdot\\vec v>0$ 为锐角，$<0$ 为钝角。③ 投影落点法：$H$ 落在半平面 $\\beta$ 内 $\\Rightarrow$ 锐角；$H$ 落在 $\\beta$ 的反向半平面内 $\\Rightarrow$ 钝角。",
+        "proof": "② 就是二面角平面角的余弦，符号由 $\\vec u\\cdot\\vec v$ 直接决定。③ 的证明：设平面角顶点 $O\\in l$，取 $A\\in\\alpha$ 使 $AO\\perp l$，则 $\\vec u=\\overrightarrow{OA}/|\\overrightarrow{OA}|$。因 $O\\in l\\subset\\beta$，把 $A=O+\\overrightarrow{OA}$ 向 $\\beta$ 投影时 $O$ 不动，垂足 $H=O+(\\overrightarrow{OA}\\cdot\\hat v)\\hat v$（$\\hat v$ 是 $\\vec v$ 的单位向量，$\\overrightarrow{OA}$ 与之垂直的分量被投影消去）。故 $H$ 相对 $O$ 沿 $\\hat v$ 方向还是反方向，全看 $\\overrightarrow{OA}\\cdot\\hat v$ 的正负，而这正是 $\\cos\\theta$ 的符号。① 的排序也由此确定：法向量可以由人任取正负方向，符号不可信，必须回到 ②③。",
+        "formulas": [
+          "\\cos\\theta=\\frac{\\vec u\\cdot\\vec v}{|\\vec u||\\vec v|}",
+          "H\\ \\text{落在}\\ \\beta\\ \\text{所在半平面内}\\iff \\theta<\\frac{\\pi}{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 最小角定理：斜线与平面所成角是它与面内所有直线所成角的最小值",
+        "condition": "设 $A$ 是平面 $\\alpha$ 外一点，$AB\\perp\\alpha$ 于 $B$，$O\\in\\alpha$ 且 $O\\ne B$，$C\\in\\alpha$ 且 $C\\ne O$。",
+        "conclusion": "$\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC$，其中 $\\angle AOB$ 是斜线 $AO$ 与平面 $\\alpha$ 所成的角。因此 $\\angle AOB\\le\\angle AOC$（等号当且仅当 $C$ 落在射线 $OB$ 上），即斜线与平面所成的角，是它与平面内所有直线所成角中最小的那一个。",
+        "proof": "由 $AB\\perp\\alpha$、$OC\\subset\\alpha$ 得 $AB\\perp OC$，于是 $\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=(\\overrightarrow{OB}+\\overrightarrow{BA})\\cdot\\overrightarrow{OC}=\\overrightarrow{OB}\\cdot\\overrightarrow{OC}+0=\\overrightarrow{OB}\\cdot\\overrightarrow{OC}$。从而 $\\cos\\angle AOC=\\frac{\\overrightarrow{OA}\\cdot\\overrightarrow{OC}}{|\\overrightarrow{OA}||\\overrightarrow{OC}|}=\\frac{|\\overrightarrow{OB}|}{|\\overrightarrow{OA}|}\\cdot\\frac{\\overrightarrow{OB}\\cdot\\overrightarrow{OC}}{|\\overrightarrow{OB}||\\overrightarrow{OC}|}=\\cos\\angle AOB\\cdot\\cos\\angle BOC$。因为 $\\cos\\angle BOC\\le1$，所以 $\\cos\\angle AOC\\le\\cos\\angle AOB$，即 $\\angle AOB\\le\\angle AOC$。",
+        "formulas": [
+          "\\cos\\angle AOC=\\cos\\angle AOB\\cdot\\cos\\angle BOC",
+          "\\angle AOB\\le\\angle AOC\\quad(\\forall C\\in\\alpha)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 把二面角与法向量夹角混为一谈：钝角被写成锐角",
+        "claim": "两半平面的法向量取 $\\vec n_1=(1,1,1)$、$\\vec n_2=(0,0,1)$，则二面角 $A_1-BD-C$ 的余弦为 $\\frac{\\sqrt3}{3}$。",
+        "flaw": "法向量夹角给出的是 $|\\cos\\theta|$。$A_1-BD-C$ 与 $A_1-BD-A$ 是同一个棱上互为补角的两个二面角：$A$、$C$ 分别在 $BD$ 的两侧，所以 $A_1-BD-C$ 是钝角。",
+        "example": "同取 $BD$ 中点 $O(1,1,0)$。底面内垂直于 $BD$ 且指向 $C$ 侧的向量是 $\\vec u=\\overrightarrow{OC}=(1,1,0)$（检验 $\\vec u\\cdot\\overrightarrow{BD}=-2+2+0=0$ ✓）；半平面 $BD-A_1$ 内垂直于 $BD$ 且指向 $A_1$ 侧的是 $\\vec v=\\overrightarrow{OA_1}=(-1,-1,2)$。$\\vec u\\cdot\\vec v=-1-1+0=-2<0$，故为钝角，$\\cos\\theta=\\frac{-2}{\\sqrt2\\cdot\\sqrt6}=-\\frac{1}{\\sqrt3}=-\\frac{\\sqrt3}{3}$。它与 $A_1-BD-A$ 的余弦 $\\frac{\\sqrt3}{3}$ 恰好互为相反数——这正说明“绝对值相同、符号全靠几何判断”。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 线面角错用余弦：把 $19.5^\\circ$ 算成 $70.5^\\circ$",
+        "claim": "平面 $A_1BD$ 的法向量 $\\vec n=(1,1,1)$，直线 $A_1C$ 的方向向量为 $(2,2,-2)$，算出 $\\frac{|\\vec n\\cdot\\overrightarrow{A_1C}|}{|\\vec n||\\overrightarrow{A_1C}|}=\\frac{2}{\\sqrt3\\cdot2\\sqrt3}=\\frac13$，所以直线 $A_1C$ 与平面 $A_1BD$ 所成角满足 $\\cos\\theta=\\frac13$。",
+        "flaw": "数值算对了，但名字挂错了：方向向量与法向量之间算出的比值是 $\\sin\\theta$，不是 $\\cos\\theta$。法向量垂直于平面，直线与法向量的夹角是所求角的余角，所以这一步只能给出正弦。误贴 $\\cos$ 标签，答案就从 $19.5^\\circ$ 变成 $70.5^\\circ$，方向完全反了。",
+        "example": "正确算法：$\\sin\\theta=\\frac{|\\vec n\\cdot\\overrightarrow{A_1C}|}{|\\vec n||\\overrightarrow{A_1C}|}=\\frac{|2+2-2|}{\\sqrt3\\cdot2\\sqrt3}=\\frac{2}{6}=\\frac13$，故 $\\theta=\\arcsin\\frac13\\approx19.5^\\circ$。错解给出 $\\arccos\\frac13\\approx70.5^\\circ$，两个角互余。几何直觉也站得住：$A_1$ 就在平面 $A_1BD$ 上，$A_1C$ 只是从 $A_1$ 斜着“擦”过这个平面，角必然很小，不可能接近 $70^\\circ$。检查办法：算完回到图形比一眼，$\\sin$ 与 $\\cos$ 一互余，肉眼就能看出哪个不合理。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 求空间角的三步（取值→算绝对值→判锐钝）",
+        "steps": [
+          "定类型并配对工具：异面直线配“方向与方向 + 绝对值”；线面角配“方向与法向量 + 正弦”；二面角配“法向量与法向量 + 绝对值”，并用$\\vec u\\cdot\\vec v$ 定号。",
+          "建系算 $|\\cos\\theta|$（线面角算 $\\sin$）：方向向量用终点减起点，法向量用叉乘并验算两个点积为零，别把模长约错。",
+          "二面角单独判锐钝：写出棱上同一点出发、分别在两个半平面内垂直于棱的 $\\vec u$、$\\vec v$，看 $\\vec u\\cdot\\vec v$ 的正负（或用作图看投影落点）。这一步决定要不要写负号。",
+          "收尾检查：异面直线角与线面角必须在 $[0,\\frac{\\pi}{2}]$ 内；二面角在 $[0,\\pi]$ 内；把角度与图形视觉比对一次（不像就别交卷）。"
+        ],
+        "warning": "三个高频失误：① 二面角忘了判锐钝（法向量可以人为取反向，符号不可信）；② 线面角用 $\\cos$ 不用 $\\sin$；③ 异面直线角不取绝对值。另外二面角写在字母顺序上要看清：$A_1-BD-A$ 与 $A_1-BD-C$ 是互补的两个角，选错就差一个负号。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 二面角的余弦值与锐钝判断（正四棱锥）",
+        "prompt": "在正四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，顶点 $P$ 在底面上的射影是正方形中心 $O$，$PO=2$。求侧面 $PAB$ 与底面 $ABCD$ 所成二面角 $P-AB-C$ 的余弦值。",
+        "steps": [
+          "建系：以 $O$ 为原点，$x$ 轴平行于 $AB$、正向取 $\\overrightarrow{AB}$，$y$ 轴平行于 $BC$、正向取 $\\overrightarrow{BC}$，$OP$ 所在直线为 $z$ 轴。则 $A(-1,-1,0)$、$B(1,-1,0)$、$C(1,1,0)$、$D(-1,1,0)$、$P(0,0,2)$；检验 $|AB|=\\sqrt{4}=2$、$|BC|=\\sqrt{4}=2$，底面为边长 $2$ 的正方形 ✓。",
+          "求平面 $PAB$ 的法向量：$\\overrightarrow{BA}=(-2,0,0)$，$\\overrightarrow{BP}=(-1,1,2)$，叉乘 $(0\\times2-0\\times1,\\ 0\\times(-1)-(-2)\\times2,\\ (-2)\\times1-0\\times(-1))=(0,4,-2)$，约简取 $\\vec n_1=(0,2,-1)$；验算：$(0,2,-1)\\cdot(-2,0,0)=0$ ✓，$(0,2,-1)\\cdot(-1,1,2)=0+2-2=0$ ✓。底面 $ABCD$ 是 $z=0$，法向量 $\\vec n_2=(0,0,1)$。",
+          "算绝对值：$|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\frac{1}{\\sqrt5\\times1}=\\frac{\\sqrt5}{5}$。",
+          "判锐钝：取 $AB$ 的中点 $M(0,-1,0)$。在底面内过 $M$ 垂直于 $AB$（沿 $y$ 方向）并指向 $C$ 一侧（$C$ 的 $y=1>0$）的向量为 $\\vec u=(0,1,0)$；在半平面 $AB-P$ 内过 $M$ 垂直于 $AB$ 的向量为 $\\vec v=\\overrightarrow{MP}=(0,1,2)$（检验 $\\vec v\\cdot\\overrightarrow{AB}=(0,1,2)\\cdot(2,0,0)=0$ ✓）。$\\vec u\\cdot\\vec v=1>0$，故为锐角。",
+          "所以 $\\cos\\theta=\\frac{\\sqrt5}{5}$（$\\theta\\approx63.4^\\circ$）。几何上也能确认：顶点 $P$ 的射影 $O$ 落在底面内侧，二面角不可能是钝角。"
+        ],
+        "answer": "$\\cos\\theta=\\frac{\\sqrt5}{5}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-angle-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 正方体中二面角的锐钝判断",
+        "level": "L3",
+        "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，则二面角 $A_1-BD-A$ 的余弦值为",
+        "options": [
+          "$-\\frac{\\sqrt3}{3}$",
+          "$\\frac{\\sqrt3}{3}$",
+          "$\\frac{\\sqrt6}{3}$",
+          "$\\frac{1}{2}$"
+        ],
+        "answer": [1],
+        "hint": "先算 $|\\cos\\theta|$，再用棱的中点取出两个垂直于棱的向量，看它们的点积正负来判锐钝。",
+        "steps": [
+          "建系：$A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$A_1(0,0,2)$。平面 $A_1BD$ 的法向量由 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 叉乘得 $(-4,-4,-4)$，约简 $\\vec n_1=(1,1,1)$；底面 $ABD$ 的法向量 $\\vec n_2=(0,0,1)$。",
+          "$|\\cos\\theta|=\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\frac{1}{\\sqrt3}=\\frac{\\sqrt3}{3}$。",
+          "判锐钝：取 $BD$ 中点 $O(1,1,0)$，$\\vec u=\\overrightarrow{OA}=(-1,-1,0)$ 在底面内垂直于 $BD$ 并指向 $A$ 一侧，$\\vec v=\\overrightarrow{OA_1}=(-1,-1,2)$ 在半平面 $BD-A_1$ 内垂直于 $BD$；$\\vec u\\cdot\\vec v=1+1+0=2>0$，故为锐角。",
+          "所以 $\\cos\\theta=\\frac{\\sqrt3}{3}$（$\\theta\\approx54.7^\\circ$）。"
+        ],
+        "conclusion": "选 B。选项 A 是忘了判锐钝的结果：叉乘原样取 $\\vec n_1=(-4,-4,-4)$ 时 $\\vec n_1\\cdot\\vec n_2=-4$，直接除以模长会算出 $-\\frac{\\sqrt3}{3}$。法向量的正负是人选的，符号必须靠几何观察定。"
+      }
+    ]
+  },
+  {
+    "id": "math-solid-circumSphere",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "circumSphere",
+    "title": "外接球与内切球 · 球心是一条直线上的唯一一点，找线比找点快",
+    "chapter": "立体几何 · 几何体的外接球与内切球",
+    "stage": 4,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{墙角模型：}2R=\\sqrt{a^2+b^2+c^2}",
+      "\\text{直棱柱：}R^2=r^2+\\left(\\frac{h}{2}\\right)^2",
+      "\\text{正棱锥：}R=\\frac{r^2+h^2}{2h},\\qquad R^2=r^2+(h-R)^2",
+      "\\text{长方体：}2R=\\sqrt{a^2+b^2+c^2}",
+      "\\text{内切球：}r=\\frac{3V}{S_{\\text{表}}}",
+      "S_{\\text{球}}=4\\pi R^2,\\qquad V_{\\text{球}}=\\frac{4}{3}\\pi R^3"
+    ],
+    "intuition": "外接球的定义只有一句：球心到所有顶点的距离相等。于是找球心就是降维：到两点等距 → 落在这两点的垂直平分面上；到三点等距 → 落在过这三点外心、垂直于该面的直线上；所以空间里球心都是某条直线上的一个点，剩下的活是一元方程。四类“模型”其实只是把这条直线取成什么：墙角模型取成长方体的体对角线中点，直棱柱取成上下底面外心连线的中点（汉堡模型），长方体同样是体对角线中点，正棱锥取成高线。内切球反过来：球心到所有面距离相等，用等体积法一步算完。",
+    "boundaries": [
+      "外接球是“到各顶点等距”，内切球是“到各面距离相等”，两者半径不是一回事，正四面体里 $R=3r$ 只是特例。",
+      "墙角模型要求三条棱共点且两两垂直（如 $PA,PB,PC$ 两两垂直），补成长方体后体对角线的长度才是直径 $2R$。",
+      "直棱柱公式里 $h$ 是棱柱的高，用的是 $\\frac{h}{2}$：球心在上下底面外心连线的中点。写成 $R^2=r^2+h^2$ 必错。",
+      "正棱锥的球心在高线上，但不一定在棱锥内部：可以恰在底面中心，也可以在底面下方（体外）。公式 $R=\\frac{r^2+h^2}{2h}$ 对两种情形都成立，不要加“球心在体内”的假设。",
+      "内切球公式 $r=\\frac{3V}{S_{\\text{表}}}$ 要求球与所有面相切（几何体确有内切球），$S_{\\text{表}}$ 是全面积不是侧面积。",
+      "不是每个多面体都有外接球：若四棱锥的底面四边形没有外接圆，就没有球过所有五点。"
+    ],
+    "commonMistakes": [
+      "直棱柱里把 $\\frac{h}{2}$ 写成 $h$，半径偏大。",
+      "墙角模型算出 $R$ 后忘了可以直接用 $2R$ 一步到位，或者把 $a+b+c$ 开方而不是平方和开方。",
+      "正棱锥里摸不准球心位置，把 $R$ 直接当成高 $h$ 或当成底面外接圆半径 $r$。",
+      "内切球用全面积减成侧面积；或把外接球半径当成内切球半径代回等体积公式。",
+      "球的表面积与体积记混：表面积 $4\\pi R^2$，体积 $\\frac{4}{3}\\pi R^3$。"
+    ],
+    "prerequisites": ["vecNormal", "angle"],
+    "errorTags": ["solid.spatial"],
+    "example": {
+      "prompt": "三棱锥 $P-ABC$ 中，$PA$、$PB$、$PC$ 两两垂直，且 $PA=2$，$PB=3$，$PC=6$，求这个三棱锥外接球的半径与体积。",
+      "steps": [
+        "识别模型（墙角模型）：三条棱共点 $P$ 且两两垂直。以 $P$ 为原点、$PA,PB,PC$ 为三条坐标轴建系，则 $P(0,0,0)$、$A(2,0,0)$、$B(0,3,0)$、$C(0,0,6)$，四点恰好是以 $PA,PB,PC$ 为三条棱的长方体的四个顶点，所以三棱锥的外接球就是这个长方体的外接球。",
+        "球心：设球心 $O=(x,y,z)$，以 $P$ 为原点，由 $|OP|^2=|OA|^2$ 得 $x^2+y^2+z^2=(x-2)^2+y^2+z^2$，解得 $x=1$；同理得 $y=\\frac32$、$z=3$。即球心是长方体的中心 $O\\left(1,\\frac32,3\\right)$。",
+        "半径：体对角线长 $2R=\\sqrt{2^2+3^2+6^2}=\\sqrt{49}=7$，故 $R=\\frac72$。检验：$|OP|=\\sqrt{1+\\frac94+9}=\\sqrt{12.25}=3.5$ ✓，$|OC|=\\sqrt{1+\\frac94+9}=3.5$ ✓。",
+        "体积：$V=\\frac43\\pi R^3=\\frac43\\pi\\cdot\\frac{343}{8}=\\frac{343\\pi}{6}$。"
+      ],
+      "answer": "$R=\\frac72$，$V=\\frac{343\\pi}{6}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 外接球、内切球与“球心定位三步降维”",
+        "body": "若一个球的球面经过几何体的所有顶点，就称它为这个几何体的外接球，球心叫外心，半径为 $R$；若一个球与几何体的所有面都相切，就称它为内切球，球心叫内心，半径为 $r$。它们的定义可以写成一句半径条件：外接球 $\\iff$ 球心到各顶点距离都等于 $R$；内切球 $\\iff$ 球心到各面距离都等于 $r$。定位球心靠三步降维：到两点 $A,B$ 等距的点的集合是线段 $AB$ 的垂直平分面（二维）；到三点 $A,B,C$ 等距的点的集合是过 $\\triangle ABC$ 外心且垂直于该三点所在平面的直线（一维）；于是具体几何体里，球心就定在这条直线上，只剩一个未知量。特别地，球被平面截得圆，球心到该平面的距离 $d$、截面圆半径 $r_0$ 与 $R$ 满足 $R^2=d^2+r_0^2$。",
+        "formulas": [
+          "\\text{外接球：}|OA|=|OB|=\\cdots=R",
+          "R^2=d^2+r_0^2\\qquad(d\\ \\text{为球心到截面的距离},\\ r_0\\ \\text{为截面圆半径})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 球心定位定理（中垂面、外心垂线与截面圆公式）",
+        "condition": "设 $A,B,C$ 是不共线的三点，$O$ 是空间中的点，$O_0$ 是 $\\triangle ABC$ 的外心，$d=|OO_0|$，$r$ 是 $\\triangle ABC$ 外接圆半径；又设 $O'$ 是 $O$ 在平面 $ABC$ 上的射影、$R=|OA|$、$r_0$ 是平面 $ABC$ 与球面的交圆半径。",
+        "conclusion": "① 到 $A,B$ 等距 $\\iff O$ 落在 $AB$ 的垂直平分面上。② 到 $A,B,C$ 等距 $\\iff O$ 落在过 $\\triangle ABC$ 外心 $O_0$ 且垂直平面 $ABC$ 的直线上，此时 $R^2=r^2+d^2$。③ 若 $O$ 是外接球球心，则 $O'=O_0$ 且 $R^2=OO'^2+r_0^2$。",
+        "proof": "① 用坐标：把原点放在 $AB$ 中点，设 $A=\\frac12\\vec w$、$B=-\\frac12\\vec w$、$O=\\vec p$，则 $|OA|^2-|OB|^2=(\\vec p-\\frac12\\vec w)^2-(\\vec p+\\frac12\\vec w)^2=-2\\vec p\\cdot\\vec w$，故 $|OA|=|OB|\\iff\\vec p\\cdot\\vec w=0$，即 $O$ 在法向量为 $\\vec w=\\overrightarrow{BA}$、过 $AB$ 中点的平面上。② 同理到 $A,B,C$ 等距要求 $O$ 同时在 $AB$、$AC$ 的垂直平分面上，两平面交于一条直线，该直线垂直于平面 $ABC$、且与平面 $ABC$ 交于 $\\triangle ABC$ 外心 $O_0$（因为平面 $ABC$ 内到 $A,B,C$ 等距的点只有 $O_0$）。于是 $O=O_0+t\\vec n$（$\\vec n\\perp$ 平面 $ABC$），由勾股定理 $|OA|^2=|O_0A|^2+|OO_0|^2=r^2+d^2$。③ 若 $O$ 为球心，则到 $A,B,C$ 等距故 $O'=O_0$，而截面上 $A$ 在交圆上，$r_0=|O'A|=|O_0A|$，由勾股得 $R^2=OO'^2+r_0^2$。",
+        "formulas": [
+          "|OA|=|OB|=|OC|\\iff O\\in\\{O_0+t\\vec n\\}",
+          "R^2=r^2+d^2"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 四类外接球模型（墙角 / 直棱柱汉堡 / 长方体 / 正棱锥球心公式）",
+        "condition": "① 墙角模型：三棱锥 $P-ABC$ 中 $PA,PB,PC$ 两两垂直，长度 $a,b,c$。② 直棱柱（汉堡模型）：直棱柱的高为 $h$，底面多边形外接圆半径为 $r$。③ 长方体：长宽高 $a,b,c$。④ 正棱锥：底面外接圆半径 $r$，高为 $h$（顶点在底面中心正上方）。",
+        "conclusion": "① 墙角：$2R=\\sqrt{a^2+b^2+c^2}$。② 直棱柱：球心在上下底面外心连线的中点，$R^2=r^2+\\left(\\frac{h}{2}\\right)^2$（两底面外接圆像两片面包夹着球心，故称汉堡模型；一条侧棱垂直于底面的棱锥补成直棱柱后也归此类）。③ 长方体：$2R=\\sqrt{a^2+b^2+c^2}$。④ 正棱锥：球心在高线上，$R=\\frac{r^2+h^2}{2h}$，等价于 $R^2=r^2+(h-R)^2$。",
+        "proof": "① 以 $P$ 为原点、$PA,PB,PC$ 为三轴，$A=(a,0,0)$、$B=(0,b,0)$、$C=(0,0,c)$。设球心 $O=(x,y,z)$，由 $|OP|^2=|OA|^2$ 得 $x^2+y^2+z^2=(x-a)^2+y^2+z^2$，故 $x=\\frac a2$；同得 $y=\\frac b2$、$z=\\frac c2$。所以球心是长方体的中心，$R=|OP|=\\frac12\\sqrt{a^2+b^2+c^2}$（这也是长方体体对角线的一半；四个点恰好把三棱锥“补”成了长方体）。② 由定位定理，球心在过下底面外心 $O_1$ 的垂线上，也在过上底面外心 $O_2$ 的垂线上，两垂线是同一条轴，故球心在轴上。设它距 $O_1$ 为 $t$，则 $R^2=r^2+t^2$；比较上底面顶点得 $R^2=r^2+(h-t)^2$，两式相减 $t^2=(h-t)^2$，得 $t=\\frac h2$（$t$ 与 $h-t$ 均为非负数），回代得 $R^2=r^2+\\left(\\frac h2\\right)^2$。③ 长方体也是直棱柱且底面是矩形（外接圆半径 $r=\\frac12\\sqrt{a^2+b^2}$、高 $c$），代入 ② 立即得到 $R^2=\\frac{a^2+b^2}{4}+\\frac{c^2}{4}$。④ 底面外心 $O_0$ 就是底面中心，顶点 $P$ 在过 $O_0$ 的高线上，故球心 $O$ 在高线上。设 $OO_0=t$（可正可负：$t>0$ 表示球心在底面上方），则 $R^2=r^2+t^2$，又 $R=PO=|h-t|$，代入得 $r^2+t^2=h^2-2ht+t^2$，故 $t=\\frac{h^2-r^2}{2h}$，于是 $R=h-t=\\frac{h^2+r^2}{2h}$。注意 $t$ 的符号不受限制，所以这个公式对“球心在底面之上、正好在底面上、在底面之下”三种情形都成立。",
+        "formulas": [
+          "2R=\\sqrt{a^2+b^2+c^2}",
+          "R^2=r^2+\\left(\\frac{h}{2}\\right)^2",
+          "R=\\frac{r^2+h^2}{2h}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 内切球半径 $r=\\frac{3V}{S_{\\text{表}}}$ 与“球心到各面等距”的拆锥法",
+        "condition": "设多面体有内切球，球心为 $I$、半径为 $r$，多面体的体积为 $V$，全面积（各面面积之和）为 $S_{\\text{表}}$。",
+        "conclusion": "$r=\\frac{3V}{S_{\\text{表}}}$。特别地，正四面体棱长为 $a$ 时 $r=\\frac{\\sqrt6}{12}a$，外接球 $R=\\frac{\\sqrt6}{4}a$，二者之比 $R:r=3:1$；并且对正四面体有 $R+r=h=\\frac{\\sqrt6}{3}a$（高）。",
+        "proof": "把多面体按球心 $I$ 拆成若干个以各面为底面、$I$ 为顶点的小棱锥（$n$ 个面就有 $n$ 个小棱锥）。设第 $i$ 个面的面积为 $S_i$，则 $I$ 到该面的距离就是 $r$（内切球定义），该小棱锥体积为 $\\frac13S_ir$。小棱锥的并恰好铺满整个多面体且两两内部不重叠，故 $V=\\sum_i\\frac13S_ir=\\frac13r\\sum_iS_i=\\frac13rS_{\\text{表}}$，整理得 $r=\\frac{3V}{S_{\\text{表}}}$。正四面体：$S_{\\text{表}}=4\\cdot\\frac{\\sqrt3}{4}a^2=\\sqrt3a^2$，$V=\\frac{\\sqrt2}{12}a^3$，故 $r=\\frac{3\\cdot\\frac{\\sqrt2}{12}a^3}{\\sqrt3a^2}=\\frac{\\sqrt2a}{4\\sqrt3}=\\frac{\\sqrt6}{12}a$。外接球半径由 ④ 型公式：底面正三角形外接圆半径 $r_{\\text{底}}=\\frac{a}{\\sqrt3}$、高 $h=\\frac{\\sqrt6}{3}a$，得 $R=\\frac{r_{\\text{底}}^2+h^2}{2h}=\\frac{a^2/3+2a^2/3}{2\\cdot\\frac{\\sqrt6}{3}a}=\\frac{a^2}{\\frac{2\\sqrt6}{3}a}=\\frac{\\sqrt6}{4}a$。$R:r=\\frac{\\sqrt6}{4}a:\\frac{\\sqrt6}{12}a=3:1$，且 $\\frac{\\sqrt6}{4}a+\\frac{\\sqrt6}{12}a=\\frac{\\sqrt6}{3}a=h$ ✓。",
+        "formulas": [
+          "r=\\frac{3V}{S_{\\text{表}}}",
+          "\\text{正四面体：}r=\\frac{\\sqrt6}{12}a,\\quad R=\\frac{\\sqrt6}{4}a,\\quad R:r=3:1"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 直棱柱用 $R^2=r^2+h^2$ 会把球撑大一圈",
+        "claim": "直棱柱底面外接圆半径为 $r$、高为 $h$，则外接球半径满足 $R^2=r^2+h^2$。",
+        "flaw": "球心在上下底面外心连线的中点，距每个底面都是 $\\frac h2$ 而不是 $h$。勾股定理的横边是 $r$、竖边是 $\\frac h2$。",
+        "example": "直三棱柱中底面为正三角形、边长 $2\\sqrt3$、$AA_1=2$：底面外接圆半径 $r=\\frac{a}{\\sqrt3}=2$。正解 $R^2=r^2+\\left(\\frac h2\\right)^2=4+1=5$，$R=\\sqrt5$，表面积 $4\\pi R^2=20\\pi$。错解 $R^2=4+4=8$ 得 $S=32\\pi$——与正确值差 $12\\pi$。检验办法：直棱柱是轴对称图形，球心必在两底面中心的中点处，它到底面中心的距离是 $1$（$h/2$），所以竖直方向只有 $1$，不是 $2$。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 球心不一定在几何体内部",
+        "claim": "正棱锥的外接球球心一定在棱锥内部（高线上，底面与顶点之间）。",
+        "flaw": "球心在高线上，但位置由 $t=\\frac{h^2-r^2}{2h}$ 决定：当 $h$ 较小、底面较大时 $t<0$，球心落到棱锥外面去了。$R=\\frac{r^2+h^2}{2h}$ 不依赖“球心在体内”这个假设。",
+        "example": "正四棱锥 $P-ABCD$ 底面边长 $2$（外接圆半径 $r=\\sqrt2$）、高 $h=1$。公式给出 $R=\\frac{2+1}{2\\cdot1}=\\frac32$，$R=1.5>h=1$，说明球心在底面中心的正下方、距底面 $0.5$ 处（棱锥体外）。直接验证：把原点取在底面中心，球心 $O'(0,0,-\\frac12)$，则 $|O'A|\\text{ 的平方}=r^2+\\frac14=2+\\frac14=\\frac94$，$|O'P|\\text{ 的平方}=\\left(1+\\frac12\\right)^2=\\frac94$，四个底面顶点到 $O'$ 的距离平方都是 $\\frac94$，$P$ 也是 $\\frac94$ —— 确实存在外接球，半径 $\\frac32$，只是球心在体外。所以做题时不要用“球心在体内”去硬凑几何位置，直接代数解 $t$。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 找球心五步（外接球）与内切球一步",
+        "steps": [
+          "认模型：看是否有三条棱两两垂直（墙角模型）、上下底面外接圆圆心可连成轴（直棱柱 = 汉堡模型）、底面是正多边形且顶点在中心正上方（正棱锥）、三条对棱分别相等（补长方体）。",
+          "定球心所在的那条直线：由“到三点等距”得球心在过底面外心垂直于底面的直线上（多数情形这条线就是高线或轴）。",
+          "设未知量列方程：设球心到该直线与底面交点距离为 $t$，用两个距离相等（到底面一个顶点、到顶点）列出 $r^2+t^2=(h-t)^2$（或直接套 $R^2=r^2+(h/2)^2$），解出 $t$ 与 $R$。",
+          "内切球：认准“球与所有面相切”，拆锥得 $r=\\frac{3V}{S_{\\text{表}}}$，$V$ 用混合积或常规体积公式，$S_{\\text{表}}$ 别漏底面。",
+          "回代检验：把球心坐标写出来，算两三个顶点到它的距离是否都等于 $R$；内切球则检查 $r$ 是否小于几何体的最小高。"
+        ],
+        "warning": "直棱柱用 $\\frac h2$、正棱锥用 $\\frac{r^2+h^2}{2h}$ 而不是“$R$ 约等于高”，这两条是最常见的丢分点。另外切记外接球管顶点、内切球管面，别把 $R$ 与 $r$ 混着用。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 正四棱锥的外接球与内切球（双半径一次算完）",
+        "prompt": "在正四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，顶点 $P$ 在底面中心 $O$ 的正上方，$PO=2$。求它的外接球半径 $R$ 与内切球半径 $r$。",
+        "steps": [
+          "底面：正方形边长 $2$，外接圆半径 $r_{\\text{底}}=\\frac{2\\sqrt2}{2}=\\sqrt2$（对角线长 $2\\sqrt2$ 的一半）；高 $h=2$。",
+          "外接球：由正棱锥球心公式 $R=\\frac{r_{\\text{底}}^2+h^2}{2h}=\\frac{2+4}{2\\times2}=\\frac64=\\frac32$。验证球心位置：$t=\\frac{h^2-r_{\\text{底}}^2}{2h}=\\frac{4-2}{4}=\\frac12$，即球心在底面中心上方 $\\frac12$ 处，到 $A$ 的距离平方 $=2+\\frac14=\\frac94$、到 $P$ 的距离 $=2-\\frac12=\\frac32$ ✓，两者一致。",
+          "内切球：$V=\\frac13\\times S_{ABCD}\\times PO=\\frac13\\times4\\times2=\\frac83$。全面积 $S_{\\text{表}}=S_{ABCD}+4S_{\\triangle PAB}$。侧面三角形的高（斜高）$=\\sqrt{PO^2+\\left(\\frac{AB}{2}\\right)^2}=\\sqrt{4+1}=\\sqrt5$，故 $S_{\\triangle PAB}=\\frac12\\times2\\times\\sqrt5=\\sqrt5$，$S_{\\text{表}}=4+4\\sqrt5$。",
+          "由 $r=\\frac{3V}{S_{\\text{表}}}=\\frac{3\\times\\frac83}{4+4\\sqrt5}=\\frac{8}{4(1+\\sqrt5)}=\\frac{2}{1+\\sqrt5}=\\frac{\\sqrt5-1}{2}$（分母有理化）。",
+          "检验：$r\\approx0.618$，小于斜高 $\\sqrt5\\approx2.24$ 与高 $2$，量级合理；$R=\\frac32$ 与各顶点等距，也验证通过。"
+        ],
+        "answer": "$R=\\frac32$，$r=\\frac{\\sqrt5-1}{2}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-circumSphere-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 直三棱柱外接球的表面积",
+        "level": "L3",
+        "prompt": "已知直三棱柱 $ABC-A_1B_1C_1$ 的底面是边长为 $2\\sqrt3$ 的正三角形，侧棱 $AA_1=2$（$AA_1\\perp$ 底面），则它的外接球的表面积为",
+        "options": [
+          "$20\\pi$",
+          "$32\\pi$",
+          "$16\\pi$",
+          "$12\\pi$"
+        ],
+        "answer": [0],
+        "hint": "先求底面外接圆半径 $r=\\frac{a}{\\sqrt3}$，再用直棱柱公式 $R^2=r^2+\\left(\\frac h2\\right)^2$——注意是 $\\frac h2$。",
+        "steps": [
+          "底面正三角形边长 $a=2\\sqrt3$，其外接圆半径 $r=\\frac{a}{2\\sin60^\\circ}=\\frac{2\\sqrt3}{\\sqrt3}=2$（也可记 $r=\\frac{a}{\\sqrt3}$）。",
+          "直棱柱的球心在上下底面外心连线的中点，故球心到底面外心的距离是 $\\frac h2=\\frac22=1$，$R^2=r^2+\\left(\\frac h2\\right)^2=4+1=5$，$R=\\sqrt5$。",
+          "表面积 $S=4\\pi R^2=4\\pi\\times5=20\\pi$。",
+          "排除：若错用 $R^2=r^2+h^2=4+4=8$，得 $S=32\\pi$（选项 B）；$16\\pi$ 对应 $R^2=4$（只取了 $r^2$，忘了竖直分量）；$12\\pi$ 对应 $R^2=3$。"
+        ],
+        "conclusion": "选 A。直棱柱外接球的三句话：球心在上下底面外心连线的中点、到底面外心的距离是 $\\frac h2$、$R^2=r^2+\\left(\\frac h2\\right)^2$。用错 $\\frac h2$ 会得到选项 B 的 $32\\pi$。"
+      }
+    ]
+  }
+]

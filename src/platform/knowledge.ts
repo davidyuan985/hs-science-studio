@@ -4,6 +4,10 @@ import functionCards from '../../content/knowledge/math/functions/cards.json'
 import derivativeCards from '../../content/knowledge/math/derivative/cards.json'
 import sequenceCards from '../../content/knowledge/math/sequence/cards.json'
 import trigCards from '../../content/knowledge/math/trig/cards.json'
+import solidGeoCards from '../../content/knowledge/math/solid-geo/cards.json'
+import probStatCards from '../../content/knowledge/math/prob-stat/cards.json'
+import vectorComplexCards from '../../content/knowledge/math/vector-complex/cards.json'
+import topicCards from '../../content/knowledge/math/topics/cards.json'
 import type { KnowledgeCard, SubjectId } from './schema'
 
 export const knowledgeCards: KnowledgeCard[] = [
@@ -13,6 +17,10 @@ export const knowledgeCards: KnowledgeCard[] = [
   ...(derivativeCards as unknown as KnowledgeCard[]),
   ...(sequenceCards as unknown as KnowledgeCard[]),
   ...(trigCards as unknown as KnowledgeCard[]),
+  ...(solidGeoCards as unknown as KnowledgeCard[]),
+  ...(probStatCards as unknown as KnowledgeCard[]),
+  ...(vectorComplexCards as unknown as KnowledgeCard[]),
+  ...(topicCards as unknown as KnowledgeCard[]),
 ]
 
 const byLesson = new Map<string, KnowledgeCard>()

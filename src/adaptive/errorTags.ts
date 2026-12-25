@@ -463,6 +463,23 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'bio-mutation-breeding': ['bio.experiment'],
   'bio-pedigree-probability': ['bio.experiment'],
   'bio-exp-design': ['bio.experiment'],
+  'chem-vsepr-hybrid': ['chem.structure'],
+  'chem-polarity-intermol': ['chem.structure'],
+  'chem-arene-halide': ['chem.organic'],
+  'chem-carbonyl-polymer': ['chem.organic'],
+  'chem-titration-curve': ['chem.electrolyte'],
+  'chem-ion-concentration': ['chem.electrolyte'],
+  'chem-combustion-neutral': ['chem.equilibrium'],
+  'chem-metal-acid-calc': ['chem.inorganic'],
+  'chem-si-seawater': ['chem.inorganic'],
+  'bio-blood-glucose-thermo': ['bio.regulation'],
+  'bio-osmotic-immune-app': ['bio.regulation'],
+  'bio-dna-replication': ['bio.genetics'],
+  'bio-epigenetics-hw': ['bio.genetics'],
+  'bio-niche-season': ['bio.ecology'],
+  'bio-info-stability': ['bio.ecology'],
+  'bio-biodiversity-ecoeng': ['bio.ecology'],
+  'bio-embryo-microbe': ['bio.biotech'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

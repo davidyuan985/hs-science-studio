@@ -667,5 +667,158 @@
     "labPreset": {
       "rxn": "hi"
     }
+  },
+  {
+    "id": "chemistry-chem-combustion-neutral",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-combustion-neutral",
+    "title": "燃烧热、中和热测定与热化学陷阱 · 状态、系数、符号与量热计误差",
+    "chapter": "选必一 第1章 · 化学反应的热效应",
+    "stage": 1,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{H^+(aq)+OH^-(aq)=H_2O(l)}\\quad \\Delta H=-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}",
+      "\\Delta H=-\\frac{c\\cdot m\\cdot \\Delta T}{n}\\quad(c\\approx 4.18\\ \\mathrm{J\\cdot g^{-1}\\cdot ^{\\circ}C^{-1}})",
+      "\\mathrm{C}\\to\\mathrm{CO_2(g)},\\quad \\mathrm{H}\\to\\mathrm{H_2O(l)},\\quad \\mathrm{S}\\to\\mathrm{SO_2(g)},\\quad \\mathrm{N}\\to\\mathrm{N_2(g)}"
+    ],
+    "intuition": "把反应热看成一笔精确的“能量收支账单”，记账前必须先对齐三项口径：物质数量（可燃物 1 mol 或生成水 1 mol）、物质状态（气态水比液态水多带走汽化热）、正负号（放热记负、吸热记正）。量热计实验则是用泡沫保温杯接住放出的热量，靠水温升高反推焓变；只要有任何热量散失、弱酸电离偷偷吃掉热量，或者碱量不够导致酸没反应完，测出的放热量都会偏少。",
+    "boundaries": [
+      "燃烧热限定在 101 kPa、1 mol 纯物质完全燃烧生成指定稳定产物：$\\mathrm{H}$ 元素必须变为 $\\mathrm{H_2O(l)}$ 而非 $\\mathrm{H_2O(g)}$，$\\mathrm{C}$ 变为 $\\mathrm{CO_2(g)}$ 而非 $\\mathrm{CO(g)}$，$\\mathrm{S}$ 变为 $\\mathrm{SO_2(g)}$。",
+      "中和热（中和反应反应热）定义为稀的强酸与强碱溶液反应生成 1 mol $\\mathrm{H_2O(l)}$ 时的反应热，约为 $-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}$；浓酸稀释会额外放热，弱酸或弱碱电离会额外吸热。",
+      "热化学方程式中各物质的化学计量数表示物质的量，可以是分数，但 $\\Delta H$ 必须与计量数严格成正比；可逆反应的 $\\Delta H$ 表示按方程式计量数完全转化时的焓变。",
+      "量热计测定中和热时，用玻璃搅拌器上下匀速搅拌，绝不用铜丝搅拌器（金属导热快会造成热量散失）；通常使碱略过量以保证酸完全反应。"
+    ],
+    "commonMistakes": [
+      "写燃烧热热化学方程式时未把可燃物系数化为 1，或把水写成 $\\mathrm{H_2O(g)}$。",
+      "比较放热反应 $\\Delta H$ 大小时只看绝对值，忘记负号导致把 $-890.3\\ \\mathrm{kJ/mol}<-393.5\\ \\mathrm{kJ/mol}$ 判反。",
+      "混淆“放热偏少”与“$\\Delta H$ 数值偏小”：放热偏少时 $|\\Delta H|$ 变小，但带负号的 $\\Delta H$ 反而偏大（如 $-54.0>-57.3$）。",
+      "计算中和热时错把混合溶液体积当成单份溶液体积，或用环形玻璃搅拌棒代替后仍忘了测完酸温不冲洗温度计就直接插进碱液。",
+      "把可逆反应 $\\mathrm{N_2(g)+3H_2(g)\\rightleftharpoons 2NH_3(g)}\\ \\Delta H=-92.4\\ \\mathrm{kJ/mol}$ 理解为充入 1 mol $\\mathrm{N_2}$ 与 3 mol $\\mathrm{H_2}$ 实际放热 92.4 kJ。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.equilibrium"
+    ],
+    "example": {
+      "prompt": "某学生用 50 mL 0.50 mol/L 盐酸与 50 mL 0.55 mol/L $\\mathrm{NaOH}$ 溶液在简易量热计中测定中和热，测得反应前后平均温升 $\\Delta T=3.4\\ ^{\\circ}\\mathrm{C}$。已知混合液密度近似为 $1.0\\ \\mathrm{g/mL}$，比热容 $c=4.18\\ \\mathrm{J/(g\\cdot ^{\\circ}C)}$。求：(1) 生成 $\\mathrm{H_2O}$ 的物质的量；(2) 本次实验测得的中和热 $\\Delta H$；(3) 与理论值 $-57.3\\ \\mathrm{kJ/mol}$ 相比偏差方向及一条可能原因。",
+      "steps": [
+        "$n(\\mathrm{HCl})=0.050\\times0.50=0.025\\ \\mathrm{mol}$，$n(\\mathrm{NaOH})=0.050\\times0.55=0.0275\\ \\mathrm{mol}$。碱略过量，按限量反应物酸计，$n(\\mathrm{H_2O})=0.025\\ \\mathrm{mol}$。",
+        "混合液总质量 $m=(50+50)\\times1.0=100\\ \\mathrm{g}$，吸收热量 $Q=cm\\Delta T=4.18\\times100\\times3.4=1421.2\\ \\mathrm{J}\\approx1.421\\ \\mathrm{kJ}$。",
+        "中和热 $\\Delta H=-\\frac{Q}{n}=-\\frac{1.4212}{0.025}\\approx-56.8\\ \\mathrm{kJ/mol}$。",
+        "与 $-57.3\\ \\mathrm{kJ/mol}$ 相比，放热数值偏小（$\\Delta H$ 偏大，$-56.8>-57.3$），常见原因有量热计保温不够造成热量散失、分多次倒入碱液或读取最高温度不及时。"
+      ],
+      "answer": "(1) 0.025 mol；(2) $\\Delta H\\approx-56.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；(3) 放热偏少（$\\Delta H$ 偏大），可能原因是保温不严导致热量散失。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 燃烧热与中和热的标准口径",
+        "body": "在 101 kPa 下，1 mol 纯物质完全燃烧生成指定产物时所放出的热量，叫做该物质的燃烧热，单位为 $\\mathrm{kJ\\cdot mol^{-1}}$。其中“指定产物”要求元素处于该压强下的稳定形态：$\\mathrm{C}\\to\\mathrm{CO_2(g)}$、$\\mathrm{H}\\to\\mathrm{H_2O(l)}$、$\\mathrm{S}\\to\\mathrm{SO_2(g)}$、$\\mathrm{N}\\to\\mathrm{N_2(g)}$。在稀溶液中，强酸跟强碱发生中和反应生成 1 mol $\\mathrm{H_2O(l)}$ 这时的反应热叫做中和反应反应热（简称中和热），实验测定值约为 $-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}$。两个概念都规定“1 mol”与放热属性，书写热化学方程式时还须标明反应物与产物的聚集状态（s、l、g、aq）以及反应热的正负号与单位。",
+        "formulas": [
+          "\\mathrm{CH_4(g)+2O_2(g)=CO_2(g)+2H_2O(l)}\\quad \\Delta H=-890.3\\ \\mathrm{kJ\\cdot mol^{-1}}",
+          "\\mathrm{H^+(aq)+OH^-(aq)=H_2O(l)}\\quad \\Delta H=-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 简易量热计测定中和热的能量守恒式",
+        "condition": "绝热良好的量热计中，50 mL 0.50 mol/L 稀盐酸与 50 mL 0.55 mol/L 稀 $\\mathrm{NaOH}$ 溶液快速混合。",
+        "conclusion": "忽略量热计自身吸热且视混合液密度 $1.0\\ \\mathrm{g/mL}$、比热容 $c=4.18\\ \\mathrm{J/(g\\cdot ^{\\circ}C)}$ 时，反应释放的热量全部用于升高混合液温度，故 $\\Delta H=-\\frac{cm(T_{\\max}-T_0)}{n(\\mathrm{H_2O})}$，其中 $T_0$ 为酸温与碱温的平均值，$n(\\mathrm{H_2O})$ 按限量反应物计算。",
+        "proof": "酸碱混合瞬间发生放热反应，释放热量 $Q_{\\text{放}}$。若装置完全绝热，$Q_{\\text{放}}=Q_{\\text{吸}}=cm\\Delta T$。生成 1 mol 液态水对应的焓变为 $\\Delta H=-Q_{\\text{放}}/n$，负号表示系统向外放热、焓降低。碱过量保证 $n(\\mathrm{H^+})$ 完全耗尽，使 $n(\\mathrm{H_2O})=n(\\mathrm{HCl})$ 准确可知。为减小偶然误差，实验应重复测量 2～3 次，剔除明显偏离的数据后取 $\\Delta T$ 平均值代入。",
+        "formulas": [
+          "Q=c\\cdot m\\cdot (T_{\\max}-T_0)",
+          "\\Delta H=-\\frac{Q}{n(\\mathrm{H_2O})}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 酸碱种类与操作对中和热测定值的影响方向",
+        "condition": "以稀盐酸与稀 $\\mathrm{NaOH}$ 测得的 $-57.3\\ \\mathrm{kJ/mol}$ 为基准进行比较。",
+        "conclusion": "① 用稀醋酸或氨水代替强酸或强碱时，电离吸热导致实际放热 $|\\Delta H|<57.3$，$\\Delta H>-57.3$；② 用浓硫酸代替稀盐酸时，浓硫酸稀释放热导致 $|\\Delta H|>57.3$，$\\Delta H<-57.3$；③ 生成难溶沉淀（如稀 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{Ba(OH)_2}$）时，沉淀形成额外放热导致 $|\\Delta H|>57.3$；④ 保温不严、分次倒液、铜丝搅拌导致散热，结果均为 $|\\Delta H|$ 偏小、$\\Delta H$ 偏大。",
+        "proof": "由盖斯定律拆分总过程：弱酸中和等于“弱酸电离（$\\Delta H_{\\text{电离}}>0$）”加“$\\mathrm{H^++OH^-=H_2O}$（$-57.3$）”，两者相加总焓变代数和增大（绝对值减小）。浓硫酸稀释是强放热过程（$\\Delta H_{\\text{稀}}<0$），与中和放热叠加使总放热绝对值显著超过 57.3。量热计散热使实测 $T_{\\max}$ 偏低，代入公式后算得 $Q$ 偏小、$|\\Delta H|$ 偏小，由于带负号，报告值 $\\Delta H$ 数值偏大。",
+        "formulas": [
+          "\\text{弱酸/弱碱：}\\ \\Delta H>-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}",
+          "\\text{浓硫酸/}\\mathrm{BaSO_4}\\text{沉淀：}\\ \\Delta H<-57.3\\ \\mathrm{kJ\\cdot mol^{-1}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 把生成气态水的反应热直接称为燃烧热",
+        "claim": "已知 $\\mathrm{2H_2(g)+O_2(g)=2H_2O(g)}\\ \\Delta H=-483.6\\ \\mathrm{kJ/mol}$，故 $\\mathrm{H_2}$ 的燃烧热为 $241.8\\ \\mathrm{kJ/mol}$。",
+        "flaw": "错在产物水是气态而非常温常压下稳定的液态，漏算了 1 mol 水蒸气液化放出的热量（约 44 kJ/mol）。",
+        "example": "氢气标准燃烧热的热化学方程式应为 $\\mathrm{H_2(g)+\\frac{1}{2}O_2(g)=H_2O(l)}\\ \\Delta H=-285.8\\ \\mathrm{kJ/mol}$；其放热绝对值 285.8 大于 241.8，差值 44.0 正是 1 mol $\\mathrm{H_2O(g)\\to H_2O(l)}$ 放出的热量。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 金属铜丝导热更快所以更适合做搅拌器",
+        "claim": "为了加速酸碱混合、缩短反应时间，可以把环形玻璃搅拌棒换成导热更快的铜丝搅拌器。",
+        "flaw": "忽略了实验的核心目标是“绝热锁住热量”。铜丝是热的良导体，会把反应液的热量迅速传导到杯外空气中。",
+        "example": "若改用铜丝搅拌器，测得的最高温度 $T_{\\max}$ 会明显偏低，计算出的 $|\\Delta H|$ 明显小于 57.3 kJ/mol，误差远远大于混合快慢带来的影响。",
+        "level": "L1"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 热化学方程式书写五步核查",
+        "steps": [
+          "查状态：所有反应物与生成物均须标明 s、l、g 或 aq（液态水写 l，水溶液离子写 aq）。",
+          "查口径：求燃烧热时可燃物化学计量数必为 1；求中和热时 $\\mathrm{H_2O(l)}$ 系数必为 1。",
+          "查比例：方程式计量数整体乘以 $k$，$\\Delta H$ 同步乘以 $k$；方程式逆写，$\\Delta H$ 变号。",
+          "查符号与单位：放热 $\\Delta H<0$、吸热 $\\Delta H>0$，单位必须写 $\\mathrm{kJ\\cdot mol^{-1}}$；比较 $\\Delta H$ 大小时带着负号比。",
+          "查条件：涉及可逆反应时，$\\Delta H$ 表示按计量数完全转化时的理论焓变，实际投料反应放热必小于该值。"
+        ],
+        "warning": "量热计测温时，测完盐酸温度后必须用蒸馏水冲洗并擦干温度计，再测 $\\mathrm{NaOH}$ 溶液温度，否则残留酸提前与碱中和会导致初始碱温偏高、$\\Delta T$ 偏小。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 热化学方程式的正误辨析与中和热计算",
+        "prompt": "已知 $\\mathrm{2CO(g)+O_2(g)=2CO_2(g)}\\ \\Delta H=-566.0\\ \\mathrm{kJ/mol}$，写出 CO 燃烧热的热化学方程式；并判断 1 mol CO 与 0.5 mol $\\mathrm{O_2}$ 在恒温恒容下充分反应时是否一定放出 283.0 kJ 热量（假定反应完全）。",
+        "steps": [
+          "燃烧热要求 1 mol CO 完全燃烧生成稳定产物 $\\mathrm{CO_2(g)}$。",
+          "将原方程式系数全部除以 2，$\\Delta H$ 同步除以 2：$-566.0/2=-283.0\\ \\mathrm{kJ/mol}$。",
+          "写出标准热化学方程式：$\\mathrm{CO(g)+\\frac{1}{2}O_2(g)=CO_2(g)}\\ \\Delta H=-283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "若该反应彻底完成且在等压 101 kPa 下进行则放出 283.0 kJ 热量；题目已注明恒温恒容且无显著逆反应，因气体物质的量减少，等容反应热 $Q_V$ 与等压焓变 $\\Delta H$ 略差 $\\Delta n RT$（约 1.2 kJ），严格说不等于恰好 283.0 kJ。"
+        ],
+        "answer": "$\\mathrm{CO(g)+\\frac{1}{2}O_2(g)=CO_2(g)}\\ \\Delta H=-283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$；严格来说恒容条件下与等压 $\\Delta H$ 相差约 $\\Delta nRT$，并非恰好 283.0 kJ。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-combustion-neutral-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 燃烧热、中和热测定与热化学误差辨析",
+        "level": "L3",
+        "prompt": "下列关于燃烧热、中和热及其测定的说法正确的是",
+        "options": [
+          "用稀醋酸代替稀盐酸测中和热，所得 $\\Delta H$ 的数值比 $-57.3\\ \\mathrm{kJ/mol}$ 偏大",
+          "用铜丝搅拌器代替玻璃搅拌棒，所得中和热的 $|\\Delta H|$ 将大于 $57.3\\ \\mathrm{kJ/mol}$",
+          "1 mol $\\mathrm{H_2}$ 燃烧生成气态水放热 241.8 kJ，故 $\\mathrm{H_2}$ 燃烧热为 $-241.8\\ \\mathrm{kJ/mol}$",
+          "中和热测定中使 $\\mathrm{NaOH}$ 略过量，会令计算得到的 $|\\Delta H|$ 数值偏大"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "牢记两个方向：弱酸电离吸热使放热绝对值变小（带负号后数值变大）；散热与产物未稳定都使 $|\\Delta H|$ 偏小。",
+        "steps": [
+          "A：弱酸电离吸热，放出总热量少于 57.3 kJ，例如 $\\Delta H\\approx-53\\ \\mathrm{kJ/mol}>-57.3\\ \\mathrm{kJ/mol}$，带负号数值确实偏大，A 正确。",
+          "B：铜丝导热快造成热量散失，实测温升偏低，$|\\Delta H|$ 会小于 57.3 kJ/mol，B 错误。",
+          "C：燃烧热指定产物水必须是液态 $\\mathrm{H_2O(l)}$，生成气态水放热偏少，C 错误。",
+          "D：碱略过量仅保证酸完全反应，计算 $n(\\mathrm{H_2O})$ 仍按限量的酸取值，不会虚高 $|\\Delta H|$，D 错误。"
+        ],
+        "conclusion": "选 A。答题时务必先区分“放热绝对值 $|\\Delta H|$”与“带负号的 $\\Delta H$ 数值”。"
+      }
+    ]
   }
 ]

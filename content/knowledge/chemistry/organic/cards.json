@@ -7,7 +7,11 @@
     "title": "烃与卤代烃 · 烷烯炔苯的性质谱系与消去/取代的条件差",
     "chapter": "选必三 第2章 · 烃与卤代烃",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{通式：烷烃 }\\mathrm{C_nH_{2n+2}},\\ \\text{烯烃 }\\mathrm{C_nH_{2n}},\\ \\text{炔烃 }\\mathrm{C_nH_{2n-2}},\\ \\text{苯的同系物 }\\mathrm{C_nH_{2n-6}}\\ (n\\ge 6)",
       "\\mathrm{CH_2{=}CH_2 + Br_2 \\rightarrow CH_2Br{-}CH_2Br}\\quad(\\text{加成，溴水褪色})",
@@ -38,7 +42,9 @@
       "写乙烯加聚时把产物写成 $\\mathrm{CH_2{=}CH_2}$ 的重复分子而不是结构单元 $\\mathrm{[CH_2{-}CH_2]}_n$，或漏掉聚合度 $n$。"
     ],
     "prerequisites": [],
-    "errorTags": ["chem.organic"],
+    "errorTags": [
+      "chem.organic"
+    ],
     "example": {
       "prompt": "以 1-溴丙烷为原料（其他无机试剂任选），分别写出制备丙烯和 1-丙醇的化学方程式及条件，并说明怎样检验制得的丙烯气体。",
       "steps": [
@@ -156,7 +162,9 @@
           "溴乙烷与 $\\mathrm{NaOH}$ 的乙醇溶液共热生成乙烯，与 $\\mathrm{NaOH}$ 的水溶液共热生成乙醇",
           "苯分子中含有 3 个碳碳双键，因此能使溴水和酸性高锰酸钾溶液褪色"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "逐项核对三处高频陷阱：苯的溴代必须用液溴、乙烯与溴的加成不是氧化、苯不是环己三烯；重点在两种溶剂给出的两条不同路径。",
         "steps": [
           "A：苯的溴代必须用液溴（纯溴）加 $\\mathrm{FeBr_3}$ 催化；苯与溴水只能发生萃取，A 错。",
@@ -176,7 +184,11 @@
     "title": "醇、酚、醛、羧酸与酯 · 官能团特征反应与银镜/斐林/NaHCO₃ 三把尺子",
     "chapter": "选必三 第3章 · 烃的衍生物",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\mathrm{2CH_3CH_2OH + 2Na \\rightarrow 2CH_3CH_2ONa + H_2}\\uparrow",
       "\\mathrm{2CH_3CH_2OH + O_2 \\xrightarrow[\\Delta]{Cu} 2CH_3CHO + 2H_2O}",
@@ -206,8 +218,12 @@
       "混淆两条转化路线：乙烯 $\\to$ 乙醇是加成水化（催化剂、加热加压），乙醇 $\\to$ 乙醛是催化氧化（Cu、加热）。",
       "在鉴别题中颠倒顺序：先用 $\\mathrm{FeCl_3}$ 试乙酸和酚都无关，浪费试剂；应当先做能“一击定音”的 $\\mathrm{NaHCO_3}$ 气泡检验。"
     ],
-    "prerequisites": ["chem-hydrocarbons"],
-    "errorTags": ["chem.organic"],
+    "prerequisites": [
+      "chem-hydrocarbons"
+    ],
+    "errorTags": [
+      "chem.organic"
+    ],
     "example": {
       "prompt": "有四瓶未贴标签的溶液：乙醇、苯酚、乙醛、乙酸。可供使用的试剂只有 $\\mathrm{FeCl_3}$ 溶液、新制 $\\mathrm{Cu(OH)_2}$ 悬浊液和 $\\mathrm{NaHCO_3}$ 固体。设计步骤把它们一一区分，并写出关键化学方程式。",
       "steps": [
@@ -337,7 +353,9 @@
           "乙酸与乙醇的酯化反应中浓硫酸只起催化作用，该反应可以完全进行到底",
           "某溶液加入新制 $\\mathrm{Cu(OH)_2}$ 悬浊液并加热后出现砖红色沉淀，则该溶液中一定含有乙醛"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "四条逐个查：酸性顺序决定苯酚钠通 $\\mathrm{CO_2}$ 的产物、醛基是还原性基团、酯化可逆、砖红色沉淀只证明含醛基。",
         "steps": [
           "A：酸性 $\\mathrm{H_2CO_3} > \\mathrm{C_6H_5OH} > \\mathrm{HCO_3^-}$，$\\mathrm{C_6H_5ONa + CO_2 + H_2O \\rightarrow C_6H_5OH + NaHCO_3}$，继续通入 $\\mathrm{CO_2}$ 也不能把 $\\mathrm{NaHCO_3}$ 变成 $\\mathrm{Na_2CO_3}$，产物与用量无关，A 对。",
@@ -357,7 +375,11 @@
     "title": "同分异构体 · 不饱和度定骨架、等效氢数取代、苯环对称计数",
     "chapter": "选必三 第1~3章 · 同分异构体的书写与计数",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\Omega = \\dfrac{2n_C + 2 - n_H - n_X + n_N}{2}\\quad(\\mathrm{O},\\ \\mathrm{S}\\ \\text{不参与计算})",
       "\\Omega = 0:\\ \\text{饱和链状};\\quad \\Omega = 1:\\ \\text{一个双键或一个环};\\quad \\Omega = 2:\\ \\text{一个三键，或两个双键/环的组合}",
@@ -384,8 +406,12 @@
       "算不饱和度时漏掉卤素或氮（$\\mathrm{C_2H_5Cl}$ 误算成 $\\Omega=0$ 之外的数值）。",
       "读完限定条件就动笔，没有先把分子式与限定条件变成“骨架约束”（如 $\\Omega=4$ 且芳香 → 苯环用尽不饱和度）。"
     ],
-    "prerequisites": ["chem-hydrocarbons"],
-    "errorTags": ["chem.organic"],
+    "prerequisites": [
+      "chem-hydrocarbons"
+    ],
+    "errorTags": [
+      "chem.organic"
+    ],
     "example": {
       "prompt": "分子式为 $\\mathrm{C_8H_{10}}$ 的芳香烃中，苯环上的一溴代物只有一种的是哪一种？写出结构简式并说明理由。",
       "steps": [
@@ -513,7 +539,9 @@
           "苯环上连有两个相同取代基和一个不同取代基时，位置异构体有 3 种",
           "分子式为 $\\mathrm{C_4H_{10}}$ 的烷烃，其一氯代物共有 2 种"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "四条分别考：$\\Omega=1$ 是否只有双键、$\\mathrm{C_5H_{10}}$ 烯烃逐个枚举、$\\mathrm{AAB}$ 三取代计数、以及“一氯代物按等效氢类别数算而不是按碳架数算”。",
         "steps": [
           "A：$\\Omega = (2\\times 4 + 2 - 8)/2 = 1$，既可能是一个双键（1-丁烯、2-丁烯、2-甲基丙烯 3 种），也可能是一个环（环丁烷、甲基环丙烷 2 种），共 5 种，A 错。",
@@ -533,7 +561,11 @@
     "title": "有机反应类型与合成路线 · 碳链的增减、逆合成分析与官能团保护",
     "chapter": "选必三 第4章 · 有机合成与反应类型",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{增长 1 个碳}:\\ \\mathrm{R{-}X + NaCN \\xrightarrow{\\Delta} R{-}CN + NaX},\\quad \\mathrm{R{-}CN + H_2O + H^+ \\xrightarrow{\\Delta} R{-}COOH + NH_4^+}",
       "\\text{缩短 1 个碳}:\\ \\mathrm{R{-}COONa + NaOH \\xrightarrow[\\Delta]{CaO} R{-}H + Na_2CO_3}",
@@ -560,8 +592,13 @@
       "缩聚、加聚方程式漏写聚合度 $n$ 或脱去的小分子数量。",
       "最后没有复核：碳原子总数是否守恒、官能团种类与位置是否与目标完全一致。"
     ],
-    "prerequisites": ["chem-hydrocarbons", "chem-functional-groups"],
-    "errorTags": ["chem.organic"],
+    "prerequisites": [
+      "chem-hydrocarbons",
+      "chem-functional-groups"
+    ],
+    "errorTags": [
+      "chem.organic"
+    ],
     "example": {
       "prompt": "以乙烯为主要原料（其他无机试剂任选），设计合成乙酸乙酯的路线，依次写出各步化学方程式并注明反应类型。",
       "steps": [
@@ -696,7 +733,9 @@
           "若要在合成路线中将碳链缩短一个碳原子，可将相应的卤代烃与 $\\mathrm{NaCN}$ 共热后再在酸性条件下水解",
           "由苯酚制备对硝基苯酚时，可直接用浓硝酸与浓硫酸的混合酸进行硝化反应，无需提前保护酚羟基"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "四条分别对应：$\\mathrm{NaCN}$ 的碳数净变化、$\\mathrm{NaOH}$ 水溶液与乙醇溶液的产物差异、增长与缩短的方向、以及酚羟基因活化兼还原性而必须保护。",
         "steps": [
           "A：$\\mathrm{CH_3CH_2Br + NaCN \\xrightarrow{\\Delta} CH_3CH_2CN + NaBr}$，碳数 $2\\to3$；$\\mathrm{CH_3CH_2CN + 2H_2O + H^+ \\xrightarrow{\\Delta} CH_3CH_2COOH + NH_4^+}$，得丙酸（3 个碳），A 对。",
@@ -705,6 +744,385 @@
           "D：酚羟基强烈活化苯环邻对位且自身有还原性，直接硝化会得到邻/对位混合产物并有氧化副反应，通常先酯化或醚化保护酚羟基、硝化后再水解恢复，D 错。"
         ],
         "conclusion": "选 A。合成路线的四条判据全在这一题里：$\\mathrm{NaCN}$ 使碳数 $+1$、$\\mathrm{NaOH}$ 水溶液走取代而乙醇溶液走消去、缩短碳链靠脱羧或氧化断键、敏感官能团要先保护。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-arene-halide",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-arene-halide",
+    "title": "芳香烃与卤代烃 · 苯环取代加成、定位效应与水解消去辨析",
+    "chapter": "选必三 第2章 · 烃与卤代烃",
+    "stage": 2,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{C_6H_6 + Br_2 \\xrightarrow{FeBr_3} C_6H_5Br + HBr}\\quad(\\text{取代，须用液溴})",
+      "\\mathrm{C_6H_6 + HNO_3 \\xrightarrow[50\\sim 60\\ ^\\circ\\mathrm{C}]{\\text{浓}H_2SO_4} C_6H_5NO_2 + H_2O}",
+      "\\mathrm{C_6H_6 + H_2SO_4(\\text{浓}) \\xrightleftharpoons{70\\sim 80\\ ^\\circ\\mathrm{C}} C_6H_5SO_3H + H_2O}",
+      "\\mathrm{C_6H_6 + 3H_2 \\xrightarrow[\\Delta,\\ \\text{加压}]{Ni} C_6H_{12}}",
+      "\\mathrm{C_6H_5CH_3 + 2KMnO_4 \\xrightarrow{\\Delta} C_6H_5COOK + 2MnO_2 + KOH + H_2O}\\quad(\\text{中/碱性条件；酸性条件生成苯甲酸与 }\\mathrm{Mn^{2+}})",
+      "\\mathrm{C_6H_5CH_3 + 3HNO_3 \\xrightarrow[\\Delta]{\\text{浓}H_2SO_4} C_6H_2(CH_3)(NO_2)_3 + 3H_2O}\\quad(\\text{TNT})",
+      "\\mathrm{CH_3CH_2Br + NaOH \\xrightarrow[\\Delta]{H_2O} CH_3CH_2OH + NaBr}\\quad(\\text{水解，取代})",
+      "\\mathrm{CH_3CH_2Br + NaOH \\xrightarrow[\\Delta]{\\text{乙醇}} CH_2{=}CH_2\\uparrow + NaBr + H_2O}\\quad(\\text{消去})",
+      "\\mathrm{Ag^+ + Br^- \\rightarrow AgBr\\downarrow}\\quad(\\text{淡黄色，检验溴元素})"
+    ],
+    "intuition": "把苯环看成一圈公用的电子云：六个碳把六个 $\\pi$ 电子凑在一起共享，谁也无法单独拿走一对去加成，所以苯遇到溴水、遇到酸性 $\\mathrm{KMnO_4}$ 溶液都看不出变化，只在环上用新原子换掉一个氢（取代）；要加成，就得把这圈电子云拆开，代价高，须 Ni 催化并加热加压。环上挂了基团之后，这圈电子的分布被拨动：甲基把电子往环里推，邻位与对位最富，下一个基团就落在邻、对位，整个环也变得更活泼；硝基把电子往外拉，邻位与对位被抽空，第二个基团只能去间位，整个环也变得难反应。侧链还有一处常被忽略的软肋：与苯环直接相连碳上的 $\\alpha$-H 受苯环活化，能被酸性 $\\mathrm{KMnO_4}$ 氧化成 $-\\mathrm{COOH}$，这里的 $\\alpha$-碳上若没有氢，就无从下手。卤代烃像一枚插头：在 $\\mathrm{NaOH}$ 的水溶液中加热，插头被 $-\\mathrm{OH}$ 换掉（水解，得醇）；在 $\\mathrm{NaOH}$ 的乙醇溶液中加热，插头连同邻位碳上的一个氢一起被拔走，相邻两碳之间拉出一根 $\\pi$ 键（消去，得烯），前提是邻位碳（$\\beta$-碳）上确实有氢。",
+    "boundaries": [
+      "苯的溴代只能用液溴（纯溴）加 $\\mathrm{FeBr_3}$ 或铁粉催化，试剂写成“溴水”判错；苯与溴水混合振荡只是萃取，静置后上层（苯层）橙红、水层变浅。",
+      "硝化须用水浴把温度控制在 $50\\sim 60\\ ^\\circ\\mathrm{C}$，温度过高会生成较多二硝基苯并伴随氧化副反应；硝基苯不溶于水、密度大于水（约 $1.2\\ \\mathrm{g/cm^3}$，沉在水底）、有苦杏仁味、有毒。",
+      "苯不能使溴水和酸性 $\\mathrm{KMnO_4}$ 溶液褪色；甲苯能使酸性 $\\mathrm{KMnO_4}$ 溶液褪色，但被氧化的是侧链 $\\alpha$-H（产物为苯甲酸），苯环并未被破坏。叔丁基苯的 $\\alpha$-碳上没有氢，不能使酸性 $\\mathrm{KMnO_4}$ 溶液褪色。",
+      "苯环与侧链的取代条件不能混：甲苯在光照条件下氯代发生在侧链（得到氯代甲苯、二氯甲苯等混合物），在 $\\mathrm{FeCl_3}$ 催化下氯代或溴代发生在苯环的邻、对位。",
+      "卤代烃分子不电离，与 $\\mathrm{AgNO_3}$ 溶液不直接反应；检验卤原子必须先水解、冷却后用稀硝酸酸化、再滴加 $\\mathrm{AgNO_3}$，酸化只能用稀硝酸，不能用盐酸（会引入 $\\mathrm{Cl^-}$ 造成假阳性）。",
+      "消去反应的结构前提是邻位碳上有 $\\beta$-H；不对称卤代烃消去常得两种烯烃的混合物（2-溴丁烷以 2-丁烯为主、另有 1-丁烯），方程式须注明主产物。",
+      "苯的磺化是可逆反应，稀硫酸加热时苯磺酸可水解脱去磺酸基（可作“占位”手段）；硝化与溴代不能随意写成可逆。"
+    ],
+    "commonMistakes": [
+      "把苯的溴代试剂写成“溴水”，或漏掉液溴与 $\\mathrm{FeBr_3}$ 催化剂这两个关键条件。",
+      "把甲苯使酸性 $\\mathrm{KMnO_4}$ 溶液褪色误认为苯环被氧化，写成苯环开裂的产物；实际是侧链甲基被氧化为苯甲酸的羧基。",
+      "认为苯的同系物都能被酸性 $\\mathrm{KMnO_4}$ 溶液氧化，忽略 $\\alpha$-H 的存在条件，于是把叔丁基苯也算进去。",
+      "把硝基苯的密度记成小于水而浮在水面；硝基苯密度大于水，沉在试管底部。",
+      "检验溴乙烷中的溴元素时直接滴加 $\\mathrm{AgNO_3}$ 溶液（无沉淀），或水解后忘记加稀硝酸酸化，棕黑色 $\\mathrm{Ag_2O}$ 掩盖了卤化银的颜色。",
+      "消去反应只写一种烯烃而忽略另一种 $\\beta$-H 的位置，把 2-溴丁烷消去的产物写成唯一的 1-丁烯。",
+      "把苯与 $\\mathrm{H_2}$ 的加成条件写成“催化剂、加热”而漏掉加压，或者误以为苯能与溴水发生加成反应。"
+    ],
+    "prerequisites": [
+      "chem-hydrocarbons"
+    ],
+    "errorTags": [
+      "chem.organic"
+    ],
+    "example": {
+      "prompt": "某有机样品可能是溴乙烷，请设计实验检验其中的溴元素，写出主要操作步骤、所用试剂与预期现象，并说明两步操作缺一不可的理由。",
+      "steps": [
+        "取样：向试管中加入少量样品，再加入 $\\mathrm{NaOH}$ 溶液，加热一段时间使卤代烃充分水解：$\\mathrm{CH_3CH_2Br + NaOH \\xrightarrow[\\Delta]{H_2O} CH_3CH_2OH + NaBr}$。",
+        "酸化：冷却后滴加稀硝酸，把过量的 $\\mathrm{NaOH}$ 中和掉，使溶液呈酸性。",
+        "沉淀：向酸化后的溶液中滴加 $\\mathrm{AgNO_3}$ 溶液，出现淡黄色沉淀，说明样品中含溴元素：$\\mathrm{Ag^+ + Br^- \\rightarrow AgBr\\downarrow}$。",
+        "理由：卤代烃不电离，直接加 $\\mathrm{AgNO_3}$ 得不到沉淀，所以必须先水解把 $-\\mathrm{Br}$ 变成 $\\mathrm{Br^-}$；若不酸化，过量的碱与 $\\mathrm{AgNO_3}$ 生成棕黑色的 $\\mathrm{Ag_2O}$，把卤化银的颜色盖住，无法判断。"
+      ],
+      "answer": "加 $\\mathrm{NaOH}$ 溶液加热水解 → 冷却后用稀 $\\mathrm{HNO_3}$ 酸化 → 滴加 $\\mathrm{AgNO_3}$ 溶液，产生淡黄色沉淀 $\\mathrm{AgBr}$，确认含溴元素。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 苯的离域结构、芳香烃与卤代烃",
+        "body": "苯的分子式是 $\\mathrm{C_6H_6}$。六个碳原子各取 $sp^2$ 杂化：每个碳用两个杂化轨道分别与相邻两个碳形成 $\\mathrm{C{-}C}$ $\\sigma$ 键，再用一个杂化轨道与氢形成 $\\mathrm{C{-}H}$ $\\sigma$ 键，六个碳和六个氢共平面，碳骨架是平面正六边形，键角 $120\\ ^\\circ$。每个碳还剩一个垂直于环平面的 $p$ 轨道，六个 $p$ 轨道肩并肩重叠，六个 $\\pi$ 电子在环上完全离域，形成一个环状大 $\\pi$ 键。因此苯的 6 个碳碳键完全等同，键长均为 $0.140\\ \\mathrm{nm}$，介于碳碳单键（$0.154\\ \\mathrm{nm}$）与碳碳双键（$0.134\\ \\mathrm{nm}$）之间，性质上表现为“易取代、难加成、难氧化”。含苯环的烃叫芳香烃，苯是最简单的芳香烃。烃分子中的氢被卤素原子取代所得的化合物叫卤代烃，官能团是 $-\\mathrm{X}$（$\\mathrm{X}$ 为 $\\mathrm{Cl}$、$\\mathrm{Br}$、$\\mathrm{I}$）；卤代烃是共价化合物，水溶液中不电离出卤离子，因此不与 $\\mathrm{AgNO_3}$ 溶液直接反应。",
+        "formulas": [
+          "\\mathrm{C_6H_6}\\quad(\\text{平面正六边形，碳碳键长 }0.140\\ \\mathrm{nm})",
+          "\\mathrm{C_6H_6 + 3H_2 \\xrightarrow[\\Delta,\\ \\text{加压}]{Ni} C_6H_{12}}\\quad(\\text{与 }3\\ \\mathrm{mol}\\ \\mathrm{H_2}\\text{ 加成})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "规律 · 苯环的三类取代、难加成与侧链 $\\alpha$-H 的氧化",
+        "condition": "以苯和甲苯为代表物，考察苯环在液溴加 $\\mathrm{FeBr_3}$、浓硝酸加浓硫酸、浓硫酸三种试剂面前的行为，以及苯的同系物在酸性 $\\mathrm{KMnO_4}$ 溶液中的表现；决定因素是能否保住环上离域的 6 电子大 $\\pi$ 键，以及侧链 $\\alpha$-碳上是否有氢。",
+        "conclusion": "① 溴代：苯与液溴在 $\\mathrm{FeBr_3}$（或铁粉）催化下发生取代，生成溴苯和 $\\mathrm{HBr}$，不能用溴水。② 硝化：苯与浓硝酸、浓硫酸的混合酸在水浴 $50\\sim 60\\ ^\\circ\\mathrm{C}$ 下反应，生成硝基苯和水。③ 磺化：苯与浓硫酸在 $70\\sim 80\\ ^\\circ\\mathrm{C}$ 下可逆地生成苯磺酸。三类反应都只断环上的 $\\mathrm{C{-}H}$ 键，苯环完整保留。④ 加成与氧化：苯不能使溴水和酸性 $\\mathrm{KMnO_4}$ 溶液褪色；与 $\\mathrm{H_2}$ 的加成需 Ni 催化、加热加压，生成环己烷。⑤ 苯的同系物：与苯环直接相连的碳上有氢（$\\alpha$-H）时，侧链被酸性 $\\mathrm{KMnO_4}$ 氧化为 $-\\mathrm{COOH}$，苯环不被破坏；侧链的氯代在光照下发生。",
+        "proof": "从电子结构解释：苯环的 6 个 $\\pi$ 电子离域在环平面上下的两个环状电子云里，体系能量低。取代反应只把环上的一个氢换掉，环状共轭结构完整保留，活化能低；加成则要把“半双键”的两个碳变回 $sp^3$ 杂化、拆开大 $\\pi$ 键，能量代价大，只在高温、高压和 Ni 催化下才进行。硝化属于亲电取代，浓硫酸与浓硝酸作用产生的硝酰正离子 $\\mathrm{NO_2^+}$ 进攻电子云密度高的碳，温度超过 $60\\ ^\\circ\\mathrm{C}$ 时取代会继续深入生成二硝基苯并伴随氧化，故须靠水浴控温。侧链氧化的对象是与苯环直接相连那个碳上的 $\\mathrm{C{-}H}$ 键：该碳受苯环活化，被氧化成 $-\\mathrm{COOH}$，苯环与其余结构保持原样，这解释了甲苯褪色而苯不褪色、叔丁基苯也不褪色的现象。",
+        "formulas": [
+          "\\mathrm{C_6H_6 + Br_2 \\xrightarrow{FeBr_3} C_6H_5Br + HBr}",
+          "\\mathrm{C_6H_6 + HNO_3 \\xrightarrow[50\\sim 60\\ ^\\circ\\mathrm{C}]{\\text{浓}H_2SO_4} C_6H_5NO_2 + H_2O}",
+          "\\mathrm{C_6H_6 + H_2SO_4(\\text{浓}) \\xrightleftharpoons{70\\sim 80\\ ^\\circ\\mathrm{C}} C_6H_5SO_3H + H_2O}",
+          "\\mathrm{C_6H_5CH_3 + 2KMnO_4 \\xrightarrow{\\Delta} C_6H_5COOK + 2MnO_2 + KOH + H_2O}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 定位效应：甲基邻对位活化，硝基间位钝化",
+        "condition": "苯环上已有一个取代基，再引入第二个取代基时，新基团进入的位置与原取代基的电子效应以及位阻有关；同时要考虑反应难易（活化还是钝化）与条件强弱。",
+        "conclusion": "① 邻对位定位基以给电子为主、使苯环活化：$-\\mathrm{CH_3}$、$-\\mathrm{OH}$、$-\\mathrm{NH_2}$、$-\\mathrm{OR}$ 等，新进入的基团主要落在邻位和对位；卤素 $-\\mathrm{X}$ 特殊，它使苯环钝化但仍属邻对位定位。② 间位定位基吸电子、使苯环钝化：$-\\mathrm{NO_2}$、$-\\mathrm{SO_3H}$、$-\\mathrm{COOH}$、$-\\mathrm{CHO}$、$-\\mathrm{CN}$ 等，新进入的基团主要落在间位。③ 活化与钝化决定反应难易：甲苯与浓硝酸、浓硫酸在较低温度（约 $30\\ ^\\circ\\mathrm{C}$）即可硝化，用力硝化得到 2,4,6-三硝基甲苯；硝基苯再硝化必须用发烟硝酸加浓硫酸并加热，主要得间二硝基苯。④ 磺化可逆在合成上有用：先磺化“占位”，后续反应结束再稀硫酸加热水解脱去磺酸基，就能绕开定位规则的限制。",
+        "proof": "电子效应上，甲基的 $\\mathrm{C{-}H}$ $\\sigma$ 键与苯环大 $\\pi$ 键发生超共轭，把电子推向苯环，邻位与对位的电子云密度升高最明显，亲电试剂优先攻击这两处，同时环被活化、反应条件可以更温和；硝基中氮氧键强烈吸电子，把苯环上的电子往自己身上拉，邻位与对位被抽得最空，相比之下间位电子云密度最高，于是第二个基团只能落在间位，并且整个环被钝化、需要更强的条件。甲苯硝化在实际操作中邻位有两个等价位置，邻硝基甲苯与对硝基甲苯同时生成（邻位总量偏多），产物需分离；邻二甲苯的进一步硝化还要考虑位阻与两个甲基的协同活化，位置由实验事实决定。",
+        "formulas": [
+          "\\mathrm{C_6H_5CH_3 + 3HNO_3 \\xrightarrow[\\Delta]{\\text{浓}H_2SO_4} C_6H_2(CH_3)(NO_2)_3 + 3H_2O}\\quad(\\text{2,4,6-三硝基甲苯})",
+          "\\mathrm{C_6H_5NO_2 + HNO_3 \\xrightarrow[\\Delta]{\\text{浓}H_2SO_4} m\\text{-}C_6H_4(NO_2)_2 + H_2O}\\quad(\\text{间二硝基苯})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 含苯环不等于能被酸性 $\\mathrm{KMnO_4}$ 氧化",
+        "claim": "只要分子里含苯环，它就能使酸性 $\\mathrm{KMnO_4}$ 溶液褪色。",
+        "flaw": "被氧化的是与苯环直接相连那个碳上的 $\\alpha$-H，苯环本身在酸性 $\\mathrm{KMnO_4}$ 条件下不被破坏。若 $\\alpha$-碳上没有氢（例如季碳），这条氧化路径在结构上就不存在，溶液不会褪色。苯本身没有侧链 $\\alpha$-H，同样不褪色。",
+        "example": "甲苯（$\\alpha$-碳是 $-\\mathrm{CH_3}$）被氧化成苯甲酸；乙苯（$\\alpha$-碳是 $-\\mathrm{CH_2}-$）也被氧化成苯甲酸。叔丁基苯 $\\mathrm{C_6H_5C(CH_3)_3}$ 的 $\\alpha$-碳上连了三个甲基、没有氢，不能使酸性 $\\mathrm{KMnO_4}$ 溶液褪色；苯本身也不褪色。所以这条性质的正确表述是“含侧链 $\\alpha$-H 的苯的同系物能使酸性 $\\mathrm{KMnO_4}$ 溶液褪色”。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 溴水褪色不等于苯环发生了反应",
+        "claim": "苯、甲苯加入溴水振荡后颜色变浅，说明苯环与溴发生了加成反应。",
+        "flaw": "颜色变浅是溴被萃取到苯层造成的物理变化：静置分层后上层（苯层）橙红、水层变浅，整个过程没有生成溴苯，也没有生成二溴环己烷。苯环与溴的取代必须用液溴加 $\\mathrm{FeBr_3}$ 催化，条件与现象都不同。",
+        "example": "三组对照：① 苯、甲苯各加溴水振荡，静置后分层且上层橙红，属萃取；② 苯与液溴在 $\\mathrm{FeBr_3}$ 催化下反应，导管口有白雾，气体通入 $\\mathrm{AgNO_3}$ 溶液得淡黄色沉淀，证明生成了 $\\mathrm{HBr}$，属取代反应；③ 1-己烯通入溴水，溶液褪色并生成不溶于水的 1,2-二溴己烷，属加成反应。判断是否发生了反应，要看有没有新物质生成，不能只看颜色。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "方法 · 水解还是消去，以及卤原子检验的五步",
+        "steps": [
+          "辨溶剂：卤代烃与 $\\mathrm{NaOH}$ 的水溶液共热走水解（取代）成醇；与 $\\mathrm{NaOH}$ 的乙醇溶液共热走消去成烯。溶剂是“水”与“醇”的区别，产物完全不同。",
+          "查 $\\beta$-H：消去要求与 $-\\mathrm{X}$ 相连碳的邻位碳上有氢。$\\mathrm{CH_3Cl}$ 没有邻位碳，$\\mathrm{(CH_3)_3CCH_2Br}$ 的邻位碳是季碳、没有氢，两者都只能水解、不能消去。",
+          "写方程式：水解写成 $\\mathrm{R{-}X + NaOH \\xrightarrow[\\Delta]{H_2O} R{-}OH + NaX}$；消去写成 $\\mathrm{R{-}CH_2CH_2X + NaOH \\xrightarrow[\\Delta]{\\text{乙醇}} R{-}CH{=}CH_2\\uparrow + NaX + H_2O}$。两者都要标出加热，消去还要标出溶液是乙醇、气体要标 $\\uparrow$。",
+          "检验卤原子：先加 $\\mathrm{NaOH}$ 水溶液加热水解，冷却后用稀硝酸酸化中和过量的碱，再滴入 $\\mathrm{AgNO_3}$ 溶液。白色沉淀是 $\\mathrm{AgCl}$，淡黄色是 $\\mathrm{AgBr}$，黄色是 $\\mathrm{AgI}$。",
+          "检验消去产物：先把气体通过蒸馏水洗去带出的乙醇蒸气，再通入溴的四氯化碳溶液（褪色即含 $\\mathrm{C{=}C}$）或酸性 $\\mathrm{KMnO_4}$ 溶液。若把气体混有乙醇蒸气的气流直接通入酸性 $\\mathrm{KMnO_4}$，乙醇也会使它褪色，出现假阳性。"
+        ],
+        "warning": "卤素检验有两步不可省略：必须先水解（卤代烃不电离，直接滴 $\\mathrm{AgNO_3}$ 无沉淀），必须先用稀硝酸酸化（否则过量的 $\\mathrm{NaOH}$ 与 $\\mathrm{AgNO_3}$ 生成棕黑色 $\\mathrm{Ag_2O}$，盖住卤化银的颜色）；酸化只能用稀硝酸，用盐酸会引入 $\\mathrm{Cl^-}$ 造成假阳性。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 2-溴丁烷的两条路线与消去产物的组成",
+        "prompt": "以 2-溴丁烷为主要原料，分别写出制备 2-丁醇和丁烯的化学方程式与条件，并说明 2-溴丁烷在 $\\mathrm{NaOH}$ 乙醇溶液中消去时产物的组成。",
+        "steps": [
+          "制 2-丁醇走水解：$\\mathrm{CH_3CHBrCH_2CH_3 + NaOH \\xrightarrow[\\Delta]{H_2O} CH_3CH(OH)CH_2CH_3 + NaBr}$，条件是 $\\mathrm{NaOH}$ 水溶液、加热。",
+          "制丁烯走消去：$\\mathrm{CH_3CHBrCH_2CH_3 + NaOH \\xrightarrow[\\Delta]{\\text{乙醇}} CH_3CH{=}CHCH_3 + NaBr + H_2O}$，条件是 $\\mathrm{NaOH}$ 乙醇溶液、加热，主产物是 2-丁烯。",
+          "数 $\\beta$-H：与 $-\\mathrm{Br}$ 相连的碳编号为 $\\mathrm{C_2}$，邻位有 $\\mathrm{C_1}$（$-\\mathrm{CH_3}$）和 $\\mathrm{C_3}$（$-\\mathrm{CH_2}-$）两处都有氢，所以消去有两条路径。",
+          "定产物：拔去 $\\mathrm{C_3}$ 上的氢得 2-丁烯（主要产物，双键两侧取代基多、较稳定），拔去 $\\mathrm{C_1}$ 上的氢得 1-丁烯（次要产物）。因此方程式要注明主产物，产物实际为混合物。",
+          "检验：把气体先通过蒸馏水洗去乙醇蒸气，再通入溴的四氯化碳溶液，褪色即说明含碳碳双键。"
+        ],
+        "answer": "水解：$\\mathrm{CH_3CHBrCH_2CH_3 + NaOH \\xrightarrow[\\Delta]{H_2O} CH_3CH(OH)CH_2CH_3 + NaBr}$，得 2-丁醇；消去：$\\mathrm{CH_3CHBrCH_2CH_3 + NaOH \\xrightarrow[\\Delta]{\\text{乙醇}} CH_3CH{=}CHCH_3 + NaBr + H_2O}$，主产物 2-丁烯，另有副产物 1-丁烯。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 以甲苯为原料制备对硝基苯甲酸的路线设计",
+        "prompt": "以甲苯为原料（无机试剂及催化剂任选），设计制备对硝基苯甲酸的合成路线，写出各步化学方程式并说明反应顺序为什么不能颠倒。",
+        "steps": [
+          "先硝化：$\\mathrm{C_6H_5CH_3 + HNO_3 \\xrightarrow[30\\ ^\\circ\\mathrm{C}]{\\text{浓}H_2SO_4} o\\text{-}C_6H_4(CH_3)(NO_2) + p\\text{-}C_6H_4(CH_3)(NO_2) + H_2O}$。甲基是邻对位定位基并使苯环活化，低温硝化主要得邻、对位硝基甲苯的混合物，分离出对硝基甲苯。",
+          "再氧化侧链：$\\mathrm{p\\text{-}C_6H_4(CH_3)(NO_2) + 2KMnO_4 \\xrightarrow{\\Delta} p\\text{-}C_6H_4(COOK)(NO_2) + 2MnO_2 + KOH + H_2O}$，酸化后得到对硝基苯甲酸。被氧化的是甲基上的 $\\alpha$-H，苯环与硝基都不受影响。",
+          "顺序颠倒的后果：若先氧化甲苯得苯甲酸，羧基是间位定位基并使苯环钝化，再硝化时硝基进入间位，得到间硝基苯甲酸，而且硝化条件要苛刻得多。",
+          "路线汇总：甲苯 $\\xrightarrow{\\text{浓}HNO_3,\\ \\text{浓}H_2SO_4,\\ 30\\ ^\\circ\\mathrm{C}}$ 邻/对硝基甲苯（分离取对位）$\\xrightarrow{\\text{酸性}KMnO_4,\\ \\Delta}$ 对硝基苯甲酸钾 $\\xrightarrow{H^+}$ 对硝基苯甲酸。"
+        ],
+        "answer": "先低温硝化（浓硝酸加浓硫酸，约 $30\\ ^\\circ\\mathrm{C}$）得对硝基甲苯并与邻位异构体分离，再用酸性 $\\mathrm{KMnO_4}$ 加热氧化甲基、酸化后得对硝基苯甲酸；若先氧化后硝化，羧基的间位定位作用会给出间硝基苯甲酸。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-arene-halide-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 苯环取代条件、侧链氧化与卤代烃的两条路线",
+        "level": "L3",
+        "prompt": "下列关于芳香烃和卤代烃的说法正确的是",
+        "options": [
+          "苯与液溴在 $\\mathrm{FeBr_3}$ 催化下生成溴苯，甲苯在光照下与氯气反应也取代苯环上的氢",
+          "苯和甲苯都能使溴水褪色，褪色的原因都是苯环与溴单质发生了加成反应",
+          "溴乙烷在 $\\mathrm{NaOH}$ 的醇溶液中加热消去成乙烯，在水溶液中加热则水解成乙醇",
+          "检验溴乙烷中的溴元素时直接滴加 $\\mathrm{AgNO_3}$ 溶液，观察有无淡黄色沉淀生成"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "逐项核对三处陷阱：甲苯在光照下氯代发生在侧链；苯与溴水之间发生的是萃取；卤代烃不电离，检验前必须水解并酸化。",
+        "steps": [
+          "A：苯的溴代须用液溴加 $\\mathrm{FeBr_3}$ 催化；甲苯在光照下氯代发生在侧链甲基上，发生在苯环上的是 $\\mathrm{FeCl_3}$ 催化下的氯代，A 错。",
+          "B：苯与甲苯使溴水褪色的过程都是萃取（溴被提取到苯层，是物理变化），苯环并没有与溴发生加成，B 错。",
+          "C：$\\mathrm{CH_3CH_2Br + NaOH \\xrightarrow[\\Delta]{\\text{乙醇}} CH_2{=}CH_2\\uparrow + NaBr + H_2O}$ 为消去，$\\mathrm{CH_3CH_2Br + NaOH \\xrightarrow[\\Delta]{H_2O} CH_3CH_2OH + NaBr}$ 为水解（取代），C 对。",
+          "D：卤代烃分子不电离出 $\\mathrm{Br^-}$，直接滴加 $\\mathrm{AgNO_3}$ 溶液不产生沉淀；必须先水解、冷却后用稀硝酸酸化，再滴加 $\\mathrm{AgNO_3}$，D 错。"
+        ],
+        "conclusion": "选 C。四个选项各对应一处高频陷阱：侧链氯代要光照、苯与溴水只是萃取、检验卤素缺不得水解与酸化；真正的主线仍是那对条件——水溶液走水解，乙醇溶液走消去。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-carbonyl-polymer",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-carbonyl-polymer",
+    "title": "醛酮羧酸酯与生物大分子 · 银镜反应、酯化水解与高分子合成",
+    "chapter": "选必三 第3–5章 · 烃的衍生物与生物大分子",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{CH_3CHO + 2Ag(NH_3)_2OH \\xrightarrow{\\Delta} CH_3COONH_4 + 2Ag\\downarrow + 3NH_3 + H_2O}",
+      "\\mathrm{HCHO + 4Ag(NH_3)_2OH \\xrightarrow{\\Delta} (NH_4)_2CO_3 + 4Ag\\downarrow + 6NH_3 + 2H_2O}",
+      "\\mathrm{CH_3CHO + 2Cu(OH)_2 + NaOH \\xrightarrow{\\Delta} CH_3COONa + Cu_2O\\downarrow + 3H_2O}",
+      "\\mathrm{CH_3COCH_3 + H_2 \\xrightarrow[\\Delta]{Ni} CH_3CH(OH)CH_3}\\quad(\\text{酮加氢成仲醇})",
+      "\\mathrm{2CH_3COOH + Na_2CO_3 \\rightarrow 2CH_3COONa + H_2O + CO_2}\\uparrow",
+      "\\mathrm{CH_3COOH + C_2H_5^{18}OH \\xrightleftharpoons[\\Delta]{\\text{浓}H_2SO_4} CH_3CO^{18}OC_2H_5 + H_2O}",
+      "\\mathrm{CH_3COOC_2H_5 + NaOH \\xrightarrow{\\Delta} CH_3COONa + C_2H_5OH}\\quad(\\text{碱性水解，进行到底})",
+      "\\mathrm{C_6H_5OOCCH_3 + 2NaOH \\xrightarrow{\\Delta} C_6H_5ONa + CH_3COONa + H_2O}\\quad(\\text{酚酯})",
+      "\\mathrm{(C_{17}H_{35}COO)_3C_3H_5 + 3NaOH \\xrightarrow{\\Delta} 3C_{17}H_{35}COONa + C_3H_5(OH)_3}\\quad(\\text{皂化})",
+      "n\\mathrm{HO{-}CH(CH_3){-}COOH} \\xrightarrow[\\Delta]{催化剂} \\mathrm{H{-}[O{-}CH(CH_3){-}CO]_n{-}OH} + (n-1)\\mathrm{H_2O}\\quad(\\text{缩聚})"
+    ],
+    "intuition": "把羰基家族按“谁最容易被氧化”排一排。醛基 $\\mathrm{-CHO}$ 上挂着一个氢，最容易被弱氧化剂拿走：银氨溶液把它氧化成乙酸铵、自己析出银，新制 $\\mathrm{Cu(OH)_2}$ 把它氧化成乙酸钠、自己变成砖红色的 $\\mathrm{Cu_2O}$；酮的羰基两侧都连着碳，没有那个氢，对这两把尺子干脆不反应，只能与 $\\mathrm{H_2}$ 加成变成仲醇。羧酸能电离出 $\\mathrm{H^+}$，酸性强过碳酸，所以能让 $\\mathrm{NaHCO_3}$ 冒气泡；羧基与醇羟基“你脱羟基、我脱氢”拼成酯，这一步可逆，浓硫酸既催化又吸水，把平衡往酯这边拉；反过来，酯遇酸水解只能走一部分，遇碱则被彻底吃掉——生成羧酸钠后不能再回去，若酯基直接连在苯环上（酚酯），还要多耗一份碱去中和放出来的苯酚。糖类、油脂、蛋白质则是这套官能团语言的放大版：葡萄糖带醛基，蔗糖水解出葡萄糖和果糖，淀粉与纤维素都是 $\\mathrm{(C_6H_{10}O_5)_n}$，油脂是高级脂肪酸与甘油形成的三酯，蛋白质是氨基酸的缩聚物。高分子的单体反推相当于倒着做酯化：主链只有碳碳单键的，每两个碳之间还原出一根双键；主链上带 $-\\mathrm{CO{-}O}-$ 或 $-\\mathrm{CO{-}NH}-$ 的，把那个键从中间剪开，$\\mathrm{CO}$ 一侧补 $-\\mathrm{OH}$、另一侧（氧或氮）补 $-\\mathrm{H}$（分别得 $-\\mathrm{OH}$ 或 $-\\mathrm{NH_2}$）。",
+    "boundaries": [
+      "银镜反应与新制 $\\mathrm{Cu(OH)_2}$ 的反应都必须在碱性介质中进行：银氨溶液本身显碱性、须现配现用并水浴加热；用 $\\mathrm{CuSO_4}$ 溶液与 $\\mathrm{NaOH}$ 溶液制新制 $\\mathrm{Cu(OH)_2}$ 时 $\\mathrm{NaOH}$ 必须过量，检验糖类水解产物之前要先用碱把稀硫酸中和到碱性。",
+      "含 $-\\mathrm{CHO}$ 结构的不只有醛：甲酸 $\\mathrm{HCOOH}$、甲酸钠、甲酸酯、葡萄糖都能发生银镜反应，因此“出银镜的就是乙醛”属于错误推断。",
+      "定量关系记准：$1\\ \\mathrm{mol}$ $-\\mathrm{CHO}$ 对应 $2\\ \\mathrm{mol}$ $\\mathrm{Ag}$ 或 $1\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$；$1\\ \\mathrm{mol}$ 甲醛对应 $4\\ \\mathrm{mol}$ $\\mathrm{Ag}$ 或 $2\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$（相当于含两个醛基）。",
+      "酯化是“酸脱羟基、醇脱氢”，水的氧来自羧酸而不是乙醇（用 $^{18}\\mathrm{O}$ 标记乙醇可证明 $^{18}\\mathrm{O}$ 留在酯中）；浓硫酸是催化剂兼吸水剂，不能用 $\\mathrm{NaOH}$ 代替。",
+      "酯的水解：酸性条件可逆、不能进行到底；碱性条件生成羧酸盐，不可逆。酚酯如乙酸苯酯 $\\mathrm{C_6H_5OOCCH_3}$ 碱性水解消耗 $2\\ \\mathrm{mol}$ $\\mathrm{NaOH}$，一份用于酯基、一份用于中和生成的苯酚。",
+      "油脂不属于高分子（相对分子质量远小于高分子），天然油脂是混合物、没有固定熔沸点；皂化是油脂在碱性条件下的水解，氢化（油脂硬化）是其中的 $\\mathrm{C{=}C}$ 与 $\\mathrm{H_2}$ 加成。",
+      "蛋白质的盐析是物理过程且可逆（加浓的轻金属盐溶液使蛋白质析出，加水还能再溶解），变性是化学变化且不可逆（加热、强酸强碱、重金属盐、乙醇、紫外线使蛋白质失去生理活性）；浓硝酸使含苯环的蛋白质变黄，属于显色反应。"
+    ],
+    "commonMistakes": [
+      "把乙醛的银镜反应说成“乙醛被还原”：被氧化的是乙醛（生成乙酸铵），被还原的是银氨溶液中的银离子。",
+      "漏掉甲醛的倍数关系，把 $1\\ \\mathrm{mol}$ 甲醛按 $2\\ \\mathrm{mol}$ $\\mathrm{Ag}$ 计算，导致后面的摩尔质量推断全错。",
+      "用新制 $\\mathrm{Cu(OH)_2}$ 检验醛基时碱量不足或没有加热至沸腾，看不到砖红色沉淀就误判为没有醛基。",
+      "把酯化生成的水中的氧记成来自乙醇，或把酯化写成“$=$”的不可逆形式、漏掉浓硫酸与加热。",
+      "认为酯在酸性和碱性条件下的水解都可逆，或漏算酚酯消耗的 $2\\ \\mathrm{mol}$ $\\mathrm{NaOH}$、油脂皂化消耗的 $3\\ \\mathrm{mol}$ $\\mathrm{NaOH}$。",
+      "把蔗糖与麦芽糖的水解产物记反：蔗糖水解得葡萄糖和果糖，麦芽糖水解得两分子葡萄糖；蔗糖本身不与银氨溶液反应，麦芽糖能。",
+      "把盐析当成变性，认为盐析析出的蛋白质已失去生理活性；反过来把加热、重金属盐造成的变性说成可逆。",
+      "缩聚反应漏写小分子或端基，把乳酸缩聚的产物只写成 $\\mathrm{[O{-}CH(CH_3){-}CO]}_n$ 而不补端基与 $(n-1)\\mathrm{H_2O}$。"
+    ],
+    "prerequisites": [
+      "chem-functional-groups"
+    ],
+    "errorTags": [
+      "chem.organic"
+    ],
+    "example": {
+      "prompt": "以乙烯为原料（无机试剂任选）制备乙酸乙酯，写出各步反应的化学方程式与条件，指出每步的反应类型，并说明酯化反应为什么不能写成不可逆。",
+      "steps": [
+        "乙烯水化制乙醇：$\\mathrm{CH_2{=}CH_2 + H_2O \\xrightarrow[\\Delta,\\ \\text{加压}]{催化剂} CH_3CH_2OH}$，加成反应。",
+        "乙醇催化氧化制乙醛：$\\mathrm{2CH_3CH_2OH + O_2 \\xrightarrow[\\Delta]{Cu} 2CH_3CHO + 2H_2O}$，氧化反应。",
+        "乙醛催化氧化制乙酸：$\\mathrm{2CH_3CHO + O_2 \\xrightarrow[\\Delta]{催化剂} 2CH_3COOH}$，氧化反应。",
+        "酯化：$\\mathrm{CH_3COOH + CH_3CH_2OH \\xrightleftharpoons[\\Delta]{\\text{浓}H_2SO_4} CH_3COOCH_2CH_3 + H_2O}$，取代反应，必须用可逆号。",
+        "酯化可逆的原因是反应达到平衡时仍有相当多的反应物未转化，且生成的水会使平衡左移；实验室用浓硫酸吸水、加热并把生成的酯蒸出，都是为了把平衡向产物方向移动。"
+      ],
+      "answer": "乙烯 $\\xrightarrow{H_2O、催化剂、\\Delta、\\text{加压}}$ 乙醇 $\\xrightarrow{O_2、Cu、\\Delta}$ 乙醛 $\\xrightarrow{O_2、催化剂、\\Delta}$ 乙酸 $\\xrightarrow{乙醇、\\text{浓}H_2SO_4、\\Delta}$ 乙酸乙酯；四步依次是加成、氧化、氧化、取代（酯化），酯化可逆，须靠浓硫酸吸水与加热来提高产率。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 醛、酮、羧酸、酯的官能团与生物大分子的归属",
+        "body": "醛基 $-\\mathrm{CHO}$ 与烃基（或氢）相连构成的化合物叫醛，羰基 $\\mathrm{C{=}O}$ 两侧都与烃基相连的叫酮。饱和一元醛的通式是 $\\mathrm{C_nH_{2n}O}$，饱和一元羧酸与饱和一元酯的通式都是 $\\mathrm{C_nH_{2n}O_2}$。羧酸的官能团是 $-\\mathrm{COOH}$，酯的官能团是 $-\\mathrm{COO}-$，结构简式中左边的 $\\mathrm{CO}$ 来自羧酸、右边的氧来自醇，例如 $\\mathrm{CH_3COOCH_2CH_3}$ 由乙酸与乙醇酯化得到。生物大分子用同一套官能团语言描述：葡萄糖是多羟基醛 $\\mathrm{CH_2OH(CHOH)_4CHO}$，果糖是多羟基酮，蔗糖与麦芽糖的分子式都是 $\\mathrm{C_{12}H_{22}O_{11}}$，淀粉与纤维素都用 $\\mathrm{(C_6H_{10}O_5)_n}$ 表示，油脂是高级脂肪酸与甘油形成的三酯，蛋白质是氨基酸脱水缩合形成的高分子、结构单元之间以肽键 $-\\mathrm{CO{-}NH}-$ 相连。",
+        "formulas": [
+          "\\mathrm{CH_3CHO}\\ (\\text{乙醛}),\\quad \\mathrm{CH_3COCH_3}\\ (\\text{丙酮}),\\quad \\mathrm{CH_3COOH}\\ (\\text{乙酸}),\\quad \\mathrm{CH_3COOCH_2CH_3}\\ (\\text{乙酸乙酯})",
+          "\\mathrm{C_nH_{2n}O}\\ (\\text{饱和一元醛}),\\qquad \\mathrm{C_nH_{2n}O_2}\\ (\\text{饱和一元羧酸或饱和一元酯})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "规律 · 醛基的两把尺子：银氨溶液与新制 $\\mathrm{Cu(OH)_2}$ 悬浊液",
+        "condition": "被检物分子中含有与烃基（或氢）相连的醛基 $-\\mathrm{CHO}$；两个反应都要在碱性介质中进行，银镜反应用水浴加热，与新制 $\\mathrm{Cu(OH)_2}$ 的反应要加热至沸腾。",
+        "conclusion": "① 银镜反应：$\\mathrm{CH_3CHO + 2Ag(NH_3)_2OH \\xrightarrow{\\Delta} CH_3COONH_4 + 2Ag\\downarrow + 3NH_3 + H_2O}$，试管内壁附着光亮的银镜；$1\\ \\mathrm{mol}$ $-\\mathrm{CHO}$ 生成 $2\\ \\mathrm{mol}$ $\\mathrm{Ag}$，而 $1\\ \\mathrm{mol}$ 甲醛相当于含两个醛基，生成 $4\\ \\mathrm{mol}$ $\\mathrm{Ag}$。② 与新制 $\\mathrm{Cu(OH)_2}$ 悬浊液共热：$\\mathrm{CH_3CHO + 2Cu(OH)_2 + NaOH \\xrightarrow{\\Delta} CH_3COONa + Cu_2O\\downarrow + 3H_2O}$，出现砖红色沉淀，$1\\ \\mathrm{mol}$ $-\\mathrm{CHO}$ 生成 $1\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$，甲醛按同样道理生成 $2\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$。③ 两个反应中醛基都被氧化，被还原的是 $\\mathrm{Ag^+}$ 与 $\\mathrm{Cu^{2+}}$。④ 醛基还能与 $\\mathrm{H_2}$ 加成被还原为伯醇：$\\mathrm{CH_3CHO + H_2 \\xrightarrow[\\Delta]{Ni} CH_3CH_2OH}$。",
+        "proof": "反应的实质是醛基上那个 $\\mathrm{C{-}H}$ 键很活泼、易被夺去氢，醛基因此变成羧基；银氨溶液中的银离子与碱性条件下的 $\\mathrm{Cu^{2+}}$ 只能氧化醛基、对醇羟基不作用，所以成为检验醛基的专属试剂。银氨溶液靠过量的氨与银离子形成配合物而稳定，遇酸即被破坏；$\\mathrm{Cu(OH)_2}$ 在酸性介质中直接被溶解，根本接触不到醛基，所以两个实验都必须保持碱性，配新制 $\\mathrm{Cu(OH)_2}$ 时 $\\mathrm{NaOH}$ 要过量。甲醛之所以给出两倍的产物，是因为它先被氧化成甲酸、再被氧化成碳酸，最终以碳酸盐形式存在，一个分子等于提供了两个醛基的作用，于是计量按 $1:4$ 走。",
+        "formulas": [
+          "\\mathrm{CH_3CHO + 2Ag(NH_3)_2OH \\xrightarrow{\\Delta} CH_3COONH_4 + 2Ag\\downarrow + 3NH_3 + H_2O}",
+          "\\mathrm{HCHO + 4Ag(NH_3)_2OH \\xrightarrow{\\Delta} (NH_4)_2CO_3 + 4Ag\\downarrow + 6NH_3 + 2H_2O}",
+          "\\mathrm{CH_3CHO + 2Cu(OH)_2 + NaOH \\xrightarrow{\\Delta} CH_3COONa + Cu_2O\\downarrow + 3H_2O}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 四个定量关系：Ag、$\\mathrm{Cu_2O}$ 与 NaOH 的消耗量",
+        "condition": "题目给出生成 $\\mathrm{Ag}$ 或 $\\mathrm{Cu_2O}$ 的物质的量，或者给出酯、酚酯、油脂的质量与皂化消耗的 $\\mathrm{NaOH}$；按官能团的计量关系换算。",
+        "conclusion": "① $1\\ \\mathrm{mol}$ $-\\mathrm{CHO}$ 相当于 $2\\ \\mathrm{mol}$ $\\mathrm{Ag}$、$1\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$；$1\\ \\mathrm{mol}$ $\\mathrm{HCHO}$ 相当于 $4\\ \\mathrm{mol}$ $\\mathrm{Ag}$、$2\\ \\mathrm{mol}$ $\\mathrm{Cu_2O}$。② $1\\ \\mathrm{mol}$ 普通酯基碱性水解消耗 $1\\ \\mathrm{mol}$ $\\mathrm{NaOH}$；酚酯水解先生成羧酸钠与苯酚，苯酚继续与碱反应生成苯酚钠，共消耗 $2\\ \\mathrm{mol}$ $\\mathrm{NaOH}$。③ $1\\ \\mathrm{mol}$ 油脂完全皂化消耗 $3\\ \\mathrm{mol}$ $\\mathrm{NaOH}$，生成 $3\\ \\mathrm{mol}$ 高级脂肪酸钠和 $1\\ \\mathrm{mol}$ 甘油。④ 羧酸、苯酚各消耗 $1\\ \\mathrm{mol}$ $\\mathrm{NaOH}$，$1\\ \\mathrm{mol}$ 卤代烃水解消耗 $1\\ \\mathrm{mol}$ $\\mathrm{NaOH}$。⑤ 由 $n(\\mathrm{Ag})$ 反推 $n(\\mathrm{-CHO})$，再结合质量求摩尔质量，可定醛的分子式：饱和一元醛满足 $14n + 16 = M$。",
+        "proof": "定量关系直接从方程式的系数读出：一个醛基失两个电子，一个 $\\mathrm{Ag^+}$ 得一个电子，故 $1$ 个 $-\\mathrm{CHO}$ 对应 $2$ 个 $\\mathrm{Ag}$；甲醛被氧化到碳酸根，一个分子相当于两个醛基，因此按四倍计量。酚酯多耗一份碱，是因为水解生成的苯酚有弱酸性、能被 $\\mathrm{NaOH}$ 中和成苯酚钠；而醇羟基不与 $\\mathrm{NaOH}$ 反应，所以普通酯只耗一份碱。油脂一分子含三个酯键，皂化自然消耗三份碱。摩尔质量推算则用通式：饱和一元醛 $\\mathrm{C_nH_{2n}O}$ 的摩尔质量 $M = 14n + 16$，解出 $n$ 即得分子式。",
+        "formulas": [
+          "\\mathrm{CH_3CHO} \\sim 2\\mathrm{Ag} \\sim \\mathrm{Cu_2O},\\qquad \\mathrm{HCHO} \\sim 4\\mathrm{Ag} \\sim 2\\mathrm{Cu_2O}",
+          "\\mathrm{C_6H_5OOCCH_3 + 2NaOH \\xrightarrow{\\Delta} C_6H_5ONa + CH_3COONa + H_2O}",
+          "\\mathrm{(C_{17}H_{35}COO)_3C_3H_5 + 3NaOH \\xrightarrow{\\Delta} 3C_{17}H_{35}COONa + C_3H_5(OH)_3}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 含羰基不等于能发生银镜反应",
+        "claim": "分子里有羰基 $\\mathrm{C{=}O}$ 的物质都能发生银镜反应，也都能与新制 $\\mathrm{Cu(OH)_2}$ 悬浊液反应生成砖红色沉淀。",
+        "flaw": "能发生这两个反应的是醛基 $-\\mathrm{CHO}$ 上的 $\\mathrm{C{-}H}$；酮的羰基两侧都连着碳，没有可被弱氧化剂夺去的氢，所以对银氨溶液与新制 $\\mathrm{Cu(OH)_2}$ 都不反应。酮的羰基能发生的是与 $\\mathrm{H_2}$ 的加成，$\\mathrm{C{=}O}$ 变成 $-\\mathrm{CH(OH)}-$，产物是仲醇。",
+        "example": "丙酮 $\\mathrm{CH_3COCH_3}$ 与银氨溶液共热不出现银镜，与新制 $\\mathrm{Cu(OH)_2}$ 共热不出现砖红色沉淀；但 $\\mathrm{CH_3COCH_3 + H_2 \\xrightarrow[\\Delta]{Ni} CH_3CH(OH)CH_3}$，生成 2-丙醇（仲醇）。对比丙醛 $\\mathrm{CH_3CH_2CHO}$：既能出银镜，又能与 $\\mathrm{H_2}$ 加成生成 1-丙醇（伯醇）。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 出银镜的不一定是醛，酸性条件下两个实验都会失败",
+        "claim": "某溶液加银氨溶液水浴加热后出现银镜，则该溶液一定含乙醛；把酸化的乙醛溶液与新制 $\\mathrm{Cu(OH)_2}$ 共热，同样能看到砖红色沉淀。",
+        "flaw": "两处都错。其一，含 $-\\mathrm{CHO}$ 结构的物质除醛以外还有甲酸 $\\mathrm{HCOOH}$、甲酸钠、甲酸酯和葡萄糖，它们都能出银镜；其二，这两个反应都必须在碱性介质中进行，酸性条件下 $\\mathrm{Cu(OH)_2}$ 被溶解、银氨溶液被破坏，既不出银镜也不出砖红色沉淀。",
+        "example": "甲酸溶液加银氨溶液水浴加热同样出现银镜（甲酸被氧化到碳酸，实际以碳酸盐形式存在）；葡萄糖溶液与新制 $\\mathrm{Cu(OH)_2}$ 共热出现砖红色沉淀，这正是尿糖检测的原理。蔗糖溶液不与银氨溶液反应，但先用稀硫酸水解、再用 $\\mathrm{NaOH}$ 中和至碱性后做同样检验，就能看到砖红色沉淀——顺序错了（不中和）则看不到任何现象。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "方法 · 酯化与水解：条件、机理和饱和 $\\mathrm{Na_2CO_3}$ 的三重作用",
+        "steps": [
+          "认结构：酯基写成 $-\\mathrm{COO}-$，左侧的 $\\mathrm{CO}$ 来自羧酸、右侧的氧来自醇（或酚）。判断某物质是否属于酯，先找羧酸部分和醇（酚）部分。",
+          "写酯化：$\\mathrm{CH_3COOH + C_2H_5OH \\xrightleftharpoons[\\Delta]{\\text{浓}H_2SO_4} CH_3COOC_2H_5 + H_2O}$，箭头必须用可逆号，并标出浓硫酸与加热；机理是“酸脱羟基、醇脱氢”，可用 $^{18}\\mathrm{O}$ 标记乙醇证明 $^{18}\\mathrm{O}$ 留在酯中。",
+          "写水解：酸性条件下 $\\mathrm{CH_3COOC_2H_5 + H_2O \\xrightleftharpoons[\\Delta]{\\text{稀}H_2SO_4} CH_3COOH + C_2H_5OH}$ 可逆、不能进行到底；碱性条件下 $\\mathrm{CH_3COOC_2H_5 + NaOH \\xrightarrow{\\Delta} CH_3COONa + C_2H_5OH}$ 不可逆、能进行到底，所以皂化必须用碱。",
+          "记装置：用饱和 $\\mathrm{Na_2CO_3}$ 溶液收集乙酸乙酯，它一次做完三件事——中和挥发出来的乙酸、溶解随气流带出的乙醇、降低乙酸乙酯在水中的溶解度便于分层；导管口不能伸入液面以下，防止倒吸。",
+          "算用量与顺序：碱的消耗量按普通酯 $1:1$、酚酯 $1:2$、油脂 $1:3$ 计；检验水解产物中的糖之前，必须先用碱把稀硫酸中和到碱性；酯化实验的加料顺序是先加乙醇、缓缓加入浓硫酸并振荡，冷却后加乙酸。"
+        ],
+        "warning": "酯化实验三处易丢分：导管末端伸入饱和 $\\mathrm{Na_2CO_3}$ 液面下（会倒吸）；用 $\\mathrm{NaOH}$ 代替浓硫酸（酯被水解，平衡被破坏）；把可逆号写成等号。水解一侧最容易丢分的是把酸性可逆与碱性不可逆混为一谈，以及漏算酚酯的第二份碱。",
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 加聚与缩聚：看高分子判类型，反推单体两步走",
+        "condition": "题目给出高分子的结构简式（方括号内是重复单元、右下角标聚合度 $n$），要求判断反应类型或反推单体。",
+        "conclusion": "① 加聚：单体含碳碳双键或碳碳三键，产物只有高分子一种，结构单元的组成与单体相同，如 $n\\mathrm{CH_2{=}CH_2} \\xrightarrow{催化剂} \\mathrm{[CH_2{-}CH_2]}_n$、$n\\mathrm{CH_2{=}CH{-}CH_3} \\xrightarrow{催化剂} \\mathrm{[CH_2{-}CH(CH_3)]}_n$。② 缩聚：单体含两个或两个以上能相互作用的官能团（$-\\mathrm{OH}$、$-\\mathrm{COOH}$、$-\\mathrm{NH_2}$），产物中除高分子外还有小分子（$\\mathrm{H_2O}$、$\\mathrm{HCl}$ 等），结构单元的组成与单体不同。③ 反推单体：主链只有碳碳单键的，把主链上每两个碳之间的键还原成双键、把方括号两端的键断开即可；主链上带 $-\\mathrm{CO{-}O}-$ 或 $-\\mathrm{CO{-}NH}-$ 的，把该键从中间剪开，$\\mathrm{CO}$ 一侧补 $-\\mathrm{OH}$，氧的一侧补 $-\\mathrm{H}$（氮的一侧同样补 $-\\mathrm{H}$，使 $-\\mathrm{NH}-$ 还原为 $-\\mathrm{NH_2}$）。",
+        "proof": "加聚是双键打开、头尾相接，所有原子都进入高分子链，所以结构单元与单体组成一致；缩聚是官能团之间先脱去小分子再连接，所以结构单元的组成比单体少掉小分子那一部分，这也决定了缩聚方程式里必须写出小分子并把计量配平。反推的两条规则正来自这两种成键方式：链上键要还原成双键，说明它由加聚而来；链上出现羧酸衍生物特征的键，说明它由脱水缩合而来。",
+        "formulas": [
+          "n\\mathrm{CH_2{=}CH_2} \\xrightarrow{催化剂} \\mathrm{[CH_2{-}CH_2]}_n",
+          "n\\mathrm{HO{-}CH(CH_3){-}COOH} \\xrightarrow[\\Delta]{催化剂} \\mathrm{H{-}[O{-}CH(CH_3){-}CO]_n{-}OH} + (n-1)\\mathrm{H_2O}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用一种试剂区分甲酸、乙醛、乙酸和乙醇",
+        "prompt": "现有甲酸、乙醛、乙酸、乙醇四种溶液，只允许用一种试剂把它们一次区分开，写出所选试剂、操作步骤与现象。",
+        "steps": [
+          "选试剂：新制 $\\mathrm{Cu(OH)_2}$ 悬浊液，制备时取 $\\mathrm{NaOH}$ 溶液过量与少量 $\\mathrm{CuSO_4}$ 溶液混合。",
+          "第一次分组（常温振荡）：沉淀溶解、得到蓝色溶液的是甲酸和乙酸（两者都显酸性，把 $\\mathrm{Cu(OH)_2}$ 中和掉）；沉淀不消失、没有明显变化的是乙醛和乙醇。",
+          "第二次分组（加热至沸腾）：在“不溶解”的一组中，出现砖红色沉淀的是乙醛，仍无变化的是乙醇；在“溶解成蓝色”的一组中，出现砖红色沉淀的是甲酸（分子里含 $-\\mathrm{CHO}$，被氧化成碳酸盐），只溶解不出现红色沉淀的是乙酸。",
+          "依据：$\\mathrm{CH_3CHO + 2Cu(OH)_2 + NaOH \\xrightarrow{\\Delta} CH_3COONa + Cu_2O\\downarrow + 3H_2O}$；乙醇的羟基不能被弱氧化剂氧化，所以加热也无现象。"
+        ],
+        "answer": "用新制 $\\mathrm{Cu(OH)_2}$ 悬浊液：常温振荡使沉淀溶解的是甲酸与乙酸，不溶的是乙醛与乙醇；再加热至沸腾，溶解组中出现砖红色沉淀的是甲酸、无沉淀的是乙酸，不溶组中出现砖红色沉淀的是乙醛、无变化的是乙醇。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由银镜数据反推饱和一元醛的结构",
+        "prompt": "某饱和一元醛 $4.4\\ \\mathrm{g}$ 与足量银氨溶液在水浴中加热，充分反应后得到 $21.6\\ \\mathrm{g}$ 银（$M(\\mathrm{Ag}) = 108\\ \\mathrm{g/mol}$）。求该醛的结构简式与名称，并说明为什么必须讨论甲醛的情况。",
+        "steps": [
+          "求银的物质的量：$n(\\mathrm{Ag}) = 21.6\\ \\mathrm{g} \\div 108\\ \\mathrm{g/mol} = 0.2\\ \\mathrm{mol}$。",
+          "按一般饱和一元醛 $1\\ \\mathrm{mol}$ $-\\mathrm{CHO}$ 生成 $2\\ \\mathrm{mol}$ $\\mathrm{Ag}$，得 $n(\\text{醛}) = 0.2\\ \\mathrm{mol} \\div 2 = 0.1\\ \\mathrm{mol}$，于是 $M = 4.4\\ \\mathrm{g} \\div 0.1\\ \\mathrm{mol} = 44\\ \\mathrm{g/mol}$。",
+          "用通式定分子式：饱和一元醛 $\\mathrm{C_nH_{2n}O}$ 满足 $14n + 16 = 44$，解得 $n = 2$，分子式为 $\\mathrm{C_2H_4O}$，结构简式 $\\mathrm{CH_3CHO}$，即乙醛。",
+          "排除甲醛：$1\\ \\mathrm{mol}$ 甲醛能生成 $4\\ \\mathrm{mol}$ $\\mathrm{Ag}$。若样品是甲醛（$M = 30\\ \\mathrm{g/mol}$），则 $n = 4.4\\ \\mathrm{g} \\div 30\\ \\mathrm{g/mol} \\approx 0.147\\ \\mathrm{mol}$，应生成约 $0.587\\ \\mathrm{mol}$ $\\mathrm{Ag}$，与题给的 $0.2\\ \\mathrm{mol}$ 不符，故排除。",
+          "结论：该醛为乙醛，$\\mathrm{CH_3CHO}$。"
+        ],
+        "answer": "$\\mathrm{CH_3CHO}$（乙醛）。由 $n(\\mathrm{Ag}) = 0.2\\ \\mathrm{mol}$ 得 $n(\\text{醛}) = 0.1\\ \\mathrm{mol}$、$M = 44\\ \\mathrm{g/mol}$，再由 $14n + 16 = 44$ 得 $n = 2$；甲醛按 $1:4$ 计量，数据不符，予以排除。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-carbonyl-polymer-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 醛基计量、酯的水解方向与糖类水解产物",
+        "level": "L3",
+        "prompt": "下列关于烃的衍生物和生物大分子的说法正确的是",
+        "options": [
+          "乙醛与新制 $\\mathrm{Cu(OH)_2}$ 悬浊液共热生成砖红色沉淀，说明乙醛被还原为乙酸",
+          "1 mol 甲醛与足量银氨溶液反应生成 2 mol Ag，与乙醛完全相同的定量关系",
+          "乙酸乙酯在稀硫酸中水解是可逆的，在 $\\mathrm{NaOH}$ 溶液中水解能进行到底",
+          "蔗糖水解只生成葡萄糖，麦芽糖水解生成葡萄糖和果糖，二者互为同分异构体"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "抓三条：乙醛在两个特征反应里被氧化；甲醛的计量是乙醛的两倍；酯的水解方向由介质是酸还是碱决定。",
+        "steps": [
+          "A：$\\mathrm{CH_3CHO + 2Cu(OH)_2 + NaOH \\xrightarrow{\\Delta} CH_3COONa + Cu_2O\\downarrow + 3H_2O}$ 中乙醛被氧化为乙酸钠，被还原的是 $\\mathrm{Cu^{2+}}$（生成 $\\mathrm{Cu_2O}$），A 错。",
+          "B：甲醛相当于含两个醛基，$1\\ \\mathrm{mol}$ 甲醛生成 $4\\ \\mathrm{mol}$ $\\mathrm{Ag}$，乙醛才是 $2\\ \\mathrm{mol}$，B 错。",
+          "C：酸性水解 $\\mathrm{CH_3COOC_2H_5 + H_2O \\xrightleftharpoons[\\Delta]{\\text{稀}H_2SO_4} CH_3COOH + C_2H_5OH}$ 可逆；碱性水解 $\\mathrm{CH_3COOC_2H_5 + NaOH \\xrightarrow{\\Delta} CH_3COONa + C_2H_5OH}$ 生成羧酸盐、不可逆，C 对。",
+          "D：蔗糖水解得葡萄糖和果糖，麦芽糖水解得两分子葡萄糖，两者互为同分异构体这句话没错，但产物写反了，D 错。"
+        ],
+        "conclusion": "选 C。氧化还原方向、甲醛的两倍计量、蔗糖与麦芽糖的水解产物，是这一章的三个固定考点；判断酯水解的方向只需看介质是酸还是碱。"
       }
     ]
   }

@@ -7,7 +7,11 @@
     "title": "弱电解质的电离平衡 · Ka/Kb、稀释越稀越电离与强弱酸对比",
     "chapter": "选必一 第3章 · 弱电解质的电离平衡",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\mathrm{CH_3COOH \\rightleftharpoons CH_3COO^- + H^+}",
       "K_a=\\dfrac{c(\\mathrm{H^+})\\cdot c(\\mathrm{CH_3COO^-})}{c(\\mathrm{CH_3COOH})}",
@@ -32,7 +36,9 @@
       "比较同 pH 的盐酸与醋酸时，认为两者物质的量浓度相同。"
     ],
     "prerequisites": [],
-    "errorTags": ["chem.electrolyte"],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
     "example": {
       "prompt": "25 ℃ 时 $\\mathrm{CH_3COOH}$ 的 $K_a=1.8\\times10^{-5}$。求 0.10 mol/L 醋酸的 $c(\\mathrm{H^+})$ 与电离度 $\\alpha$；再把该溶液稀释 10 倍，判断 $\\alpha$ 与 $c(\\mathrm{H^+})$ 各如何变化。",
       "steps": [
@@ -147,7 +153,9 @@
           "$K_a(\\mathrm{CH_3COOH})=1.8\\times10^{-5}$，则 $K_b(\\mathrm{CH_3COO^-})=1.8\\times10^{-5}$",
           "等体积 0.10 mol/L 盐酸与醋酸分别与足量锌反应，盐酸放出的 $\\mathrm{H_2}$ 更多"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "逐项检查三条：$K_a$ 只随温度变、弱酸只有极小部分电离（同 pH 时浓度大得多）、共轭酸碱对满足 $K_a\\cdot K_b=K_w$。",
         "steps": [
           "A：稀释时 $c(\\mathrm{H^+})\\approx\\sqrt{K_a c_0}$ 随 $c_0$ 减小而减小，但 $K_a$ 只与温度有关、保持不变，A 两处都错。",
@@ -167,7 +175,11 @@
     "title": "水的电离与 pH 计算 · $K_w$ 的温度依赖、混合速算与滴定指示剂",
     "chapter": "选必一 第3章 · 水的电离和溶液的 pH",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\mathrm{H_2O \\rightleftharpoons H^+ + OH^-},\\qquad K_w=c(\\mathrm{H^+})\\cdot c(\\mathrm{OH^-})",
       "25\\ ^\\circ\\mathrm{C}:\\ K_w=1.0\\times10^{-14}\\ (\\text{中性 }\\mathrm{pH}=7);\\quad 100\\ ^\\circ\\mathrm{C}:\\ K_w\\approx1.0\\times10^{-12}\\ (\\text{中性 }\\mathrm{pH}=6)",
@@ -191,8 +203,12 @@
       "碱过量时对 $c(\\mathrm{OH^-})$ 直接取 $-\\lg$ 当 pH（那得到的是 pOH）。",
       "把等当点与滴定终点混为一谈，或认为等当点一定 pH=7、因此 NaOH 滴定醋酸可用甲基橙。"
     ],
-    "prerequisites": ["chem-ionization"],
-    "errorTags": ["chem.electrolyte"],
+    "prerequisites": [
+      "chem-ionization"
+    ],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
     "example": {
       "prompt": "(1) 100 ℃ 时 $K_w=1.0\\times10^{-12}$，求该温度下 0.010 mol/L $\\mathrm{NaOH}$ 溶液的 pH。(2) 25 ℃ 时，取 pH=1 的盐酸 100 mL 与 0.010 mol/L $\\mathrm{NaOH}$ 溶液 100 mL 混合，求混合后溶液的 pH（$\\lg4.5\\approx0.65$）。",
       "steps": [
@@ -308,7 +324,9 @@
           "25 ℃ 时，将 pH=2 的盐酸与 pH=12 的 $\\mathrm{NaOH}$ 溶液等体积混合，所得溶液 pH=6",
           "用 $\\mathrm{NaOH}$ 溶液滴定醋酸，应选用甲基橙作指示剂"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "四个选项各对应一个坑：$K_w$ 随温度变（中性 pH 跟着变）、强酸稀释的对数换算、混合先比物质的量、指示剂看等当点溶液的酸碱性。",
         "steps": [
           "A：100 ℃ 时中性点 $c(\\mathrm{H^+})=c(\\mathrm{OH^-})=\\sqrt{1.0\\times10^{-12}}=1.0\\times10^{-6}$ mol/L、pH=6；pH=7 时 $c(\\mathrm{H^+})=1.0\\times10^{-7}$、$c(\\mathrm{OH^-})=1.0\\times10^{-5}$，显碱性，A 错。",
@@ -328,7 +346,11 @@
     "title": "盐类水解与三大守恒 · 电荷守恒、物料守恒、质子守恒与离子浓度排序",
     "chapter": "选必一 第3章 · 盐类的水解",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\mathrm{CH_3COO^- + H_2O \\rightleftharpoons CH_3COOH + OH^-},\\qquad K_h=\\dfrac{K_w}{K_a}",
       "\\text{电荷守恒（}\\mathrm{Na_2CO_3}\\text{）}:\\ c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})",
@@ -352,8 +374,13 @@
       "认为加水稀释会减小水解程度（实为越稀越水解）。",
       "排序时把 $\\mathrm{NaHCO_3}$ 溶液里的 $c(\\mathrm{H^+})$ 与 $c(\\mathrm{OH^-})$ 大小写反（显碱性应为 $c(\\mathrm{OH^-})>c(\\mathrm{H^+})$）。"
     ],
-    "prerequisites": ["chem-ionization", "chem-water-ph"],
-    "errorTags": ["chem.electrolyte"],
+    "prerequisites": [
+      "chem-ionization",
+      "chem-water-ph"
+    ],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
     "example": {
       "prompt": "25 ℃ 时，0.10 mol/L $\\mathrm{CH_3COONa}$ 溶液（$K_a(\\mathrm{CH_3COOH})=1.8\\times10^{-5}$）。(1) 写出水解离子方程式并判断酸碱性；(2) 写出电荷守恒、物料守恒、质子守恒；(3) 把 $c(\\mathrm{Na^+})$、$c(\\mathrm{CH_3COO^-})$、$c(\\mathrm{OH^-})$、$c(\\mathrm{CH_3COOH})$、$c(\\mathrm{H^+})$ 由大到小排序。",
       "steps": [
@@ -468,7 +495,9 @@
           "0.10 mol/L $\\mathrm{NH_4Cl}$ 溶液中：$c(\\mathrm{Cl^-})>c(\\mathrm{NH_4^+})>c(\\mathrm{OH^-})>c(\\mathrm{H^+})$",
           "等体积 0.10 mol/L $\\mathrm{CH_3COOH}$ 与 $\\mathrm{NaOH}$ 溶液混合后，所得溶液显中性"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先看每个溶液“谁水解、显什么性”，再逐式核对：物料守恒的系数、质子守恒的完整写法、$c(\\mathrm{H^+})$ 与 $c(\\mathrm{OH^-})$ 的方向。",
         "steps": [
           "A：物料守恒要求钠与碳原子个数比 2:1，应为 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$，漏掉系数 2，A 错。",
@@ -488,7 +517,11 @@
     "title": "沉淀溶解平衡与 $K_{sp}$ · $Q_c$ 判据、沉淀转化与分步沉淀",
     "chapter": "选必一 第3章 · 沉淀溶解平衡",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\mathrm{AgCl(s) \\rightleftharpoons Ag^+(aq) + Cl^-(aq)},\\qquad K_{sp}=c(\\mathrm{Ag^+})\\cdot c(\\mathrm{Cl^-})",
       "\\mathrm{A_mB_n(s) \\rightleftharpoons mA^{n+}(aq) + nB^{m-}(aq)},\\qquad K_{sp}=c^m(\\mathrm{A^{n+}})\\cdot c^n(\\mathrm{B^{m-}})",
@@ -512,8 +545,13 @@
       "把 $K_{sp}$ 表达式里的指数写错（$\\mathrm{Ag_2CrO_4}$ 写成 $c(\\mathrm{Ag^+})c(\\mathrm{CrO_4^{2-}})$）。",
       "分步沉淀只看谁的 $K_{sp}$ 小就断言谁先沉淀，不计算开始沉淀所需的 $c(\\mathrm{OH^-})$ 或 $c(\\mathrm{Ag^+})$。"
     ],
-    "prerequisites": ["chem-ionization", "chem-water-ph"],
-    "errorTags": ["chem.electrolyte"],
+    "prerequisites": [
+      "chem-ionization",
+      "chem-water-ph"
+    ],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
     "example": {
       "prompt": "25 ℃ 时 $K_{sp}[\\mathrm{Mg(OH)_2}]=5.6\\times10^{-12}$，$K_{sp}[\\mathrm{Fe(OH)_3}]=4.0\\times10^{-38}$。向 $c(\\mathrm{Mg^{2+}})=c(\\mathrm{Fe^{3+}})=0.10$ mol/L 的混合液中滴加 NaOH 溶液（忽略体积变化、忽略水解）：(1) 谁先沉淀？(2) 欲使 $\\mathrm{Fe^{3+}}$ 沉淀完全（$c\\le1.0\\times10^{-5}$ mol/L）而 $\\mathrm{Mg^{2+}}$ 不沉淀，pH 应控制什么范围？",
       "steps": [
@@ -629,7 +667,9 @@
           "向 $\\mathrm{AgCl}$ 悬浊液中加入少量 $\\mathrm{NaCl}$ 固体，溶液中 $c(\\mathrm{Ag^+})$ 增大",
           "所谓“沉淀完全”，是指溶液中该离子的浓度降为 0"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "逐项检查四件事：能否跨类型用 $K_{sp}$ 比溶解度、同离子效应的方向、沉淀完全的判据、沉淀转化方向由 $K_{sp}$ 大 → $K_{sp}$ 小。",
         "steps": [
           "A：$\\mathrm{Ag_2CrO_4}$ 是 A$_2$B 型、$\\mathrm{AgCl}$ 是 AB 型，不能直接比 $K_{sp}$。算溶解度：$s(\\mathrm{AgCl})=\\sqrt{1.8\\times10^{-10}}\\approx1.3\\times10^{-5}$ mol/L，$s(\\mathrm{Ag_2CrO_4})=(1.1\\times10^{-12}/4)^{1/3}\\approx6.5\\times10^{-5}$ mol/L，$\\mathrm{Ag_2CrO_4}$ 反而更大，A 错。",
@@ -638,6 +678,377 @@
           "D：沉淀溶解平衡永远存在，浓度不会降到 0；“沉淀完全”的常用判据是残留离子浓度 $c\\le1.0\\times10^{-5}$ mol/L，D 错。"
         ],
         "conclusion": "选 B。三条硬规矩：跨类型必须先换算成溶解度再比；同离子效应使被沉淀离子浓度减小；沉淀转化方向是 $K_{sp}$ 大 → $K_{sp}$ 小，且“沉淀完全”永远不是“浓度为 0”。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-titration-curve",
+    "subject": "chemistry",
+    "module": "电解质溶液",
+    "lessonId": "chem-titration-curve",
+    "title": "酸碱中和滴定曲线与分布系数 · 交点求 Ka、缓冲半当量点与突跃判读",
+    "chapter": "选必一 第3章 · 水溶液中的离子反应与平衡",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{CH_3COOH + OH^- \\rightleftharpoons CH_3COO^- + H_2O}",
+      "K_a=\\dfrac{c(\\mathrm{H^+})\\cdot c(\\mathrm{CH_3COO^-})}{c(\\mathrm{CH_3COOH})}",
+      "\\mathrm{pH}=\\mathrm{p}K_a+\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}\\quad\\Longrightarrow\\quad \\text{半中和点 }c(\\mathrm{HA})=c(\\mathrm{A^-})\\text{ 时 }\\mathrm{pH}=\\mathrm{p}K_a",
+      "\\delta(\\mathrm{HA})=\\dfrac{c(\\mathrm{HA})}{c(\\mathrm{HA})+c(\\mathrm{A^-})}=\\dfrac{1}{1+10^{\\mathrm{pH}-\\mathrm{p}K_a}},\\qquad \\delta(\\mathrm{HA})=\\delta(\\mathrm{A^-})=\\tfrac{1}{2}\\ \\Leftrightarrow\\ \\mathrm{pH}=\\mathrm{p}K_a",
+      "\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}=\\mathrm{pH}-\\mathrm{p}K_a\\quad(\\text{斜率为 }1\\text{ 的直线，横截距即 }\\mathrm{p}K_a)"
+    ],
+    "intuition": "滴定曲线把“加进去多少碱”和“溶液现在酸到什么程度”绑在同一张图上。弱酸像一块海绵：前半程加进去的碱几乎都被未电离的醋酸分子和刚生成的醋酸根组成的缓冲对吸收掉，pH 涨得很慢、曲线趴平，最平的那个点正好满足 $c(\\mathrm{HA})=c(\\mathrm{A^-})$，此时 $\\mathrm{pH}=\\mathrm{p}K_a$。过了这点海绵吸饱，再加半滴碱 pH 就猛地窜上去，这就是突跃。等当点时酸与碱的物质的量刚好按计量比用完，溶液里剩下的是弱酸的共轭碱，它水解去抢水的 $\\mathrm{H^+}$，把溶液往碱性推，所以终点落在 $\\mathrm{pH}>7$，中性点只好提前出现。分布系数曲线讲的是同一件事的另一个视角：两个物种各占一半时，两条曲线正好交叉，那个位置的 pH 就是 $\\mathrm{p}K_a$。",
+    "boundaries": [
+      "半中和点与等当点都按“加入的碱与被滴定酸的物质的量之比”来定，与曲线形状无关：$V=V_{eq}/2$ 处 $c(\\mathrm{HA})=c(\\mathrm{A^-})$、$\\mathrm{pH}=\\mathrm{p}K_a$；$V=V_{eq}$ 处才恰好完全反应。",
+      "弱酸被强碱滴定时中性点 $\\mathrm{pH}=7$ 出现在等当点之前，$V<V_{eq}$；强酸被强碱滴定时等当点 $\\mathrm{pH}=7$，两者重合；强酸滴弱碱（盐酸滴氨水）时等当点 $\\mathrm{pH}<7$，中性点落在等当点之后。",
+      "分布系数曲线的交点、或 $\\lg[c(\\mathrm{A^-})/c(\\mathrm{HA})]$-$\\mathrm{pH}$ 曲线纵坐标为 0 处，都只给出 $\\mathrm{p}K_a$，与浓度无关；二元弱酸 $\\mathrm{H_2A}$ 有三条分布曲线、两个交点，从左到右依次是 $\\mathrm{p}K_{a1}$ 与 $\\mathrm{p}K_{a2}$，不能把最右的交点当成 $\\mathrm{p}K_{a1}$。",
+      "指示剂选择看的是等当点附近突跃区间与变色范围的重合：酚酞（8.2~10.0）用于强碱滴弱酸，甲基橙（3.1~4.4）用于强酸滴弱碱，强酸滴强碱两者皆可；石蕊变色范围太宽（5~8）不作滴定指示剂。",
+      "等当点与滴定终点不同：等当点由化学计量比决定，终点由指示剂变色决定，两者之间允许极小误差，但变色必须发生在突跃区间之内。",
+      "水的电离程度在滴定过程中的最大点落在等当点（生成的弱酸阴离子或弱碱阳离子水解促进水的电离），与 $\\mathrm{pH}=7$ 的中性点不重合。"
+    ],
+    "commonMistakes": [
+      "把等当点当成 $\\mathrm{pH}=7$，于是认为 $\\mathrm{NaOH}$ 滴定醋酸可以用甲基橙判断终点。",
+      "在半中和点把 $\\mathrm{pH}$ 算成 $\\dfrac{\\mathrm{p}K_a+7}{2}$，或误认为半中和点就是恰好完全反应点。",
+      "读分布系数曲线时把三条曲线的交点按从左到右当作 $\\mathrm{p}K_{a1}$、$\\mathrm{p}K_{a2}$ 与多余的第四点，或把 $\\delta$ 曲线的纵坐标 0 与 $\\lg$ 比值曲线的纵坐标 0 混为一谈。",
+      "认为溶液 pH 越大水的电离程度越大，把水电离程度最大点放在 $\\mathrm{pH}=7$ 处。",
+      "计算等当点 pH 时直接把 0.10 mol/L 当成 $\\mathrm{CH_3COONa}$ 的浓度（忘了体积已由 20.00 mL 变成 40.00 mL，应稀释为 0.050 mol/L）。"
+    ],
+    "prerequisites": [
+      "chem-ionization",
+      "chem-water-ph"
+    ],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
+    "example": {
+      "prompt": "25 ℃ 时用 0.10 mol/L $\\mathrm{NaOH}$ 溶液滴定 20.00 mL 0.10 mol/L $\\mathrm{CH_3COOH}$ 溶液（$K_a=1.8\\times10^{-5}$，$K_w=1.0\\times10^{-14}$，$\\lg1.8\\approx0.26$，$\\lg5.3\\approx0.72$）。(1) 求滴定起点的 pH；(2) 求加入 10.00 mL $\\mathrm{NaOH}$ 时的 pH，并说明此时水的电离程度；(3) 求等当点的 pH，并判断 pH=7 的点在等当点之前还是之后。",
+      "steps": [
+        "起点（$V=0$）：醋酸只考虑一级电离，$c(\\mathrm{H^+})\\approx\\sqrt{K_a c_0}=\\sqrt{1.8\\times10^{-5}\\times0.10}\\approx1.34\\times10^{-3}$ mol/L，$\\mathrm{pH}=-\\lg(1.34\\times10^{-3})\\approx3-0.13=2.87$；回验 $\\alpha=1.34\\%<5\\%$，近似自洽。",
+        "半中和点（$V=10.00$ mL）：$n(\\mathrm{CH_3COOH})_{总}=0.10\\times0.0200=2.0\\times10^{-3}$ mol，加入 $n(\\mathrm{OH^-})=0.10\\times0.0100=1.0\\times10^{-3}$ mol，刚好中和一半，故 $c(\\mathrm{CH_3COOH})=c(\\mathrm{CH_3COO^-})$，$\\mathrm{pH}=\\mathrm{p}K_a=5-\\lg1.8\\approx4.74$。",
+        "半中和点的 $c(\\mathrm{OH^-})=K_w/c(\\mathrm{H^+})=1.0\\times10^{-14}/1.8\\times10^{-5}\\approx5.6\\times10^{-10}$ mol/L；酸性溶液中 $\\mathrm{OH^-}$ 全部来自水的电离，远小于 $1.0\\times10^{-7}$，说明此时水的电离受到抑制。",
+        "等当点（$V=20.00$ mL，总体积 40.00 mL）：溶质为 $\\mathrm{CH_3COONa}$，$c=2.0\\times10^{-3}/0.0400=0.050$ mol/L；$K_h=K_w/K_a=1.0\\times10^{-14}/(1.8\\times10^{-5})\\approx5.6\\times10^{-10}$，$c(\\mathrm{OH^-})\\approx\\sqrt{K_h c}=\\sqrt{5.6\\times10^{-10}\\times0.050}\\approx5.3\\times10^{-6}$ mol/L，$\\mathrm{pOH}=-\\lg(5.3\\times10^{-6})=6-0.72=5.28$，$\\mathrm{pH}=14-5.28\\approx8.72$。",
+        "判断中性点位置：$\\mathrm{pH}=7$ 处 $c(\\mathrm{H^+})=1.0\\times10^{-7}$ mol/L，由 $c(\\mathrm{A^-})/c(\\mathrm{HA})=K_a/c(\\mathrm{H^+})=1.8\\times10^{-5}/1.0\\times10^{-7}=180$，已中和的分数为 $180/181\\approx99.4\\%$，对应 $V\\approx19.9$ mL $<20.00$ mL，所以中性点在等当点之前。"
+      ],
+      "answer": "(1) 起点 $\\mathrm{pH}\\approx2.87$；(2) 加入 10.00 mL 时 $\\mathrm{pH}=\\mathrm{p}K_a\\approx4.74$，缓冲能力最强，水的电离被抑制（$c(\\mathrm{OH^-})\\approx5.6\\times10^{-10}$ mol/L，全部来自水）；(3) 等当点 $\\mathrm{pH}\\approx8.72$、显碱性，水的电离程度在此达到最大；$\\mathrm{pH}=7$ 出现在 $V\\approx19.9$ mL 处，位于等当点之前。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 滴定曲线、四个关键点与分布系数",
+        "body": "以滴入的碱（或酸）体积 $V$ 为横坐标、溶液的 $\\mathrm{pH}$ 为纵坐标作图，得到的曲线叫酸碱中和滴定曲线。以 0.10 mol/L $\\mathrm{NaOH}$ 滴定 20.00 mL 0.10 mol/L $\\mathrm{CH_3COOH}$ 为例，曲线上有四个必须会读的点：① 起点（$V=0$）是弱酸溶液本身，醋酸部分电离，$\\mathrm{pH}$ 明显大于同浓度的强酸；② 半中和点（$V=V_{eq}/2$）加入一半的碱，溶液中剩余的醋酸与生成的醋酸根物质的量相等，故 $c(\\mathrm{CH_3COOH})=c(\\mathrm{CH_3COO^-})$，此时 $\\mathrm{pH}=\\mathrm{p}K_a$，曲线最平缓、缓冲能力最强；③ 中性点 $\\mathrm{pH}=7$，因等当点显碱性，它必然提前出现，$V<V_{eq}$；④ 恰好完全反应点（等当点，$V=V_{eq}$）溶质为强碱弱酸盐 $\\mathrm{CH_3COONa}$，$\\mathrm{CH_3COO^-}$ 水解使溶液显碱性，$\\mathrm{pH}>7$。分布系数 $\\delta$ 描述某物种占该元素各物种总浓度的分数，一元弱酸满足 $\\delta(\\mathrm{HA})+\\delta(\\mathrm{A^-})=1$；把 $\\delta$ 对 $\\mathrm{pH}$ 作图得分布系数曲线，把 $\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$ 对 $\\mathrm{pH}$ 作图得一条直线。等当点附近很小一段体积内 $\\mathrm{pH}$ 急剧改变，这段曲线叫突跃范围。",
+        "formulas": [
+          "\\delta(\\mathrm{HA})+\\delta(\\mathrm{A^-})=1",
+          "\\mathrm{CH_3COONa}\\text{ 溶液显碱性（强碱弱酸盐水解，}K_h=K_w/K_a\\text{）}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 半中和点 $\\mathrm{pH}=\\mathrm{p}K_a$ 与缓冲溶液",
+        "condition": "25 ℃ 下一元弱酸 HA（电离常数 $K_a$）与其共轭碱 $\\mathrm{A^-}$ 共存的溶液；半中和点指 $c(\\mathrm{HA})=c(\\mathrm{A^-})$ 的状态。",
+        "conclusion": "把 $K_a$ 表达式取对数即得 $\\mathrm{pH}=\\mathrm{p}K_a+\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$。半中和点处比值等于 1，对数项为 0，于是 $\\mathrm{pH}=\\mathrm{p}K_a$；醋酸的 $\\mathrm{p}K_a=-\\lg(1.8\\times10^{-5})\\approx4.74$。这条式子同时说明缓冲的道理：少量加酸或加碱只是按比例地把 $\\mathrm{HA}$ 与 $\\mathrm{A^-}$ 互换，比值变化很小，故 pH 变化很小；比值偏离 1 超过 10 倍（即 $\\mathrm{pH}$ 出了 $\\mathrm{p}K_a\\pm1$ 的范围）之后，缓冲能力明显下降。",
+        "proof": "由 $K_a=\\dfrac{c(\\mathrm{H^+})c(\\mathrm{A^-})}{c(\\mathrm{HA})}$ 两边取负对数：$-\\lg K_a=-\\lg c(\\mathrm{H^+})-\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$，移项即得 $\\mathrm{pH}=\\mathrm{p}K_a+\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$。半中和点时加入的碱恰好把一半 HA 变成 $\\mathrm{A^-}$，两者同处一个体积中，物质的量相等即浓度相等，于是对数项 $\\lg1=0$，$\\mathrm{pH}=\\mathrm{p}K_a$。数值核对：0.10 mol/L $\\mathrm{NaOH}$ 滴定 20.00 mL 0.10 mol/L 醋酸时 $V_{eq}=20.00$ mL，半中和点在 $V=10.00$ mL，$\\mathrm{pH}=5-\\lg1.8\\approx4.74$。缓冲能力最强的理由也藏在这条式子里：该点附近 $c(\\mathrm{A^-})/c(\\mathrm{HA})$ 对加入碱量的相对变化率最小，而 pH 只依赖这个比值的对数。",
+        "formulas": [
+          "K_a=\\dfrac{c(\\mathrm{H^+})c(\\mathrm{A^-})}{c(\\mathrm{HA})}",
+          "\\mathrm{pH}=\\mathrm{p}K_a+\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 由分布系数曲线交点或 $\\lg[c(\\mathrm{A^-})/c(\\mathrm{HA})]$-$\\mathrm{pH}$ 曲线读 $\\mathrm{p}K_a$",
+        "condition": "25 ℃ 下一元弱酸 HA 或二元弱酸 $\\mathrm{H_2A}$ 的水溶液，横坐标为 $\\mathrm{pH}$；分布系数 $\\delta$ 指某物种的平衡浓度占该元素各物种浓度之和的分数。",
+        "conclusion": "① 一元酸：$\\delta(\\mathrm{HA})$ 随 $\\mathrm{pH}$ 增大单调减小、$\\delta(\\mathrm{A^-})$ 单调增大，两条曲线的交点处 $\\delta(\\mathrm{HA})=\\delta(\\mathrm{A^-})=0.5$，即 $c(\\mathrm{HA})=c(\\mathrm{A^-})$，交点横坐标就是 $\\mathrm{p}K_a$。② $\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$ 对 $\\mathrm{pH}$ 是斜率为 1 的直线，与横轴（纵坐标为 0）的交点同样给出 $\\mathrm{p}K_a$。③ 二元弱酸 $\\mathrm{H_2A}$ 有 $\\mathrm{H_2A}$、$\\mathrm{HA^-}$、$\\mathrm{A^{2-}}$ 三条分布曲线，相邻两条曲线的两个交点从左到右依次给出 $\\mathrm{p}K_{a1}$ 与 $\\mathrm{p}K_{a2}$；$\\mathrm{HA^-}$ 的曲线呈先升后降的钟形，峰值处的 $\\mathrm{pH}\\approx\\dfrac{\\mathrm{p}K_{a1}+\\mathrm{p}K_{a2}}{2}$。",
+        "proof": "由 $\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}=\\mathrm{pH}-\\mathrm{p}K_a$，记 $y=\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}$、$x=\\mathrm{pH}$，则 $y=x-\\mathrm{p}K_a$：斜率 1、横截距为 $\\mathrm{p}K_a$，故 $y=0$ 处必有 $x=\\mathrm{p}K_a$。再看分布系数：$\\delta(\\mathrm{HA})=\\dfrac{c(\\mathrm{HA})}{c(\\mathrm{HA})+c(\\mathrm{A^-})}=\\dfrac{1}{1+c(\\mathrm{A^-})/c(\\mathrm{HA})}=\\dfrac{1}{1+10^{\\mathrm{pH}-\\mathrm{p}K_a}}$，它只依赖差值 $\\mathrm{pH}-\\mathrm{p}K_a$；当 $\\mathrm{pH}=\\mathrm{p}K_a$ 时指数为 0，$\\delta(\\mathrm{HA})=\\delta(\\mathrm{A^-})=0.5$，两条曲线必在此相交；$\\mathrm{pH}$ 每升高 1，比值 $c(\\mathrm{A^-})/c(\\mathrm{HA})$ 放大 10 倍，$\\delta$ 按 10:1 的比例换手。二元酸按两级电离分别套用同一结论：$\\mathrm{H_2A}$ 与 $\\mathrm{HA^-}$ 相等处给出 $\\mathrm{p}K_{a1}$，$\\mathrm{HA^-}$ 与 $\\mathrm{A^{2-}}$ 相等处给出 $\\mathrm{p}K_{a2}$；因 $K_{a1}\\gg K_{a2}$，两交点必然分离，$\\mathrm{HA^-}$ 的浓度在两者之间达到极大。",
+        "formulas": [
+          "\\delta(\\mathrm{HA})=\\dfrac{1}{1+10^{\\mathrm{pH}-\\mathrm{p}K_a}}",
+          "y=\\lg\\dfrac{c(\\mathrm{A^-})}{c(\\mathrm{HA})}=\\mathrm{pH}-\\mathrm{p}K_a\\quad(y=0\\Rightarrow\\mathrm{pH}=\\mathrm{p}K_a)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · $\\mathrm{NaOH}$ 滴定醋酸的四关键点定量结果",
+        "condition": "25 ℃，0.10 mol/L $\\mathrm{NaOH}$ 滴定 20.00 mL 0.10 mol/L $\\mathrm{CH_3COOH}$（$K_a=1.8\\times10^{-5}$，$K_w=1.0\\times10^{-14}$）。",
+        "conclusion": "① 起点 $V=0$：$c(\\mathrm{H^+})\\approx\\sqrt{K_a c_0}=1.34\\times10^{-3}$ mol/L，$\\mathrm{pH}\\approx2.87$；② 半中和点 $V=10.00$ mL：$\\mathrm{pH}=\\mathrm{p}K_a\\approx4.74$，缓冲能力最强，水的电离被抑制到 $c(\\mathrm{OH^-})\\approx5.6\\times10^{-10}$ mol/L；③ 中性点 $\\mathrm{pH}=7$：$V\\approx19.9$ mL $<20.00$ mL，落在等当点之前；④ 等当点 $V=20.00$ mL：溶质为 0.050 mol/L $\\mathrm{CH_3COONa}$，$c(\\mathrm{OH^-})\\approx\\sqrt{K_h c}\\approx5.3\\times10^{-6}$ mol/L，$\\mathrm{pH}\\approx8.72$，水的电离程度在此达到最大值。",
+        "proof": "逐点算一遍就看清错位关系。起点用 $\\sqrt{K_a c_0}$ 并回验 $\\alpha=1.34\\%<5\\%$。半中和点由 $c(\\mathrm{HA})=c(\\mathrm{A^-})$ 得 $\\mathrm{pH}=\\mathrm{p}K_a$，此时 $c(\\mathrm{OH^-})=K_w/c(\\mathrm{H^+})=1.0\\times10^{-14}/1.8\\times10^{-5}\\approx5.6\\times10^{-10}$ mol/L；酸溶液中的 $\\mathrm{OH^-}$ 全部来自水的电离，故水的电离被抑制。等当点先算溶质浓度：$n=2.0\\times10^{-3}$ mol、总体积 40.00 mL，$c=0.050$ mol/L；$K_h=K_w/K_a\\approx5.6\\times10^{-10}$，$c(\\mathrm{OH^-})\\approx\\sqrt{K_h c}\\approx5.3\\times10^{-6}$ mol/L，$\\mathrm{pOH}=-\\lg(5.3\\times10^{-6})=6-0.72=5.28$，$\\mathrm{pH}=14-5.28\\approx8.72$。中性点的位置由 $c(\\mathrm{A^-})/c(\\mathrm{HA})=K_a/c(\\mathrm{H^+})=1.8\\times10^{-5}/1.0\\times10^{-7}=180$ 推出已中和 99.4%，$V\\approx19.9$ mL，确实提前。水的电离程度：等当点的 $\\mathrm{OH^-}$ 来自 $\\mathrm{CH_3COO^-}$ 的水解、源头是水，且 $5.3\\times10^{-6}\\gg1.0\\times10^{-7}$，所以最大点在这里。",
+        "formulas": [
+          "\\mathrm{pH}_{\\text{起点}}\\approx2.87,\\quad \\mathrm{pH}_{\\text{半中和}}\\approx4.74,\\quad \\mathrm{pH}_{\\text{等当点}}\\approx8.72",
+          "c(\\mathrm{OH^-})\\approx\\sqrt{\\dfrac{K_w c}{K_a}}\\quad(\\text{等当点 }\\mathrm{CH_3COONa},\\ c=0.050\\ \\mathrm{mol/L})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 突跃范围与指示剂选择、等当点与终点的分工",
+        "condition": "25 ℃、浓度约 0.1 mol/L 的强酸强碱滴定或强弱搭配滴定（$\\mathrm{NaOH}$ 滴醋酸、盐酸滴氨水）。",
+        "conclusion": "① 强酸滴强碱（或反过来）：突跃约 $\\mathrm{pH}$ 4~10，等当点 $\\mathrm{pH}=7$，酚酞与甲基橙都可用；② 强碱滴弱酸：等当点生成 $\\mathrm{CH_3COONa}$、$\\mathrm{pH}\\approx8.7$，突跃约 $\\mathrm{pH}$ 7.7~10，只能选酚酞（8.2~10.0）；③ 强酸滴弱碱：等当点生成 $\\mathrm{NH_4Cl}$、$\\mathrm{pH}\\approx5.3$，突跃约 $\\mathrm{pH}$ 4~6.5，只能选甲基橙（3.1~4.4）；④ 石蕊变色范围 5~8 太宽、颜色变化不敏锐，不作滴定指示剂。判据只有一条：变色范围必须整段落进等当点附近的突跃区间。",
+        "proof": "突跃的宽度由等当点前后“剩余酸（或剩余碱）的量”决定。强碱滴弱酸时，等当点前还有约 0.1% 未中和，溶液仍处在缓冲段，$\\mathrm{pH}$ 只到 8 附近；等当点后多加半滴碱，$\\mathrm{pH}$ 立刻跳到 10 附近，所以突跃约 7.7~10，与酚酞的 8.2~10.0 重合。若改用甲基橙，它在 $\\mathrm{pH}$ 3.1~4.4 就变色，那时滴定才走到缓冲段（$\\mathrm{pH}$ 与 $\\mathrm{p}K_a\\approx4.74$ 同量级），远未到等当点，测出的体积必然偏小。反过来盐酸滴氨水，等当点是 0.050 mol/L $\\mathrm{NH_4Cl}$，$K_h=K_w/K_b\\approx5.6\\times10^{-10}$，$c(\\mathrm{H^+})\\approx\\sqrt{K_h c}\\approx5.3\\times10^{-6}$ mol/L、$\\mathrm{pH}\\approx5.3$，突跃落在甲基橙的区间里。终点与等当点的分工也由此清楚：等当点由化学计量比定义，终点由指示剂变色定义，允许的那点极小差值正是“变色范围落在突跃内”提供的。",
+        "formulas": [
+          "\\text{酚酞 }8.2\\sim10.0\\ (\\text{强碱滴弱酸}),\\qquad \\text{甲基橙 }3.1\\sim4.4\\ (\\text{强酸滴弱碱})",
+          "c(\\mathrm{H^+})\\approx\\sqrt{K_h c}=\\sqrt{\\dfrac{K_w c}{K_b}}\\quad(\\text{等当点 }\\mathrm{NH_4Cl})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 等当点不等于 $\\mathrm{pH}=7$",
+        "claim": "酸碱中和滴定的等当点溶液一定显中性、$\\mathrm{pH}=7$，所以 $\\mathrm{NaOH}$ 滴定醋酸可以用甲基橙判断终点。",
+        "flaw": "把“物质的量恰好按化学计量比反应”误当成“溶液呈中性”。等当点只决定溶质是哪种盐，酸碱性还要看这种盐能否水解；用错指示剂会让变色发生在缓冲段，终点大幅提前。",
+        "example": "0.10 mol/L $\\mathrm{NaOH}$ 滴定 20.00 mL 0.10 mol/L 醋酸的等当点（$V=20.00$ mL）溶质为 0.050 mol/L $\\mathrm{CH_3COONa}$：$K_h=K_w/K_a\\approx5.6\\times10^{-10}$，$c(\\mathrm{OH^-})\\approx\\sqrt{5.6\\times10^{-10}\\times0.050}\\approx5.3\\times10^{-6}$ mol/L，$\\mathrm{pH}\\approx8.72$。若用甲基橙，它在 $\\mathrm{pH}$ 3.1~4.4 就变色；由 $c(\\mathrm{CH_3COO^-})/c(\\mathrm{CH_3COOH})=K_a/c(\\mathrm{H^+})$，取 $\\mathrm{pH}=4.4$ 时该比值约为 $1.8\\times10^{-5}/(3.98\\times10^{-5})\\approx0.45$，仅中和约 31%，尚有约 69% 的醋酸未中和，测出的体积严重偏小。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 水的电离程度最大点落在等当点，与 $\\mathrm{pH}=7$ 无关",
+        "claim": "滴定过程中溶液的 $\\mathrm{pH}$ 越接近 7，水的电离程度越大，所以 $\\mathrm{pH}=7$ 时水的电离程度最大。",
+        "flaw": "水的电离程度要看水电离出的 $c(\\mathrm{H^+})$ 或 $c(\\mathrm{OH^-})$，它由溶液中促进水解与抑制电离的物种决定。弱酸被中和后生成的共轭碱会水解，把水的电离平衡拉向右边，所以最大点落在等当点。",
+        "example": "半中和点 $\\mathrm{pH}\\approx4.74$，酸溶液中的 $\\mathrm{OH^-}$ 全部来自水，$c(\\mathrm{OH^-})=K_w/c(\\mathrm{H^+})=1.0\\times10^{-14}/1.8\\times10^{-5}\\approx5.6\\times10^{-10}$ mol/L，比纯水的 $1.0\\times10^{-7}$ 小得多，水的电离被强烈抑制；等当点 $\\mathrm{pH}\\approx8.72$，$\\mathrm{CH_3COO^-}$ 水解产生 $\\mathrm{OH^-}$，$c(\\mathrm{OH^-})\\approx5.3\\times10^{-6}$ mol/L 全部来源于水，是纯水的 50 多倍。可见从起点到等当点水的电离程度一路增大，过了等当点，过量碱又把它压回去，最大值落在等当点。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 滴定曲线与分布系数曲线题的读图五步",
+        "steps": [
+          "先认坐标与滴法：看清横轴是滴入体积还是 $\\mathrm{pH}$，纵轴是 $\\mathrm{pH}$、$\\delta$ 还是 $\\lg[c(\\mathrm{A^-})/c(\\mathrm{HA})]$，再看“谁滴谁”（强碱滴弱酸、强酸滴弱碱、强酸滴强碱）。",
+          "用起点定强弱：起点 $\\mathrm{pH}$ 明显高于同浓度强酸的，被滴定的是弱酸；起点 $\\mathrm{pH}$ 明显低于同浓度强碱的，被滴定的是弱碱。",
+          "按物质的量定两点：由 $n(\\mathrm{H^+})=n(\\mathrm{OH^-})$ 找出等当点 $V_{eq}$，溶质是什么盐就按水解定酸碱性（强碱弱酸盐 $\\mathrm{pH}>7$、强酸弱碱盐 $\\mathrm{pH}<7$、强酸强碱盐 $\\mathrm{pH}=7$）；$V=V_{eq}/2$ 的半中和点有 $\\mathrm{pH}=\\mathrm{p}K_a$。",
+          "在分布曲线上读 $\\mathrm{p}K_a$：$\\delta$ 曲线的交点、或 $\\lg$ 比值曲线与纵坐标 0 的交点都是 $\\mathrm{p}K_a$；二元酸的三条曲线、两个交点从左到右依次是 $\\mathrm{p}K_{a1}$ 与 $\\mathrm{p}K_{a2}$。",
+          "最后核两件事：指示剂变色范围是否整段落进等当点附近的突跃；水的电离程度最大点是否落在等当点而没落到 $\\mathrm{pH}=7$ 上。"
+        ],
+        "warning": "两个最常翻车的点：① 把等当点与 $\\mathrm{pH}=7$ 划等号——$\\mathrm{NaOH}$ 滴定醋酸的等当点 $\\mathrm{pH}\\approx8.7$，中性点提前出现在 $V\\approx19.9$ mL；② 算等当点浓度时忘了体积已经加倍（20.00 mL 变 40.00 mL，0.10 mol/L 稀释成 0.050 mol/L），算出的 pH 会偏高。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 分布系数交点求 $K_a$ 与四关键点综合",
+        "prompt": "25 ℃ 时某二元弱酸 $\\mathrm{H_2A}$ 的分布系数曲线中，$\\mathrm{H_2A}$ 与 $\\mathrm{HA^-}$ 的交点、$\\mathrm{HA^-}$ 与 $\\mathrm{A^{2-}}$ 的交点对应 $\\mathrm{pH}$ 分别为 2.2 与 9.8。另用 0.10 mol/L $\\mathrm{NaOH}$ 滴定 20.00 mL 0.10 mol/L $\\mathrm{CH_3COOH}$（$K_a=1.8\\times10^{-5}$，$K_w=1.0\\times10^{-14}$）。(1) 求 $\\mathrm{H_2A}$ 的 $K_{a1}$ 与 $K_{a2}$；(2) 判断 $\\mathrm{NaHA}$ 溶液的酸碱性；(3) 求 $c(\\mathrm{CH_3COOH})=c(\\mathrm{CH_3COO^-})$ 时加入的 $\\mathrm{NaOH}$ 体积与该点的 $\\mathrm{pH}$，并说明此刻水的电离程度。",
+        "steps": [
+          "(1) 交点即 $\\mathrm{p}K_a$：第一个交点满足 $c(\\mathrm{H_2A})=c(\\mathrm{HA^-})$，第二个交点满足 $c(\\mathrm{HA^-})=c(\\mathrm{A^{2-}})$，故 $\\mathrm{p}K_{a1}=2.2$、$\\mathrm{p}K_{a2}=9.8$，于是 $K_{a1}=10^{-2.2}\\approx6.3\\times10^{-3}$、$K_{a2}=10^{-9.8}\\approx1.6\\times10^{-10}$。",
+          "(2) $\\mathrm{NaHA}$ 中 $\\mathrm{HA^-}$ 既能电离（$K_{a2}=1.6\\times10^{-10}$）又能水解（$K_h=K_w/K_{a1}=1.0\\times10^{-14}/6.3\\times10^{-3}\\approx1.6\\times10^{-12}$）；$K_{a2}\\gg K_h$，电离占优，溶液显酸性。",
+          "(3) $c(\\mathrm{CH_3COOH})=c(\\mathrm{CH_3COO^-})$ 即已中和一半：$n(\\mathrm{CH_3COOH})_{总}=0.10\\times0.0200=2.0\\times10^{-3}$ mol，需 $n(\\mathrm{OH^-})=1.0\\times10^{-3}$ mol，$V=1.0\\times10^{-3}/0.10=0.0100$ L $=10.00$ mL，正是 $V_{eq}/2$。",
+          "(3) 此时 $\\mathrm{pH}=\\mathrm{p}K_a=-\\lg(1.8\\times10^{-5})=5-0.26=4.74$；$c(\\mathrm{OH^-})=K_w/c(\\mathrm{H^+})=1.0\\times10^{-14}/1.8\\times10^{-5}\\approx5.6\\times10^{-10}$ mol/L，酸性环境下的 $\\mathrm{OH^-}$ 全部来自水的电离，远小于 $1.0\\times10^{-7}$，故水的电离受到抑制。"
+        ],
+        "answer": "(1) $\\mathrm{p}K_{a1}=2.2$、$\\mathrm{p}K_{a2}=9.8$，$K_{a1}\\approx6.3\\times10^{-3}$、$K_{a2}\\approx1.6\\times10^{-10}$；(2) $\\mathrm{NaHA}$ 溶液显酸性（$\\mathrm{HA^-}$ 的电离强于水解）；(3) 加入 10.00 mL $\\mathrm{NaOH}$，$\\mathrm{pH}\\approx4.74$，此时水的电离被抑制。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-titration-curve-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 滴定四关键点、指示剂与水电离程度综合判断",
+        "level": "L3",
+        "prompt": "25 ℃ 时用 0.10 mol/L $\\mathrm{NaOH}$ 溶液滴定 20.00 mL 0.10 mol/L $\\mathrm{CH_3COOH}$ 溶液（$K_a=1.8\\times10^{-5}$，$K_w=1.0\\times10^{-14}$）。下列说法正确的是",
+        "options": [
+          "滴定到 $\\mathrm{pH}=7$ 时酸碱恰好完全反应，溶液的溶质为 $\\mathrm{CH_3COONa}$",
+          "加入 10.00 mL $\\mathrm{NaOH}$ 时为等量缓冲体系，$\\mathrm{pH}\\approx4.74$",
+          "等当点时溶质为 $\\mathrm{CH_3COOH}$ 与 $\\mathrm{CH_3COONa}$ 的混合物，溶液显碱性",
+          "滴定过程中水的电离程度在 $\\mathrm{pH}=7$ 的中性点处达到最大值"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "先把体积对上号：半中和点 $V=V_{eq}/2=10.00$ mL、等当点 $V_{eq}=20.00$ mL；再由等当点溶质是弱酸盐判断显碱性、中性点提前，最后看水电离程度最大点落在哪里。",
+        "steps": [
+          "A：等当点（$V=20.00$ mL）溶质才是 $\\mathrm{CH_3COONa}$ 并显碱性（$\\mathrm{pH}\\approx8.72$），$\\mathrm{pH}=7$ 的中性点约在 $V\\approx19.9$ mL，早于等当点，那时溶液里还有未中和的醋酸，A 错。",
+          "B：加入 10.00 mL 碱恰好中和一半，$c(\\mathrm{CH_3COOH})=c(\\mathrm{CH_3COO^-})$，由 $\\mathrm{pH}=\\mathrm{p}K_a$ 得 $\\mathrm{pH}\\approx4.74$，此时缓冲能力最强，B 对。",
+          "C：等当点已恰好完全反应，$\\mathrm{CH_3COOH}$ 与 $\\mathrm{NaOH}$ 按 1:1 全部变成 $\\mathrm{CH_3COONa}$，不存在剩余醋酸，C 错。",
+          "D：半中和点 $\\mathrm{pH}\\approx4.74$ 时 $c(\\mathrm{OH^-})=K_w/c(\\mathrm{H^+})\\approx5.6\\times10^{-10}$ mol/L，水的电离被强烈抑制；等当点 $c(\\mathrm{OH^-})\\approx5.3\\times10^{-6}$ mol/L 全部来自水的电离，故最大点在等当点，D 错。"
+        ],
+        "conclusion": "选 B。三个高频坑：等当点显碱性、中性点提前（$\\mathrm{pH}=7$ 与恰好完全反应不重合）；等当点浓度要按稀释后的 0.050 mol/L 算；水的电离程度最大点在等当点，落在弱酸共轭碱水解促进水电离这一点上。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-ion-concentration",
+    "subject": "chemistry",
+    "module": "电解质溶液",
+    "lessonId": "chem-ion-concentration",
+    "title": "离子浓度大小比较专项 · 电荷、物料与质子三大守恒实战",
+    "chapter": "选必一 第3章 · 水溶液中的离子反应与平衡",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\text{电荷守恒}:\\ c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})",
+      "\\text{物料守恒}:\\ c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]",
+      "\\text{质子守恒}:\\ c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})\\quad(\\mathrm{Na_2CO_3})",
+      "\\text{质子守恒}:\\ c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})\\quad(\\mathrm{NaHCO_3})",
+      "\\text{等浓度混合}:\\ \\mathrm{CH_3COOH+CH_3COONa}\\ \\text{显酸性},\\quad \\mathrm{NH_3\\cdot H_2O+NH_4Cl}\\ \\text{显碱性},\\quad \\mathrm{HCN+NaCN}\\ \\text{显碱性}"
+    ],
+    "intuition": "离子浓度比较考的是三本账能不能同时算平。电荷守恒说溶液永远电中性，正电荷总浓度等于负电荷总浓度，所以每种离子都要乘上它带的电荷数；物料守恒说投料定下的元素原子个数比不会因为水解、电离而改变；质子守恒说水每给出一个 $\\mathrm{OH^-}$ 就同时给出一个 $\\mathrm{H^+}$，这些 $\\mathrm{H^+}$ 要么还游离着，要么被酸根抢走，抢走几个就要记几个。三本账彼此并不独立：电荷式减去物料式就能推出质子式，所以质子守恒可以拿来验算。剩下的靠“程度”判断：水解与电离都很微弱，完全电离出的离子一定是大量物种，$\\mathrm{H^+}$、$\\mathrm{OH^-}$ 这类由微弱过程产生的离子一定是小量物种——先按量级分成两组，再用守恒把同组内的先后次序钉死。",
+    "boundaries": [
+      "电荷守恒对任何溶液都成立，但必须乘电荷数并写全所有离子：$\\mathrm{CO_3^{2-}}$ 前乘 2，$\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 都不能漏。",
+      "物料守恒的系数由化学式下标定死：$\\mathrm{Na_2CO_3}$ 中 $n(\\mathrm{Na}):n(\\mathrm{C})=2:1$，故 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$；$\\mathrm{NaHCO_3}$ 中该比值是 1:1。",
+      "质子守恒的基准物种是 $\\mathrm{H_2O}$ 与 $\\mathrm{H^+}$：抢走两个 $\\mathrm{H^+}$ 得到的物种（如 $\\mathrm{Na_2CO_3}$ 溶液中的 $\\mathrm{H_2CO_3}$）系数必须是 2；$\\mathrm{Na_2CO_3}$ 为 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$，$\\mathrm{NaHCO_3}$ 为 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$。",
+      "酸式盐的酸碱性只看酸式酸根的电离与水解谁占优：$\\mathrm{NaHCO_3}$、$\\mathrm{NaHS}$ 水解强于电离、显碱性，$\\mathrm{NaHSO_3}$、$\\mathrm{NaH_2PO_4}$ 电离强于水解、显酸性，不能照搬“谁强显谁性”。",
+      "等浓度混合溶液中，弱酸（碱）的电离与其共轭离子的水解相互竞争：$\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$ 电离占优显酸性，$\\mathrm{NH_3\\cdot H_2O}+\\mathrm{NH_4Cl}$ 电离占优显碱性，$\\mathrm{HCN}+\\mathrm{NaCN}$ 水解占优显碱性——判据是 $K_a$（或 $K_b$）与共轭离子的 $K_h=K_w/K_a$（或 $K_w/K_b$）比大小。",
+      "比较离子浓度只看平衡浓度，与体积、物质的量无关；稀释或升温会改变具体数值，但不改变守恒式的形式与写法。"
+    ],
+    "commonMistakes": [
+      "电荷守恒中把 $\\mathrm{CO_3^{2-}}$ 写成 $c(\\mathrm{CO_3^{2-}})$（漏乘 2），或漏掉 $c(\\mathrm{H^+})$、$c(\\mathrm{OH^-})$。",
+      "质子守恒漏系数：把 $\\mathrm{Na_2CO_3}$ 的质子守恒写成 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})$（$\\mathrm{H_2CO_3}$ 前应为 2）。",
+      "把 $\\mathrm{NaHCO_3}$ 溶液显碱性归因于电离强于水解（实际是水解占优，$K_h\\approx2.3\\times10^{-8}>K_{a2}=5.6\\times10^{-11}$）。",
+      "认为等浓度的 $\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$ 混合液显碱性（实际电离占优、显酸性）。",
+      "排序时把 $c(\\mathrm{H^+})$ 与 $c(\\mathrm{OH^-})$ 的方向写反（碱性溶液应有 $c(\\mathrm{OH^-})>c(\\mathrm{H^+})$），或漏掉水解对 $\\mathrm{OH^-}$ 的贡献。"
+    ],
+    "prerequisites": [
+      "chem-hydrolysis",
+      "chem-titration-curve"
+    ],
+    "errorTags": [
+      "chem.electrolyte"
+    ],
+    "example": {
+      "prompt": "25 ℃ 时三种溶液：① 0.10 mol/L $\\mathrm{Na_2CO_3}$；② 0.10 mol/L $\\mathrm{NaHCO_3}$；③ 等体积 0.10 mol/L $\\mathrm{CH_3COOH}$ 与 0.10 mol/L $\\mathrm{CH_3COONa}$ 的混合液。已知 $K_a(\\mathrm{CH_3COOH})=1.8\\times10^{-5}$，$K_{a1}(\\mathrm{H_2CO_3})=4.3\\times10^{-7}$，$K_{a2}=5.6\\times10^{-11}$，$K_w=1.0\\times10^{-14}$。(1) 写出 ① 的电荷守恒、物料守恒、质子守恒；(2) 写出 ② 的质子守恒；(3) 判断 ② 与 ③ 的酸碱性并说明判据。",
+      "steps": [
+        "(1) ① 电荷守恒：$c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$；电荷数逐个乘上，$\\mathrm{CO_3^{2-}}$ 带两个负电荷故系数为 2。",
+        "(1) ① 物料守恒：一份 $\\mathrm{Na_2CO_3}$ 给出 $n(\\mathrm{Na})=2n(\\mathrm{C})$，碳以三种形式存在，故 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$。",
+        "(1) ① 质子守恒由电荷式减物料式得到：$c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$，$\\mathrm{H_2CO_3}$ 抢走两个 $\\mathrm{H^+}$ 故系数为 2。",
+        "(2) ② 电荷守恒 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=c(\\mathrm{HCO_3^-})+2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{OH^-})$ 减物料守恒 $c(\\mathrm{Na^+})=c(\\mathrm{HCO_3^-})+c(\\mathrm{CO_3^{2-}})+c(\\mathrm{H_2CO_3})$，得 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$。",
+        "(3) ② 的酸碱性：$\\mathrm{HCO_3^-}$ 的水解常数 $K_h=K_w/K_{a1}=1.0\\times10^{-14}/(4.3\\times10^{-7})\\approx2.3\\times10^{-8}$，电离常数 $K_{a2}=5.6\\times10^{-11}$；$K_h\\gg K_{a2}$，水解占优，溶液显碱性。",
+        "(3) ③ 的酸碱性：混合后两组分浓度均为 0.050 mol/L；$\\mathrm{CH_3COOH}$ 的电离常数 $K_a=1.8\\times10^{-5}$，$\\mathrm{CH_3COO^-}$ 的水解常数 $K_h=K_w/K_a\\approx5.6\\times10^{-10}$；$K_a\\gg K_h$，电离占优，混合液显酸性。"
+      ],
+      "answer": "(1) 电荷守恒 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$、物料守恒 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$、质子守恒 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$；(2) $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$；(3) ② 显碱性（$K_h\\approx2.3\\times10^{-8}>K_{a2}=5.6\\times10^{-11}$，水解占优），③ 显酸性（$K_a=1.8\\times10^{-5}>K_h\\approx5.6\\times10^{-10}$，电离占优）。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 离子浓度比较的三类题型与三大守恒",
+        "body": "离子浓度大小比较题分三类：① 单一溶液，如弱酸、弱碱、强碱弱酸盐（$\\mathrm{Na_2CO_3}$、$\\mathrm{NaHCO_3}$、$\\mathrm{CH_3COONa}$）与强酸弱碱盐（$\\mathrm{NH_4Cl}$）；② 等浓度（或等体积混合后等浓度）的混合溶液，如 $\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$、$\\mathrm{NH_3\\cdot H_2O}+\\mathrm{NH_4Cl}$、$\\mathrm{HCN}+\\mathrm{NaCN}$；③ 酸碱中和后所得溶液的排序。判断依据是三大守恒：电荷守恒——溶液中阳离子所带正电荷总浓度等于阴离子所带负电荷总浓度，每种离子要乘它的电荷数；物料（元素）守恒——投料决定的特征原子个数比在平衡后仍然成立；质子守恒——水给出的 $\\mathrm{H^+}$ 数目等于它给出的 $\\mathrm{OH^-}$ 数目，被酸根抢走的 $\\mathrm{H^+}$ 要一个一个对回来。",
+        "formulas": [
+          "c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})",
+          "c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 三大守恒的来源、写法与“电荷 − 物料 = 质子”",
+        "condition": "25 ℃ 下浓度为 $c_0$ 的 $\\mathrm{Na_2CO_3}$ 溶液，只考虑 $\\mathrm{CO_3^{2-}}$ 的两步水解与水的电离。",
+        "conclusion": "电荷守恒 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$；物料守恒 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$；把物料式代入电荷式消去不水解的 $c(\\mathrm{Na^+})$，得质子守恒 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$。质子守恒的系数由“该物种抢走了几个 $\\mathrm{H^+}$”决定，$\\mathrm{H_2CO_3}$ 抢走两个，系数为 2。",
+        "proof": "电荷守恒来自溶液整体电中性：每种离子贡献的电荷浓度为浓度乘电荷数，$\\mathrm{CO_3^{2-}}$ 带两个负电荷故乘 2。物料守恒来自投料：$\\mathrm{Na_2CO_3}$ 溶于水后钠与碳的原子个数比恒为 2:1，而碳在水溶液中以 $\\mathrm{CO_3^{2-}}$、$\\mathrm{HCO_3^-}$、$\\mathrm{H_2CO_3}$ 三种形式存在，故 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$。代入消元：$2c(\\mathrm{CO_3^{2-}})+2c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$，两边约去 $2c(\\mathrm{CO_3^{2-}})$ 并移项即得 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$。物理意义：溶液中的 $\\mathrm{OH^-}$ 全部来自水的电离，水每给出一个 $\\mathrm{OH^-}$ 就同时给出一个 $\\mathrm{H^+}$；这个 $\\mathrm{H^+}$ 若仍游离就是 $c(\\mathrm{H^+})$，被 $\\mathrm{CO_3^{2-}}$ 抢走一个就是 $c(\\mathrm{HCO_3^-})$，抢走两个就是 $c(\\mathrm{H_2CO_3})$，所以后者的系数必须是 2。同理 $\\mathrm{NaHCO_3}$ 中电荷式减物料式得 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$，左端多出的 $c(\\mathrm{CO_3^{2-}})$ 正是因为 $\\mathrm{HCO_3^-}$ 放走一个 $\\mathrm{H^+}$ 给了水。",
+        "formulas": [
+          "c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})\\quad(\\mathrm{Na_2CO_3})",
+          "c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})\\quad(\\mathrm{NaHCO_3})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 单溶液的离子浓度排序（必背四式）",
+        "condition": "25 ℃、浓度约 0.10 mol/L 的单一电解质溶液。",
+        "conclusion": "$\\mathrm{CH_3COONa}$：$c(\\mathrm{Na^+})>c(\\mathrm{CH_3COO^-})>c(\\mathrm{OH^-})>c(\\mathrm{CH_3COOH})>c(\\mathrm{H^+})$；$\\mathrm{Na_2CO_3}$：$c(\\mathrm{Na^+})>c(\\mathrm{CO_3^{2-}})>c(\\mathrm{OH^-})>c(\\mathrm{HCO_3^-})>c(\\mathrm{H^+})$；$\\mathrm{NH_4Cl}$：$c(\\mathrm{Cl^-})>c(\\mathrm{NH_4^+})>c(\\mathrm{H^+})>c(\\mathrm{NH_3\\cdot H_2O})>c(\\mathrm{OH^-})$；$\\mathrm{CH_3COOH}$：$c(\\mathrm{CH_3COOH})>c(\\mathrm{H^+})>c(\\mathrm{CH_3COO^-})>c(\\mathrm{OH^-})$。",
+        "proof": "以 $\\mathrm{CH_3COONa}$ 为例：水解很微弱（$K_h\\approx5.6\\times10^{-10}$，水解度约万分之一），$\\mathrm{Na^+}$ 不水解而 $\\mathrm{CH_3COO^-}$ 有一小部分被消耗，故两者都在 0.10 mol/L 量级且 $c(\\mathrm{Na^+})>c(\\mathrm{CH_3COO^-})$；溶液显碱性，$c(\\mathrm{OH^-})\\approx7.5\\times10^{-6}$ mol/L 远小于 0.10，排在第三；质子守恒 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{CH_3COOH})$ 给出 $c(\\mathrm{OH^-})>c(\\mathrm{CH_3COOH})$，而 $c(\\mathrm{H^+})=K_w/c(\\mathrm{OH^-})\\approx1.3\\times10^{-9}$ mol/L 最小。$\\mathrm{Na_2CO_3}$ 同理，只是 $\\mathrm{CO_3^{2-}}$ 的水解常数 $K_w/K_{a2}\\approx1.8\\times10^{-4}$ 更大，$\\mathrm{OH^-}$ 仍远小于 $\\mathrm{CO_3^{2-}}$，而 $\\mathrm{HCO_3^-}$ 只由第一步生成且自身还要水解掉一部分，故 $c(\\mathrm{OH^-})>c(\\mathrm{HCO_3^-})$。$\\mathrm{NH_4Cl}$ 方向相反：$\\mathrm{NH_4^+}$ 水解消耗自己并放出 $\\mathrm{H^+}$，$c(\\mathrm{H^+})>c(\\mathrm{OH^-})$，质子守恒 $c(\\mathrm{H^+})=c(\\mathrm{OH^-})+c(\\mathrm{NH_3\\cdot H_2O})$ 又说明 $c(\\mathrm{H^+})>c(\\mathrm{NH_3\\cdot H_2O})$。$\\mathrm{CH_3COOH}$ 溶液里醋酸分子是大量物种，$c(\\mathrm{H^+})=c(\\mathrm{CH_3COO^-})+c(\\mathrm{OH^-})$ 把两种阴离子分出了先后。",
+        "formulas": [
+          "\\mathrm{CH_3COONa}:\\ c(\\mathrm{Na^+})>c(\\mathrm{CH_3COO^-})>c(\\mathrm{OH^-})>c(\\mathrm{CH_3COOH})>c(\\mathrm{H^+})",
+          "\\mathrm{Na_2CO_3}:\\ c(\\mathrm{Na^+})>c(\\mathrm{CO_3^{2-}})>c(\\mathrm{OH^-})>c(\\mathrm{HCO_3^-})>c(\\mathrm{H^+})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 等浓度混合溶液中“电离与水解谁占优”的三条裁决",
+        "condition": "等体积、等浓度的一元弱酸（或弱碱）与其共轭盐混合，混合后两组分浓度均为原值的一半，25 ℃。",
+        "conclusion": "① $\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$：$K_a=1.8\\times10^{-5}\\gg K_h(\\mathrm{CH_3COO^-})=K_w/K_a\\approx5.6\\times10^{-10}$，电离占优，显酸性，此时 $c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})>c(\\mathrm{CH_3COOH})$；② $\\mathrm{NH_3\\cdot H_2O}+\\mathrm{NH_4Cl}$：$K_b=1.8\\times10^{-5}\\gg K_h(\\mathrm{NH_4^+})=K_w/K_b\\approx5.6\\times10^{-10}$，电离占优，显碱性；③ $\\mathrm{HCN}+\\mathrm{NaCN}$：$K_a(\\mathrm{HCN})=6.2\\times10^{-10}\\ll K_h(\\mathrm{CN^-})=K_w/K_a\\approx1.6\\times10^{-5}$，水解占优，显碱性，此时 $c(\\mathrm{HCN})>c(\\mathrm{Na^+})>c(\\mathrm{CN^-})$。判据统一为一句：把 $K_a$（或 $K_b$）与共轭物种的 $K_h$ 比大小。",
+        "proof": "混合后两组分浓度相等，谁的过程常数大谁就把平衡拉向自己这一边。以 $\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$ 为例，溶液中同时存在电离 $\\mathrm{CH_3COOH\\rightleftharpoons CH_3COO^-+H^+}$（常数 $K_a=1.8\\times10^{-5}$）与水解 $\\mathrm{CH_3COO^-+H_2O\\rightleftharpoons CH_3COOH+OH^-}$（常数 $K_h=K_w/K_a\\approx5.6\\times10^{-10}$），两者相差 5 个数量级，电离净输出 $\\mathrm{H^+}$，溶液显酸性；于是 $\\mathrm{CH_3COO^-}$ 的总量比初始加入的多一点、$\\mathrm{CH_3COOH}$ 少一点，而 $\\mathrm{CH_3COO^-}$ 原本来自完全电离的 $\\mathrm{CH_3COONa}$，故 $c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})$。$\\mathrm{NH_3\\cdot H_2O}+\\mathrm{NH_4Cl}$ 完全平行：$K_b=1.8\\times10^{-5}$ 远大于 $\\mathrm{NH_4^+}$ 的 $K_h\\approx5.6\\times10^{-10}$，电离占优、显碱性。$\\mathrm{HCN}+\\mathrm{NaCN}$ 反过来：$K_a(\\mathrm{HCN})\\approx6.2\\times10^{-10}$ 远小于 $\\mathrm{CN^-}$ 的 $K_h=K_w/K_a\\approx1.6\\times10^{-5}$，水解占优、显碱性，$\\mathrm{CN^-}$ 被消耗掉一部分，故 $c(\\mathrm{HCN})>c(\\mathrm{Na^+})>c(\\mathrm{CN^-})$。",
+        "formulas": [
+          "K_h(\\mathrm{CH_3COO^-})=\\dfrac{K_w}{K_a}\\approx5.6\\times10^{-10}\\ll K_a=1.8\\times10^{-5}",
+          "\\mathrm{HCN}:\\ K_a\\approx6.2\\times10^{-10}\\ll K_h(\\mathrm{CN^-})=\\dfrac{K_w}{K_a}\\approx1.6\\times10^{-5}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 多元弱酸酸式盐的酸碱性：比电离常数与水解常数",
+        "condition": "25 ℃ 下 0.10 mol/L 的 $\\mathrm{NaHCO_3}$、$\\mathrm{NaHS}$、$\\mathrm{NaHSO_3}$、$\\mathrm{NaH_2PO_4}$ 溶液。",
+        "conclusion": "酸式酸根既能电离（常数 $K_{a2}$）又能水解（常数 $K_h=K_w/K_{a1}$），谁大谁定酸碱性：$\\mathrm{NaHCO_3}$ 的 $K_h=K_w/K_{a1}(\\mathrm{H_2CO_3})\\approx2.3\\times10^{-8}>K_{a2}=5.6\\times10^{-11}$，水解占优、显碱性；$\\mathrm{NaHS}$ 的 $K_h=K_w/K_{a1}(\\mathrm{H_2S})\\approx1.0\\times10^{-7}>K_{a2}(\\mathrm{H_2S})\\approx7.1\\times10^{-15}$，水解占优、显碱性；$\\mathrm{NaHSO_3}$ 的 $K_{a2}(\\mathrm{H_2SO_3})=6.0\\times10^{-8}\\gg K_h=K_w/K_{a1}\\approx7\\times10^{-13}$，电离占优、显酸性；$\\mathrm{NaH_2PO_4}$ 的 $K_{a2}(\\mathrm{H_3PO_4})=6.2\\times10^{-8}\\gg K_h=K_w/K_{a1}\\approx1.4\\times10^{-12}$，电离占优、显酸性。",
+        "proof": "以 $\\mathrm{NaHCO_3}$ 为例，$\\mathrm{HCO_3^-}$ 的两条出路方向相反：电离 $\\mathrm{HCO_3^-\\rightleftharpoons H^+ + CO_3^{2-}}$（常数 $K_{a2}=5.6\\times10^{-11}$）放出 $\\mathrm{H^+}$，水解 $\\mathrm{HCO_3^-+H_2O\\rightleftharpoons H_2CO_3+OH^-}$（常数 $K_h=K_w/K_{a1}=1.0\\times10^{-14}/(4.3\\times10^{-7})\\approx2.3\\times10^{-8}$）放出 $\\mathrm{OH^-}$；$K_h$ 比 $K_{a2}$ 大约 400 倍，水解占优，溶液显碱性。对照 $\\mathrm{NaHSO_3}$：$K_{a1}(\\mathrm{H_2SO_3})=1.4\\times10^{-2}$ 属较强的一步电离，故 $K_h=K_w/K_{a1}\\approx7\\times10^{-13}$ 极小，而 $K_{a2}=6.0\\times10^{-8}$ 大得多，电离占优、显酸性。$\\mathrm{NaH_2PO_4}$ 同理（$K_{a1}(\\mathrm{H_3PO_4})=7.1\\times10^{-3}$，$K_h\\approx1.4\\times10^{-12}$，$K_{a2}=6.2\\times10^{-8}$）。这条规律也解释了为什么碳酸氢钠（小苏打）显碱性、磷酸二氢钠却用来做酸性调节剂。",
+        "formulas": [
+          "K_h=\\dfrac{K_w}{K_{a1}},\\qquad \\text{酸式盐显碱性}\\Leftrightarrow K_h>K_{a2}",
+          "\\mathrm{NaHCO_3}:\\ K_h\\approx2.3\\times10^{-8}>K_{a2}=5.6\\times10^{-11}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 电荷守恒漏乘电荷数、漏写 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$",
+        "claim": "$\\mathrm{Na_2CO_3}$ 溶液的电荷守恒写成 $c(\\mathrm{Na^+})=c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$。",
+        "flaw": "三重错误叠在一起：$\\mathrm{CO_3^{2-}}$ 带两个负电荷必须乘 2；右端漏了 $\\mathrm{H^+}$；还把电荷守恒与物料守恒混成了同一个式子。电荷守恒记的是电荷，物料守恒记的是原子个数，两者的系数来源完全不同。",
+        "example": "正确的电荷守恒为 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$，物料守恒为 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$。数值核对（0.10 mol/L $\\mathrm{Na_2CO_3}$，$K_h\\approx1.8\\times10^{-4}$）：$c(\\mathrm{Na^+})=0.20$ mol/L，$c(\\mathrm{OH^-})\\approx\\sqrt{K_h c_0}\\approx\\sqrt{1.8\\times10^{-4}\\times0.10}\\approx4.2\\times10^{-3}$ mol/L，$c(\\mathrm{HCO_3^-})\\approx4.2\\times10^{-3}$ mol/L，$c(\\mathrm{CO_3^{2-}})\\approx0.10-0.0042\\approx0.096$ mol/L；右端 $2\\times0.096+0.0042+0.0042\\approx0.20$，与左端 $0.20$ 吻合。若按错式算，左端 0.20、右端约 0.10，两边差一倍，式子立刻被推翻。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 质子守恒里 $\\mathrm{H_2CO_3}$ 的系数必须是 2",
+        "claim": "$\\mathrm{Na_2CO_3}$ 溶液的质子守恒写作 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})$。",
+        "flaw": "把“一个物种”与“它抢走的 $\\mathrm{H^+}$ 个数”混了。$\\mathrm{H_2CO_3}$ 由 $\\mathrm{CO_3^{2-}}$ 抢走两个 $\\mathrm{H^+}$ 得到，每生成一个 $\\mathrm{H_2CO_3}$ 要消耗水给出的两个 $\\mathrm{H^+}$ 并同时留下两个 $\\mathrm{OH^-}$，系数必须写 2；系数写错后与电荷守恒、物料守恒联立会推出矛盾。",
+        "example": "由电荷守恒与物料守恒消元得到的严格结果是 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$。数值上系数 2 常常不显眼：0.10 mol/L $\\mathrm{Na_2CO_3}$ 中 $c(\\mathrm{OH^-})\\approx4.2\\times10^{-3}$ mol/L、$c(\\mathrm{HCO_3^-})\\approx4.2\\times10^{-3}$ mol/L，而 $\\mathrm{H_2CO_3}$ 只由第二步水解给出、约 $2.3\\times10^{-8}$ mol/L，所以两项数值几乎一样；但守恒式记录的是 $\\mathrm{H^+}$ 的去向个数，必须写 2。对照 $\\mathrm{NaHCO_3}$ 的质子守恒 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$：那里 $\\mathrm{H_2CO_3}$ 只抢走一个 $\\mathrm{H^+}$、系数为 1，左端多出的 $c(\\mathrm{CO_3^{2-}})$ 表示 $\\mathrm{HCO_3^-}$ 放走的一个 $\\mathrm{H^+}$ 也记在了水的账上。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 离子浓度比较的四步法与三种混合液的裁决",
+        "steps": [
+          "先判题型与主次：分清是单一溶液、等浓度混合液还是酸碱中和后的溶液；把完全电离产生的离子列为大量物种，把水解或电离产生的弱电解质分子与 $\\mathrm{H^+}$、$\\mathrm{OH^-}$ 列为小量物种。",
+          "定酸碱性：正盐看“谁强显谁性”；酸式盐比 $K_h=K_w/K_{a1}$ 与 $K_{a2}$ 谁大；等浓度混合液比弱酸（碱）的 $K_a$（$K_b$）与共轭离子的 $K_h=K_w/K_a$ 谁大。",
+          "写三大守恒：电荷守恒逐个乘电荷数并写全 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$；物料守恒的系数按化学式下标；用“电荷式 − 物料式”消去不水解的离子（$\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{Cl^-}$）得到质子守恒，并核对每个物种前的系数。",
+          "钉死次序：先用大量、小量把物种分组，再用酸碱性定 $c(\\mathrm{H^+})$ 与 $c(\\mathrm{OH^-})$ 的方向，最后用质子守恒（或电荷守恒配合主要离子的大小）把同组的两个次要物种分出先后；写完把结果回代电荷守恒验算一遍。"
+        ],
+        "warning": "三个高频失分点：① 电荷守恒里 $\\mathrm{CO_3^{2-}}$ 漏乘 2，或漏掉 $\\mathrm{H^+}$、$\\mathrm{OH^-}$；② 质子守恒漏系数 2（$\\mathrm{Na_2CO_3}$ 为 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$，$\\mathrm{NaHCO_3}$ 为 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$）；③ 酸碱性判断与 $c(\\mathrm{H^+})$、$c(\\mathrm{OH^-})$ 的方向写反（$\\mathrm{NaHCO_3}$ 显碱性，故 $c(\\mathrm{OH^-})>c(\\mathrm{H^+})$）。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 三大守恒与等浓度混合液的完整排序",
+        "prompt": "25 ℃ 时：(1) 写出 0.10 mol/L $\\mathrm{Na_2CO_3}$ 溶液的电荷守恒、物料守恒、质子守恒，并比较 $c(\\mathrm{Na^+})$、$c(\\mathrm{CO_3^{2-}})$、$c(\\mathrm{OH^-})$、$c(\\mathrm{HCO_3^-})$、$c(\\mathrm{H^+})$ 的大小；(2) 把 0.10 mol/L $\\mathrm{CH_3COOH}$ 与 0.10 mol/L $\\mathrm{CH_3COONa}$ 等体积混合（$K_a=1.8\\times10^{-5}$），判断溶液酸碱性并比较 $c(\\mathrm{CH_3COO^-})$ 与 $c(\\mathrm{Na^+})$ 的大小。",
+        "steps": [
+          "(1) 电荷守恒：$c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$；物料守恒：$c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$。",
+          "(1) 电荷式减物料式得质子守恒：$c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$，系数 2 来自 $\\mathrm{H_2CO_3}$ 抢走两个 $\\mathrm{H^+}$。",
+          "(1) 排序：$\\mathrm{CO_3^{2-}}$ 水解使溶液显碱性，$c(\\mathrm{Na^+})=0.20$ mol/L 最大；水解程度不大（$K_h\\approx1.8\\times10^{-4}$），$c(\\mathrm{CO_3^{2-}})\\approx0.096$ mol/L 次之；$c(\\mathrm{OH^-})\\approx\\sqrt{K_h c_0}\\approx4.2\\times10^{-3}$ mol/L 大于 $c(\\mathrm{HCO_3^-})$，因为 $\\mathrm{HCO_3^-}$ 只由第一步生成且自身还要水解掉一部分；$c(\\mathrm{H^+})=K_w/c(\\mathrm{OH^-})\\approx2.4\\times10^{-12}$ mol/L 最小。",
+          "(2) 混合后两组分浓度均为 0.050 mol/L。$\\mathrm{CH_3COOH}$ 的电离常数 $K_a=1.8\\times10^{-5}$，$\\mathrm{CH_3COO^-}$ 的水解常数 $K_h=K_w/K_a\\approx5.6\\times10^{-10}$，$K_a\\gg K_h$，电离占优，溶液显酸性，$c(\\mathrm{H^+})>c(\\mathrm{OH^-})$。",
+          "(2) 电离净生成 $\\mathrm{CH_3COO^-}$，故 $c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})\\approx0.050$ mol/L，而 $c(\\mathrm{CH_3COOH})$ 略低于 0.050 mol/L，整体次序为 $c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})>c(\\mathrm{CH_3COOH})\\gg c(\\mathrm{H^+})>c(\\mathrm{OH^-})$。"
+        ],
+        "answer": "(1) 电荷守恒 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{OH^-})$、物料守恒 $c(\\mathrm{Na^+})=2\\left[c(\\mathrm{CO_3^{2-}})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})\\right]$、质子守恒 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$；次序 $c(\\mathrm{Na^+})>c(\\mathrm{CO_3^{2-}})>c(\\mathrm{OH^-})>c(\\mathrm{HCO_3^-})>c(\\mathrm{H^+})$。(2) 显酸性，$c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})$。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-ion-concentration-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 三大守恒与混合液离子浓度关系综合判断",
+        "level": "L3",
+        "prompt": "25 ℃ 时，下列关系正确的是",
+        "options": [
+          "0.10 mol/L $\\mathrm{Na_2CO_3}$ 溶液中：$c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+c(\\mathrm{H_2CO_3})$",
+          "0.10 mol/L $\\mathrm{NaHCO_3}$ 溶液中：$c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$",
+          "等体积 0.10 mol/L $\\mathrm{CH_3COOH}$ 与 $\\mathrm{CH_3COONa}$ 混合后：$c(\\mathrm{Na^+})>c(\\mathrm{CH_3COO^-})>c(\\mathrm{H^+})>c(\\mathrm{OH^-})$",
+          "等体积 0.10 mol/L $\\mathrm{HCN}$（$K_a=6.2\\times10^{-10}$）与 $\\mathrm{NaCN}$ 混合后，溶液显酸性"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "逐项过三关：质子守恒的系数是否是“抢走的 $\\mathrm{H^+}$ 个数”；混合液中电离与水解谁占优；酸碱性决定 $c(\\mathrm{H^+})$ 与 $c(\\mathrm{OH^-})$ 的方向。",
+        "steps": [
+          "A：$\\mathrm{Na_2CO_3}$ 的质子守恒中 $\\mathrm{H_2CO_3}$ 由 $\\mathrm{CO_3^{2-}}$ 抢走两个 $\\mathrm{H^+}$ 得到，系数必须是 2，应为 $c(\\mathrm{OH^-})=c(\\mathrm{H^+})+c(\\mathrm{HCO_3^-})+2c(\\mathrm{H_2CO_3})$，A 错。",
+          "B：$\\mathrm{NaHCO_3}$ 的电荷守恒 $c(\\mathrm{Na^+})+c(\\mathrm{H^+})=c(\\mathrm{HCO_3^-})+2c(\\mathrm{CO_3^{2-}})+c(\\mathrm{OH^-})$ 减去物料守恒 $c(\\mathrm{Na^+})=c(\\mathrm{HCO_3^-})+c(\\mathrm{CO_3^{2-}})+c(\\mathrm{H_2CO_3})$，得 $c(\\mathrm{OH^-})+c(\\mathrm{CO_3^{2-}})=c(\\mathrm{H^+})+c(\\mathrm{H_2CO_3})$，B 对。",
+          "C：$K_a(\\mathrm{CH_3COOH})=1.8\\times10^{-5}\\gg K_h(\\mathrm{CH_3COO^-})=K_w/K_a\\approx5.6\\times10^{-10}$，电离占优，$\\mathrm{CH_3COO^-}$ 反而比 $\\mathrm{Na^+}$ 多，应为 $c(\\mathrm{CH_3COO^-})>c(\\mathrm{Na^+})\\approx0.050$ mol/L，C 错。",
+          "D：$K_h(\\mathrm{CN^-})=K_w/K_a=1.0\\times10^{-14}/(6.2\\times10^{-10})\\approx1.6\\times10^{-5}\\gg K_a(\\mathrm{HCN})=6.2\\times10^{-10}$，水解占优，溶液显碱性，D 错。"
+        ],
+        "conclusion": "选 B。三个高频坑：质子守恒的系数（$\\mathrm{Na_2CO_3}$ 中 $\\mathrm{H_2CO_3}$ 前是 2）、等浓度混合液的电离与水解竞争（$\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$ 显酸性、$\\mathrm{HCN}+\\mathrm{NaCN}$ 显碱性）、$\\mathrm{NaHCO_3}$ 的质子守恒左端多出 $c(\\mathrm{CO_3^{2-}})$。"
       }
     ]
   }

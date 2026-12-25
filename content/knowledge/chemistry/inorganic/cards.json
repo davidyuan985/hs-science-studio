@@ -872,5 +872,315 @@
         "conclusion": "选 D。配位键记牢“配体给孤对、中心给空轨道”；配位数看最近邻（NaCl 6:6、面心立方 12）；分子晶体先查氢键再比相对分子质量；晶胞密度只有一条路——均摊法定 $Z$、pm 换 cm、代入 $\\rho=\\dfrac{ZM}{N_Aa^3}$。"
       }
     ]
+  },
+  {
+    "id": "chemistry-chem-metal-acid-calc",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-metal-acid-calc",
+    "title": "金属与酸、硝酸反应计算 · 电子守恒、原子守恒与极限差量法",
+    "chapter": "必修第一册 第3章 / 必修第二册 第5章 · 金属与酸/硝酸计算",
+    "stage": 2,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{Cu+4HNO_3(\\text{浓})=Cu(NO_3)_2+2NO_2\\uparrow+2H_2O}",
+      "\\mathrm{3Cu+8HNO_3(\\text{稀})=3Cu(NO_3)_2+2NO\\uparrow+4H_2O}",
+      "\\mathrm{3Cu+8H^++2NO_3^-=3Cu^{2+}+2NO\\uparrow+4H_2O}",
+      "\\sum n(M)\\cdot \\Delta v = 3n(\\mathrm{NO})+n(\\mathrm{NO_2})+2n(\\mathrm{H_2})"
+    ],
+    "intuition": "金属与硝酸的计算抓住两条账本就能秒解：第一本是“电子账”，金属失了多少摩尔电子，硝酸根就得收多少摩尔电子（生成 1 mol $\\mathrm{NO_2}$ 收 1 mol 电子，生成 1 mol $\\mathrm{NO}$ 收 3 mol 电子）；第二本是“氮原子账”，参加反应的硝酸一部分充当氧化剂变成了气体，其余充当酸留在溶液里成了硝酸盐。铁比铜多一层反转：过量的铁还能把刚生成的 $\\mathrm{Fe^{3+}}$ 再还原成 $\\mathrm{Fe^{2+}}$。",
+    "boundaries": [
+      "常温下 Fe、Al 遇浓硝酸或浓硫酸会发生钝化（表面形成致密氧化膜），加热条件下则持续反应。",
+      "稀硝酸与 Fe 反应时，硝酸过量生成 $\\mathrm{Fe^{3+}}$（$\\mathrm{Fe+4HNO_3=Fe(NO_3)_3+NO\\uparrow+2H_2O}$），铁过量则最终全部生成 $\\mathrm{Fe^{2+}}$（$\\mathrm{3Fe+8HNO_3=3Fe(NO_3)_2+2NO\\uparrow+4H_2O}$）。",
+      "混酸体系（如稀 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{KNO_3}$ 或 $\\mathrm{HNO_3}$ 混合）中，Cu 溶解取决于体系中同时存在 $\\mathrm{H^+}$ 与 $\\mathrm{NO_3^-}$，计算必须按离子方程式 $\\mathrm{3Cu+8H^++2NO_3^-=3Cu^{2+}+2NO\\uparrow+4H_2O}$ 判断过量。",
+      "使用电子守恒时，若金属完全溶解且无氢气放出，气体产物可能包含 $\\mathrm{NO_2}$、$\\mathrm{NO}$、$\\mathrm{N_2O}$ 等，须结合题给平均摩尔质量或氮守恒确定。"
+    ],
+    "commonMistakes": [
+      "以为 Cu 在稀硫酸中加 $\\mathrm{NaNO_3}$ 不反应，忽略溶液中重新凑齐了 $\\mathrm{H^+}$ 与 $\\mathrm{NO_3^-}$ 形成强氧化性稀硝酸环境。",
+      "算消耗硝酸总量时只算了“被还原成气体的硝酸”，漏掉作酸形成硝酸盐的那一部分 $\\mathrm{NO_3^-}$。",
+      "计算金属混合物与酸反应产生 $\\mathrm{H_2}$ 或消耗酸量时忘记用极限法（假设全为最轻或最重金属）判断区间。",
+      "Cu 与浓硝酸反应全程只按 1:4 算，忽略反应后期硝酸变稀后会产生 $\\mathrm{NO}$。",
+      "铁与稀硝酸按 $n(\\mathrm{Fe}):n(\\mathrm{HNO_3})$ 介于 $1:4$ 与 $3:8$ 之间时直接套单一产物方程式，未拆分 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Fe^{3+}}$ 物质的量。"
+    ],
+    "prerequisites": [
+      "chem-redox-ionic"
+    ],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "向含 0.20 mol $\\mathrm{HNO_3}$ 和 0.20 mol $\\mathrm{H_2SO_4}$ 的稀混酸中加入足量铜片并微热，假定 $\\mathrm{NO_3^-}$ 只被还原为 $\\mathrm{NO}$，求最多能溶解铜的物质的量及标况下生成 $\\mathrm{NO}$ 的体积。",
+      "steps": [
+        "先统计离子总数：$n(\\mathrm{NO_3^-})=0.20\\ \\mathrm{mol}$，$n(\\mathrm{H^+})=0.20+2\\times0.20=0.60\\ \\mathrm{mol}$。",
+        "按离子方程式 $\\mathrm{3Cu+8H^++2NO_3^-=3Cu^{2+}+2NO\\uparrow+4H_2O}$ 判断过量：0.20 mol $\\mathrm{NO_3^-}$ 需 0.80 mol $\\mathrm{H^+}$，而体系只有 0.60 mol $\\mathrm{H^+}$，故 $\\mathrm{H^+}$ 限量、$\\mathrm{NO_3^-}$ 过量。",
+        "按 $n(\\mathrm{H^+})=0.60\\ \\mathrm{mol}$ 计算：$n(\\mathrm{Cu})=\\frac{3}{8}\\times0.60=0.225\\ \\mathrm{mol}$，$n(\\mathrm{NO})=\\frac{2}{8}\\times0.60=0.15\\ \\mathrm{mol}$。",
+        "标况下 $V(\\mathrm{NO})=0.15\\times22.4=3.36\\ \\mathrm{L}$。"
+      ],
+      "answer": "最多溶解 Cu 0.225 mol，生成标准状况下 $\\mathrm{NO}$ 3.36 L。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 氧化性酸与非氧化性酸的反应本质",
+        "body": "盐酸、稀硫酸等非氧化性酸与金属活动性顺序中排在氢前的金属反应，实质是 $\\mathrm{H^+}$ 作氧化剂被还原为 $\\mathrm{H_2}$；而浓硫酸、稀硝酸、浓硝酸等氧化性酸反应时，起氧化作用的是酸根中的高价非金属元素（$\\mathrm{S(+6)}$ 或 $\\mathrm{N(+5)}$），产物通常不含 $\\mathrm{H_2}$。在硝酸与金属的反应中，硝酸兼具双重角色：一部分 $\\mathrm{N(+5)}$ 被还原成 $\\mathrm{NO_2}$、$\\mathrm{NO}$ 等气体（体现氧化性），另一部分留在溶液中与金属阳离子组成硝酸盐（体现酸性）。",
+        "formulas": [
+          "n(\\mathrm{HNO_3})_{\\text{总}}=n(\\mathrm{HNO_3})_{\\text{氧化剂}}+n(\\mathrm{HNO_3})_{\\text{酸性}}",
+          "\\mathrm{NO_3^-+4H^++3e^-=NO\\uparrow+2H_2O}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 金属与硝酸反应的四大守恒关系",
+        "condition": "金属（或合金）完全溶于硝酸或 $\\mathrm{HNO_3/H_2SO_4}$ 混酸，气体产物仅含 $\\mathrm{NO}$ 与 $\\mathrm{NO_2}$。",
+        "conclusion": "① 得失电子守恒：金属失电子总量 $=3n(\\mathrm{NO})+n(\\mathrm{NO_2})$；② 氮原子守恒：消耗的 $n(\\mathrm{HNO_3})=n(\\mathrm{NO})+n(\\mathrm{NO_2})+\\sum z_i n(M_i^{z_i+})$（溶液无剩余 $\\mathrm{NO_3^-}$ 仅限纯硝酸恰好完全反应）；③ 电荷守恒：反应后溶液中金属阳离子正电荷总数等于阴离子（$\\mathrm{NO_3^-}$、$\\mathrm{SO_4^{2-}}$、$\\mathrm{OH^-}$）负电荷总数；④ 若把生成的 $\\mathrm{NO}$、$\\mathrm{NO_2}$ 与 $\\mathrm{O_2}$ 恰好全部通入水再生 $\\mathrm{HNO_3}$，则金属失电子总数 $=4n(\\mathrm{O_2})$。",
+        "proof": "过程（金属→阳离子+电子→氮氧化物→加 $\\mathrm{O_2}$ 回归 $\\mathrm{HNO_3}$）中，硝酸根先得电子再把电子还给 $\\mathrm{O_2}$，氮元素始末态都是 $+5$ 价、化合价净变化为零。因此真正从头到尾发生电子转移的只有金属失电子与氧气得电子（1 mol $\\mathrm{O_2}$ 得 4 mol 电子），故直接得 $n(\\text{失 }e^-)=4n(\\mathrm{O_2})$。同理在原溶液中，所有正电荷都由金属离子与可能剩余的 $\\mathrm{H^+}$ 提供，与阴离子电荷代数和必为零。",
+        "formulas": [
+          "n(e^-_{\\text{失}})=3n(\\mathrm{NO})+n(\\mathrm{NO_2})=4n(\\mathrm{O_2})",
+          "n(\\mathrm{HNO_3})_{\\text{反应}}=V_{\\text{气}}/V_m+n(\\text{盐中 }\\mathrm{NO_3^-})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 铁与稀硝酸按投料比划分区间",
+        "condition": "设 $r=\\frac{n(\\mathrm{HNO_3})}{n(\\mathrm{Fe})}$，稀硝酸只被还原为 $\\mathrm{NO}$ 且无其他酸介入。",
+        "conclusion": "① 当 $r\\ge4$（硝酸足量）时，铁全部转化为 $\\mathrm{Fe^{3+}}$，若 $r=4$ 恰好完全反应；② 当 $r\\le\\frac{8}{3}$（铁足量）时，溶液中铁元素全部为 $\\mathrm{Fe^{2+}}$；③ 当 $\\frac{8}{3}<r<4$ 时，溶液中同时存在 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Fe^{3+}}$，可用电荷与电子守恒联立秒求两者物质的量。",
+        "proof": "铁完全生成 $\\mathrm{Fe^{3+}}$ 的化学方程式为 $\\mathrm{Fe+4HNO_3=Fe(NO_3)_3+NO\\uparrow+2H_2O}$，计量比 $r=4$；生成的 $\\mathrm{Fe^{3+}}$ 再与过量铁发生 $\\mathrm{2Fe^{3+}+Fe=3Fe^{2+}}$，两式相加得总反应 $\\mathrm{3Fe+8HNO_3=3Fe(NO_3)_2+2NO\\uparrow+4H_2O}$，计量比 $r=8/3$。中间区间设 $n(\\mathrm{Fe^{2+}})=x$、$n(\\mathrm{Fe^{3+}})=y$，则 $x+y=n(\\mathrm{Fe})$ 且 $(2x+3y)/3+(2x+3y)=n(\\mathrm{HNO_3})$，即 $\\frac{4}{3}(2x+3y)=n(\\mathrm{HNO_3})$，可直接解出 $x,y$。",
+        "formulas": [
+          "r\\ge 4:\\ \\text{全 }\\mathrm{Fe^{3+}},\\quad r\\le \\frac{8}{3}:\\ \\text{全 }\\mathrm{Fe^{2+}}",
+          "\\frac{4}{3}[2n(\\mathrm{Fe^{2+}})+3n(\\mathrm{Fe^{3+}})]=n(\\mathrm{HNO_3})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · Cu 在稀混酸中只按硝酸浓度计算",
+        "claim": "含 0.1 mol $\\mathrm{HNO_3}$ 与 0.2 mol $\\mathrm{H_2SO_4}$ 的混合溶液中加入足量 Cu，按 $3\\mathrm{Cu}+8\\mathrm{HNO_3}$ 计算最多只能溶解 $0.1\\times3/8=0.0375$ mol Cu。",
+        "flaw": "错在未把硫酸提供的 $\\mathrm{H^+}$ 计入总反应。硝酸根在酸性溶液中只要有 $\\mathrm{H^+}$ 就能继续表现强氧化性，不会因为硝酸分子数用完而停止。",
+        "example": "实际 $n(\\mathrm{NO_3^-})=0.10$ mol，$n(\\mathrm{H^+})=0.10+0.40=0.50$ mol；由 $3\\mathrm{Cu}+8\\mathrm{H^+}+2\\mathrm{NO_3^-}=3\\mathrm{Cu^{2+}}+2\\mathrm{NO}\\uparrow+4\\mathrm{H_2O}$ 知 0.10 mol $\\mathrm{NO_3^-}$ 仅耗 0.40 mol $\\mathrm{H^+}$，故 $\\mathrm{NO_3^-}$ 限量，最多溶解 Cu 为 $0.10\\times3/2=0.15$ mol，是错解的整整 4 倍。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 用“总放热/失重”忽略空气氧化与变稀",
+        "claim": "向足量 12 mol/L 浓硝酸中加入 Cu 片至 Cu 完全反应，产生的气体一定是纯净的 $\\mathrm{NO_2}$。",
+        "flaw": "反应过程中硝酸不断被消耗且生成水，溶液浓度逐渐降低，后期浓硝酸转为稀硝酸，还原产物转为 $\\mathrm{NO}$。",
+        "example": "所以题目若说“某浓硝酸与 Cu 反应收集到 $\\mathrm{NO_2}$ 和 $\\mathrm{NO}$ 混合气体”，计算时不能只用浓硝酸 1:4 计量式，而应直接用电子守恒 $2n(\\mathrm{Cu})=n(\\mathrm{NO_2})+3n(\\mathrm{NO})$ 与氮原子守恒联立。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 金属与酸/硝酸综合计算的四步",
+        "steps": [
+          "辨酸型与过量：非氧化性酸看 $\\mathrm{H^+}$，混酸看离子式（比 $n(\\mathrm{H^+}):n(\\mathrm{NO_3^-})$ 与 $4:1$），铁与稀硝酸先算比值 $r$ 判定铁价态。",
+          "列电子守恒：写清金属失电子总数与气体产物得电子总数（NO 乘 3、NO₂ 乘 1、H₂ 乘 2）。",
+          "配氮或电荷守恒：求耗酸总量加硝酸盐中的 $\\mathrm{NO_3^-}$；求加碱沉淀所需 $\\mathrm{NaOH}$ 用最终溶质只含 $\\mathrm{NaNO_3}$ 与 $\\mathrm{Na_2SO_4}$ 的电荷守恒直出。",
+          "巧用极限与差量：合金组成求范围时假设全为单一金属取区间；固体质量变化或气体体积差量直接按比例求解。"
+        ],
+        "warning": "涉及“反应后向溶液加过量 $\\mathrm{NaOH}$ 生成沉淀质量”类题目时，沉淀中 $\\mathrm{OH^-}$ 的物质的量恰好等于金属转移的电子总数，无需拆解中间过程。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · Fe 与稀硝酸区间产物计算",
+        "prompt": "将 11.2 g 铁粉加入 500 mL 1.2 mol/L 稀硝酸中充分反应（设气体只有 $\\mathrm{NO}$）。求反应后溶液中 $\\mathrm{Fe^{2+}}$ 和 $\\mathrm{Fe^{3+}}$ 的物质的量及生成 $\\mathrm{NO}$ 的物质的量。",
+        "steps": [
+          "$n(\\mathrm{Fe})=11.2/56=0.20\\ \\mathrm{mol}$，$n(\\mathrm{HNO_3})=0.500\\times1.2=0.60\\ \\mathrm{mol}$。",
+          "计算比值 $r=0.60/0.20=3.0$，介于 $8/3\\approx2.67$ 与 $4$ 之间，故产物同时含 $\\mathrm{Fe^{2+}}$ 和 $\\mathrm{Fe^{3+}}$。",
+          "设 $n(\\mathrm{Fe^{2+}})=x$，$n(\\mathrm{Fe^{3+}})=y$。铁守恒：$x+y=0.20$；结合电子守恒与氮守恒：$\\mathrm{NO}$ 的物质的量为 $(2x+3y)/3$，剩余硝酸根为 $2x+3y$，总耗硝酸 $\\frac{4}{3}(2x+3y)=0.60\\Rightarrow 2x+3y=0.45$。",
+          "两式联立解得 $y=0.05\\ \\mathrm{mol}$，$x=0.15\\ \\mathrm{mol}$；$n(\\mathrm{NO})=0.45/3=0.15\\ \\mathrm{mol}$。"
+        ],
+        "answer": "$n(\\mathrm{Fe^{2+}})=0.15\\ \\mathrm{mol}$，$n(\\mathrm{Fe^{3+}})=0.05\\ \\mathrm{mol}$，$n(\\mathrm{NO})=0.15\\ \\mathrm{mol}$。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-metal-acid-calc-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 铜与硝酸/硫酸混酸及电子守恒计算",
+        "level": "L3",
+        "prompt": "1.92 g 铜片投入 50 mL 含 0.04 mol $\\mathrm{H_2SO_4}$ 和 0.02 mol $\\mathrm{HNO_3}$ 的稀混合溶液中微热（设 $\\mathrm{NO_3^-}$ 仅还原为 $\\mathrm{NO}$）。下列说法正确的是",
+        "options": [
+          "铜片不能完全溶解，溶液中仍有固体剩余",
+          "最多生成标准状况下 $\\mathrm{NO}$ 气体 0.448 L",
+          "反应中 $\\mathrm{NO_3^-}$ 过量，而 $\\mathrm{H^+}$ 恰好完全反应",
+          "铜片完全溶解，反应共转移电子 0.08 mol"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "先求 $n(\\mathrm{Cu})=1.92/64=0.03$ mol，$n(\\mathrm{H^+})=0.08+0.02=0.10$ mol，$n(\\mathrm{NO_3^-})=0.02$ mol，再对照 $3:8:2$ 比例判过量。",
+        "steps": [
+          "各物质物质的量：$n(\\mathrm{Cu})=1.92/64=0.03\\ \\mathrm{mol}$，$n(\\mathrm{NO_3^-})=0.02\\ \\mathrm{mol}$，$n(\\mathrm{H^+})=2\\times0.04+0.02=0.10\\ \\mathrm{mol}$。",
+          "按 $3\\mathrm{Cu}+8\\mathrm{H^+}+2\\mathrm{NO_3^-}=3\\mathrm{Cu^{2+}}+2\\mathrm{NO}\\uparrow+4\\mathrm{H_2O}$：0.03 mol Cu 恰好需要 0.08 mol $\\mathrm{H^+}$ 与 0.02 mol $\\mathrm{NO_3^-}$。",
+          "比较可知 Cu 与 $\\mathrm{NO_3^-}$ 均完全反应（$\\mathrm{H^+}$ 剩余 0.02 mol），转移电子 $0.03\\times2=0.06$ mol，生成 $\\mathrm{NO}$ 为 0.02 mol。",
+          "标况下 $V(\\mathrm{NO})=0.02\\times22.4=0.448\\ \\mathrm{L}$。逐项核对：A 错（铜完全溶解），B 对，C 错（实际 $\\mathrm{H^+}$ 过量 0.02 mol、$\\mathrm{NO_3^-}$ 恰好耗尽），D 错（转移 0.06 mol 电子）。"
+        ],
+        "conclusion": "选 B。铜与混酸反应务必同时核对 $\\mathrm{H^+}$ 与 $\\mathrm{NO_3^-}$ 的物质的量，按限量离子算产物与转移电子。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-si-seawater",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-si-seawater",
+    "title": "硅及无机非金属材料与海水资源 · Si/SiO₂ 转化与 Mg/Br₂/I₂ 提取",
+    "chapter": "必修第二册 第5、8章 · 无机非金属材料与海水资源",
+    "stage": 1,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{SiO_2+2C\\xlongequal{高温}Si+2CO\\uparrow}",
+      "\\mathrm{Si+3HCl\\xlongequal{高温}SiHCl_3+H_2,\\quad SiHCl_3+H_2\\xlongequal{高温}Si+3HCl}",
+      "\\mathrm{SiO_2+4HF=SiF_4\\uparrow+2H_2O}",
+      "\\mathrm{Br_2+SO_2+2H_2O=2HBr+H_2SO_4}"
+    ],
+    "intuition": "把硅家族分成两条清晰线路：Si 做芯片靠的是半导体特性，从石英砂到高纯硅要经历“碳还原得粗硅→转成易挥发的 $\\mathrm{SiHCl_3}$ 蒸馏提纯→氢气再还原”；$\\mathrm{SiO_2}$ 做光导纤维靠的是共价网状骨架和透明导光性，平常不搭理酸，偏偏碰上 HF 就“溶解”成气体。海水提取三大资源则遵循同一个工业逻辑：先低成本沉淀或氧化转出，再靠吹出吸收或萃取把稀溶液“浓缩富集”，最后蒸馏或电解熔融盐得单质。",
+    "boundaries": [
+      "Si 是半导体材料（芯片、太阳能电池）；$\\mathrm{SiO_2}$ 是光导纤维的主要原料，不能导电。",
+      "$\\mathrm{SiO_2}$ 是酸性氧化物，虽能与 HF 反应（$\\mathrm{SiO_2+4HF=SiF_4\\uparrow+2H_2O}$），但这属于特殊反应，不因此把它划为两性氧化物；它不溶于水也不与普通酸反应。",
+      "玻璃、陶瓷、水泥是传统硅酸盐材料；碳化硅（金刚砂 SiC）、氮化硅（$\\mathrm{Si_3N_4}$）、富勒烯与碳纳米管属于新型无机非金属材料。",
+      "海水提镁最后一步是电解熔融 $\\mathrm{MgCl_2}$ 而非 $\\mathrm{MgCl_2}$ 水溶液（电解溶液只得到 $\\mathrm{Mg(OH)_2}$、$\\mathrm{H_2}$、$\\mathrm{Cl_2}$）；且 $\\mathrm{MgCl_2\\cdot 6H_2O}$ 须在 HCl 气流中加热脱水以抑制水解。"
+    ],
+    "commonMistakes": [
+      "误以为石英砂与焦炭高温反应生成 $\\mathrm{CO_2}$；实际产物是 $\\mathrm{CO}$（$\\mathrm{SiO_2+2C\\xlongequal{高温}Si+2CO\\uparrow}$）。",
+      "混淆芯片与光导纤维的原料（芯片用 Si，光纤用 $\\mathrm{SiO_2}$）。",
+      "盛放 $\\mathrm{NaOH}$ 溶液的试剂瓶使用磨口玻璃塞（$\\mathrm{SiO_2}$ 与碱慢反应生成黏性 $\\mathrm{Na_2SiO_3}$ 黏住瓶塞），氢氟酸用玻璃瓶盛装。",
+      "空气吹出法提溴时忽略 $\\mathrm{SO_2}$ 吸收一步的目的（富集浓缩低浓度溴，降低蒸馏能耗）。",
+      "海带提碘实验误以为灼烧能直接挥发大量单质碘，或用酒精作萃取剂（酒精与水互溶无法分液）。"
+    ],
+    "prerequisites": [
+      "chem-nonmetals-cl-s-n"
+    ],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "用 450 kg 含 $\\mathrm{SiO_2}$ 质量分数为 80% 的石英砂与足量焦炭在高温下制取粗硅（假设转化率为 75%），求生成粗硅的质量。",
+      "steps": [
+        "石英砂中纯 $\\mathrm{SiO_2}$ 质量：$m(\\mathrm{SiO_2})=450\\times80\\%=360\\ \\mathrm{kg}$。",
+        "$n(\\mathrm{SiO_2})=\\frac{360\\times10^3}{60}=6000\\ \\mathrm{mol}$。",
+        "由 $\\mathrm{SiO_2+2C\\xlongequal{高温}Si+2CO\\uparrow}$ 知理论生成 $n(\\mathrm{Si})=6000\\ \\mathrm{mol}$，计入转化率 75% 得实际 $n(\\mathrm{Si})=6000\\times0.75=4500\\ \\mathrm{mol}$。",
+        "实际粗硅质量 $m(\\mathrm{Si})=4500\\times28\\times10^{-3}=126\\ \\mathrm{kg}$。"
+      ],
+      "answer": "实际制得粗硅 126 kg。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 硅、二氧化硅与无机非金属材料分类",
+        "body": "硅在自然界中只以化合态存在（主要是二氧化硅与硅酸盐）。晶体硅是灰黑色有金属光泽的固体，属于共价晶体，导电性介于导体和绝缘体之间，是典型的半导体材料，用于制造芯片和太阳能电池。二氧化硅（$\\mathrm{SiO_2}$）同样是共价晶体，不存在单个 $\\mathrm{SiO_2}$ 分子，其化学式仅表示 Si 与 O 原子个数比为 1:2；每个 Si 原子与 4 个 O 原子形成共价键，构成正四面体网状结构，具有高熔点、高硬度、良好的透光性，是光导纤维的核心材料。传统硅酸盐材料包括玻璃、陶瓷与水泥；新型无机非金属材料包括碳化硅、氮化硅、碳纳米管与石墨烯等。",
+        "formulas": [
+          "\\text{Si 与 O 原子个数比 }1:2\\ (\\text{每个 Si 连 4 个 O，每个 O 连 2 个 Si})",
+          "\\text{Si（芯片/光伏）},\\quad \\mathrm{SiO_2}\\text{（光纤/石英坩埚）}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "流程 · 工业制备高纯硅与三大海水资源提取主线",
+        "condition": "从天然石英砂与海水中规模化获取 Si、Mg、$\\mathrm{Br_2}$、$\\mathrm{I_2}$ 单质。",
+        "conclusion": "① 高纯硅：$\\mathrm{SiO_2\\xrightarrow{C,高温}Si(粗)\\xrightarrow{HCl,高温}SiHCl_3(蒸馏)\\xrightarrow{H_2,高温}Si(纯)}$；② 海水提镁：贝壳煅烧制 $\\mathrm{CaO}\\to$ 石灰乳沉 $\\mathrm{Mg(OH)_2}\\to$ 盐酸溶得 $\\mathrm{MgCl_2}\\to$ HCl 气流脱水 $\\to$ 电解熔融 $\\mathrm{MgCl_2}$；③ 空气吹出法提溴：$\\mathrm{Cl_2}$ 氧化 $\\to$ 热空气吹出 $\\to$ $\\mathrm{SO_2}$ 水溶液吸收富集为 HBr $\\to$ $\\mathrm{Cl_2}$ 再氧化 $\\to$ 蒸馏；④ 海带提碘：灼烧 $\\to$ 水浸过滤 $\\to$ 酸性 $\\mathrm{H_2O_2}$ 氧化 $\\to$ $\\mathrm{CCl_4}$ 萃取分液 $\\to$ 蒸馏。",
+        "proof": "四条流程共用同一套工业经济学逻辑：粗硅经 $\\mathrm{SiHCl_3}$（沸点 31.8 ℃）精馏可将硼、磷等杂质降到极低含量；提镁选廉价石灰乳而非 NaOH 降低原料成本，用 HCl 气流抑制 $\\mathrm{Mg^{2+}+2H_2O\\rightleftharpoons Mg(OH)_2+2H^+}$ 水解；提溴用 $\\mathrm{SO_2}$ 把微量溴转化为高浓度 HBr，将原海水数百倍富集后再二次氧化，大幅减小蒸馏能耗；海带提碘选 $\\mathrm{H_2O_2}$ 作绿色氧化剂避免引入过量 $\\mathrm{Cl_2}$ 继续把 $\\mathrm{I_2}$ 氧化为 $\\mathrm{IO_3^-}$。",
+        "formulas": [
+          "\\mathrm{MgCl_2(\\text{熔融})\\xlongequal{通电}Mg+Cl_2\\uparrow}",
+          "\\mathrm{Cl_2+2Br^-=2Cl^-+Br_2},\\quad \\mathrm{H_2O_2+2I^-+2H^+=I_2+2H_2O}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · SiO₂ 特殊化学性质与试剂保存对应",
+        "condition": "依据 $\\mathrm{SiO_2}$ 与碱、氢氟酸、碳酸钠的反应规律判断实验仪器与试剂选择。",
+        "conclusion": "① 盛放 $\\mathrm{NaOH}$、$\\mathrm{Na_2CO_3}$、$\\mathrm{Na_2SiO_3}$ 等强碱性溶液的试剂瓶用橡胶塞，不能用磨口玻璃塞；② 氢氟酸用塑料瓶保存，不能用玻璃瓶；③ 实验室熔融 $\\mathrm{NaOH}$ 或 $\\mathrm{Na_2CO_3}$ 固体用铁坩埚，不能用瓷坩埚或石英坩埚（含 $\\mathrm{SiO_2}$）。",
+        "proof": "常温下 $\\mathrm{SiO_2+2NaOH=Na_2SiO_3+H_2O}$，生成的硅酸钠具有强黏性会把玻璃塞与瓶口粘死；氢氟酸则直接腐蚀 $\\mathrm{SiO_2}$ 放出 $\\mathrm{SiF_4}$ 气体；高温下 $\\mathrm{Na_2CO_3+SiO_2\\xlongequal{高温}Na_2SiO_3+CO_2\\uparrow}$ 会损坏瓷坩埚。三者均源于 $\\mathrm{SiO_2}$ 的酸性氧化物本质或与 $\\mathrm{F^-}$ 形成强 Si—F 键的特殊性。",
+        "formulas": [
+          "\\mathrm{SiO_2+2NaOH=Na_2SiO_3+H_2O}",
+          "\\mathrm{SiO_2+Na_2CO_3\\xlongequal{高温}Na_2SiO_3+CO_2\\uparrow}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 空气吹出法提溴只需一次氯气氧化就能直接蒸馏",
+        "claim": "海水中的 $\\mathrm{Br^-}$ 被 $\\mathrm{Cl_2}$ 氧化为 $\\mathrm{Br_2}$ 后，直接加热蒸馏就能经济高效地得到液溴。",
+        "flaw": "忽略了海水中溴离子浓度极低（约 67 mg/L）。直接把海量低浓度含溴海水加热蒸馏，能源消耗大到毫无工业价值。",
+        "example": "工业上先利用溴单质易挥发的特性用热空气吹出，再用 $\\mathrm{SO_2}$ 水溶液吸收生成高浓度的氢溴酸（富集浓缩数十至上百倍），然后第二次通入 $\\mathrm{Cl_2}$ 氧化并蒸馏，这样只需处理小体积高浓度溴水。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · SiO₂ 能与氢氟酸反应所以它是两性氧化物",
+        "claim": "因为 $\\mathrm{SiO_2}$ 既能与 $\\mathrm{NaOH}$ 反应又能与 HF 酸反应，所以 $\\mathrm{SiO_2}$ 属于两性氧化物。",
+        "flaw": "混淆了酸性氧化物的定义与特例反应。两性氧化物与一般强酸反应生成相应的盐和水，而 $\\mathrm{SiO_2}$ 不与盐酸、硫酸、硝酸等一般强酸反应，与 HF 生成的 $\\mathrm{SiF_4}$ 是气体而非盐。",
+        "example": "与 $\\mathrm{Al_2O_3}$ 对比：$\\mathrm{Al_2O_3+6HCl=2AlCl_3+3H_2O}$ 生成盐和水；$\\mathrm{SiO_2}$ 只认 HF，且产物 $\\mathrm{SiF_4}$ 是共价分子，因此 $\\mathrm{SiO_2}$ 仍归类为酸性氧化物。",
+        "level": "L1"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 硅与海水资源综合题的四步审查",
+        "steps": [
+          "先辨原料用途：半导体芯片/太阳能电池对应单质 Si，光导纤维/耐高温玻璃对应 $\\mathrm{SiO_2}$。",
+          "再审反应介质：$\\mathrm{MgCl_2}$ 结晶脱水必须处于 HCl 气流中，电解必须采用熔融状态；提碘氧化用 $\\mathrm{H_2O_2}$ 须加酸酸化。",
+          "审萃取剂三原则：与水不互溶、溶质在萃取剂中溶解度远大于在水中、不与溶质反应（故海带提碘选 $\\mathrm{CCl_4}$ 或苯，绝不选乙醇）。",
+          "算原子守恒与产率：原料含杂先乘纯度，多步转化总产率等于各步产率连乘，注意 $\\mathrm{SiO_2}$ 中 Si 占 28/60。"
+        ],
+        "warning": "粗硅制取反应 $\\mathrm{SiO_2+2C\\xlongequal{高温}Si+2CO\\uparrow}$ 中还原剂是 C（碳元素升价）、氧化剂是 $\\mathrm{SiO_2}$（硅元素降价），切勿按二氧化碳配平。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 海水提溴与提镁关键操作判读",
+        "prompt": "结合海水提溴和提镁工业流程，回答：(1) 空气吹出法提溴中，用 $\\mathrm{SO_2}$ 吸收溴蒸气的离子方程式是什么？该步骤的目的为何？(2) 海水提镁中，为什么不能直接加热蒸干 $\\mathrm{MgCl_2}$ 溶液制取无水 $\\mathrm{MgCl_2}$？应采取什么措施？",
+        "steps": [
+          "$\\mathrm{Br_2}$ 具有氧化性，$\\mathrm{SO_2}$ 具有还原性，在水溶液中发生氧化还原反应生成 HBr 和 $\\mathrm{H_2SO_4}$。",
+          "写出离子方程式：$\\mathrm{Br_2+SO_2+2H_2O=4H^++2Br^-+SO_4^{2-}}$；该步骤通过吸收浓缩把稀溴水富集为高浓度溴离子溶液，降低后续氧化与蒸馏成本。",
+          "直接加热蒸干 $\\mathrm{MgCl_2}$ 溶液时，由于 $\\mathrm{MgCl_2+2H_2O\\rightleftharpoons Mg(OH)_2+2HCl\\uparrow}$，HCl 不断挥发促使水解彻底进行，最终得到 $\\mathrm{Mg(OH)_2}$（灼烧后变为 MgO）。",
+          "正确措施是在干燥的 HCl 气流中加热 $\\mathrm{MgCl_2\\cdot 6H_2O}$，利用高浓度 HCl 抑制 $\\mathrm{Mg^{2+}}$ 水解并带走水蒸气。"
+        ],
+        "answer": "(1) $\\mathrm{Br_2+SO_2+2H_2O=4H^++2Br^-+SO_4^{2-}}$，目的是富集溴元素；(2) 直接蒸干会因 HCl 挥发导致 $\\mathrm{MgCl_2}$ 彻底水解，应在 HCl 气流中加热脱水。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-si-seawater-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 硅材料、海水提镁提溴与海带提碘辨析",
+        "level": "L3",
+        "prompt": "下列关于硅及其化合物、海水资源综合利用的说法正确的是",
+        "options": [
+          "光导纤维的主要成分是晶体硅，半导体芯片主要成分是二氧化硅",
+          "海水提镁中，可通过电解饱和 $\\mathrm{MgCl_2}$ 水溶液直接制得金属镁",
+          "空气吹出法提溴时，用 $\\mathrm{SO_2}$ 吸收溴蒸气的目的是实现溴元素的富集",
+          "海带提碘实验中，可用无水乙醇代替 $\\mathrm{CCl_4}$ 从碘水中萃取碘单质"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "逐项核对原料对应、电解条件、富集目的和萃取剂与水不互溶的条件。",
+        "steps": [
+          "A：恰好说反，光导纤维主要成分是 $\\mathrm{SiO_2}$，芯片主要成分是高纯晶体 Si，A 错误。",
+          "B：电解 $\\mathrm{MgCl_2}$ 水溶液只能得到 $\\mathrm{Mg(OH)_2}$ 沉淀、$\\mathrm{H_2}$ 和 $\\mathrm{Cl_2}$，制单质镁必须电解熔融 $\\mathrm{MgCl_2}$，B 错误。",
+          "C：海水中溴浓度很低，先吹出再用 $\\mathrm{SO_2}$ 吸收生成高浓度 HBr 可大幅富集溴，降低后续蒸馏能耗，C 正确。",
+          "D：乙醇与水任意比例互溶，无法分层分液，不能用作碘水的萃取剂，D 错误。"
+        ],
+        "conclusion": "选 C。硅、提镁、提溴、提碘是高考无机工业流程题的高频基础模板。"
+      }
+    ]
   }
 ]

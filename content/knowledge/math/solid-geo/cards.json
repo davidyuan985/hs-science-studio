@@ -1217,5 +1217,206 @@
         "conclusion": "选 A。直棱柱外接球的三句话：球心在上下底面外心连线的中点、到底面外心的距离是 $\\frac h2$、$R^2=r^2+\\left(\\frac h2\\right)^2$。用错 $\\frac h2$ 会得到选项 B 的 $32\\pi$。"
       }
     ]
+  },
+  {
+    "id": "math-solid-solidUnfold",
+    "subject": "math",
+    "module": "立体几何",
+    "lessonId": "solidUnfold",
+    "title": "立体几何展开最值与空间角二级结论 · 表面最短路径、三余弦定理与二面角判号",
+    "chapter": "必修第二册 第8章 / 选必一 第1章 · 立体几何展开最值与空间角",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "L_{\\min}=\\min\\left\\{\\sqrt{(a+b)^2+c^2},\\ \\sqrt{(a+c)^2+b^2},\\ \\sqrt{(b+c)^2+a^2}\\right\\}",
+      "\\theta=\\frac{2\\pi r}{l}\\quad\\text{（圆锥侧面展开扇形的圆心角）}",
+      "2l\\sin\\frac{\\theta}{2}\\quad\\text{（绕圆锥侧面一周的最短路程，要求 }\\theta\\le\\pi\\text{）}",
+      "\\cos\\theta=\\cos\\theta_1\\cos\\theta_2,\\qquad \\theta\\ge\\theta_1",
+      "\\sin\\alpha_2=\\sin\\alpha_1\\sin\\varphi",
+      "\\sin\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|=\\frac{|\\vec u\\cdot\\vec n|}{|\\vec u||\\vec n|}",
+      "\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{\\vec n_1\\cdot\\vec n_2}{|\\vec n_1||\\vec n_2|}",
+      "d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|},\\quad \\vec n=\\vec u_1\\times\\vec u_2",
+      "h=\\frac{3V}{S}"
+    ],
+    "intuition": "立体几何的两类难题，各有一条把问题压回平面的通道。求表面最短路程靠展开：把路径会经过的面沿棱依次摊平，折线变回线段，两点之间线段最短，剩下的事只是把所有摊法逐一比较；旋转体是同一件事，圆锥侧面摊平是扇形、圆柱侧面摊平是矩形，扇形圆心角 $\\theta=\\frac{2\\pi r}{l}$ 由“弧长等于底面周长”定出来。求空间角靠两条定理加一个判号：三余弦定理把斜线与平面内一条直线的夹角拆成线面角与射影夹角相乘，于是斜线与平面内任一条直线所成角的最小值恰好是线面角；二面角先用两个法向量的夹角算出来，再看法向量是同进同出还是一进一出，同进同出要取补角。展开图与法向量这两台翻译机，分别把三维的“最短”与“最大”翻成纸面上的距离与余弦。",
+    "boundaries": [
+      "“沿表面”与“沿内部”是两类问题：长方体的体对角线 $\\sqrt{a^2+b^2+c^2}$ 小于任何表面路径，只要题目写“沿表面”，它就不能选。",
+      "展开不能把两点硬塞进同一块面：被剪开的棱在展开图里分成两条边，路线必须真的落在摊平后的多边形内部；圆锥绕一周的结论 $2l\\sin\\frac{\\theta}{2}$ 只在 $\\theta\\le\\pi$（即 $l\\ge 2r$）时成立，$\\theta>\\pi$ 时这条弦会跑出扇形。",
+      "三余弦定理要求平面内那条直线过斜足：给定直线不过斜足时，先把它平移到过斜足再套公式；$\\theta$、$\\theta_1$、$\\theta_2$ 都取同一个顶点处的几何角，换成直线角时须补绝对值。",
+      "异面直线所成角与线面角都不超过 $\\frac{\\pi}{2}$，二面角却允许为钝角，取值范围是 $[0,\\pi]$；用法向量算二面角时不能一律取 $\\left|\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\right|$。",
+      "等体积法只需求两个量再解出第三个，前提是这两处的体积与面积确实属于同一个三棱锥；换顶点时要把顶点与底面配对写清。"
+    ],
+    "commonMistakes": [
+      "把体对角线当表面最短路程，例如长方体棱长为 $1,2,3$ 时报出 $\\sqrt{14}$，正确值是 $3\\sqrt{2}$。",
+      "只摊一种方案就下结论：三条棱不相等时三种摊法结果不同，漏掉最小的那种，答案一定偏大。",
+      "圆锥展开图里把圆心角写成 $\\frac{\\pi r}{l}$ 或把弧长写成 $\\pi r$，忘了弧长等于底面周长 $2\\pi r$。",
+      "线面角把公式记成 $\\cos\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|$，正确形式是 $\\sin\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|$。",
+      "二面角只算 $\\left|\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\right|$ 而不管法向量的一进一出，把 $125.26^\\circ$ 写成 $54.74^\\circ$。",
+      "求异面直线距离时忘了先求公垂向量 $\\vec n=\\vec u_1\\times\\vec u_2$，直接把 $|\\overrightarrow{AB}|$ 当成距离。"
+    ],
+    "prerequisites": [
+      "vecNormal",
+      "angle"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
+    "example": {
+      "prompt": "在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中：（1）求点 $B$ 到平面 $AB_1C$ 的距离；（2）求二面角 $B_1-AC-B$ 的余弦值。",
+      "steps": [
+        "建系：取 $A(0,0,0)$、$B(2,0,0)$、$C(2,2,0)$、$D(0,2,0)$、$A_1(0,0,2)$、$B_1(2,0,2)$、$C_1(2,2,2)$、$D_1(0,2,2)$。",
+        "等体积法：$V_{B-AB_1C}=V_{B_1-ABC}=\\frac{1}{3}\\times\\frac{1}{2}\\times 2\\times 2\\times 2=\\frac{4}{3}$；而 $AB_1=AC=B_1C=2\\sqrt{2}$，$\\triangle AB_1C$ 是边长为 $2\\sqrt{2}$ 的正三角形，面积 $S=\\frac{\\sqrt{3}}{4}\\times 8=2\\sqrt{3}$。",
+        "由 $V=\\frac{1}{3}Sh$ 得 $h=\\frac{3V}{S}=\\frac{4}{2\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$，即点 $B$ 到平面 $AB_1C$ 的距离为 $\\frac{2\\sqrt{3}}{3}$。",
+        "核验：$\\overrightarrow{AB_1}=(2,0,2)$、$\\overrightarrow{AC}=(2,2,0)$，法向量 $\\overrightarrow{AB_1}\\times\\overrightarrow{AC}=(-4,4,4)$，取 $\\vec n_1=(1,-1,-1)$，平面方程为 $x-y-z=0$；点 $B(2,0,0)$ 到它的距离为 $\\frac{|2|}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$，与等体积法一致。",
+        "求二面角：底面 $ABC$ 的法向量取 $\\vec n_2=(0,0,1)$，$\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{-1}{\\sqrt{3}}=-\\frac{\\sqrt{3}}{3}$。$\\vec n_1=(1,-1,-1)$ 指向 $x-y-z>0$ 的一侧（$B(2,0,0)$ 满足 $2>0$，在这一侧），$\\vec n_2=(0,0,1)$ 指向 $z>0$ 的一侧（$B_1$ 在这一侧），两个法向量都指向二面角 $B_1-AC-B$ 的内部，属同进同出，故取补角：$\\cos\\theta=-\\left(-\\frac{\\sqrt{3}}{3}\\right)=\\frac{\\sqrt{3}}{3}$。",
+        "几何核对：取棱 $AC$ 中点 $M(1,1,0)$，$\\overrightarrow{MB_1}=(1,-1,2)$ 与 $\\overrightarrow{MB}=(1,-1,0)$ 都垂直于 $\\overrightarrow{AC}=(2,2,0)$，$\\cos\\angle B_1MB=\\frac{1+1+0}{\\sqrt{6}\\cdot\\sqrt{2}}=\\frac{2}{2\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$，为锐角，与判号结果一致。"
+      ],
+      "answer": "（1）$\\frac{2\\sqrt{3}}{3}$；（2）$\\frac{\\sqrt{3}}{3}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 展开图、表面最短路径与三类空间角",
+        "body": "把多面体（或旋转体）沿若干条棱、母线剪开并摊平到同一平面内，所得的图形叫展开图。求几何体表面上从 $A$ 到 $B$ 的最短路径，做法是让路线会经过的几个面依次展开到同一个平面，化折为直：展开后 $A$、$B$ 两点间的线段长就是一个候选路程，把所有可行的展开方案都算一遍取最小。这里有三条约定：路线只能贴着表面走，不允许穿过几何体内部，所以长方体的体对角线长度永远不作答案；展开必须真实可行，被剪开的棱在展开图里分成两条边，线段不能跨过摊平后缺失的部分；旋转体的侧面展开是扇形（圆锥）或矩形（圆柱），展开图的弧长或横边等于底面圆周长，这是所有换算的根。空间中的角共三类，取值范围各不相同：异面直线所成角 $\\theta\\in\\left(0,\\frac{\\pi}{2}\\right]$，线面角 $\\theta\\in\\left[0,\\frac{\\pi}{2}\\right]$，二面角的平面角 $\\theta\\in[0,\\pi]$。范围之所以重要，是因为二面角可以是钝角，另外两类角永远不超过直角。",
+        "formulas": [
+          "\\text{弧长}=2\\pi r=\\theta l",
+          "\\theta\\in[0,\\pi]\\ \\text{（二面角）}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 三余弦定理（最小角定理）与三正弦定理",
+        "condition": "设直线 $l$ 与平面 $\\alpha$ 斜交于 $O$（$O$ 为斜足），$l$ 在 $\\alpha$ 内的射影为 $l'$，$m$ 是 $\\alpha$ 内过 $O$ 的一条直线。记 $l$ 与 $m$ 所成角为 $\\theta$，$l$ 与 $l'$ 所成角为 $\\theta_1$（即 $l$ 与 $\\alpha$ 的线面角），$l'$ 与 $m$ 所成角为 $\\theta_2$。另设二面角为 $\\varphi$，斜线 $AB$ 在其中一个面内且 $B$ 落在棱上，$AB$ 与棱所成角为 $\\alpha_1$，$AB$ 与另一个面所成角为 $\\alpha_2$。",
+        "conclusion": "三余弦定理：$\\cos\\theta=\\cos\\theta_1\\cdot\\cos\\theta_2$。因为 $0\\le\\cos\\theta_2\\le 1$，立刻得 $\\cos\\theta\\le\\cos\\theta_1$，即 $\\theta\\ge\\theta_1$：斜线与平面内所有直线所成角中的最小值恰好是线面角，这就是最小角定理。三正弦定理：$\\sin\\alpha_2=\\sin\\alpha_1\\cdot\\sin\\varphi$，它同时给出线面角不超过二面角、也不超过斜线与棱所成角这两个不等式。",
+        "proof": "三余弦定理：在 $l$ 上取点 $P$（$P\\ne O$），设 $P$ 在 $\\alpha$ 内的射影为 $P'$，则 $P'\\in l'$ 且 $PP'\\perp\\alpha$。过 $P'$ 向 $m$ 作垂线，垂足为 $Q$，连接 $PQ$，由三垂线定理得 $PQ\\perp m$。于是在直角三角形 $PQO$ 中 $OQ=OP\\cos\\theta$（$\\theta=\\angle POQ$），在直角三角形 $PP'O$ 中 $OP'=OP\\cos\\theta_1$（$\\theta_1=\\angle POP'$），在直角三角形 $P'QO$ 中 $OQ=OP'\\cos\\theta_2$（$\\theta_2=\\angle P'OQ$）。把后两式相乘再与第一式比较，得 $OP\\cos\\theta=OP\\cos\\theta_1\\cos\\theta_2$，约去 $OP$ 即得 $\\cos\\theta=\\cos\\theta_1\\cos\\theta_2$；由 $0<\\cos\\theta_2\\le 1$ 立得 $\\theta\\ge\\theta_1$。三正弦定理：设 $A$ 在另一个面 $\\beta$ 内的射影为 $A'$，作 $AC\\perp$ 棱于 $C$，$C$ 与 $B$ 都在棱上；由三垂线定理的逆定理得 $A'C\\perp$ 棱，故 $\\angle ACA'$ 是二面角的平面角 $\\varphi$，$\\angle ABC=\\alpha_1$，$\\angle ABA'=\\alpha_2$。在直角三角形 $ACB$ 中 $AC=AB\\sin\\alpha_1$，在直角三角形 $ACA'$ 中 $AA'=AC\\sin\\varphi$，两式合并得 $AA'=AB\\sin\\alpha_1\\sin\\varphi$；又在直角三角形 $AA'B$ 中 $AA'=AB\\sin\\alpha_2$，故 $\\sin\\alpha_2=\\sin\\alpha_1\\sin\\varphi$。",
+        "formulas": [
+          "\\cos\\theta=\\cos\\theta_1\\cos\\theta_2",
+          "\\theta\\ge\\theta_1",
+          "\\sin\\alpha_2=\\sin\\alpha_1\\sin\\varphi"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 三类展开最值：长方体三方案、圆锥扇形与圆柱矩形",
+        "condition": "长方体 $ABCD-A_1B_1C_1D_1$ 的三条棱长 $AB=a$、$AD=b$、$AA_1=c$，要沿表面从 $A$ 到 $C_1$；圆锥底面半径 $r$、母线 $l$；圆柱底面半径 $r$、高 $h$。",
+        "conclusion": "（1）长方体表面最短路程为 $\\min\\left\\{\\sqrt{(a+b)^2+c^2},\\ \\sqrt{(a+c)^2+b^2},\\ \\sqrt{(b+c)^2+a^2}\\right\\}$。三个被开方数都含公共部分 $a^2+b^2+c^2$，剩下的差别只在 $2ab$、$2ac$、$2bc$，所以只需比这三个乘积谁最小——把乘积最小的两条棱并进同一个方向。正方体（$a=b=c=1$）三种方案都给 $\\sqrt{5}$。（2）圆锥侧面展开成扇形，半径为母线 $l$，弧长为底面周长 $2\\pi r$，圆心角 $\\theta=\\frac{2\\pi r}{l}$（弧度），侧面积 $S=\\frac{1}{2}\\cdot 2\\pi r\\cdot l=\\pi rl$；沿侧面绕一周回到出发点的最短路程为 $2l\\sin\\frac{\\theta}{2}$，前提是 $\\theta\\le\\pi$（即 $l\\ge 2r$）。（3）圆柱侧面展开成 $2\\pi r\\times h$ 的矩形；若下底圆上的点 $A$ 与上底圆上的点 $B$ 沿周向的较短弧长为 $s$（$s\\le\\pi r$），则沿侧面的最短路程为 $\\sqrt{s^2+h^2}$。",
+        "proof": "（1）从 $A$ 到 $C_1$ 的路线必须跨过相邻的两个面，把这两个面沿它们的公共棱摊平，折线就变成平面上的线段。三条棱两两配对，只有三种本质不同的摊法：把 $a$、$b$ 并进同一方向（摊平面 $ABB_1A_1$ 与 $BCC_1B_1$）时，被开方数为 $(a+b)^2+c^2$；把 $a$、$c$ 并进同一方向时得 $(a+c)^2+b^2$；把 $b$、$c$ 并进同一方向时得 $(b+c)^2+a^2$。三者都含 $a^2+b^2+c^2$，比较 $2ab$、$2ac$、$2bc$ 即可。体对角线 $\\sqrt{a^2+b^2+c^2}$ 比三个结果都小，但它穿过长方体内部，不满足“沿表面”。（2）圆锥的展开图是扇形：弧长等于底面圆周长 $2\\pi r$，而弧长 $=$ 圆心角 $\\times$ 半径 $=\\theta l$，故 $\\theta=\\frac{2\\pi r}{l}$；侧面积按扇形面积公式为 $\\frac{1}{2}\\times$ 弧长 $\\times$ 半径 $=\\pi rl$。沿侧面绕一周的路线回到出发点，在扇形里连接弧的两个端点，弦长为 $2l\\sin\\frac{\\theta}{2}$；当 $\\theta>\\pi$ 时这条弦会穿出扇形，必须换别的走法，所以结论只在 $\\theta\\le\\pi$ 时成立。（3）圆柱侧面沿一条母线剪开得矩形，横向是底面周长的方向、纵向是母线方向；先沿周向走 $s$、再沿母线走 $h$，摊平后正好是直角边为 $s$ 与 $h$ 的直角三角形，斜边为 $\\sqrt{s^2+h^2}$；取 $s\\le\\pi r$ 是因为可以绕较短的一侧走。",
+        "formulas": [
+          "\\sqrt{(a+b)^2+c^2}",
+          "\\theta=\\frac{2\\pi r}{l}",
+          "S=\\pi rl",
+          "2l\\sin\\frac{\\theta}{2}",
+          "\\sqrt{s^2+h^2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 向量法算三类角、异面直线距离与等体积法求点面距",
+        "condition": "设直线 $l_1$、$l_2$ 的方向向量为 $\\vec u_1$、$\\vec u_2$，平面 $\\alpha$、$\\beta$ 的法向量为 $\\vec n_1$、$\\vec n_2$，直线 $l$ 的方向向量为 $\\vec u$ 且 $l\\cap\\alpha=A$，点 $A$、$B$ 分别是两条异面直线上的点，三棱锥体积为 $V$、某一底面面积为 $S$、该面上的高为 $h$。",
+        "conclusion": "（1）异面直线所成角：$\\cos\\theta=\\frac{|\\vec u_1\\cdot\\vec u_2|}{|\\vec u_1||\\vec u_2|}$，取绝对值后结果落在 $[0,1)$，对应 $\\theta\\in\\left(0,\\frac{\\pi}{2}\\right]$。（2）线面角：$\\sin\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|=\\frac{|\\vec u\\cdot\\vec n|}{|\\vec u||\\vec n|}$，这里配的是正弦，不能写成 $\\cos\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|$。（3）二面角：先算 $\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{\\vec n_1\\cdot\\vec n_2}{|\\vec n_1||\\vec n_2|}$，再定符号——两个法向量“同进同出”（都指向二面角内部或都指向外部）时二面角取补角 $\\pi-\\langle\\vec n_1,\\vec n_2\\rangle$，“一进一出”时二面角取原角 $\\langle\\vec n_1,\\vec n_2\\rangle$。（4）异面直线距离 $d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|}$，其中 $\\vec n=\\vec u_1\\times\\vec u_2$。（5）等体积法：$V=\\frac{1}{3}Sh$，即 $h=\\frac{3V}{S}$。",
+        "proof": "（1）（2）由向量夹角与空间角的定义直接得到：两直线的方向向量夹角可以是钝角，而异面直线所成角规定在 $\\left(0,\\frac{\\pi}{2}\\right]$，所以要取绝对值；线面角是方向向量与法向量夹角的余角，$\\sin\\theta=|\\cos\\langle\\vec u,\\vec n\\rangle|$（因为 $\\sin\\theta\\ge 0$）写成 $\\sin\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|$。（3）把两个半平面分别沿棱平移到与棱垂直的截面内，各自得到一条射线，法向量与对应半平面垂直，因此法向量的夹角与二面角相等或互补：同进同出时为互补，即 $\\langle\\vec n_1,\\vec n_2\\rangle=\\pi-\\theta$；一进一出时相等，即 $\\langle\\vec n_1,\\vec n_2\\rangle=\\theta$。算出余弦后必须回到图形核对锐钝：二面角的余弦可正可负，只写绝对值会把钝角误判成锐角。（4）$\\vec n=\\vec u_1\\times\\vec u_2$ 同时垂直于两条异面直线；两直线异面时，把一条沿 $\\vec n$ 方向平移到与另一条相交所需平移的长度唯一，它等于 $\\overrightarrow{AB}$ 在 $\\vec n$ 上投影的长度，故 $d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|}$。（5）同一个三棱锥换一个面当底面，体积不变，$V=\\frac{1}{3}Sh$ 中已知两个量就能解出第三个，这是求点到平面距离最省事的方式。",
+        "formulas": [
+          "\\sin\\theta=\\left|\\cos\\langle\\vec u,\\vec n\\rangle\\right|",
+          "\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{\\vec n_1\\cdot\\vec n_2}{|\\vec n_1||\\vec n_2|}",
+          "d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|}",
+          "h=\\frac{3V}{S}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 表面最短路程不能用体对角线",
+        "claim": "长方体 $ABCD-A_1B_1C_1D_1$ 中 $AB=2$、$AD=3$、$AA_1=6$，则从 $A$ 沿长方体表面到 $C_1$ 的最短路程为体对角线 $\\sqrt{2^2+3^2+6^2}=7$。",
+        "flaw": "$7$ 是从 $A$ 直接穿到 $C_1$ 的空间距离，它的路径落在长方体内部；题目要求“沿表面”，路线只能贴着面走，展开后得到的任何一条候选路线都比它长。",
+        "example": "三种摊法的被开方数：把 $2$ 与 $3$ 并进同一方向得 $(2+3)^2+6^2=25+36=61$；把 $2$ 与 $6$ 并进同一方向得 $(2+6)^2+3^2=64+9=73$；把 $3$ 与 $6$ 并进同一方向得 $(3+6)^2+2^2=81+4=85$。三者最小为 $61$，所以最短路程为 $\\sqrt{61}\\approx 7.810$，比体对角线 $7$ 长，符合“表面路径不短于空间距离”的直觉。另一个常见错法是只摊一种方案：若只把最长的两条棱并进同一方向，算出 $\\sqrt{85}\\approx 9.220$，比正确答案大出 $1.41$ 左右，所以三种方案必须逐一比较。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 二面角只看 $\\left|\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\right|$ 会把钝角写成锐角",
+        "claim": "棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，平面 $A_1BD$ 的一个法向量为 $\\vec n_1=(1,1,1)$，底面 $ABCD$ 的法向量为 $\\vec n_2=(0,0,1)$，故二面角 $A_1-BD-C$ 的余弦值为 $\\frac{\\sqrt{3}}{3}$。",
+        "flaw": "算到 $\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{1}{\\sqrt{3}}$ 就下结论，漏掉了定符号这一步。$\\vec n_1=(1,1,1)$ 指向 $x+y+z>1$ 的一侧（$C(1,1,0)$ 满足 $x+y+z=2>1$，在这一侧），$\\vec n_2=(0,0,1)$ 指向 $z>0$ 的一侧（$A_1$ 在这一侧），两个法向量都指向二面角内部，属于同进同出，二面角应当取补角。",
+        "example": "以 $A$ 为原点、$AB$、$AD$、$AA_1$ 为三条坐标轴建系：$A(0,0,0)$、$B(1,0,0)$、$C(1,1,0)$、$D(0,1,0)$、$A_1(0,0,1)$，平面 $A_1BD$ 的方程为 $x+y+z=1$。取棱 $BD$ 的中点 $M\\left(\\frac{1}{2},\\frac{1}{2},0\\right)$，则 $\\overrightarrow{MA_1}=\\left(-\\frac{1}{2},-\\frac{1}{2},1\\right)$ 与 $\\overrightarrow{MC}=\\left(\\frac{1}{2},\\frac{1}{2},0\\right)$ 都垂直于 $\\overrightarrow{BD}=(-1,1,0)$，所以 $\\angle A_1MC$ 就是二面角 $A_1-BD-C$ 的平面角。计算得 $\\overrightarrow{MA_1}\\cdot\\overrightarrow{MC}=-\\frac{1}{4}-\\frac{1}{4}+0=-\\frac{1}{2}$，$\\left|\\overrightarrow{MA_1}\\right|=\\frac{\\sqrt{6}}{2}$，$\\left|\\overrightarrow{MC}\\right|=\\frac{\\sqrt{2}}{2}$，故 $\\cos\\angle A_1MC=\\frac{-\\frac{1}{2}}{\\frac{\\sqrt{3}}{2}}=-\\frac{\\sqrt{3}}{3}$，二面角 $A_1-BD-C\\approx 125.26^\\circ$，是钝角；若误用锐值就写成 $54.74^\\circ$，与该二面角差一个补角。同一图形里二面角 $A_1-BD-A$ 才是 $\\arccos\\frac{\\sqrt{3}}{3}\\approx 54.74^\\circ$ 的锐角，两个角互为补角，判号一错就全盘皆错。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "运算法则 · 展开最值与空间角的操作顺序",
+        "steps": [
+          "最值先分清走表面还是走内部：出现“沿表面”“沿侧面爬行”就必须展开，出现“沿内部”“在几何体内”才是空间距离；体对角线永远不作表面最短路程。",
+          "把路线会经过的面逐个摊平、标出起点与终点的位置，算出每种摊法的线段长；比较长方体三方案时把公共项 $a^2+b^2+c^2$ 提掉，只比 $2ab$、$2ac$、$2bc$。",
+          "旋转体先换算展开图：圆锥的圆心角 $\\theta=\\frac{2\\pi r}{l}$、侧面积 $\\pi rl$；绕一周的路线在扇形里是弦 $2l\\sin\\frac{\\theta}{2}$，并检查 $\\theta\\le\\pi$ 是否满足。",
+          "求角先建系：写出各点坐标，求出方向向量与法向量；异面直线角取绝对值后的余弦，线面角配正弦，二面角先用 $\\cos\\langle\\vec n_1,\\vec n_2\\rangle$ 再定符号。",
+          "二面角定号回到图形：画出两个法向量，看它们指向二面角内部还是外部，同进同出取补角、一进一出取原角，最后用几何直观核对结果的锐钝是否与图形一致。",
+          "点面距先试等体积法：$h=\\frac{3V}{S}$，体积与面积两个量已知就能算第三个；异面直线距离用公垂向量 $d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|}$，其中 $\\vec n=\\vec u_1\\times\\vec u_2$。"
+        ],
+        "warning": "三个高频失分点：把体对角线当表面最短路程；只摊一种方案就报答案；二面角只写绝对值不定符号。另有一条自检：异面直线所成角与线面角都不超过 $\\frac{\\pi}{2}$，二面角允许为钝角，算出的余弦为负时不要用绝对值把它抹平。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 等体积法求点面距与法向量求二面角",
+        "prompt": "在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中：（1）求点 $B$ 到平面 $AB_1C$ 的距离；（2）求二面角 $B_1-AC-B$ 的余弦值。",
+        "steps": [
+          "建系：$A(0,0,0)$、$B(2,0,0)$、$C(2,2,0)$、$D(0,2,0)$、$A_1(0,0,2)$、$B_1(2,0,2)$、$C_1(2,2,2)$、$D_1(0,2,2)$。",
+          "等体积法：四面体 $ABB_1C$ 换成以 $B_1$ 为顶点、$\\triangle ABC$ 为底面，$V=\\frac{1}{3}\\times\\left(\\frac{1}{2}\\times 2\\times 2\\right)\\times 2=\\frac{4}{3}$；$AB_1=AC=B_1C=2\\sqrt{2}$，$\\triangle AB_1C$ 为正三角形，面积 $S=\\frac{\\sqrt{3}}{4}\\times(2\\sqrt{2})^2=2\\sqrt{3}$。",
+          "由 $V=\\frac{1}{3}Sh$ 得 $h=\\frac{3V}{S}=\\frac{4}{2\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$。",
+          "核验：$\\vec n_1=(1,-1,-1)$ 是平面 $AB_1C$ 的法向量，平面方程为 $x-y-z=0$，点 $B(2,0,0)$ 到它的距离为 $\\frac{2}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$，与等体积法一致。",
+          "二面角：$\\cos\\langle\\vec n_1,\\vec n_2\\rangle=\\frac{-1}{\\sqrt{3}}$（$\\vec n_2=(0,0,1)$）；两法向量都指向二面角内部，同进同出取补角，$\\cos\\theta=\\frac{\\sqrt{3}}{3}$。",
+          "几何核对：取 $AC$ 中点 $M(1,1,0)$，$\\cos\\angle B_1MB=\\frac{1+1+0}{\\sqrt{6}\\cdot\\sqrt{2}}=\\frac{\\sqrt{3}}{3}$，为锐角，与判号结果吻合。"
+        ],
+        "answer": "（1）$\\frac{2\\sqrt{3}}{3}$；（2）$\\frac{\\sqrt{3}}{3}$",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用三余弦定理核对异面直线所成角",
+        "prompt": "在棱长为 $1$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中：（1）求 $A_1B$ 与底面 $ABCD$ 所成角 $\\theta_1$；（2）求射影与对角线 $BD$ 所成角 $\\theta_2$；（3）求 $A_1B$ 与 $BD$ 所成角 $\\theta$，用三余弦定理核对，并说明 $A_1B$ 与 $AC$ 所成角。",
+        "steps": [
+          "建系取 $A(0,0,0)$、$B(1,0,0)$、$C(1,1,0)$、$D(0,1,0)$、$A_1(0,0,1)$。斜线 $A_1B$ 的斜足为 $B$，$A_1$ 在底面的射影为 $A$，故 $A_1B$ 在底面的射影是 $BA$。",
+          "线面角 $\\theta_1=\\angle A_1BA$，由 $\\tan\\theta_1=\\frac{AA_1}{AB}=1$ 得 $\\theta_1=45^\\circ$。",
+          "底面是正方形，$BD$ 是对角线，$\\angle ABD=45^\\circ$，即射影 $BA$ 与 $BD$ 所成角 $\\theta_2=45^\\circ$。",
+          "$\\overrightarrow{BA_1}=(-1,0,1)$、$\\overrightarrow{BD}=(-1,1,0)$，故 $\\cos\\theta=\\frac{1+0+0}{\\sqrt{2}\\cdot\\sqrt{2}}=\\frac{1}{2}$，$\\theta=60^\\circ$。",
+          "核对：$\\cos\\theta_1\\cos\\theta_2=\\frac{\\sqrt{2}}{2}\\cdot\\frac{\\sqrt{2}}{2}=\\frac{1}{2}=\\cos\\theta$，三余弦定理成立；同时 $\\theta=60^\\circ\\ge\\theta_1=45^\\circ$，与最小角定理相符。",
+          "换成 $AC$ 再算一次：$\\overrightarrow{AC}=(1,1,0)$ 与 $\\overrightarrow{BA_1}=(-1,0,1)$ 的夹角余弦绝对值为 $\\frac{|-1+0+0|}{\\sqrt{2}\\cdot\\sqrt{2}}=\\frac{1}{2}$，故异面直线 $A_1B$ 与 $AC$ 所成角也是 $60^\\circ$；也可用三余弦定理看：射影 $BA=(-1,0,0)$ 与 $AC$ 所成角为 $135^\\circ$，其直线角为 $45^\\circ$，于是 $\\cos\\theta=\\cos 45^\\circ\\cos 45^\\circ=\\frac{1}{2}$，同样得 $60^\\circ$。"
+        ],
+        "answer": "$\\theta_1=45^\\circ$，$\\theta_2=45^\\circ$，$\\theta=60^\\circ$，且 $\\cos\\theta=\\cos\\theta_1\\cos\\theta_2=\\frac{1}{2}$；$A_1B$ 与 $AC$ 所成角为 $60^\\circ$",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-solid-solidUnfold-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 长方体表面最短路径的三方案比较",
+        "level": "L3",
+        "prompt": "长方体 $ABCD-A_1B_1C_1D_1$ 中 $AB=1$，$AD=2$，$AA_1=3$，一只蚂蚁从顶点 $A$ 沿长方体表面爬到顶点 $C_1$，最短路程为",
+        "options": [
+          "$3\\sqrt{2}$",
+          "$2\\sqrt{5}$",
+          "$\\sqrt{26}$",
+          "$\\sqrt{14}$"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "沿表面就要把路线经过的两个面摊平到同一平面，三条棱两两配对共三种摊法，逐一算出线段长再取最小值。",
+        "steps": [
+          "三种摊法的被开方数：$(1+2)^2+3^2=18$，$(1+3)^2+2^2=20$，$(2+3)^2+1^2=26$。",
+          "三者都含 $1^2+2^2+3^2=14$，差别只在 $2\\times 1\\times 2=4$、$2\\times 1\\times 3=6$、$2\\times 2\\times 3=12$，最小者给出 $\\sqrt{18}=3\\sqrt{2}$。",
+          "复核：$\\sqrt{14}$ 是体对角线，穿过内部，不合“沿表面”的要求；$3\\sqrt{2}\\approx 4.243$ 小于 $2\\sqrt{5}\\approx 4.472$ 与 $\\sqrt{26}\\approx 5.099$，同时大于 $\\sqrt{14}\\approx 3.742$，取值合理。"
+        ],
+        "conclusion": "选 A。长方体表面最短路径的三方案只需比 $2ab$、$2ac$、$2bc$ 谁最小，把乘积最小的两条棱并进同一个方向；体对角线虽然更短，却穿了内部。"
+      }
+    ]
   }
 ]

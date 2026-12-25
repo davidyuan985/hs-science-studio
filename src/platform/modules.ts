@@ -142,21 +142,22 @@ function levelFromStage(stage: number): KnowledgeLevel {
 function titleOf(id: string): string {
   const fromCourse = courses.find(c => c.id === id)?.title
   const fromPart = parts.find(p => p[0] === id)?.[1]
-  return mods[id]?.[0] || foundations[id]?.name || units[id]?.name || fromCourse || fromPart || id
+  return mods[id]?.[0] || foundations[id]?.name || units[id]?.name || fromCourse || fromPart || getKnowledgeByLesson(id)?.title || id
 }
 
 function tipOf(id: string): string {
   const u = foundations[id] || units[id]
-  return mods[id]?.[1] || u?.aim || ''
+  return mods[id]?.[1] || u?.aim || plainTip(getKnowledgeByLesson(id)?.intuition || '')
 }
 
 function examOf(id: string): string {
   const u = foundations[id] || units[id]
-  return mods[id]?.[2] || u?.exam || ''
+  return mods[id]?.[2] || u?.exam || getKnowledgeByLesson(id)?.chapter || ''
 }
 
 export function buildModules(): KnowledgeModule[] {
   const examMap = readExamProgress()
+  const readMap = readCardMap()
   const buckets = new Map<string, ModuleLesson[]>()
   for (const meta of MODULE_META) buckets.set(meta.id, [])
 
@@ -168,7 +169,7 @@ export function buildModules(): KnowledgeModule[] {
     const exam = summarizeExamItems(card?.examItems, examMap)
     const prog = lessonProgress(id)
     const statusText = badge(id)
-    const read = (prog.step ?? -1) >= 0 || !!prog.due || exam.mastered > 0 || exam.review > 0
+    const read = (prog.step ?? -1) >= 0 || !!prog.due || !!readMap[id] || exam.mastered > 0 || exam.review > 0
     const lvlList: KnowledgeLevel[] = card?.levels?.length
       ? card.levels
       : [levelFromStage(stage)]

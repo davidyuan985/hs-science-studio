@@ -480,6 +480,14 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'bio-info-stability': ['bio.ecology'],
   'bio-biodiversity-ecoeng': ['bio.ecology'],
   'bio-embryo-microbe': ['bio.biotech'],
+  lineCircle: ['conic.geometry', 'conic.setup'],
+  solidUnfold: ['solid.spatial'],
+  absCauchy: ['func.core'],
+  funcSymmetry: ['func.core'],
+  'phy-prism-fiber': ['phy.waves'],
+  'phy-forced-resonance': ['phy.waves'],
+  'phy-multimeter-sensor': ['phy.electric'],
+  'phy-maxwell-vapor': ['phy.thermoModern'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

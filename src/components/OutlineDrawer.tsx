@@ -51,7 +51,7 @@ const cacheBySubject:Partial<Record<SubjectId,OutlineGroup[]>>={}
 function nameOf(id:string){
  const fromCourse=courses.find(course=>course.id===id)?.title
  const fromPart=parts.find(part=>part[0]===id)?.[1]
- return mods[id]?.[0]||foundations[id]?.name||units[id]?.name||fromCourse||fromPart||lessonTitle(id)||id
+ return mods[id]?.[0]||foundations[id]?.name||units[id]?.name||fromCourse||fromPart||lessonTitle(id)||getKnowledgeByLesson(id)?.title||id
 }
 
 /**

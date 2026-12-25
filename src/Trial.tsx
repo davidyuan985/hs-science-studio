@@ -113,14 +113,25 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  location.href=courseUrl(id)
  }
  const qClean=query.trim().toLowerCase()
- const hits=qClean?(subject==='math'?groups.flatMap((secList,stage)=>secList.flatMap(([sec,ids])=>ids.map(id=>{
-  const old=list.find(l=>l.id===id),t=mods[id],u=foundations[id]||units[id]
-  const name=t?.[0]||old?.title||u?.name||sample.name
-  const sub=t?.[1]||old?.tip||u?.aim||sample.exam
-  const hay=[name,sub,sec,u?.exam||'',u?.book||'',aliases[id]||''].join(' ').toLowerCase()
-  const ok=qClean.split(/\s+/).every(tok=>tok==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(tok))
-  return ok?{id,stage,name,sub,moduleTitle:modules.find(mod=>mod.lessons.some(l=>l.id===id))?.title||'数学'}:null
- }).filter(Boolean) as {id:string;stage:number;name:string;sub:string;moduleTitle:string}[])):knowledgeCards
+ const hits=qClean?(subject==='math'?(()=>{
+  const groupIds=new Set(groups.flatMap(secList=>secList.flatMap(([,ids])=>ids)))
+  const groupHits=groups.flatMap((secList,stage)=>secList.flatMap(([sec,ids])=>ids.map(id=>{
+   const old=list.find(l=>l.id===id),t=mods[id],u=foundations[id]||units[id]
+   const name=t?.[0]||old?.title||u?.name||sample.name
+   const sub=t?.[1]||old?.tip||u?.aim||sample.exam
+   const hay=[name,sub,sec,u?.exam||'',u?.book||'',aliases[id]||''].join(' ').toLowerCase()
+   const ok=qClean.split(/\s+/).every(tok=>tok==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(tok))
+   return ok?{id,stage,name,sub,moduleTitle:modules.find(mod=>mod.lessons.some(l=>l.id===id))?.title||'数学'}:null
+  }).filter(Boolean) as {id:string;stage:number;name:string;sub:string;moduleTitle:string}[]))
+  const extraCardHits=knowledgeCards
+   .filter(card=>card.subject==='math'&&!groupIds.has(card.lessonId))
+   .map(card=>{
+    const hay=[card.title,card.chapter,card.module,card.intuition,(card.formulas||[]).join(' ')].join(' ').toLowerCase()
+    const ok=qClean.split(/\s+/).every(tok=>tok==='指数对数'?(hay.includes('指数')||hay.includes('对数')):hay.includes(tok))
+    return ok?{id:card.lessonId,stage:card.stage,name:card.title,sub:card.chapter,moduleTitle:modules.find(mod=>mod.lessons.some(l=>l.id===card.lessonId))?.title||card.module}:null
+   }).filter(Boolean) as {id:string;stage:number;name:string;sub:string;moduleTitle:string}[]
+  return [...groupHits,...extraCardHits]
+ })():knowledgeCards
   .filter(card=>card.subject===subject)
   .map(card=>{
    const hay=[card.title,card.chapter,card.module,card.intuition,(card.formulas||[]).join(' ')].join(' ').toLowerCase()

@@ -30,6 +30,16 @@ export type ErrorTagId =
   | 'phy.electric'
   | 'phy.magnetic'
   | 'phy.thermoModern'
+  | 'chem.structure'
+  | 'chem.equilibrium'
+  | 'chem.electrolyte'
+  | 'chem.electrochem'
+  | 'chem.organic'
+  | 'bio.cell'
+  | 'bio.genetics'
+  | 'bio.regulation'
+  | 'bio.ecology'
+  | 'bio.biotech'
 
 export type ErrorTagMeta = {
   id: ErrorTagId

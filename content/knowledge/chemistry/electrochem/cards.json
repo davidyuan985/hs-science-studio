@@ -1,0 +1,551 @@
+[
+  {
+    "id": "chemistry-chem-galvanic-cell",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-galvanic-cell",
+    "title": "原电池与电极反应书写 · 正负极判断、盐桥作用与燃料电池配平",
+    "chapter": "选择性必修第一册 第4章 化学反应与电能 · 原电池与化学电源",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{负极（氧化、电子流出）}:\\ \\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}",
+      "\\text{正极（还原、电子流入）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
+      "\\text{电子：负极}\\xrightarrow{\\text{导线}}\\text{正极};\\quad \\text{电流方向相反};\\quad \\text{阳离子}\\rightarrow\\text{正极区},\\ \\text{阴离子}\\rightarrow\\text{负极区}",
+      "\\text{酸性介质 }\\mathrm{CH_4}:\\ \\mathrm{CH_4}-8e^-+2\\mathrm{H_2O}\\rightarrow\\mathrm{CO_2}+8\\mathrm{H^+}",
+      "\\text{碱性介质 }\\mathrm{CH_4}:\\ \\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}",
+      "\\mathrm{O_2}+4e^-+4\\mathrm{H^+}\\rightarrow2\\mathrm{H_2O}\\ (\\text{酸性});\\qquad \\mathrm{O_2}+4e^-+2\\mathrm{H_2O}\\rightarrow4\\mathrm{OH^-}\\ (\\text{碱性})",
+      "Q=n(e^-)\\cdot F,\\qquad F=96485\\ \\mathrm{C\\cdot mol^{-1}}"
+    ],
+    "intuition": "氧化还原反应本来是“失电子的和得电子的挤在一起”，能量全变成热。原电池做的事就是把这一个反应拆到两个房间里：左边房间只准失电子（负极），右边房间只准得电子（正极），中间不许直接碰面，电子只能被逼着走外面的导线，于是化学能就变成了电能。所以判正负极不用背：电子流出去的那一极是负极（发生氧化），电子流进来的那一极是正极（发生还原）。溶液里没有电子可以走，导电全靠离子搬家——阳离子朝正极区走、阴离子朝负极区走，这就是“阳正阴负”。而燃料电池更简单：燃料永远是负极（被氧化），氧气永远是正极（被还原），剩下的只是按介质（酸性用 $\\mathrm{H^+}$、碱性用 $\\mathrm{OH^-}$）把方程式配平。",
+    "boundaries": [
+      "电解质溶液（含盐桥）中只有离子的定向移动，没有电子的移动；写“电子经溶液/盐桥流向正极”一律算错，盐桥的作用也不包括“提供电子”。",
+      "电极反应必须与介质匹配：酸性用 $\\mathrm{H^+}$ 与 $\\mathrm{H_2O}$ 配平、产物可写 $\\mathrm{CO_2}$；碱性用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 配平、$\\mathrm{CO_2}$ 必须写成 $\\mathrm{CO_3^{2-}}$；熔融盐（$\\mathrm{O^{2-}}$ 导体）用 $\\mathrm{O^{2-}}$ 配平。介质一换，产物形态必须跟着换。",
+      "“负极=较活泼金属”只在电极本身参与反应时成立：Al 在常温浓硝酸中钝化，此时 Al 反而作正极、Cu 作负极；Mg—Al 插入 NaOH 溶液时 Al 作负极；燃料电池的负极是通入燃料的多孔电极（惰性导体），根本没有金属被消耗。",
+      "原电池必须是自发进行的氧化还原反应（$\\Delta G<0$）；电解池是外加电源强迫进行的非自发过程，两者不能混用“正负极”与“阴阳极”两套称呼。",
+      "法拉第常数关系 $Q=n(e^-)F$ 只反映电量与转移电子数的换算，不能用来直接算电极质量，还要乘以 $\\dfrac{M}{\\text{化合价}}$ 才得质量。"
+    ],
+    "commonMistakes": [
+      "把电子写成“由负极经电解质溶液流向正极”，或者认为盐桥的作用是“传递电子”。",
+      "碱性介质里仍照酸性写法把产物写成 $\\mathrm{CO_2}$，导致方程式既配不平又不符合实际（$\\mathrm{CO_2}$ 在 KOH 中会被吸收成 $\\mathrm{CO_3^{2-}}$）。",
+      "配电极方程式时忘了用水（或 $\\mathrm{OH^-}$、$\\mathrm{H^+}$）补 H、O，只把变价元素和电子写上就交卷。",
+      "正负极判断反了：以为“电子流入的一极是负极”“通入氧气的一极是负极”。",
+      "算转移电子数时漏乘化学计量数：$1\\ \\mathrm{mol}\\ \\mathrm{CH_4}$ 完全氧化失 $8\\ \\mathrm{mol}\\ e^-$，写成 $4\\ \\mathrm{mol}\\ e^-$。",
+      "把盐桥电路中的两个半电池写成一个总反应时，忘了检查两极得失电子数是否相等（电子守恒）。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["chem.electrochem"],
+    "example": {
+      "prompt": "以 KOH 溶液为电解质、石墨为电极的甲烷燃料电池，通入 $\\mathrm{CH_4}$ 的一极为负极。求：(1) 正、负极电极方程式与总反应方程式；(2) 外电路电子流向与溶液中 $\\mathrm{K^+}$、$\\mathrm{OH^-}$ 的迁移方向；(3) 标准状况下消耗 $2.24\\ \\mathrm{L}\\ \\mathrm{CH_4}$ 时转移电子多少摩尔？",
+      "steps": [
+        "定变价：$\\mathrm{CH_4}$ 中 C 为 $-4$ 价，完全氧化到 $+4$ 价，故 $1\\ \\mathrm{mol}\\ \\mathrm{CH_4}$ 失 $8\\ \\mathrm{mol}\\ e^-$。",
+        "碱性介质配平负极：先写 $\\mathrm{CH_4}-8e^-\\rightarrow\\mathrm{CO_3^{2-}}$。左边电荷为 $+8$、右边为 $-2$，相差 10，故在左边补 $10\\ \\mathrm{OH^-}$ 使两边电荷同为 $-2$；再由 H 守恒（左边 $4+10=14$ 个 H）在右边补 $7\\ \\mathrm{H_2O}$，得 $\\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}$。",
+        "配平正极：$\\mathrm{O_2}$ 中 O 由 0 价降到 $-2$ 价，$1\\ \\mathrm{mol}\\ \\mathrm{O_2}$ 得 $4\\ \\mathrm{mol}\\ e^-$；碱性介质用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 配平，得 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$。",
+        "叠加总反应（电子守恒，负极 $\\times1$ + 正极 $\\times2$）：$\\mathrm{CH_4}+10\\mathrm{OH^-}+2\\mathrm{O_2}+4\\mathrm{H_2O}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}+8\\mathrm{OH^-}$，两边约去 $4\\mathrm{H_2O}$ 与 $8\\mathrm{OH^-}$，得 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$。",
+        "流向：外电路电子由负极（$\\mathrm{CH_4}$ 极）经导线流向正极（$\\mathrm{O_2}$ 极）；内电路中阳离子 $\\mathrm{K^+}$ 移向正极区、阴离子 $\\mathrm{OH^-}$ 移向负极区（口诀“阳正阴负”）。",
+        "计算：$n(\\mathrm{CH_4})=\\dfrac{2.24\\ \\mathrm{L}}{22.4\\ \\mathrm{L/mol}}=0.1\\ \\mathrm{mol}$，$n(e^-)=0.1\\times8=0.8\\ \\mathrm{mol}$。"
+      ],
+      "answer": "负极 $\\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}$；正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$；总反应 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$；电子由 $\\mathrm{CH_4}$ 极经导线流向 $\\mathrm{O_2}$ 极，$\\mathrm{K^+}$ 移向正极区、$\\mathrm{OH^-}$ 移向负极区；转移 $0.8\\ \\mathrm{mol}$ 电子。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 原电池的构成与工作原理",
+        "body": "把氧化还原反应中的氧化反应与还原反应分别安排在两个不同的区域进行，使电子经外电路转移，从而把化学能转化为电能的装置叫原电池。构成条件有四条：① 有两种活动性不同的电极（较活泼的金属作负极，也可用石墨、铂等惰性导体）；② 有电解质溶液或熔融电解质；③ 两电极用导线相连并插入电解质中形成闭合回路（或两杯溶液之间架盐桥）；④ 有能自发进行的氧化还原反应。工作时负极失电子发生氧化反应、正极得电子发生还原反应；电子只在外电路流动，电解质溶液（含盐桥）中靠离子定向移动导电。按电解质是否分开，分为单液电池（如 $\\mathrm{Zn}|\\text{稀}\\mathrm{H_2SO_4}|\\mathrm{Cu}$）与双液（带盐桥）电池（如 $\\mathrm{Zn}|\\mathrm{ZnSO_4}\\|\\mathrm{CuSO_4}|\\mathrm{Cu}$）。",
+        "formulas": [
+          "\\text{负极（氧化）}:\\ \\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}",
+          "\\text{正极（还原）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
+          "\\text{总反应}:\\ \\mathrm{Zn}+\\mathrm{Cu^{2+}}=\\mathrm{Zn^{2+}}+\\mathrm{Cu}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 正负极的判定规则与离子迁移方向",
+        "condition": "装置已构成原电池且反应自发进行（$\\Delta G<0$）；电解质为溶液或熔融电解质。",
+        "conclusion": "① 判负极（对照三句话，任取一条即可）：失电子的一极、发生氧化反应的一极、外电路电子流出的一极；通常为较活泼的金属，或燃料电池中通入燃料的一极。判正极：得电子的一极、发生还原反应的一极、电子流入的一极；通常为较不活泼的金属、惰性电极，或通入 $\\mathrm{O_2}$、$\\mathrm{Cl_2}$ 等氧化剂的一极。口诀“负氧正还”。② 外电路电子由负极流向正极，电流方向与电子流向相反（由正极经导线流向负极）。③ 内电路（电解质）中：阳离子移向正极区、阴离子移向负极区，口诀“阳正阴负”。④ 两极反应叠加（按电子守恒配系数）即得总反应；总反应一定是自发进行的氧化还原反应。⑤ 电量关系：$Q=n(e^-)\\cdot F$，$F=96485\\ \\mathrm{C\\cdot mol^{-1}}$。",
+        "proof": "为什么阳离子必须移向正极区？从电荷守恒看：负极每失 $1\\ \\mathrm{mol}\\ e^-$，就有 $1\\ \\mathrm{mol}$ 正电荷以阳离子形式进入负极区（$\\mathrm{Zn}\\rightarrow\\mathrm{Zn^{2+}}$），负极区正电荷净增，必须由阴离子迁入或阳离子迁出抵消；正极每得 $1\\ \\mathrm{mol}\\ e^-$，就消耗 $1\\ \\mathrm{mol}$ 正电荷的阳离子（$\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$），正极区正电荷净减，必须由阳离子迁入补齐。两个半电池都维持电中性，电流才能连续。也可以从外电路反推：外电路中电子由负极流向正极，因此常规电流由正极流向负极；闭合回路的电流方向必须首尾相接，所以内电路电流由负极区流向正极区，而溶液中载流的是离子，阳离子顺着电流方向（即向正极区）、阴离子逆着电流方向（即向负极区）移动。实测：铜锌双液电池中用含酚酞的 $\\mathrm{KCl}$ 盐桥，$\\mathrm{Cl^-}$ 迁入负极区后不会变色，而向正极区迁入 $\\mathrm{K^+}$ 使该区正电荷得以补充，可通过两半电池质量与浓度变化验证这一方向。",
+        "formulas": [
+          "\\text{负极}:\\ \\text{氧化反应},\\ \\text{电子流出};\\qquad \\text{正极}:\\ \\text{还原反应},\\ \\text{电子流入}",
+          "\\text{阳离子}\\rightarrow\\text{正极区},\\qquad \\text{阴离子}\\rightarrow\\text{负极区}",
+          "Q=n(e^-)\\cdot F"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 盐桥的三个作用与“阳正阴负”",
+        "condition": "双液原电池：两种电解质溶液分开装，中间用盐桥（含琼脂的饱和 $\\mathrm{KCl}$ 或 $\\mathrm{KNO_3}$ 溶液）连接。",
+        "conclusion": "盐桥有三个作用：① 沟通内电路、形成闭合回路，使电流持续而不被中断；② 平衡两个半电池的电荷——阳离子迁入正极区、阴离子迁入负极区，防止负极区 $\\mathrm{Zn^{2+}}$ 越积越多而阻碍电子流出、正极区正电荷耗尽而使反应停止；③ 把氧化剂与还原剂隔开，避免二者直接接触，减少化学能直接变成热，从而提高电流效率、使电流更稳定、放电时间更长。判断口诀仍是“阳正阴负”。另外盐桥中的离子（$\\mathrm{K^+}$、$\\mathrm{Cl^-}$）不参与电极反应，只起导电与平衡电荷的作用。",
+        "proof": "① 与②：以 $\\mathrm{Zn}|\\mathrm{ZnSO_4}\\|\\mathrm{CuSO_4}|\\mathrm{Cu}$ 为例做计量核算。负极 $\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$，每转移 $2\\ \\mathrm{mol}\\ e^-$ 就在负极区新增 $1\\ \\mathrm{mol}\\ \\mathrm{Zn^{2+}}$（$+2\\ \\mathrm{mol}$ 电荷）；正极 $\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$，每转移 $2\\ \\mathrm{mol}\\ e^-$ 就从正极区拿走 $1\\ \\mathrm{mol}\\ \\mathrm{Cu^{2+}}$（$-2\\ \\mathrm{mol}$ 电荷）。若两杯各自独立，负极区正电荷过剩会抑制 $\\mathrm{Zn}$ 继续溶解、正极区负电荷过剩会阻碍 $\\mathrm{Cu^{2+}}$ 继续还原，外电路电流在极短时间内就衰减为零。盐桥中 $\\mathrm{Cl^-}$ 迁入负极区、$\\mathrm{K^+}$ 迁入正极区，恰好各补 $2\\ \\mathrm{mol}$ 对应电荷，两区维持电中性，回路闭合、可长期工作。③：若把 $\\mathrm{Zn}$ 片与 $\\mathrm{Cu}$ 片直接插进同一杯 $\\mathrm{CuSO_4}$ 溶液，$\\mathrm{Cu^{2+}}$ 会直接在 $\\mathrm{Zn}$ 表面得电子析出（置换反应），电子未经外电路就“就地转移”，化学能大量转化为热；隔开两个半电池后氧化剂与还原剂不接触，电子只能走导线，能量转化为电能的比例显著提高。这正是双液电池优于单液电池的原因。",
+        "formulas": [
+          "\\text{盐桥}\\ \\mathrm{K^+}\\rightarrow\\text{正极区},\\qquad \\mathrm{Cl^-}\\rightarrow\\text{负极区}",
+          "\\text{每转移 }2\\ \\mathrm{mol}\\ e^-:\\ \\text{负极区}+2\\ \\text{正电荷},\\ \\text{正极区}-2\\ \\text{正电荷}\\Rightarrow\\text{盐桥双向补电荷}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 燃料电池电极方程式的四步配平（酸性 vs 碱性介质）",
+        "condition": "燃料电池中燃料一极为负极、氧化剂（一般为 $\\mathrm{O_2}$）一极为正极；介质由电解质决定——酸性（稀硫酸）用 $\\mathrm{H^+}$ 与 $\\mathrm{H_2O}$ 配平，碱性（KOH 溶液）用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 配平。",
+        "conclusion": "步骤固定为：定变价（$1\\ \\mathrm{mol}$ 燃料完全氧化的失电子数）→ 写电极→ 用介质粒子配平 H、O → 平电荷。典型结果：酸性介质负极 $\\mathrm{CH_4}-8e^-+2\\mathrm{H_2O}\\rightarrow\\mathrm{CO_2}+8\\mathrm{H^+}$，正极 $\\mathrm{O_2}+4e^-+4\\mathrm{H^+}\\rightarrow2\\mathrm{H_2O}$，总反应 $\\mathrm{CH_4}+2\\mathrm{O_2}\\rightarrow\\mathrm{CO_2}+2\\mathrm{H_2O}$；碱性介质负极 $\\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}$，正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，总反应 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$。氢氧燃料电池无论介质，总反应都是 $2\\mathrm{H_2}+\\mathrm{O_2}=2\\mathrm{H_2O}$。",
+        "proof": "以碱性甲烷负极为例逐条核验三项守恒：① 元素守恒——左边 C、H、O 为 $1$、$4+10=14$、$10$，右边 $\\mathrm{CO_3^{2-}}$ 有 C $1$ O $3$、$7\\mathrm{H_2O}$ 有 H $14$、O $7$，两边 H、O、C 全部对齐；② 电荷守恒——左边 $10\\ \\mathrm{OH^-}$ 带 $-10$ 电荷、$-8e^-$ 记作 $+8$，合计 $-2$，与右边 $\\mathrm{CO_3^{2-}}$ 的 $-2$ 相符；③ 电子数来自价态——C 由 $-4$ 升到 $+4$，共失 $8$ 个电子，与式中 $8e^-$ 一致。再验叠加：负极 $+$ $2\\times$正极（电子数同为 8）得 $\\mathrm{CH_4}+10\\mathrm{OH^-}+2\\mathrm{O_2}+4\\mathrm{H_2O}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}+8\\mathrm{OH^-}$，两边约去 $4\\mathrm{H_2O}$、$8\\mathrm{OH^-}$ 后正好是 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$，与直接配平的总反应完全一致，说明分极书写无误。为什么碱性中产物必须写 $\\mathrm{CO_3^{2-}}$ 而不是 $\\mathrm{CO_2}$：总反应产物 $\\mathrm{CO_2}$ 是酸性氧化物，进入 KOH 溶液会立即发生 $\\mathrm{CO_2}+2\\mathrm{OH^-}=\\mathrm{CO_3^{2-}}+\\mathrm{H_2O}$，故实际离开负极的含碳产物是碳酸根。酸性介质的对照证明同理：$\\mathrm{CH_4}$ 失 $8e^-$，左边电荷 $+8$，右边 $\\mathrm{CO_2}+8\\mathrm{H^+}$ 也是 $+8$，只用水补水即可配平。",
+        "formulas": [
+          "\\text{酸性}:\\ \\mathrm{CH_4}-8e^-+2\\mathrm{H_2O}\\rightarrow\\mathrm{CO_2}+8\\mathrm{H^+}",
+          "\\text{碱性}:\\ \\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}",
+          "2\\mathrm{H_2}+\\mathrm{O_2}=2\\mathrm{H_2O}\\quad(\\text{氢氧燃料电池总反应，与介质无关})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “较活泼的金属一定作负极”不成立",
+        "claim": "原电池中负极一定是两极里较活泼的那种金属，只要查金属活动顺序表就能定负极。",
+        "flaw": "把“金属活动性”当成了“失电子能力”的唯一决定因素。负极由“谁在给定介质中真正失电子”决定，而给定介质会改变电极的行为（钝化、与碱反应、非金属电极等）。",
+        "example": "① $\\mathrm{Al}$ 与 $\\mathrm{Cu}$ 插入常温浓硝酸：$\\mathrm{Al}$ 表面被浓硝酸钝化，几乎不反应；$\\mathrm{Cu}$ 与浓硝酸反应失电子，故 $\\mathrm{Cu}$ 作负极、$\\mathrm{Al}$ 作正极（虽然 $\\mathrm{Al}$ 活泼得多）。② $\\mathrm{Mg}$—$\\mathrm{Al}$ 插入 $\\mathrm{NaOH}$ 溶液：$\\mathrm{Mg}$ 不与碱反应，$\\mathrm{Al}$ 与碱反应放出 $\\mathrm{H_2}$，故 $\\mathrm{Al}$ 作负极、$\\mathrm{Mg}$ 作正极；同一对电极插入稀盐酸时则 $\\mathrm{Mg}$ 作负极。③ 燃料电池中负极是通入燃料的多孔电极（石墨、铂），两极都是惰性导体，不存在“活泼金属作负极”。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 书写电极方程式的五步",
+        "steps": [
+          "定极：先判氧化反应发生在哪一极。原电池“负氧正还”——负极氧化（失电子）、正极还原（得电子）；电解池则相反于电源极性：阳极氧化、阴极还原。",
+          "写变价：找出变价元素与价态变化，算出 $1\\ \\mathrm{mol}$ 该物质得失多少摩尔电子（$\\mathrm{CH_4}$ 中 C 由 $-4$ 到 $+4$，失 $8e^-$）。",
+          "配介质：酸性介质用 $\\mathrm{H^+}$ 与 $\\mathrm{H_2O}$，碱性介质用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$，熔融盐（$\\mathrm{O^{2-}}$ 导体）用 $\\mathrm{O^{2-}}$；先按 H 守恒补水，再用 $\\mathrm{H_2O}$ 把 O 配平。",
+          "平电荷：调整 $e^-$ 的系数使两边电荷总数相等（左边带负电的 $\\mathrm{OH^-}$ 数、右边 $e^-$ 数要一起算）。",
+          "三查叠加：查元素守恒、电荷守恒，再把两极按“得失电子数相等”叠加成总反应，与题给的化学方程式对照是否一致；最后按 $n(e^-)$ 做计算。"
+        ],
+        "warning": "两个高频坑：① 电解质溶液中电子不移动——不能写“电子经溶液流到正极”，也不能说盐桥“传递电子”；② 介质一变、产物形态必须变：KOH 中产物写 $\\mathrm{CO_3^{2-}}$、配平用 $\\mathrm{OH^-}$，稀硫酸中不能出现 $\\mathrm{OH^-}$、碳酸盐。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 甲烷燃料电池（KOH 介质）的电极反应与电子计算",
+        "prompt": "以 KOH 溶液为电解质、石墨为电极的甲烷燃料电池，通入 $\\mathrm{CH_4}$ 的一极为负极。求：(1) 正、负极电极方程式与总反应方程式；(2) 外电路电子流向与溶液中 $\\mathrm{K^+}$、$\\mathrm{OH^-}$ 的迁移方向；(3) 标准状况下消耗 $2.24\\ \\mathrm{L}\\ \\mathrm{CH_4}$ 时，转移电子多少摩尔？",
+        "steps": [
+          "定变价：$\\mathrm{CH_4}$ 中 C 为 $-4$ 价，完全氧化到 $+4$ 价，故 $1\\ \\mathrm{mol}\\ \\mathrm{CH_4}$ 失 $8\\ \\mathrm{mol}\\ e^-$。",
+          "碱性介质配平负极：先写 $\\mathrm{CH_4}-8e^-\\rightarrow\\mathrm{CO_3^{2-}}$；左边电荷 $+8$、右边 $-2$，在左边补 $10\\ \\mathrm{OH^-}$ 使两边同为 $-2$；再由 H 守恒（左边 $4+10=14$）在右边补 $7\\ \\mathrm{H_2O}$。",
+          "正极：$\\mathrm{O_2}$ 中 O 由 0 降到 $-2$，$1\\ \\mathrm{mol}\\ \\mathrm{O_2}$ 得 $4\\ \\mathrm{mol}\\ e^-$，碱性介质配平得 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$。",
+          "叠加总反应（负极 $+$ 正极 $\\times2$，电子数同为 8）：$\\mathrm{CH_4}+10\\mathrm{OH^-}+2\\mathrm{O_2}+4\\mathrm{H_2O}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}+8\\mathrm{OH^-}$，约去 $4\\mathrm{H_2O}$ 与 $8\\mathrm{OH^-}$ 得 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$。",
+          "流向：外电路电子由 $\\mathrm{CH_4}$ 极经导线流向 $\\mathrm{O_2}$ 极；内电路 $\\mathrm{K^+}$ 移向正极区、$\\mathrm{OH^-}$ 移向负极区。",
+          "计算：$n(\\mathrm{CH_4})=\\dfrac{2.24}{22.4}=0.1\\ \\mathrm{mol}$，$n(e^-)=0.1\\times8=0.8\\ \\mathrm{mol}$。"
+        ],
+        "answer": "负极 $\\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}$；正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$；总反应 $\\mathrm{CH_4}+2\\mathrm{O_2}+2\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+3\\mathrm{H_2O}$；电子由 $\\mathrm{CH_4}$ 极流向 $\\mathrm{O_2}$ 极，$\\mathrm{K^+}$ 移向正极区、$\\mathrm{OH^-}$ 移向负极区；转移 $0.8\\ \\mathrm{mol}$ 电子。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 双液原电池：盐桥的作用与电极反应",
+        "prompt": "某同学把锌片插入 $\\mathrm{ZnSO_4}$ 溶液、铜片插入 $\\mathrm{CuSO_4}$ 溶液，两池用导线与电流计连接，中间架饱和 $\\mathrm{KCl}$ 盐桥。写出两极反应与总反应，说明盐桥中 $\\mathrm{K^+}$、$\\mathrm{Cl^-}$ 的迁移方向，并解释若撤掉盐桥改用一根铜导线连通两杯溶液会有什么问题。",
+        "steps": [
+          "$\\mathrm{Zn}$ 比 $\\mathrm{Cu}$ 活泼，$\\mathrm{Zn}$ 失电子作负极：$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$（氧化反应）。",
+          "正极上溶液中的 $\\mathrm{Cu^{2+}}$ 得电子：$\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$（还原反应），铜片逐渐增重。",
+          "总反应 $\\mathrm{Zn}+\\mathrm{Cu^{2+}}=\\mathrm{Zn^{2+}}+\\mathrm{Cu}$，电子由锌片经导线流向铜片，电流由铜片流向锌片。",
+          "盐桥中阳离子 $\\mathrm{K^+}$ 迁入正极所在的 $\\mathrm{CuSO_4}$ 溶液（补充被消耗的 $\\mathrm{Cu^{2+}}$ 造成的正电荷亏空），阴离子 $\\mathrm{Cl^-}$ 迁入负极所在的 $\\mathrm{ZnSO_4}$ 溶液（中和新增 $\\mathrm{Zn^{2+}}$ 带来的正电荷），两池保持电中性，回路闭合。",
+          "若用铜导线连通两杯溶液：$\\mathrm{Cu}$ 不能直接顶替盐桥的导电作用（金属导线插进溶液两端也被极化），而且 $\\mathrm{Cu^{2+}}$ 与 $\\mathrm{Zn}$ 的接触机会增加，氧化剂与还原剂未真正隔离；用盐桥则同时完成“导电 + 平衡电荷 + 隔开氧化剂与还原剂”三件事。"
+        ],
+        "answer": "负极 $\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$；正极 $\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$；总反应 $\\mathrm{Zn}+\\mathrm{Cu^{2+}}=\\mathrm{Zn^{2+}}+\\mathrm{Cu}$；$\\mathrm{K^+}$ 迁入 $\\mathrm{CuSO_4}$ 溶液（正极区）、$\\mathrm{Cl^-}$ 迁入 $\\mathrm{ZnSO_4}$ 溶液（负极区）；撤掉盐桥回路不闭合、电荷失衡，电流无法持续。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-galvanic-cell-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 原电池正负极判断、盐桥与燃料电池电极反应综合判断",
+        "level": "L3",
+        "prompt": "关于原电池及其电极反应，下列说法正确的是",
+        "options": [
+          "有盐桥的铜锌原电池工作时，盐桥中阳离子 $\\mathrm{K^+}$ 经琼脂移向负极区，负极电极反应为 $\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$",
+          "以 KOH 溶液为电解质的甲烷燃料电池中，负极反应为 $\\mathrm{CH_4}-8e^-+10\\mathrm{OH^-}\\rightarrow\\mathrm{CO_3^{2-}}+7\\mathrm{H_2O}$",
+          "以稀硫酸为电解质的铜锌原电池工作时，外电路电子由铜片经导线流向锌片，负极反应为 $\\mathrm{Cu}-2e^-\\rightarrow\\mathrm{Cu^{2+}}$",
+          "以酸性溶液为电解质的氢氧燃料电池工作时，通入 $\\mathrm{O_2}$ 的电极发生氧化反应作负极，电极式为 $\\mathrm{O_2}+4\\mathrm{H^+}+4e^-\\rightarrow 2\\mathrm{H_2O}$"
+        ],
+        "answer": [1],
+        "hint": "逐项核对四件事：盐桥中离子的迁移方向（“阳正阴负”）、碱性介质下产物形态与配平、电子流出的一极是负极、燃料电池中燃料极与氧化剂极的身份。",
+        "steps": [
+          "A：盐桥中阳离子迁入的是正极区（那里 $\\mathrm{Cu^{2+}}$ 被还原、正电荷亏空），阴离子才迁入负极区，A 错。",
+          "B：$\\mathrm{CH_4}$ 中 C 由 $-4$ 升到 $+4$，失 $8e^-$；碱性介质用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 配平，左边电荷 $-10+8=-2$ 与右边 $\\mathrm{CO_3^{2-}}$ 的 $-2$ 相等，H 为 $4+10=14$ 对应 $7\\mathrm{H_2O}$，各项守恒，B 对。",
+          "C：$\\mathrm{Zn}$ 失电子作负极，电子由锌片经导线流向铜片，C 错。",
+          "D：燃料电池中通入燃料的一极失电子作负极，通入 $\\mathrm{O_2}$ 的一极得电子作正极，D 错。"
+        ],
+        "conclusion": "选 B。盐桥的离子迁移永远记“阳正阴负”；燃料电池判极记“燃料负极、氧化剂正极”，配平则按介质选 $\\mathrm{H^+}$ 或 $\\mathrm{OH^-}$，并检查电荷是否守恒。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-electrolysis",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-electrolysis",
+    "title": "电解池与离子放电顺序 · 阴阳极判定、活性电极、氯碱工业与电镀精炼",
+    "chapter": "选择性必修第一册 第4章 化学反应与电能 · 电解池及其应用",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{阴极（还原，接电源负极）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
+      "\\text{阳极（氧化，接电源正极，惰性电极）}:\\ 2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow",
+      "\\text{阳极（活性电极）}:\\ \\mathrm{M}-ne^-\\rightarrow\\mathrm{M}^{n+}",
+      "\\text{阳极放电顺序}:\\ \\text{活性电极}>\\mathrm{S^{2-}}>\\mathrm{I^-}>\\mathrm{Br^-}>\\mathrm{Cl^-}>\\mathrm{OH^-}>\\text{含氧酸根}>\\mathrm{F^-}",
+      "\\text{阴极放电顺序}:\\ \\mathrm{Ag^+}>\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{H^+}(\\text{酸})>\\mathrm{Pb^{2+}}>\\mathrm{Fe^{2+}}>\\mathrm{Zn^{2+}}>\\mathrm{H^+}(\\text{水})>\\mathrm{Al^{3+}}>\\mathrm{Mg^{2+}}>\\mathrm{Na^+}>\\mathrm{K^+}",
+      "2\\mathrm{NaCl}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow+\\mathrm{Cl_2}\\uparrow",
+      "n(e^-)=\\dfrac{m(\\text{金属})}{M}\\times\\text{化合价}=\\dfrac{V(\\mathrm{O_2},\\text{标况})}{22.4}\\times4=\\dfrac{V(\\mathrm{H_2},\\text{标况})}{22.4}\\times2"
+    ],
+    "intuition": "原电池是反应自己往外推电子，电解池是电源硬把电子“抢走”和“塞进”来。接电源负极的那一极被强行塞满电子，于是它周围的东西只能得电子——这一极叫阴极（发生还原）；接电源正极的那一极被强行抽走电子，它周围的东西只能失电子——这一极叫阳极（发生氧化）。溶液中能得电子、能失电子的往往不止一种，谁先动手由“放电顺序”决定：得电子最容易的先得（$\\mathrm{Ag^+}>\\mathrm{Cu^{2+}}>\\mathrm{H^+}>\\cdots$），失电子最容易的先失。注意一个容易被忘掉的对手——电极本身：只要阳极是 $\\mathrm{Cu}$、$\\mathrm{Ag}$ 这类金属（活性电极），它自己就能失电子溶解，于是轮不到溶液里的阴离子放电；只有石墨、铂、金这类惰性电极，才轮到溶液中的离子按顺序排。",
+    "boundaries": [
+      "电极名称只能由所接电源极性判断：阴极接电源负极（还原）、阳极接电源正极（氧化）；不能沿用原电池“正负极”的叫法，二者是两套体系。",
+      "阴极放电顺序里 $\\mathrm{H^+}$ 出现两次：酸中 $\\mathrm{H^+}$ 浓度大，排在 $\\mathrm{Cu^{2+}}$ 之后、$\\mathrm{Pb^{2+}}$ 之前；中性或碱性水溶液中的 $\\mathrm{H^+}$ 来自水的电离、浓度极小（约 $10^{-7}\\ \\mathrm{mol/L}$），排在 $\\mathrm{Zn^{2+}}$ 之后。所以电解 $\\mathrm{NaCl}$ 溶液、$\\mathrm{Na_2SO_4}$ 溶液时阴极放的是水中的氢。",
+      "“活性电极 vs 惰性电极”只影响阳极。阴极永远是溶液里的阳离子（或水）得电子、电极本身不参与溶解，与电极是铜还是石墨无关。",
+      "电解精炼铜时粗铜作阳极（活性电极），阳板上 $\\mathrm{Zn}$、$\\mathrm{Fe}$、$\\mathrm{Ni}$ 等比铜活泼的杂质也一起溶解，$\\mathrm{Ag}$、$\\mathrm{Au}$ 成阳极泥沉降，故阳极减少的质量不等于阴极增加的质量，电解质中的 $c(\\mathrm{Cu^{2+}})$ 会略微减小。",
+      "电解后使溶液复原的原则是“缺什么加什么、且不能带进多余元素”：电解 $\\mathrm{CuSO_4}$ 溶液后加 $\\mathrm{CuO}$（或 $\\mathrm{CuCO_3}$，反应后相当于补 $\\mathrm{CuO}$ 并放出 $\\mathrm{CO_2}$）；加 $\\mathrm{Cu(OH)_2}$ 会多引入水，严格说不能复原。"
+    ],
+    "commonMistakes": [
+      "把阳极说成“接电源负极”或“发生还原反应”；把阴极产物按阳极的放电顺序去猜。",
+      "用惰性电极电解 $\\mathrm{CuSO_4}$ 时把阳极写成 $\\mathrm{Cu}$ 析出，或把 $\\mathrm{SO_4^{2-}}$ 写成在阳极放电生成 $\\mathrm{SO_3}$；正确阳极反应是 $2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}\\uparrow+4\\mathrm{H^+}$。",
+      "电镀时把待镀件当阳极、镀层金属当阴极，结果镀层金属被溶解，越镀越薄。",
+      "氯碱工业中把阳极产物写成 $\\mathrm{H_2}$、阴极产物写成 $\\mathrm{Cl_2}$（正好相反），或忘了阴极区还生成 $\\mathrm{NaOH}$。",
+      "计算转移电子数时不看物质对应关系：$1\\ \\mathrm{mol}\\ \\mathrm{O_2}$ 对应 $4\\ \\mathrm{mol}\\ e^-$、$1\\ \\mathrm{mol}\\ \\mathrm{H_2}$ 对应 $2\\ \\mathrm{mol}\\ e^-$，一律按 $1:1$ 算。",
+      "忽视溶液体积变化：阳极区生成的 $\\mathrm{H^+}$ 或阴极区生成的 $\\mathrm{OH^-}$ 必须按体积换算成浓度。"
+    ],
+    "prerequisites": ["chem-galvanic-cell"],
+    "errorTags": ["chem.electrochem"],
+    "example": {
+      "prompt": "用石墨电极电解 $200\\ \\mathrm{mL}\\ 0.5\\ \\mathrm{mol/L}$ 的 $\\mathrm{CuSO_4}$ 溶液，当阴极析出 $3.2\\ \\mathrm{g}$ 铜时停止通电（溶液体积变化忽略不计）。求：(1) 阳极产物及其标准状况体积；(2) 通电后溶液中的 $c(\\mathrm{H^+})$；(3) 使溶液复原需加入什么物质、多少摩尔？",
+      "steps": [
+        "阴极反应：$\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$。$n(\\mathrm{Cu})=\\dfrac{3.2\\ \\mathrm{g}}{64\\ \\mathrm{g/mol}}=0.05\\ \\mathrm{mol}$，故转移 $n(e^-)=0.05\\times2=0.1\\ \\mathrm{mol}$。",
+        "阳极是石墨（惰性电极），$\\mathrm{SO_4^{2-}}$ 不放电，水中的 $\\mathrm{OH^-}$ 放电：$2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}\\uparrow+4\\mathrm{H^+}$。",
+        "$n(\\mathrm{O_2})=\\dfrac{n(e^-)}{4}=\\dfrac{0.1}{4}=0.025\\ \\mathrm{mol}$，标况体积 $V=0.025\\times22.4=0.56\\ \\mathrm{L}$。",
+        "阳极区生成 $n(\\mathrm{H^+})=n(e^-)=0.1\\ \\mathrm{mol}$，$c(\\mathrm{H^+})=\\dfrac{0.1\\ \\mathrm{mol}}{0.2\\ \\mathrm{L}}=0.5\\ \\mathrm{mol/L}$（电荷核算：剩余 $0.05\\ \\mathrm{mol}\\ \\mathrm{Cu^{2+}}$ 与 $0.1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 共 $0.2\\ \\mathrm{mol}$ 正电荷，正对 $0.1\\ \\mathrm{mol}\\ \\mathrm{SO_4^{2-}}$ 的 $0.2\\ \\mathrm{mol}$ 负电荷）。",
+        "总反应：$2\\mathrm{CuSO_4}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{Cu}+\\mathrm{O_2}\\uparrow+2\\mathrm{H_2SO_4}$；从体系中实际离开的是 $0.05\\ \\mathrm{mol}$ 铜与 $0.025\\ \\mathrm{mol}$ 氧气（即 $0.05\\ \\mathrm{mol}$ Cu 与 $0.05\\ \\mathrm{mol}$ O），相当于 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$。",
+        "复原：加入 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$（或 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuCO_3}$，与酸反应后净效果同为补 $\\mathrm{CuO}$ 并放出 $\\mathrm{CO_2}$）；不能加 $\\mathrm{Cu(OH)_2}$（会带入多余的水）等引入额外组分的物质，也不能只加铜粉。"
+      ],
+      "answer": "(1) 阳极产生 $\\mathrm{O_2}$，标准状况下 $0.56\\ \\mathrm{L}$；(2) $c(\\mathrm{H^+})=0.5\\ \\mathrm{mol/L}$；(3) 加入 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$（或 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuCO_3}$）可使溶液复原。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 电解池的构成与阴阳极",
+        "body": "把电能转化为化学能的装置叫电解池。构成条件：① 外加直流电源；② 两个电极（石墨、铂等惰性电极，或铜、银、铁等活动性金属电极）；③ 电解质溶液或熔融电解质；④ 形成闭合回路。与电源负极相连的电极叫阴极，电子由电源负极流向该电极，溶液中的阳离子在此得电子发生还原反应；与电源正极相连的电极叫阳极，电子由该电极流向电源正极，溶液中的阴离子（或水）在此失电子发生氧化反应，若阳极为活动性金属则电极自身失电子溶解。电解池与原电池的区别是本质性的：原电池把化学能变成电能（反应自发，$\\Delta G<0$），电解池把电能变成化学能（反应被强迫进行，$\\Delta G>0$）；原电池叫“正极/负极”，电解池叫“阳极/阴极”，两套称呼不能互换。",
+        "formulas": [
+          "\\text{阴极（接电源负极，还原）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
+          "\\text{阳极（接电源正极，氧化）}:\\ 2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow",
+          "\\text{总反应}:\\ \\mathrm{CuCl_2}\\xrightarrow{\\text{电解}}\\mathrm{Cu}+\\mathrm{Cl_2}\\uparrow"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 离子放电顺序与电极产物的判定",
+        "condition": "电解质水溶液（或熔融电解质），用惰性电极（石墨、铂）为标准情形的“基准”；若阳极是活动性金属（$\\mathrm{Cu}$、$\\mathrm{Ag}$、$\\mathrm{Fe}$ 等），阳极反应改由电极自身溶解。",
+        "conclusion": "① 阳极上失电子能力（还原性）由强到弱：活动性电极（$\\mathrm{Cu}$、$\\mathrm{Ag}$ 等金属自身）$>\\mathrm{S^{2-}}>\\mathrm{I^-}>\\mathrm{Br^-}>\\mathrm{Cl^-}>\\mathrm{OH^-}>$ 含氧酸根（$\\mathrm{SO_4^{2-}}$、$\\mathrm{NO_3^-}$、$\\mathrm{CO_3^{2-}}$）$>\\mathrm{F^-}$；排在越前面的越先失电子。② 阴极上得电子能力（氧化性）由强到弱：$\\mathrm{Ag^+}>\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{H^+}$（酸）$>\\mathrm{Pb^{2+}}>\\mathrm{Fe^{2+}}>\\mathrm{Zn^{2+}}>\\mathrm{H^+}$（水）$>\\mathrm{Al^{3+}}>\\mathrm{Mg^{2+}}>\\mathrm{Na^+}>\\mathrm{K^+}$；同样排在前面的先用。③ 由上述顺序可知：惰性电极电解时，阳极产物只能是 $\\mathrm{O_2}$（水放电）或卤素单质、$\\mathrm{S}$；阴极产物只可能是比 $\\mathrm{Zn}$ 不活泼的金属单质或 $\\mathrm{H_2}$，活泼金属（$\\mathrm{Na}$、$\\mathrm{K}$、$\\mathrm{Al}$、$\\mathrm{Mg}$）在水溶液中不会被电解出来。④ 两极转移电子数必然相等，可据 $n(e^-)$ 在两极之间换算出全部产物。",
+        "proof": "放电顺序来自“谁更容易被氧化/还原”与“谁在电极表面更容易得/失电子”。氧化性/还原性的强弱来自电对的标准电极电势：电位越高的电对越容易得电子（如 $\\mathrm{Ag^+}/\\mathrm{Ag}$ 的还原能力强于 $\\mathrm{Cu^{2+}}/\\mathrm{Cu}$），故阴极按还原性递减排列；阳极按还原性递减（电位越低越易失电子）排列，于是 $\\mathrm{S^{2-}}$、$\\mathrm{I^-}$ 排在 $\\mathrm{Cl^-}$ 之前，$\\mathrm{F^-}$ 被排在最后（$\\mathrm{F_2}$ 氧化性最强，$\\mathrm{F^-}$ 极难失电子，水溶液中根本不放 $\\mathrm{F_2}$）。$\\mathrm{H^+}$ 出现两次的原因在浓度：$c(\\mathrm{H^+})$ 大时它排在 $\\mathrm{Cu^{2+}}$ 之后、$\\mathrm{Pb^{2+}}$ 之前；中性水溶液中 $c(\\mathrm{H^+})\\approx10^{-7}\\ \\mathrm{mol/L}$，电极电势随之大幅下降，于是排到 $\\mathrm{Zn^{2+}}$ 之后，比它靠前的金属离子先析出、它自己在后者工况才放 $\\mathrm{H_2}$。活性电极排最前的原因：金属晶格中的原子本来就处于零价，失电子只需付出金属的升华与电离代价，比溶液中阴离子远远容易，所以铜作阳极电解稀硫酸时先溶解 $\\mathrm{Cu}$ 而不是放 $\\mathrm{O_2}$。这些顺序与实验现象（阴极析出金属的颜色顺序、阳极气泡的检验结果）完全吻合。",
+        "formulas": [
+          "\\text{阳极}:\\ \\text{活性电极}>\\mathrm{S^{2-}}>\\mathrm{I^-}>\\mathrm{Br^-}>\\mathrm{Cl^-}>\\mathrm{OH^-}>\\mathrm{SO_4^{2-}}>\\mathrm{F^-}",
+          "\\text{阴极}:\\ \\mathrm{Ag^+}>\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{H^+}>\\mathrm{Pb^{2+}}>\\mathrm{Fe^{2+}}>\\mathrm{Zn^{2+}}>\\mathrm{H^+}(\\text{水})>\\mathrm{Na^+}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 惰性电极电解水溶液的四种类型（电解水型/电解质型/放氢生碱型/放氧生酸型）",
+        "condition": "惰性电极（石墨、铂）电解水溶液，电解质为常见的酸、碱、盐。",
+        "conclusion": "① 电解水型：电解 $\\mathrm{NaOH}$、$\\mathrm{KOH}$、$\\mathrm{H_2SO_4}$、$\\mathrm{Na_2SO_4}$、$\\mathrm{HNO_3}$、$\\mathrm{Na_2CO_3}$ 等溶液，实质是电解水（阴极 $\\mathrm{H_2}$、阳极 $\\mathrm{O_2}$、体积比 $2:1$）；电解质浓度增大，$\\mathrm{NaOH}$ 溶液 pH 增大、$\\mathrm{H_2SO_4}$ 溶液 pH 减小、$\\mathrm{Na_2SO_4}$ 溶液 pH 不变。② 电解电解质型：电解 $\\mathrm{HCl}$ 溶液（$\\mathrm{H_2}+\\mathrm{Cl_2}$）、$\\mathrm{CuCl_2}$ 溶液（$\\mathrm{Cu}+\\mathrm{Cl_2}$），实质是溶质本身被分解。③ 放氢生碱型：电解 $\\mathrm{NaCl}$、$\\mathrm{KCl}$、$\\mathrm{NaBr}$ 等活泼金属无氧酸盐溶液，阴极放 $\\mathrm{H_2}$、阳极放卤素，阴极区生成对应的强碱，溶液 pH 增大。④ 放氧生酸型：电解 $\\mathrm{CuSO_4}$、$\\mathrm{AgNO_3}$ 等不活泼金属含氧酸盐溶液，阴极析出金属、阳极放 $\\mathrm{O_2}$，阳极区生成对应强酸，pH 减小。",
+        "proof": "逐类用放电顺序落笔：① $\\mathrm{Na_2SO_4}$ 溶液中阳离子为 $\\mathrm{Na^+}$、$\\mathrm{H^+}$（水），$\\mathrm{Na^+}$ 排在实际放 $\\mathrm{H_2}$ 的 $\\mathrm{H^+}$ 之后，故阴极放 $\\mathrm{H_2}$；阴离子 $\\mathrm{SO_4^{2-}}$ 不放电，故阳极由水中的 $\\mathrm{OH^-}$ 放电放 $\\mathrm{O_2}$，净结果正是 $2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{H_2}\\uparrow+\\mathrm{O_2}\\uparrow$，即电解水；溶质 $\\mathrm{Na_2SO_4}$ 不消耗，其量浓度增大但 $\\mathrm{Na_2SO_4}$ 溶液本来呈中性，故 pH 不变；同理 $\\mathrm{NaOH}$ 溶液因水减少而 $c(\\mathrm{OH^-})$ 增大、pH 增大，$\\mathrm{H_2SO_4}$ 溶液 pH 减小。② $\\mathrm{CuCl_2}$ 溶液：阴极 $\\mathrm{Cu^{2+}}$ 排在 $\\mathrm{H^+}$ 之前，析出 $\\mathrm{Cu}$；阳极 $\\mathrm{Cl^-}$ 排在 $\\mathrm{OH^-}$ 之前，放 $\\mathrm{Cl_2}$，净反应 $\\mathrm{CuCl_2}\\xrightarrow{\\text{电解}}\\mathrm{Cu}+\\mathrm{Cl_2}\\uparrow$，水不参与，属电解质型；$\\mathrm{HCl}$ 溶液同理得 $\\mathrm{H_2}$ 与 $\\mathrm{Cl_2}$。③ $\\mathrm{NaCl}$ 溶液：阴极 $\\mathrm{Na^+}$ 排在水的 $\\mathrm{H^+}$ 之后故放 $\\mathrm{H_2}$，阳极 $\\mathrm{Cl^-}$ 排在 $\\mathrm{OH^-}$ 之前故放 $\\mathrm{Cl_2}$，总反应 $2\\mathrm{NaCl}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow+\\mathrm{Cl_2}\\uparrow$，阴极区积累 $\\mathrm{OH^-}$ 显碱性，即“放氢生碱”。④ $\\mathrm{CuSO_4}$ 溶液：阴极析 $\\mathrm{Cu}$，阳极 $\\mathrm{SO_4^{2-}}$ 不放电、水放电放 $\\mathrm{O_2}$ 并留下 $\\mathrm{H^+}$，总反应 $2\\mathrm{CuSO_4}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{Cu}+\\mathrm{O_2}\\uparrow+2\\mathrm{H_2SO_4}$，阳极区酸性增强，即“放氧生酸”。",
+        "formulas": [
+          "\\text{电解水型}:\\ 2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{H_2}\\uparrow+\\mathrm{O_2}\\uparrow",
+          "\\text{电解电解质型}:\\ \\mathrm{CuCl_2}\\xrightarrow{\\text{电解}}\\mathrm{Cu}+\\mathrm{Cl_2}\\uparrow",
+          "\\text{放氢生碱型}:\\ 2\\mathrm{NaCl}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow+\\mathrm{Cl_2}\\uparrow",
+          "\\text{放氧生酸型}:\\ 2\\mathrm{CuSO_4}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{Cu}+\\mathrm{O_2}\\uparrow+2\\mathrm{H_2SO_4}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 氯碱工业、电镀与电解精炼的三套对照要点",
+        "condition": "氯碱工业（电解饱和食盐水，阳离子交换膜电解槽）、电镀（在铁件上镀锌/镀铜）、电解精炼铜。",
+        "conclusion": "① 氯碱工业：阳极（钛网等惰性电极）$2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow$，阴极（铁网）$2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow+2\\mathrm{OH^-}$，阴极区得 $\\mathrm{NaOH}$；阳离子交换膜的作用是只允许阳离子（$\\mathrm{Na^+}$）通过、阻止 $\\mathrm{Cl^-}$ 与 $\\mathrm{OH^-}$ 通过，从而防止 $\\mathrm{Cl_2}$ 与 $\\mathrm{NaOH}$ 反应（$\\mathrm{Cl_2}+2\\mathrm{NaOH}=\\mathrm{NaCl}+\\mathrm{NaClO}+\\mathrm{H_2O}$）并避免 $\\mathrm{H_2}$ 与 $\\mathrm{Cl_2}$ 混合爆炸，同时产品 $\\mathrm{NaOH}$ 更纯。② 电镀：镀层金属作阳极、待镀件作阴极、含镀层金属离子的溶液作电镀液；电镀过程中阳极溶解量 $=$ 阴极析出量，电镀液浓度基本不变。③ 电解精炼铜：粗铜作阳极、纯铜作阴极、$\\mathrm{CuSO_4}$ 溶液作电解液；阳极上 $\\mathrm{Zn}$、$\\mathrm{Fe}$、$\\mathrm{Ni}$ 等比铜活泼的杂质也溶解，$\\mathrm{Ag}$、$\\mathrm{Au}$ 不溶而成阳极泥；阴极只有 $\\mathrm{Cu^{2+}}$ 放电析出铜。",
+        "proof": "① 若不用交换膜，阴极区生成的 $\\mathrm{OH^-}$ 会通过溶液迁向阳极，与阳极产生的 $\\mathrm{Cl_2}$ 反应生成 $\\mathrm{ClO^-}$（$\\mathrm{Cl_2}+2\\mathrm{OH^-}=\\mathrm{Cl^-}+\\mathrm{ClO^-}+\\mathrm{H_2O}$），既消耗烧碱又使产品混入次氯酸盐；同时 $\\mathrm{Cl^-}$ 迁向阴极区也使 $\\mathrm{NaOH}$ 不纯，且两极气体有可能混合。阳离子交换膜通过固定基团（如 $-\\mathrm{SO_3^-}$）和孔隙结构只允 $\\mathrm{Na^+}$ 通过，把两类离子隔离，既保证电荷平衡（$\\mathrm{Na^+}$ 由阳极区迁向阴极区）又隔开反应物与产物；阳极区需不断补充饱和食盐水，阴极区需补充水并排出 NaOH 溶液。② 电镀的计量核验：阳极 $\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$、阴极 $\\mathrm{Zn^{2+}}+2e^-\\rightarrow\\mathrm{Zn}$，每转移 $2\\ \\mathrm{mol}\\ e^-$ 阳极溶解 $1\\ \\mathrm{mol}\\ \\mathrm{Zn}$、阴极析出 $1\\ \\mathrm{mol}\\ \\mathrm{Zn}$，溶液中的 $\\mathrm{Zn^{2+}}$ 数不变，浓度不变；若把待镀件当阳极，则待镀件（铁）自身失电子溶解，锌离子在阴极析出，二者角色互换，镀件反而被腐蚀。③ 精炼的计量核验：粗铜中 Zn 先于 Cu 溶解（Zn 更活泼），每溶 $1\\ \\mathrm{mol}\\ \\mathrm{Zn}$ 只失 $2\\ \\mathrm{mol}\\ e^-$，但阴极上每 $2\\ \\mathrm{mol}\\ e^-$ 只析出 $1\\ \\mathrm{mol}\\ \\mathrm{Cu}$；由于阳极溶解的是“Cu $+$ 杂质”的合金，而阴极析出的全是 Cu，所以阳极减少的质量大于阴极增加的质量（$\\mathrm{Ag}$、$\\mathrm{Au}$ 不溶，成为阳极泥），电解质中 $c(\\mathrm{Cu^{2+}})$ 略降，需要定期补充 $\\mathrm{CuSO_4}$。",
+        "formulas": [
+          "\\text{阳极}:\\ 2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow;\\qquad \\text{阴极}:\\ 2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow+2\\mathrm{OH^-}",
+          "\\mathrm{Cl_2}+2\\mathrm{NaOH}=\\mathrm{NaCl}+\\mathrm{NaClO}+\\mathrm{H_2O}\\quad(\\text{无隔膜时的副反应})",
+          "\\text{电镀}:\\ \\text{镀层金属作阳极},\\ \\text{待镀件作阴极},\\ \\text{电镀液含 }\\mathrm{M}^{n+}",
+          "\\text{精炼}:\\ \\text{粗铜作阳极},\\ \\text{纯铜作阴极},\\ m_{\\text{阳极减少}}>m_{\\text{阴极增加}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 铜作阳极电解时，阳极上不是放氧气",
+        "claim": "用铜作阳极、石墨作阴极电解稀硫酸，阳极上 $\\mathrm{OH^-}$ 放电，产生 $\\mathrm{O_2}$，溶液浓度基本不变。",
+        "flaw": "忽略了阳极材料本身是活性电极。活性电极排在放电顺序表的最前面，它自己先失电子溶解，轮不到 $\\mathrm{OH^-}$。",
+        "example": "铜作阳极电解稀硫酸：阳极 $\\mathrm{Cu}-2e^-\\rightarrow\\mathrm{Cu^{2+}}$（铜片逐渐溶解、溶液变蓝），阴极 $2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow$，总反应 $\\mathrm{Cu}+\\mathrm{H_2SO_4}(\\text{稀})\\xrightarrow{\\text{电解}}\\mathrm{CuSO_4}+\\mathrm{H_2}\\uparrow$。对照实验：换成石墨（惰性）作阳极时，阳极才是 $2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}\\uparrow+4\\mathrm{H^+}$。所以“阳极产生 $\\mathrm{O_2}$”这个结论必须附加“惰性电极”这个前提。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 电解精炼铜时阳极减重不等于阴极增重",
+        "claim": "电解精炼铜时阴极析出的铜与阳极溶解的铜物质的量相等，因此 $m(\\text{阳极减少})=m(\\text{阴极增加})$。",
+        "flaw": "把阳极当成了纯铜。粗铜中含有 $\\mathrm{Zn}$、$\\mathrm{Fe}$、$\\mathrm{Ni}$、$\\mathrm{Ag}$、$\\mathrm{Au}$ 等杂质：比铜活泼的杂质同样失电子溶解，而银、金不溶成阳极泥，所以阳极溶解的“总质量”与阴极析出的铜质量不相等。",
+        "example": "设阳极溶解 $1\\ \\mathrm{mol}\\ \\mathrm{Cu}$ 的同时溶解了 $0.1\\ \\mathrm{mol}\\ \\mathrm{Zn}$（各失 $2\\ \\mathrm{mol}\\ e^-$），则共转移 $2.2\\ \\mathrm{mol}\\ e^-$，阴极只能析出 $1.1\\ \\mathrm{mol}\\ \\mathrm{Cu}$；阴极增重 $1.1\\times64=70.4\\ \\mathrm{g}$，阳极减重 $64+0.1\\times65=70.5\\ \\mathrm{g}$，两者不等。同时溶液中 $\\mathrm{Zn^{2+}}$、$\\mathrm{Fe^{2+}}$ 增多而 $\\mathrm{Cu^{2+}}$ 减少，$c(\\mathrm{Cu^{2+}})$ 略降，需定期补充 $\\mathrm{CuSO_4}$。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 判断电解产物并写电极方程式的四步",
+        "steps": [
+          "定极：看电极接电源哪一极——接负极的是阴极（还原，阳离子放电）、接正极的是阳极（氧化，阴离子放电或电极溶解）。",
+          "查电极材料：阳极若是石墨、铂（惰性），按阴离子放电顺序排；若是铜、银、铁等（活性），阳极反应直接写电极溶解 $\\mathrm{M}-ne^-\\rightarrow\\mathrm{M}^{n+}$。",
+          "排顺序：把溶液中所有阳离子按还原性排（$\\mathrm{Ag^+}>\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{H^+}>\\dots>\\mathrm{H^+}(\\text{水})>\\mathrm{Na^+}$）取第一名；把阴离子按还原性排（$\\mathrm{S^{2-}}>\\mathrm{I^-}>\\mathrm{Br^-}>\\mathrm{Cl^-}>\\mathrm{OH^-}>\\mathrm{SO_4^{2-}}$）取第一名，别忘了水这个“隐形选手”。",
+          "配平与换算：按介质配平（酸性用 $\\mathrm{H^+}$、碱性用 $\\mathrm{OH^-}$），核对元素守恒与电荷守恒；再用“两极转移电子数相等”做定量计算（$1\\ \\mathrm{mol}\\ \\mathrm{O_2}\\!\\sim\\!4\\ \\mathrm{mol}\\ e^-$，$1\\ \\mathrm{mol}\\ \\mathrm{H_2}\\!\\sim\\!2\\ \\mathrm{mol}\\ e^-$，$1\\ \\mathrm{mol}$ 二价金属 $\\sim2\\ \\mathrm{mol}\\ e^-$）。"
+        ],
+        "warning": "三个高频坑：① 中性或碱性水溶液中的 $\\mathrm{H^+}$ 极其稀薄，阴极放氢其实是水在放电（写成 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow+2\\mathrm{OH^-}$ 更规范）；② 阳极材料是活性金属时绝不能写“$\\mathrm{OH^-}$ 放电放 $\\mathrm{O_2}$”；③ 溶液复原只加“电解出去的元素组成的物质”（电解 $\\mathrm{CuSO_4}$ 后加 $\\mathrm{CuO}$），别加带进多余 H、O 的 $\\mathrm{Cu(OH)_2}$ 或 $\\mathrm{Cu_2(OH)_2CO_3}$。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 惰性电极电解 CuSO4 溶液的产物、酸度与溶液复原",
+        "prompt": "用石墨电极电解 $200\\ \\mathrm{mL}\\ 0.5\\ \\mathrm{mol/L}$ 的 $\\mathrm{CuSO_4}$ 溶液，当阴极析出 $3.2\\ \\mathrm{g}$ 铜时停止通电（忽略体积变化）。求：(1) 阳极产物与标况体积；(2) 电解后溶液中 $c(\\mathrm{H^+})$；(3) 使溶液复原需加什么物质、多少摩尔？",
+        "steps": [
+          "阴极：$\\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}$，$n(\\mathrm{Cu})=\\dfrac{3.2}{64}=0.05\\ \\mathrm{mol}$，故 $n(e^-)=0.1\\ \\mathrm{mol}$。",
+          "阳极（惰性）：$\\mathrm{SO_4^{2-}}$ 不放电，$2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}\\uparrow+4\\mathrm{H^+}$，$n(\\mathrm{O_2})=\\dfrac{0.1}{4}=0.025\\ \\mathrm{mol}$，标况体积 $0.025\\times22.4=0.56\\ \\mathrm{L}$。",
+          "阳极区 $n(\\mathrm{H^+})=0.1\\ \\mathrm{mol}$，$c(\\mathrm{H^+})=\\dfrac{0.1}{0.2}=0.5\\ \\mathrm{mol/L}$。",
+          "总反应 $2\\mathrm{CuSO_4}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{Cu}+\\mathrm{O_2}\\uparrow+2\\mathrm{H_2SO_4}$；离开体系的是 $0.05\\ \\mathrm{mol}\\ \\mathrm{Cu}$ 与 $0.025\\ \\mathrm{mol}\\ \\mathrm{O_2}$，合起来相当于 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$。",
+          "复原：加 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$（或 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuCO_3}$）即可恢复原浓度；加铜粉只能补充铜、无法补回失去的氧，加 $\\mathrm{Cu(OH)_2}$ 会多带进氢、氧，严格说不能复原。"
+        ],
+        "answer": "(1) $\\mathrm{O_2}$，标况 $0.56\\ \\mathrm{L}$；(2) $c(\\mathrm{H^+})=0.5\\ \\mathrm{mol/L}$；(3) 加 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuO}$（或 $0.05\\ \\mathrm{mol}\\ \\mathrm{CuCO_3}$）。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 氯碱工业：离子交换膜电解槽的产物与定量计算",
+        "prompt": "用惰性电极、阳离子交换膜电解饱和食盐水。写出阳极、阴极的电极方程式与总反应方程式；说明阳离子交换膜的作用；若标准状况下阴极收集到 $11.2\\ \\mathrm{L}\\ \\mathrm{H_2}$，求转移电子数、阳极气体体积与阴极区生成的 $\\mathrm{NaOH}$ 质量。",
+        "steps": [
+          "阳极（惰性电极）：$\\mathrm{Cl^-}$ 排在 $\\mathrm{OH^-}$ 之前放电，$2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow$。",
+          "阴极：$\\mathrm{Na^+}$ 排在水的 $\\mathrm{H^+}$ 之后，故水放电，$2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow+2\\mathrm{OH^-}$，阴极区因积累 $\\mathrm{OH^-}$ 并加上迁入的 $\\mathrm{Na^+}$ 而得到 $\\mathrm{NaOH}$。",
+          "总反应：$2\\mathrm{NaCl}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow+\\mathrm{Cl_2}\\uparrow$。",
+          "阳离子交换膜只允许 $\\mathrm{Na^+}$ 由阳极区迁向阴极区、阻止 $\\mathrm{Cl^-}$ 与 $\\mathrm{OH^-}$ 通过：既保证电荷平衡，又防止阳极产生的 $\\mathrm{Cl_2}$ 与阴极区的 $\\mathrm{NaOH}$ 反应、防止 $\\mathrm{H_2}$ 与 $\\mathrm{Cl_2}$ 混合爆炸，使 $\\mathrm{NaOH}$ 纯度更高。",
+          "$n(\\mathrm{H_2})=\\dfrac{11.2}{22.4}=0.5\\ \\mathrm{mol}$，故 $n(e^-)=0.5\\times2=1\\ \\mathrm{mol}$；$n(\\mathrm{Cl_2})=\\dfrac{1}{2}=0.5\\ \\mathrm{mol}$，标况体积 $0.5\\times22.4=11.2\\ \\mathrm{L}$。",
+          "$n(\\mathrm{NaOH})=n(e^-)=1\\ \\mathrm{mol}$，质量 $1\\ \\mathrm{mol}\\times40\\ \\mathrm{g/mol}=40\\ \\mathrm{g}$。（与总反应计量比一致：$2\\ \\mathrm{mol}\\ e^-$ 对应 $2\\ \\mathrm{mol}\\ \\mathrm{NaOH}$、$1\\ \\mathrm{mol}\\ \\mathrm{H_2}$、$1\\ \\mathrm{mol}\\ \\mathrm{Cl_2}$。）"
+        ],
+        "answer": "阳极 $2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow$，阴极 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow+2\\mathrm{OH^-}$，总反应 $2\\mathrm{NaCl}+2\\mathrm{H_2O}\\xrightarrow{\\text{电解}}2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow+\\mathrm{Cl_2}\\uparrow$；交换膜只允 $\\mathrm{Na^+}$ 通过，隔开 $\\mathrm{Cl_2}$ 与 $\\mathrm{NaOH}$、$\\mathrm{H_2}$ 与 $\\mathrm{Cl_2}$；转移 $1\\ \\mathrm{mol}\\ e^-$，阳极得 $11.2\\ \\mathrm{L}\\ \\mathrm{Cl_2}$，生成 $40\\ \\mathrm{g}\\ \\mathrm{NaOH}$。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-electrolysis-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 电解池极性判定、放电顺序与电镀/精炼对照",
+        "level": "L3",
+        "prompt": "关于电解池及其应用，下列说法正确的是",
+        "options": [
+          "电解池中与电源负极相连的电极是阳极，发生氧化反应",
+          "用石墨电极电解饱和食盐水，阴极得到的产物是 $\\mathrm{Cl_2}$",
+          "在铁件上镀锌时，铁件作阴极、锌片作阳极，电镀液可用 $\\mathrm{ZnCl_2}$ 溶液",
+          "电解精炼铜时，粗铜作阴极、纯铜作阳极，电解质溶液中 $c(\\mathrm{Cu^{2+}})$ 保持不变"
+        ],
+        "answer": [2],
+        "hint": "先分清“接负极的是阴极（还原）”，再按放电顺序落笔：氯碱工业阴极放 $\\mathrm{H_2}$；电镀的镀层金属作阳极；精炼时粗铜作阳极、且阳极减重与阴极增重不等。",
+        "steps": [
+          "A：与电源负极相连的电极是阴极，发生还原反应，A 错。",
+          "B：饱和食盐水中阴极是水放电放 $\\mathrm{H_2}$ 并生成 $\\mathrm{OH^-}$，$\\mathrm{Cl_2}$ 在阳极生成，B 错。",
+          "C：电镀要求镀层金属作阳极（锌片溶解补 $\\mathrm{Zn^{2+}}$）、待镀件作阴极（$\\mathrm{Zn^{2+}}$ 在其表面析出），电镀液含 $\\mathrm{Zn^{2+}}$ 即可，C 对。",
+          "D：电解精炼铜时粗铜作阳极、纯铜作阴极；阳极上 $\\mathrm{Zn}$、$\\mathrm{Fe}$ 等杂质同溶、$\\mathrm{Ag}$、$\\mathrm{Au}$ 成阳极泥，$c(\\mathrm{Cu^{2+}})$ 会略降而非不变，且“粗铜作阴极”本身就是错的，D 错。"
+        ],
+        "conclusion": "选 C。电解池判极只看电源极性（接负极=阴极、还原），产物由放电顺序定，应用类题目还要分清阳极是活性电极（电镀、精炼）还是惰性电极（氯碱工业）。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-corrosion-battery",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-corrosion-battery",
+    "title": "金属腐蚀与防护 · 析氢/吸氧腐蚀、两种电化学保护法与二次电池充电反转",
+    "chapter": "选择性必修第一册 第4章 化学反应与电能 · 金属的腐蚀与防护 / 化学电源（二次电池）",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{析氢腐蚀（水膜酸性较强）}:\\ \\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}};\\quad 2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow",
+      "\\text{吸氧腐蚀（中性或弱酸性）}:\\ 2\\mathrm{Fe}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow2\\mathrm{Fe(OH)_2};\\quad \\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}",
+      "4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow4\\mathrm{Fe(OH)_3}\\ \\Rightarrow\\ \\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}\\ (\\text{铁锈})",
+      "\\text{牺牲阳极法}:\\ \\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}\\ (\\text{锌块作负极被消耗，被保护金属作正极})",
+      "\\text{外加电流法}:\\ \\text{被保护金属接电源负极作阴极，废铁/石墨接电源正极作阳极}",
+      "\\text{放电（原电池）}:\\ \\text{阳离子}\\rightarrow\\text{正极}；\\qquad \\text{充电（电解池）}:\\ \\text{阳离子}\\rightarrow\\text{阴极（接电源负极）}",
+      "\\mathrm{Pb}+\\mathrm{PbO_2}+2\\mathrm{H_2SO_4}\\underset{\\text{充电}}{\\overset{\\text{放电}}{\\rightleftharpoons}}2\\mathrm{PbSO_4}+2\\mathrm{H_2O}",
+      "n(\\mathrm{O_2})=\\dfrac{3}{4}n(\\mathrm{Fe})\\quad(\\text{按 }\\mathrm{Fe}\\rightarrow\\mathrm{Fe^{3+}},\\ \\mathrm{O_2}\\rightarrow2\\mathrm{O^{2-}}\\text{ 电子守恒})"
+    ],
+    "intuition": "金属腐蚀几乎都是电化学腐蚀，本质就一句话：金属在一节“铺满整个表面的微小原电池”里当了负极，被氧化掉了。铁表面总有一层薄薄的水膜（溶解了空气和 $\\mathrm{CO_2}$ 的电解质），铁是负极失电子；水膜里谁得电子，就决定了腐蚀的类型——酸性较强时是 $\\mathrm{H^+}$ 得电子放出 $\\mathrm{H_2}$（析氢腐蚀），中性或弱酸性时是溶解的 $\\mathrm{O_2}$ 得电子（吸氧腐蚀，条件是 $\\mathrm{O_2}$ 比 $\\mathrm{H^+}$ 容易得电子，所以它更普遍）。既然腐蚀的实质是“被逼着当负极”，防护就只有两条路：要么给它找一个更活泼的替身去当负极（牺牲阳极法，牺牲的是锌块、镁块），要么用电源强行把它按在阴极位置上（外加电流阴极保护法）。同一个道理反过来用就是二次电池：放电时它在当原电池，充电时它变成了电解池，电子方向、离子方向全部反过来——这就是“充电反转口诀”。",
+    "boundaries": [
+      "析氢与吸氧的分界由水膜的酸性决定：水膜酸性较强（通常 pH 很小、含较多 $\\mathrm{H^+}$ 或溶有 $\\mathrm{SO_2}$ 等酸性气体）时以析氢腐蚀为主；中性、弱酸性乃至碱性水膜中一律以吸氧腐蚀为主，因为 $\\mathrm{O_2}$ 的还原电位远高于稀薄 $\\mathrm{H^+}$。",
+      "吸氧腐蚀的正极反应必须按介质写：中性/碱性写 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$；酸性写 $\\mathrm{O_2}+4e^-+4\\mathrm{H^+}\\rightarrow2\\mathrm{H_2O}$，两者不能混用。",
+      "牺牲阳极法要求保护块比被保护金属活泼（如用锌块保护钢桩、镁合金保护钢管），且锌块要定期更换；阴极保护法中“被保护金属”必须是阴极，绝不能接电源正极。",
+      "镀层破损后的行为取决于镀层金属与被镀金属的相对活泼性：镀锌铁皮（白铁皮）破损后锌先被腐蚀而铁被保护；镀锡铁皮（马口铁）破损后铁比锡活泼，铁作负极被腐蚀得更快。",
+      "二次电池的“正负极”是放电时的称呼，充电时它变成电解池，必须改称阴阳极：放电时的负极变成阴极（接电源负极），放电时的正极变成阳极（接电源正极）。电极名称不能沿用，离子迁移方向也不能沿用。",
+      "离子交换膜有选择性：阳离子交换膜只允阳离子通过、阴离子交换膜只允阴离子通过；膜的方向由“被还原的一极吸引阳离子、被氧化的一极吸引阴离子”决定，与放电还是充电无关，与放电还是充电有关的是电极的极性方向。"
+    ],
+    "commonMistakes": [
+      "认为钢铁在潮湿空气中“先析氢后吸氧”，或说中性环境发生析氢腐蚀。",
+      "把吸氧腐蚀的正极写成 $\\mathrm{O_2}+4e^-+4\\mathrm{H^+}\\rightarrow2\\mathrm{H_2O}$（那是酸性环境），或把负极写成 $\\mathrm{Fe}-3e^-\\rightarrow\\mathrm{Fe^{3+}}$（铁先失 $2e^-$ 成 $\\mathrm{Fe^{2+}}$，随后才被氧化成 $+3$）。",
+      "把“牺牲阳极的阴极保护法”与“外加电流的阴极保护法”张冠李戴：前者靠原电池、有牺牲电极；后者靠电解池、接直流电源。",
+      "二次电池充电时仍沿用“正极接正极”的直觉，把原正极接电源负极（结果相当于把电池短路放电）。",
+      "离子交换膜方向写反：充电时把 $\\mathrm{Li^+}$ 写成移向放电时的正极（其实是移向阴极，即放电时的负极）。",
+      "误认为“放电时负极质量一定减小”：铅蓄电池放电时负极 $\\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4}$，质量反而增大。"
+    ],
+    "prerequisites": ["chem-galvanic-cell", "chem-electrolysis"],
+    "errorTags": ["chem.electrochem"],
+    "example": {
+      "prompt": "(1) 钢铁在潮湿的中性空气中主要发生哪种腐蚀？写出该腐蚀的正极电极方程式，以及 $\\mathrm{Fe(OH)_2}$ 被氧化为铁锈的化学方程式。(2) 海水中航行的钢桩常焊上锌块保护，指出锌块与钢桩各为什么极、写出锌块上的电极方程式并说明方法名称；若改用外加电流法，钢桩应接电源的哪一极？(3) 某锂离子电池放电时 $\\mathrm{Li^+}$ 由石墨电极脱出、移向 $\\mathrm{LiFePO_4}$ 电极。充电时 $\\mathrm{Li^+}$ 向哪一极迁移？该极接电源的哪一极？",
+      "steps": [
+        "(1) 中性水膜中 $c(\\mathrm{H^+})$ 极小，比 $\\mathrm{O_2}$ 难得电子，故主要发生吸氧腐蚀；负极 $\\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}}$，正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$。",
+        "负极产生的 $\\mathrm{Fe^{2+}}$ 与正极产生的 $\\mathrm{OH^-}$ 结合成 $\\mathrm{Fe(OH)_2}$，随后被溶解氧氧化：$4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow4\\mathrm{Fe(OH)_3}$，$\\mathrm{Fe(OH)_3}$ 部分脱水即得铁锈 $\\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}$。",
+        "(2) 锌比铁活泼，锌块作原电池负极（失电子被消耗）：$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$；钢桩作正极，只导电不得电子、不被氧化，因而被保护。方法名称：牺牲阳极的阴极保护法（牺牲阳极法）。",
+        "若要保护的是钢桩而不想消耗它，也可以用外加电流法：把钢桩接直流电源负极，使它成为电解池的阴极，废铁或石墨接电源正极作阳极（自身可被氧化），这是外加电流的阴极保护法。",
+        "(3) 充电是电解过程：放电时的石墨（负极）变成阴极，接电源负极；作为阳离子的 $\\mathrm{Li^+}$ 移向阴极，即由 $\\mathrm{LiFePO_4}$ 脱出、经电解质与隔膜迁回石墨中（$\\mathrm{LiFePO_4}$ 极变成阳极，接电源正极）。",
+        "口诀统一：无论放电还是充电，阳离子总是移向发生还原反应的一极——放电时移向正极、充电时移向阴极；负极放、阴极充，电极名称一换，电子与离子的方向全部反转。"
+      ],
+      "answer": "(1) 吸氧腐蚀，正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$；$4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow4\\mathrm{Fe(OH)_3}$（脱水成 $\\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}$）。(2) 锌块作负极、钢桩作正极，$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$，属牺牲阳极的阴极保护法；外加电流法中钢桩接电源负极作阴极。(3) 充电时 $\\mathrm{Li^+}$ 移向石墨（阴极），石墨接电源负极；$\\mathrm{LiFePO_4}$ 极接电源正极作阳极。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 化学腐蚀与电化学腐蚀",
+        "body": "金属与周围介质直接发生化学反应而引起的腐蚀叫化学腐蚀（如铁在高温下与 $\\mathrm{O_2}$、$\\mathrm{Cl_2}$ 直接反应，金属与酸直接反应）。不纯的金属与电解质溶液接触，因发生原电池反应而使较活泼金属被氧化的腐蚀叫电化学腐蚀，它的实质是金属作原电池负极失电子被氧化。电化学腐蚀比化学腐蚀普遍得多、也严重得多。按水膜酸性与得电子物质不同，电化学腐蚀分为两类：水膜酸性较强时发生析氢腐蚀（正极产物 $\\mathrm{H_2}$），水膜呈中性或弱酸性时发生吸氧腐蚀（正极产物 $\\mathrm{OH^-}$，消耗溶解氧）。金属防护的两条电化学途径分别对应两个原理：牺牲阳极的阴极保护法（原电池原理）、外加电流的阴极保护法（电解池原理），此外还有涂覆保护层、改变金属组成（不锈钢）等物理化学途径。",
+        "formulas": [
+          "\\text{析氢腐蚀}:\\ \\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}},\\quad 2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow",
+          "\\text{吸氧腐蚀}:\\ \\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}},\\quad \\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}",
+          "\\text{铁锈}:\\ \\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 腐蚀类型的判定与两种电化学保护法",
+        "condition": "铁（或钢）与电解质水膜接触构成微型原电池；保护法针对的是被保护金属在海水/土壤等电解质环境中的长期使用。",
+        "conclusion": "① 判定腐蚀类型只看水膜中谁得电子：$c(\\mathrm{H^+})$ 较大（强酸性环境）→ 析氢腐蚀（正极 $2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow$）；中性、弱酸性或碱性 → 吸氧腐蚀（正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，是日常最普遍的腐蚀形式）。② 牺牲阳极的阴极保护法：用原电池原理，接一块比被保护金属更活泼的金属（锌块、镁合金）作负极被腐蚀，被保护金属作正极而得到保护；特点是不需电源、需要定期更换牺牲块。③ 外加电流的阴极保护法：用电解池原理，把被保护金属接直流电源负极作阴极，另一电极（废铁、石墨）接正极作阳极；特点是可以长期使用、通过调节电流保护效果可控。④ 其他防护：表面涂油、喷漆、电镀、烤蓝等覆盖保护层；制成不锈钢等耐蚀合金。⑤ 阴极保护与阳极保护的对象必须分清：被保护的金属永远是阴极（正极区或阴极），绝不能作阳极。",
+        "proof": "① 的机制：铁表面水膜中既有溶解氧又有 $\\mathrm{H^+}$，两者都要在铁表面得电子，谁先得分高下由浓度与电极电位决定。中性水膜中 $c(\\mathrm{H^+})\\approx10^{-7}\\ \\mathrm{mol/L}$，$\\mathrm{H^+}$ 的还原电位远低于 $\\mathrm{O_2}$（$\\mathrm{O_2}/\\mathrm{OH^-}$ 电对在 pH 7 时电位仍很高），故氧气先得电子，发生吸氧腐蚀；只有水膜酸性较强（如溶有 $\\mathrm{SO_2}$、$\\mathrm{H_2S}$ 或与酸雾接触，pH 约小于 4.5）时 $c(\\mathrm{H^+})$ 足够大，才以析氢腐蚀为主。② 的计量与实验证据：在铁钉上缠一圈锌片放入含酚酞的食盐水（琼脂）中，一段时间后锌片先被腐蚀、酚酞在铁钉附近本应出现的红色明显减弱，铁没有被腐蚀；若缠的是锡片或铜片，则铁作负极被腐蚀，铁附近溶液变红（说明 $\\mathrm{Fe^{2+}}$ 生成并经氧化），出现腐蚀加速。这正是“替身必须比本体活泼”的证明。③ 的机制：外加电流法把被保护金属强行接在电源负极，电子源源不断输入，使其表面不再出现氧化反应（阴极只发生还原反应），腐蚀的“负极角色”被电源剥夺，因此不管环境多恶劣都受保护；由于牺牲电极是可更换的废铁、石墨，只需耗电而不消耗被保护体，故适合大型构件。",
+        "formulas": [
+          "\\text{析氢腐蚀条件}:\\ \\text{水膜酸性较强};\\qquad \\text{吸氧腐蚀条件}:\\ \\text{中性、弱酸性或碱性}",
+          "\\text{牺牲阳极法（原电池）}:\\ \\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}",
+          "\\text{外加电流法（电解池）}:\\ \\text{被保护金属接电源负极}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 吸氧腐蚀的定量关系：每 1 mol 铁最终成锈要消耗 0.75 mol 氧气",
+        "condition": "铁发生吸氧腐蚀并最终生成 $\\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}$（Fe 从 0 价升到 $+3$），$\\mathrm{O_2}$ 被还原为 $-2$ 价。",
+        "conclusion": "由电子守恒得 $n(\\mathrm{Fe})\\times3=n(\\mathrm{O_2})\\times4$，即 $n(\\mathrm{O_2})=0.75\\,n(\\mathrm{Fe})$：每腐蚀 $56\\ \\mathrm{g}$ 铁约消耗 $0.75\\ \\mathrm{mol}\\ \\mathrm{O_2}$（标准状况 $16.8\\ \\mathrm{L}$）。反过来，密闭容器内氧含量下降的体积即可用来估算被腐蚀铁的量。中间态 $\\mathrm{Fe(OH)_2}$ 阶段对应 $\\mathrm{Fe}\\rightarrow\\mathrm{Fe^{2+}}$，此时 $n(\\mathrm{O_2})=0.5\\,n(\\mathrm{Fe})$（$4\\mathrm{Fe}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{Fe(OH)_2}$），故“先按 $+2$ 价算、再按 $+3$ 价算”会差 1.5 倍，审题时必须看清生成物。",
+        "proof": "$\\mathrm{Fe}\\rightarrow\\mathrm{Fe^{2+}}$ 失 $2e^-$、$\\mathrm{Fe^{2+}}\\rightarrow\\mathrm{Fe^{3+}}$ 再失 $1e^-$，故 $1\\ \\mathrm{mol}$ 铁最终成为 $\\mathrm{Fe(OH)_3}$/$\\mathrm{Fe_2O_3}$ 共失 $3\\ \\mathrm{mol}\\ e^-$；$1\\ \\mathrm{mol}\\ \\mathrm{O_2}$ 中两个 O 由 0 价降到 $-2$ 价共得 $4\\ \\mathrm{mol}\\ e^-$。按得失电子总数相等：$3n(\\mathrm{Fe})=4n(\\mathrm{O_2})$，得 $n(\\mathrm{O_2})=\\dfrac{3}{4}n(\\mathrm{Fe})$。用总反应检验：$4\\mathrm{Fe}+3\\mathrm{O_2}+6\\mathrm{H_2O}=4\\mathrm{Fe(OH)_3}$，铁与氧气的计量比为 $4:3$，与电子守恒式一致。若只到 $\\mathrm{Fe(OH)_2}$ 便停止（$4\\mathrm{Fe}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{Fe(OH)_2}$），计量比 $4:1$。实验验证：密封试管中用铁丝绒与潮湿空气，几个月后管内氧气体积分数可由约 21% 降到 10% 以下，按管内气体计算被消耗的 $\\mathrm{O_2}$ 与增重的铁锈质量，可检验上述 $3:4$ 关系。",
+        "formulas": [
+          "3n(\\mathrm{Fe})=4n(\\mathrm{O_2})\\ \\Rightarrow\\ n(\\mathrm{O_2})=0.75\\,n(\\mathrm{Fe})",
+          "4\\mathrm{Fe}+3\\mathrm{O_2}+6\\mathrm{H_2O}=4\\mathrm{Fe(OH)_3}",
+          "56\\ \\mathrm{g}\\ \\mathrm{Fe}\\ \\leftrightarrow\\ 0.75\\ \\mathrm{mol}\\ \\mathrm{O_2}\\ (\\text{标况 }16.8\\ \\mathrm{L})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 二次电池的“充电反转口诀”与离子交换膜的方向",
+        "condition": "二次电池（铅蓄电池、锂离子电池、氢氧燃料电池逆过程等）：放电时为原电池，充电时为电解池；膜电极电池中用质子交换膜或阳离子交换膜隔开两极。",
+        "conclusion": "口诀三句：① “放电原电池、充电电解池”——充电时极性、产物、方向全部反转，反应是非自发过程。② “放电负极变充电阴极，放电正极变充电阳极”——原放电负极接电源负极（作阴极），原放电正极接电源正极（作阳极）。③ “阳离子永远移向被还原的一极”——放电时阳离子移向正极，充电时阳离子移向阴极。由此推得膜方向：阳离子交换膜（质子交换膜）在放电时让阳离子由负极区移向正极区、充电时由正极区迁回负极区；阴离子交换膜同理反向。铅蓄电池：负极 $\\mathrm{Pb}-2e^-+\\mathrm{SO_4^{2-}}\\rightarrow\\mathrm{PbSO_4}$，正极 $\\mathrm{PbO_2}+2e^-+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}\\rightarrow\\mathrm{PbSO_4}+2\\mathrm{H_2O}$；充电时阴极（接负极）$\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$，阳极（接正极）$\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$。",
+        "proof": "为什么阳离子一定移向“被还原的一极”？因为还原就是得电子，电极表层因电子流入而呈负电性，把溶液中的阳离子吸引过去；氧化就是失电子，电极表层呈正电性，把阴离子吸引过去。放电时正极发生还原，故阳离子向正极；充电时阴极发生还原，故阳离子向阴极。铅蓄电池可以逐项核验：放电负极 $\\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4}$ 为氧化（失 $2e^-$），放电正极 $\\mathrm{PbO_2}\\rightarrow\\mathrm{PbSO_4}$ 为还原（得 $2e^-$，Pb 由 $+4$ 降到 $+2$）；充电时把两式倒写——$\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$ 是得电子（还原），发生在阴极并接电源负极，恰好是放电时的负极；$\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$ 是失电子（氧化），发生在阳极并接电源正极，恰好是放电时的正极。锂离子电池的“摇椅”过程同此：放电时 $\\mathrm{Li^+}$ 由石墨脱出、经电解质穿过隔膜移向 $\\mathrm{LiFePO_4}$（正极，正极被还原）；充电时 $\\mathrm{Li^+}$ 由 $\\mathrm{LiFePO_4}$（此时作阳极）脱出、穿过隔膜回到石墨（阴极，接电源负极）。方向全部取决于“哪一极在被还原”，故记忆一句话即可推全部方向，不必分别硬背四种情形的四张表。",
+          "formulas": [
+            "\\text{放电}:\\ \\text{负极（氧化）}\\ \\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4};\\ \\text{正极（还原）}\\ \\mathrm{PbO_2}\\rightarrow\\mathrm{PbSO_4}",
+            "\\text{充电}:\\ \\text{阴极}\\ \\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}};\\ \\text{阳极}\\ \\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}",
+            "\\text{口诀}:\\ \\text{放电阳离子}\\rightarrow\\text{正极},\\quad \\text{充电阳离子}\\rightarrow\\text{阴极（接电源负极）}"
+          ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 放电时负极的质量不一定减小",
+        "claim": "原电池（含二次电池放电）中，负极失电子溶解，所以负极质量一定减小。",
+        "flaw": "把“失电子”等同于“质量减小”。负极反应若把溶液中的离子结合成固体（如生成 $\\mathrm{PbSO_4}$），质量反而增加；燃料电池的负极是气体被氧化，也不存在金属质量减少。",
+        "example": "铅蓄电池放电时负极 $\\mathrm{Pb}-2e^-+\\mathrm{SO_4^{2-}}\\rightarrow\\mathrm{PbSO_4}$：$\\mathrm{Pb}$（207）变为 $\\mathrm{PbSO_4}$（303），负极质量增加；正极 $\\mathrm{PbO_2}$（239）变成 $\\mathrm{PbSO_4}$（303）质量也增加，两电极同时增重，而电解质中 $\\mathrm{H_2SO_4}$ 浓度减小（$\\mathrm{PbSO_4}$ 难溶覆盖面增厚，使用时不宜大电流放电）。对照：锌锰电池、锂离子电池放电时负极质量确实减少；氢氧燃料电池的负极（气体电极）质量基本不变。所以“负极质量变化”要按具体电极反应算，不能一句话概括。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 镀层破损后，镀锡铁皮反而锈得更快",
+        "claim": "只要在铁表面镀一层金属就可以保护铁，破损一点也没关系。",
+        "flaw": "忽视镀层金属与铁的活泼性差异。镀层一旦破损，铁与镀层金属在电解液中构成原电池：镀层更活泼时铁被保护，镀层更不活泼时铁作负极被加速腐蚀。",
+        "example": "镀锡铁皮（马口铁）：锡比铁不活泼，破损后铁作负极被腐蚀，腐蚀速率比普通铁片更快；镀锌铁皮（白铁皮）：锌比铁活泼，破损后锌作负极先被腐蚀，铁反而得到保护。实验现象：在破损的镀锡铁皮表面用酚酞与铁氰化钾检测，铁片面积上出现明显的蓝色（$\\mathrm{Fe^{2+}}$ 的特征检验），而破损的镀锌铁皮上先出现锌被消耗的痕迹、铁面基本无蓝色。结论：牺牲阳极起作用的前提是“替身比本体活泼”。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 判定腐蚀类型、选防护方法并处理充放电题的四步",
+        "steps": [
+          "定环境：看水膜的酸碱性——酸性较强（$\\mathrm{SO_2}$、酸雾、pH 小）→ 析氢腐蚀；中性/弱酸性/碱性 → 吸氧腐蚀（绝大多数情形）。",
+          "写两极：负极一律 $\\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}}$；正极按环境写 $2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow$ 或 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，再按需要补出 $\\mathrm{Fe(OH)_2}\\rightarrow\\mathrm{Fe(OH)_3}\\rightarrow\\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}$。",
+          "选防护：被保护金属比加入物不活泼且可定期更换 → 牺牲阳极法（原电池，加锌块）；要长期、可控、用于大构件 → 外加电流法（电解池，接电源负极）。恒记“被保护金属永远当阴极/正极区”。",
+          "处理二次电池：先判“放电/充电”。放电按原电池分析（负极氧化、阳离子移向正极）；充电按电解池分析（原负极变阴极接电源负极、原正极变阳极接电源正极），并把放电方程倒过来写。",
+          "查膜与量：离子交换膜方向按“阳离子移向被还原的一极”定；定量计算用“两极转移电子数相等”，$n(\\mathrm{O_2})=0.75\\,n(\\mathrm{Fe})$（成锈按 $+3$）或 $0.5\\,n(\\mathrm{Fe})$（只到 $+2$）。"
+        ],
+        "warning": "三个高频坑：① “牺牲阳极”和“外加电流”名字里都有“阴极保护”，前者靠原电池（绝不接电源）、后者靠电解池（必须接直流电源），别混；② 吸氧腐蚀的正极在酸性介质里要写成 $\\mathrm{O_2}+4e^-+4\\mathrm{H^+}\\rightarrow2\\mathrm{H_2O}$，不是一律写 $\\mathrm{OH^-}$；③ 二次电池充电时务必重新判极——“原正极”此时是阳极、要接电源正极，接反了等于让电池大电流短路。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 吸氧腐蚀、牺牲阳极保护与膜电极锂离子电池充电方向",
+        "prompt": "(1) 钢铁在潮湿的中性空气中主要发生哪种腐蚀？写出正极电极方程式与 $\\mathrm{Fe(OH)_2}$ 氧化成铁锈的化学方程式。(2) 海水中航行的钢桩焊上锌块保护，指出两极、写出锌块上的电极方程式与方法名称；若改外加电流法，钢桩接电源哪一极？(3) 锂离子电池放电时 $\\mathrm{Li^+}$ 由石墨移向 $\\mathrm{LiFePO_4}$，充电时 $\\mathrm{Li^+}$ 移向哪一极、该极接电源哪一极？",
+        "steps": [
+          "(1) 中性水膜中 $\\mathrm{O_2}$ 比 $\\mathrm{H^+}$ 容易得电子，故为吸氧腐蚀：正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，负极 $\\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}}$。",
+          "$\\mathrm{Fe^{2+}}$ 与 $\\mathrm{OH^-}$ 结合为 $\\mathrm{Fe(OH)_2}$ 后被溶解氧氧化：$4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow4\\mathrm{Fe(OH)_3}$，脱水得 $\\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}$。",
+          "(2) 锌比铁活泼，锌块作负极失电子：$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$；钢桩作正极被保护，不被氧化；方法名为牺牲阳极的阴极保护法。",
+          "改外加电流法时，钢桩必须作阴极，即接直流电源负极；废铁或石墨接电源正极作阳极。",
+          "(3) 充电是电解过程：石墨（放电时的负极）变阴极、接电源负极，阳离子 $\\mathrm{Li^+}$ 移向阴极，因此 $\\mathrm{Li^+}$ 从 $\\mathrm{LiFePO_4}$ 脱出迁回石墨；$\\mathrm{LiFePO_4}$ 此时作阳极、接电源正极。",
+          "统一检验：阳离子总是移向被还原的一极——放电移向正极、充电移向阴极，与“负极变阴极、正极变阳极”自洽。"
+        ],
+        "answer": "(1) 吸氧腐蚀；正极 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，$4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow4\\mathrm{Fe(OH)_3}$。(2) 锌块作负极、钢桩作正极，$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$，属牺牲阳极的阴极保护法；外加电流法中钢桩接电源负极。(3) 充电时 $\\mathrm{Li^+}$ 移向石墨（阴极），石墨接电源负极，$\\mathrm{LiFePO_4}$ 接电源正极作阳极。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 铅蓄电池充放电时两极反应与方向反转",
+        "prompt": "铅蓄电池放电时的总反应为 $\\mathrm{Pb}+\\mathrm{PbO_2}+2\\mathrm{H_2SO_4}=2\\mathrm{PbSO_4}+2\\mathrm{H_2O}$。写出放电时的负极与正极反应；再写出充电时的阴极与阳极反应，并指出充电时两极分别接电源的哪一极、电解质中 $\\mathrm{H_2SO_4}$ 浓度如何变化。",
+        "steps": [
+          "放电是原电池。负极（氧化）：$\\mathrm{Pb}-2e^-+\\mathrm{SO_4^{2-}}\\rightarrow\\mathrm{PbSO_4}$（Pb 由 0 升到 $+2$）。",
+          "放电正极（还原）：$\\mathrm{PbO_2}+2e^-+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}\\rightarrow\\mathrm{PbSO_4}+2\\mathrm{H_2O}$（Pb 由 $+4$ 降到 $+2$）。",
+          "充电是电解池，把放电反应倒写：阴极得电子（还原）$\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$，发生在原放电负极、接电源负极。",
+          "充电阳极失电子（氧化）：$\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$，发生在原放电正极、接电源正极。",
+          "浓度：放电消耗 $\\mathrm{H_2SO_4}$ 并生成 $\\mathrm{H_2O}$，$c(\\mathrm{H_2SO_4})$ 减小、密度下降（常用密度计判断是否需要充电）；充电时 $\\mathrm{H_2SO_4}$ 重新生成，浓度回升。",
+          "检验方向：充电时阳离子（$\\mathrm{H^+}$）移向阴极（原负极），阴离子 $\\mathrm{SO_4^{2-}}$ 移向阳极；负极变阴极、正极变阳极的“反转口诀”成立。"
+        ],
+        "answer": "放电负极 $\\mathrm{Pb}-2e^-+\\mathrm{SO_4^{2-}}\\rightarrow\\mathrm{PbSO_4}$，放电正极 $\\mathrm{PbO_2}+2e^-+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}\\rightarrow\\mathrm{PbSO_4}+2\\mathrm{H_2O}$；充电阴极 $\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$（接电源负极），充电阳极 $\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$（接电源正极）；放电时 $\\mathrm{H_2SO_4}$ 浓度减小，充电时回升。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-corrosion-battery-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 金属腐蚀类型、两种电化学保护法与二次电池充电极性综合判断",
+        "level": "L3",
+        "prompt": "关于金属的腐蚀防护与二次电池，下列说法正确的是",
+        "options": [
+          "钢铁在潮湿的中性空气中主要发生析氢腐蚀，正极反应为 $2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow$",
+          "在海水中航行的钢桩上焊接锌块：锌块作原电池的负极，$\\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}$，钢桩得到保护",
+          "二次电池充电时，放电时的正极应与电源的负极相连",
+          "外加电流阴极保护法中，被保护的金属应接直流电源的正极"
+        ],
+        "answer": [1],
+        "hint": "四项分别对应：水膜酸性与腐蚀类型、牺牲阳极法中原电池的极性、充电时电极名称的反转、“被保护金属永远是阴极”。",
+        "steps": [
+          "A：中性水膜中 $c(\\mathrm{H^+})$ 极小，$\\mathrm{O_2}$ 优先得电子，发生吸氧腐蚀，正极应为 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，A 错。",
+          "B：锌比铁活泼，锌块作负极失电子被消耗，钢桩作正极被保护，属牺牲阳极的阴极保护法，B 对。",
+          "C：充电是电解过程，放电时的正极变成阳极、应接电源正极；接电源负极的是放电时的负极（变成阴极），C 错。",
+          "D：外加电流法靠电解池原理，被保护金属必须作阴极、接直流电源负极；接正极会作阳极被加速腐蚀，D 错。"
+        ],
+        "conclusion": "选 B。腐蚀类型看水膜酸性，牺牲阳极法靠原电池（加入块作负极），外加电流法靠电解池（被保护金属接电源负极）；二次电池充电时“负极变阴极、正极变阳极”，方向全反。"
+      }
+    ]
+  }
+]

@@ -16,7 +16,7 @@ const args = process.argv.slice(2)
 const subjectIdx = args.indexOf('--subject')
 const subject = subjectIdx >= 0 ? String(args[subjectIdx + 1] || 'math').toLowerCase() : 'math'
 const sinceIdx = args.indexOf('--since')
-const sinceYear = sinceIdx >= 0 ? Number(args[sinceIdx + 1]) || (subject === 'physics' ? 2010 : 2020) : (subject === 'physics' ? 2010 : 2020)
+const sinceYear = sinceIdx >= 0 ? Number(args[sinceIdx + 1]) || (subject === 'math' ? 2020 : 2010) : (subject === 'math' ? 2020 : 2010)
 
 const MATH_SOURCES = [
   {
@@ -39,7 +39,29 @@ const PHYSICS_SOURCES = [
   },
 ]
 
-const SOURCES = subject === 'physics' ? PHYSICS_SOURCES : MATH_SOURCES
+const CHEMISTRY_SOURCES = [
+  {
+    name: 'GAOKAO-Bench Chemistry',
+    url: 'https://raw.githubusercontent.com/OpenLMLab/GAOKAO-Bench/main/Data/Objective_Questions/2010-2022_Chemistry_MCQs.json',
+    paperHint: 'Chemistry',
+  },
+]
+
+const BIOLOGY_SOURCES = [
+  {
+    name: 'GAOKAO-Bench Biology',
+    url: 'https://raw.githubusercontent.com/OpenLMLab/GAOKAO-Bench/main/Data/Objective_Questions/2010-2022_Biology_MCQs.json',
+    paperHint: 'Biology',
+  },
+]
+
+const SOURCES = subject === 'physics'
+  ? PHYSICS_SOURCES
+  : subject === 'chemistry'
+    ? CHEMISTRY_SOURCES
+    : subject === 'biology'
+      ? BIOLOGY_SOURCES
+      : MATH_SOURCES
 
 function fixOcr(text) {
   return String(text || '')
@@ -75,6 +97,24 @@ function classifyPhysics(text) {
   if (/卫星|万有引力|开普勒|宇宙速度|轨道|圆周|向心力|平抛|抛体|角速度|周期.*转/.test(s)) return 'phy-curvilinear'
   if (/摩擦|弹力|弹簧|牛顿|平衡|斜面|轻绳|轻杆|超重|失重|加速度.*力|力.*加速度/.test(s)) return 'phy-dynamics'
   return 'phy-kinematics'
+}
+
+function classifyChemistry(text) {
+  const s = String(text)
+  if (/原电池|电解池|电极|阳极|阴极|负极|正极|盐桥|燃料电池|电镀|腐蚀|电池/.test(s)) return 'chem-electrochem'
+  if (/水解|电离|pH|Ksp|溶度积|沉淀溶解|弱酸|弱碱|缓冲|中和滴定|离子浓度|物料守恒|电荷守恒/.test(s)) return 'chem-electrolyte'
+  if (/化学平衡|反应速率|转化率|勒夏特列|盖斯定律|焓变|ΔH|活化能|催化剂|平衡常数/.test(s)) return 'chem-equilibrium'
+  if (/有机|烷|烯|炔|苯|醇|酚|醛|酮|羧酸|酯|同分异构|取代|加成|消去|聚合|高分子|淀粉|纤维素|蛋白质|油脂/.test(s)) return 'chem-organic'
+  return 'chem-structure'
+}
+
+function classifyBiology(text) {
+  const s = String(text)
+  if (/基因工程|限制酶|质粒|PCR|克隆|单克隆抗体|细胞工程|发酵|微生物|培养基|灭菌|胚胎|组织培养/.test(s)) return 'bio-biotech'
+  if (/种群|群落|生态系统|食物链|能量流动|物质循环|演替|生物多样性|K值|标志重捕|样方法/.test(s)) return 'bio-ecology'
+  if (/内环境|稳态|神经|突触|反射|激素|胰岛素|甲状腺|免疫|抗体|T细胞|B细胞|生长素|乙烯|赤霉素|脱落酸/.test(s)) return 'bio-regulation'
+  if (/减数分裂|孟德尔|基因|染色体|伴性|DNA|RNA|转录|翻译|突变|进化|自然选择|显性|隐性|杂交/.test(s)) return 'bio-genetics'
+  return 'bio-cell'
 }
 
 const FIG_RE = /如图|图甲|图乙|图所示|下图|图中/
@@ -120,8 +160,12 @@ function normalizeAnswer(ansArr) {
 }
 
 async function fetchJson(url) {
+  const proxy = process.env.HTTPS_PROXY || process.env.HTTP_PROXY || ''
   try {
-    const raw = execFileSync('curl.exe', ['-fsSL', '--max-time', '20', url], { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 })
+    const curlArgs = ['-fsSL', '--max-time', '25']
+    if (proxy) curlArgs.push('-x', proxy)
+    curlArgs.push(url)
+    const raw = execFileSync('curl.exe', curlArgs, { encoding: 'utf8', maxBuffer: 15 * 1024 * 1024 })
     return JSON.parse(raw)
   } catch {
     const res = await fetch(url, { signal: AbortSignal.timeout(10000) })
@@ -148,17 +192,22 @@ async function main() {
         stats.skipped++
         continue
       }
-      if (subject === 'physics' && (FIG_RE.test(parsed.prompt) || parsed.options.some(o => FIG_RE.test(o)))) {
+      if (subject !== 'math' && (FIG_RE.test(parsed.prompt) || parsed.options.some(o => FIG_RE.test(o)))) {
         stats.skipped++
         continue
       }
+      const combined = parsed.prompt + ' ' + parsed.options.join(' ')
       const topic = subject === 'physics'
-        ? classifyPhysics(parsed.prompt + ' ' + parsed.options.join(' '))
-        : classifyTopic(parsed.prompt)
+        ? classifyPhysics(combined)
+        : subject === 'chemistry'
+          ? classifyChemistry(combined)
+          : subject === 'biology'
+            ? classifyBiology(combined)
+            : classifyTopic(parsed.prompt)
       const region = String(row.category || src.paperHint).replace(/[（）()]/g, '').trim() || src.paperHint
       const analysis = fixOcr(row.analysis || '')
-      const id = subject === 'physics'
-        ? `gkb-physics-${year}-${row.index}`
+      const id = subject !== 'math'
+        ? `gkb-${subject}-${year}-${row.index}`
         : `gkb-${src.paperHint.toLowerCase().replace(/\s+/g, '')}-${year}-${row.index}`
       items.push({
         id,
@@ -183,7 +232,7 @@ async function main() {
 
   const outDir = resolve('content/exams')
   await mkdir(outDir, { recursive: true })
-  const outName = subject === 'physics' ? 'gaokao-bench-physics.json' : 'gaokao-bench.json'
+  const outName = subject === 'math' ? 'gaokao-bench.json' : `gaokao-bench-${subject}.json`
   const outFile = resolve(outDir, outName)
   const payload = {
     source: 'OpenLMLab/GAOKAO-Bench',

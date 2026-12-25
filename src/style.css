@@ -55,7 +55,7 @@ svg {
   width: min(1152px, 92%);
   margin: auto;
 }
-header:not(.hd *):not(.la-head):not(.outline-top) {
+header:where(:not(.hd *):not(.la-head):not(.outline-top)) {
   background: #fff;
   border-bottom: 1px solid var(--line);
 }

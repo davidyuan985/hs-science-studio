@@ -141,13 +141,13 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   searchHits={hits.slice(0,12).map(h=>({id:h.id,name:h.name,sub:h.sub,moduleTitle:h.moduleTitle}))}
  />
  {selectedModuleId&&importedBank.length>0&&<details className="hd-bank-panel">
-  <summary>{subject==='physics'?`历年高考物理真题库 · ${importedMeta.source}（本模块 ${importedBank.length} 题 · ${importedMeta.sinceYear}–2022，已过滤含图题）`:`历年高考真题库 · ${importedMeta.source}（本模块 ${importedBank.length} 题 · ${importedMeta.sinceYear}–2022）`}</summary>
+  <summary>{subject==='math'?`历年高考真题库 · ${importedMeta.source}（本模块 ${importedBank.length} 题 · ${importedMeta.sinceYear}–2022）`:`历年高考${SUBJECTS[subject].shortName}真题库 · ${importedMeta.source}（本模块 ${importedBank.length} 题 · ${importedMeta.sinceYear}–2022，已过滤含图题）`}</summary>
   <ExamPractice items={importedBank} title={`历年高考真题库 · ${importedBank.length} 题（来源：${importedMeta.source}）`}/>
  </details>}
- <p className="note hd-foot-note">{subject==='physics'?`精选人教版 2019 自编练习；另导入 ${importedMeta.source} 物理客观题 ${importedMeta.total} 题（${importedMeta.sinceYear}–2022，已过滤含图题）。按「知识模块 × L1/L2/L3 深度」学习，允许随时看解析；仅未看解析独立答对计为「已过关」。`:`精选 2022—2025 真题与江浙粤模拟改编题；另已通过脚本导入 ${importedMeta.source}（2020–2022 共 ${importedMeta.total} 题）。按「知识模块 × L1/L2/L3 深度」学习，允许随时看解析；仅未看解析独立答对计为「已过关」。`}</p>
+ <p className="note hd-foot-note">{subject==='math'?`精选 2022—2025 真题与江浙粤模拟改编题；另已通过脚本导入 ${importedMeta.source}（2020–2022 共 ${importedMeta.total} 题）。按「知识模块 × L1/L2/L3 深度」学习，允许随时看解析；仅未看解析独立答对计为「已过关」。`:`精选人教版 2019 自编练习；另导入 ${importedMeta.source} ${SUBJECTS[subject].shortName}客观题 ${importedMeta.total} 题（${importedMeta.sinceYear}–2022，已过滤含图题）。按「知识模块 × L1/L2/L3 深度」学习，允许随时看解析；仅未看解析独立答对计为「已过关」。`}</p>
  <ProfilePanel onJump={link}/>
  <BackupPanel/>
- <details className="hd-meta-details"><summary>高中多学科知识体系路线（数学、物理已开放 · 化学生物下一轮）</summary><div style={{display:'grid',gap:6,marginTop:6}}>{Object.values(SUBJECTS).map(s=><div key={s.id} style={{fontSize:'0.84rem',padding:'6px 8px',borderRadius:8,background:s.enabled?'rgba(22,107,86,.14)':'rgba(125,133,144,.12)'}}><strong>{s.name}</strong> · {s.statusText}<br/><small>{s.description}</small></div>)}</div></details>
+ <details className="hd-meta-details"><summary>高中多学科知识体系路线（数学、物理、化学、生物已全部开放）</summary><div style={{display:'grid',gap:6,marginTop:6}}>{Object.values(SUBJECTS).map(s=><div key={s.id} style={{fontSize:'0.84rem',padding:'6px 8px',borderRadius:8,background:s.enabled?'rgba(22,107,86,.14)':'rgba(125,133,144,.12)'}}><strong>{s.name}</strong> · {s.statusText}<br/><small>{s.description}</small></div>)}</div></details>
  <details className="hd-meta-details"><summary>模型来源与开源许可</summary><p>正弦定理、椭圆、割线和二面角取自 qzp001 的不变量动态模型实验室（gitcode.com/qzp001/gaoshu，8acf7a1，代码 Apache 2.0，文档 CC BY 4.0，creativecommons.org/licenses/by/4.0/）。正弦曲线来自一知未来 math-viz-demos（2c3a88d）。已调整手机排版、导航、说明和拖动轨迹。立体几何样章用 Three.js 投影。教学文字与教材例图对应，非教材原文。</p><pre>{apache+'\n'+mit+'\n'+three}</pre></details></>}
  {!foundations[active]&&<CompanionPanel context={{lessonId:active||undefined,lessonTitle:m?.[0]||getKnowledgeByLesson(active)?.title||(active?title(active):`${SUBJECTS[subject].shortName}课程目录`),tier:getEffectiveTier(readProfile(),at)}} onJumpLesson={link}/>}
  {active&&path&&submenu>=0&&<div className="routebox routed"><small>{path[0]} · 第 {submenu+1} / {path[2].length} 节</small>

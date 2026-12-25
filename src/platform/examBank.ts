@@ -1,5 +1,7 @@
 import gkbMath from '../../content/exams/gaokao-bench.json'
 import gkbPhysics from '../../content/exams/gaokao-bench-physics.json'
+import gkbChemistry from '../../content/exams/gaokao-bench-chemistry.json'
+import gkbBiology from '../../content/exams/gaokao-bench-biology.json'
 import type { ExamItem, SubjectId } from './schema'
 
 type RawImported = {
@@ -13,6 +15,8 @@ type RawImported = {
 
 const mathData = gkbMath as unknown as RawImported
 const physicsData = gkbPhysics as unknown as RawImported
+const chemistryData = gkbChemistry as unknown as RawImported
+const biologyData = gkbBiology as unknown as RawImported
 
 export const IMPORTED_BANK_META = {
   source: mathData.source,
@@ -22,8 +26,26 @@ export const IMPORTED_BANK_META = {
   byTopic: mathData.byTopic,
 }
 
+const EMPTY_META = {
+  source: '',
+  sinceYear: 0,
+  total: 0,
+  byYear: {} as Record<string, number>,
+  byTopic: {} as Record<string, number>,
+}
+
 export function getImportedBankMeta(subject: SubjectId) {
-  const data = subject === 'physics' ? physicsData : mathData
+  const data =
+    subject === 'math'
+      ? mathData
+      : subject === 'physics'
+        ? physicsData
+        : subject === 'chemistry'
+          ? chemistryData
+          : subject === 'biology'
+            ? biologyData
+            : null
+  if (!data) return EMPTY_META
   return {
     source: data.source,
     sinceYear: data.sinceYear,
@@ -34,7 +56,7 @@ export function getImportedBankMeta(subject: SubjectId) {
 }
 
 const byTopic = new Map<string, ExamItem[]>()
-for (const data of [mathData, physicsData]) {
+for (const data of [mathData, physicsData, chemistryData, biologyData]) {
   for (const item of data.items) {
     const list = byTopic.get(item.topic) ?? []
     list.push({

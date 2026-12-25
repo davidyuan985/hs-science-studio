@@ -1,0 +1,603 @@
+[
+  {
+    "id": "chemistry-chem-hess-law",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-hess-law",
+    "title": "反应热与盖斯定律 · 键能估算 $\\Delta H$ 与路径叠加的符号规则",
+    "chapter": "选必一 第1章 · 反应热与盖斯定律",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\Delta H = H(\\text{生成物}) - H(\\text{反应物})\\quad(\\Delta H<0\\ \\text{放热},\\ \\Delta H>0\\ \\text{吸热})",
+      "\\Delta H = \\sum E(\\text{反应物键能}) - \\sum E(\\text{生成物键能})",
+      "\\Delta H = E_{a}(\\text{正}) - E_{a}(\\text{逆})",
+      "\\text{盖斯定律：}\\Delta H \\text{只由始终态决定，与途径无关}",
+      "\\Delta H(\\text{逆}) = -\\Delta H(\\text{正}),\\qquad \\text{系数}\\times n \\Rightarrow \\Delta H\\times n"
+    ],
+    "intuition": "焓是状态函数：从 $\\mathrm{C(s)+O_2(g)}$ 走到 $\\mathrm{CO_2(g)}$，不管是一步烧完、还是先做成 $\\mathrm{CO}$ 再补烧，放出的总热量一样。所以可以把陌生反应搭成已知热化学方程式的“代数和”：方程式怎么加、减、反向、乘系数，$\\Delta H$ 就跟着怎么运算，中间物质可以消掉。键能法则走另一条路：断键要吸热、成键要放热，用“断键吸收 − 成键放出”直接估。两条路共用同一个符号约定：$\\Delta H<0$ 是放热。",
+    "boundaries": [
+      "键能估算式 $\\Delta H=\\sum E(\\text{反应物})-\\sum E(\\text{生成物})$ 只在“把反应物、生成物都拆成气态原子再重组”的模型下成立，且键能是平均意义上的数据，得到的是估算值。",
+      "盖斯定律要求各方程式的始终态对得上（同温度、同压强、同一聚集状态）；$\\mathrm{H_2O(g)}$ 与 $\\mathrm{H_2O(l)}$ 不能混用，二者相差一整个汽化热。",
+      "热化学方程式里 $\\Delta H$ 与化学计量数绑定：系数乘 $n$，$\\Delta H$ 同乘 $n$；方程式反向，$\\Delta H$ 变号；所有系数约成最简，$\\Delta H$ 也同比例变化。",
+      "燃烧热要求 $1\\ \\mathrm{mol}$ 可燃物完全燃烧生成稳定氧化物（$\\mathrm{C\\to CO_2(g)}$、$\\mathrm{H\\to H_2O(l)}$）；中和热要求生成 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O(l)}$。生成 $\\mathrm{CO}$ 或 $\\mathrm{H_2O(g)}$ 的热量不能叫燃烧热。"
+    ],
+    "commonMistakes": [
+      "键能法符号记反：把放热的合成氨算成 $\\Delta H=+92\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+      "方程式相减时 $\\Delta H$ 却相加；或系数除以 2 而 $\\Delta H$ 忘记除以 2。",
+      "把 $\\Delta H$ 的正负与“吸热/放热”说反：$\\Delta H<0$ 才是放热。",
+      "热化学方程式漏写聚集状态，或 $\\Delta H$ 的单位写成 $\\mathrm{kJ}$（应为 $\\mathrm{kJ\\cdot mol^{-1}}$）。",
+      "把 $\\mathrm{H_2}$ 生成 $\\mathrm{H_2O(g)}$ 的焓变当成氢气的燃烧热数值（应为生成 $\\mathrm{H_2O(l)}$）。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["chem.equilibrium"],
+    "example": {
+      "prompt": "已知：① $\\mathrm{C(s)+O_2(g)=CO_2(g)}\\ \\Delta H_1=-393.5\\ \\mathrm{kJ\\cdot mol^{-1}}$；② $\\mathrm{2CO(g)+O_2(g)=2CO_2(g)}\\ \\Delta H_2=-566.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。求 $\\mathrm{C(s)+\\tfrac{1}{2}O_2(g)=CO(g)}$ 的 $\\Delta H$。",
+      "steps": [
+        "目标式中 $\\mathrm{CO}$ 在右边、系数为 1，而 ② 中 $\\mathrm{CO}$ 在左边、系数为 2。先把 ② 反向再除以 2：$\\mathrm{CO_2(g)=CO(g)+\\tfrac{1}{2}O_2(g)}$，对应的 $\\Delta H_2''=-\\Delta H_2/2=+283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+        "把 ① 与变形后的 ② 相加：左边 $\\mathrm{C(s)+O_2(g)+CO_2(g)}$，右边 $\\mathrm{CO_2(g)+CO(g)+\\tfrac{1}{2}O_2(g)}$。两边消去 $\\mathrm{CO_2(g)}$ 和 $\\tfrac{1}{2}\\mathrm{O_2(g)}$，得 $\\mathrm{C(s)+\\tfrac{1}{2}O_2(g)=CO(g)}$，正是目标式。",
+        "方程式相加，$\\Delta H$ 也相加：$\\Delta H=\\Delta H_1+\\Delta H_2''=-393.5+283.0=-110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$。"
+      ],
+      "answer": "$\\Delta H=-110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 反应热、焓变与热化学方程式",
+        "body": "在恒温、恒压（或恒容）条件下，化学反应中吸收或放出的热量叫反应热；恒压条件下的反应热等于焓变 $\\Delta H$。焓是物质的状态函数，$\\Delta H=H(\\text{生成物})-H(\\text{反应物})$：$\\Delta H<0$ 表示体系能量降低、向环境放热，$\\Delta H>0$ 表示吸热。把聚集状态、化学计量数与 $\\Delta H$ 一起写出的方程式叫热化学方程式，例如 $\\mathrm{H_2(g)+\\tfrac{1}{2}O_2(g)=H_2O(l)}\\ \\Delta H=-285.8\\ \\mathrm{kJ\\cdot mol^{-1}}$，其中 $\\mathrm{kJ\\cdot mol^{-1}}$ 是按该方程式的计量数（每“一摩尔这个反应”）来计算的。",
+        "formulas": [
+          "Q=\\Delta H = H(\\text{生成物}) - H(\\text{反应物})",
+          "\\mathrm{H_2(g)+\\tfrac{1}{2}O_2(g)=H_2O(l)}\\quad \\Delta H=-285.8\\ \\mathrm{kJ\\cdot mol^{-1}}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定律 · 盖斯定律（焓变与途径无关）",
+        "condition": "对同一组始终态、同一温度与压强的化学反应。",
+        "conclusion": "一个化学反应，不论一步完成还是分几步完成，总焓变相同：$\\Delta H_{\\text{总}}=\\Delta H_1+\\Delta H_2+\\cdots+\\Delta H_n$。因此可把已知热化学方程式当代数式加减：方程式反向则 $\\Delta H$ 变号，系数乘 $n$ 则 $\\Delta H$ 乘 $n$，方程式相加减则 $\\Delta H$ 同样相加减。",
+        "proof": "依据在于焓是状态函数：$H$ 只由体系的始终态（物质种类、聚集状态、温度、压强）决定，与中间途径无关。把一步反应与多步反应分别画成能级图，二者的起点（反应物能级）与终点（生成物能级）完全相同，$\\Delta H$ 就是初末能级之差，因此必然相等。操作上可以构造“虚拟路径”：把待求反应拆成若干已知反应，各步在能级图上首尾相接，中间能级出现两次、自动抵消，剩下的代数关系就是 $\\Delta H_{\\text{总}}$ 的表达式。",
+        "formulas": [
+          "\\Delta H_{\\text{总}}=\\Delta H_1+\\Delta H_2+\\cdots+\\Delta H_n",
+          "\\Delta H(\\text{逆})=-\\Delta H(\\text{正})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 用键能估算 $\\Delta H$：断键吸 − 成键放",
+        "condition": "已知各键的键能（平均键能，单位 $\\mathrm{kJ\\cdot mol^{-1}}$），且能把反应物、生成物都拆成气态原子。",
+        "conclusion": "$\\Delta H\\approx\\sum E(\\text{反应物})-\\sum E(\\text{生成物})$，其中每个键的键数要乘全（$\\mathrm{H_2O}$ 有 2 个 $\\mathrm{O-H}$，$\\mathrm{NH_3}$ 有 3 个 $\\mathrm{N-H}$）。$\\Delta H<0$ 意味着生成物的总键能比反应物的总键能大，即生成物中的键“更结实”。",
+        "proof": "把反应设计成虚拟两步：第一步把 1 mol 反应物的所有化学键断裂成气态原子，每断一个键吸收其键能，共吸热 $\\sum E(\\text{反应物})$；第二步把气态原子重新组合成 1 mol 生成物，每成一个键放出其键能，共放热 $\\sum E(\\text{生成物})$。由盖斯定律，总焓变等于两步焓变的代数和，即 $\\Delta H=\\sum E(\\text{反应物})-\\sum E(\\text{生成物})$。用合成氨验证：$\\mathrm{N_2+3H_2=2NH_3}$，$\\Delta H=E(\\mathrm{N\\equiv N})+3E(\\mathrm{H-H})-6E(\\mathrm{N-H})=946+3\\times436-6\\times391=2254-2346=-92\\ \\mathrm{kJ\\cdot mol^{-1}}$，与实测 $-92.4\\ \\mathrm{kJ\\cdot mol^{-1}}$ 接近，说明式子方向与键数都没写错。",
+        "formulas": [
+          "\\Delta H = \\sum E(\\text{反应物}) - \\sum E(\\text{生成物})",
+          "\\mathrm{N_2+3H_2=2NH_3}:\\ \\Delta H = E(\\mathrm{N\\equiv N})+3E(\\mathrm{H-H})-6E(\\mathrm{N-H})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 方程式相减，$\\Delta H$ 却相加",
+        "claim": "已知 $\\Delta H_1=-393.5$、$\\Delta H_2=-283.0\\ \\mathrm{kJ\\cdot mol^{-1}}$ 的 $\\mathrm{C+O_2=CO_2}$ 与 $\\mathrm{CO+\\tfrac{1}{2}O_2=CO_2}$，则 $\\mathrm{C+\\tfrac{1}{2}O_2=CO}$ 的 $\\Delta H=\\Delta H_1+\\Delta H_2=-676.5\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+        "flaw": "错在运算不对应。要消掉 $\\mathrm{CO_2}$，目标式 = ① − ②，是一个减法运算，$\\Delta H$ 也必须相减；不能记住“相加”两个字就往里套。",
+        "example": "① − ②：左边 $\\mathrm{C(s)+O_2(g)-CO(g)-\\tfrac{1}{2}O_2(g)}$，右边 $\\mathrm{CO_2(g)-CO_2(g)}=0$，整理得 $\\mathrm{C(s)+\\tfrac{1}{2}O_2(g)=CO(g)}$；$\\Delta H=-393.5-(-283.0)=-110.5\\ \\mathrm{kJ\\cdot mol^{-1}}$。用常识自查：$-676.5$ 比 $\\mathrm{C}$ 完全燃烧放出的热还多，显然荒谬。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 键能式写成“成键减断键”",
+        "claim": "某反应中 $\\sum E(\\text{生成物})-\\sum E(\\text{反应物})=92\\ \\mathrm{kJ\\cdot mol^{-1}}$，所以 $\\Delta H=+92\\ \\mathrm{kJ\\cdot mol^{-1}}$，是吸热反应。",
+        "flaw": "错在符号方向。断键吸收能量使体系能量升高，成键放出能量使体系能量降低，所以 $\\Delta H=\\sum E(\\text{反应物})-\\sum E(\\text{生成物})$。两者之差为正说明生成物总键能更大、生成物更稳定，反应应当放热，$\\Delta H$ 应为负。",
+        "example": "以 $\\mathrm{N_2+3H_2=2NH_3}$ 为例：$\\sum E(\\text{反应物})=946+3\\times436=2254$，$\\sum E(\\text{生成物})=6\\times391=2346$（单位 $\\mathrm{kJ\\cdot mol^{-1}}$），故 $\\Delta H=2254-2346=-92\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）。按错误方向会算成 $+92\\ \\mathrm{kJ\\cdot mol^{-1}}$，与工业实测 $-92.4\\ \\mathrm{kJ\\cdot mol^{-1}}$ 符号相反。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 用盖斯定律求未知反应 $\\Delta H$ 的五步",
+        "steps": [
+          "写出目标方程式，标清每种物质的系数（含 $\\tfrac{1}{2}$ 这类分数）。",
+          "在已知方程式中挑出含目标物质的，逐个变形：目标里在左边且系数为 1 的，用已知式的正向或逆向把系数配成一致；反向则 $\\Delta H$ 变号，系数乘 $n$ 则 $\\Delta H$ 同乘 $n$。",
+          "把变形后的已知式相加，检查中间物是否消干净；没消干净就回去补系数或找别的方程式。",
+          "对各步 $\\Delta H$ 做完全相同的加减乘除，得到总 $\\Delta H$，单位与有效数字与原数据保持一致。",
+          "自查两件事：符号与“放热/吸热”是否自洽；数值是否落在合理区间（例如 $\\mathrm{C\\to CO}$ 的放热应小于 $\\mathrm{C\\to CO_2}$）。"
+        ],
+        "warning": "两个高频坑：① 系数缩放了而 $\\Delta H$ 忘了同步缩放（除以 2 的方程式，$\\Delta H$ 也要除以 2）；② 方程式反向而 $\\Delta H$ 忘记变号。另外，$\\mathrm{H_2O(g)}$ 与 $\\mathrm{H_2O(l)}$ 绝不能混用。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用键能估算 $\\Delta H$",
+        "prompt": "已知键能 $E(\\mathrm{N\\equiv N})=946$、$E(\\mathrm{H-H})=436$、$E(\\mathrm{N-H})=391$（单位 $\\mathrm{kJ\\cdot mol^{-1}}$）。估算 $\\mathrm{N_2(g)+3H_2(g)=2NH_3(g)}$ 的 $\\Delta H$。",
+        "steps": [
+          "数键：左边有 1 个 $\\mathrm{N\\equiv N}$ 和 3 个 $\\mathrm{H-H}$；右边 2 个 $\\mathrm{NH_3}$，每个含 3 个 $\\mathrm{N-H}$，共 6 个。",
+          "断键吸收：$\\sum E(\\text{反应物})=946+3\\times436=2254\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "成键放出：$\\sum E(\\text{生成物})=6\\times391=2346\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "$\\Delta H=2254-2346=-92\\ \\mathrm{kJ\\cdot mol^{-1}}$，为放热反应；与实测 $-92.4\\ \\mathrm{kJ\\cdot mol^{-1}}$ 的差异来自键能是平均值。"
+        ],
+        "answer": "$\\Delta H\\approx-92\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 盖斯定律叠加与系数缩放的符号陷阱",
+        "prompt": "已知：① $\\mathrm{N_2(g)+3H_2(g)=2NH_3(g)}\\ \\Delta H_1=-92.4\\ \\mathrm{kJ\\cdot mol^{-1}}$；② $\\mathrm{H_2(g)+\\tfrac{1}{2}O_2(g)=H_2O(g)}\\ \\Delta H_2=-241.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；③ $\\mathrm{H_2O(g)=H_2O(l)}\\ \\Delta H_3=-44.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。求 $\\mathrm{N_2(g)+6H_2(g)+\\tfrac{3}{2}O_2(g)=2NH_3(g)+3H_2O(l)}$ 的 $\\Delta H$，并说明把 ② 的系数乘 3 时 $\\Delta H$ 应如何处理。",
+        "steps": [
+          "目标式含 2 个 $\\mathrm{NH_3}$ 与 3 个 $\\mathrm{H_2O(l)}$，对应 ①、②、③ 的系数分别取 1、3、3。",
+          "把 ②、③ 各乘 3：$\\mathrm{3H_2(g)+\\tfrac{3}{2}O_2(g)=3H_2O(g)}$，$\\Delta H_2'=3\\times(-241.8)=-725.4\\ \\mathrm{kJ\\cdot mol^{-1}}$；$\\mathrm{3H_2O(g)=3H_2O(l)}$，$\\Delta H_3'=3\\times(-44.0)=-132.0\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "三式相加，$\\mathrm{3H_2O(g)}$ 消去，左边为 $\\mathrm{N_2+3H_2+3H_2+\\tfrac{3}{2}O_2}$ 即 $\\mathrm{N_2+6H_2+\\tfrac{3}{2}O_2}$，右边为 $\\mathrm{2NH_3+3H_2O(l)}$，与目标式完全一致。",
+          "$\\Delta H$ 同样相加：$\\Delta H=-92.4+(-725.4)+(-132.0)=-949.8\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）。",
+          "陷阱自查：若 ②、③ 的系数乘了 3 而 $\\Delta H$ 漏乘 3，会误得 $-92.4-241.8-44.0=-378.2\\ \\mathrm{kJ\\cdot mol^{-1}}$；方程式的每一步变形都必须同步作用于 $\\Delta H$。"
+        ],
+        "answer": "$\\Delta H=-949.8\\ \\mathrm{kJ\\cdot mol^{-1}}$；② 的系数乘 3 时，$\\Delta H_2$ 也必须乘 3。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-hess-law-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 键能估算 $\\Delta H$ 的符号方向与键数陷阱",
+        "level": "L3",
+        "prompt": "已知反应 $\\mathrm{N_2(g)+3H_2(g)=2NH_3(g)}\\ \\Delta H=-92.4\\ \\mathrm{kJ\\cdot mol^{-1}}$，键能 $E(\\mathrm{N\\equiv N})=946\\ \\mathrm{kJ\\cdot mol^{-1}}$、$E(\\mathrm{H-H})=436\\ \\mathrm{kJ\\cdot mol^{-1}}$，则 $E(\\mathrm{N-H})$ 约为",
+        "options": [
+          "$391\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+          "$360\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+          "$782\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+          "$1173\\ \\mathrm{kJ\\cdot mol^{-1}}$"
+        ],
+        "answer": [0],
+        "hint": "先写 $\\Delta H=\\sum E(\\text{反应物})-\\sum E(\\text{生成物})$，再想清楚 $2\\ \\mathrm{mol}\\ \\mathrm{NH_3}$ 一共有几个 $\\mathrm{N-H}$ 键。",
+        "steps": [
+          "断键吸收：$\\sum E(\\text{反应物})=E(\\mathrm{N\\equiv N})+3E(\\mathrm{H-H})=946+3\\times436=2254\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "成键放出：$2\\ \\mathrm{mol}\\ \\mathrm{NH_3}$ 共含 $2\\times3=6$ 个 $\\mathrm{N-H}$ 键，即 $6E(\\mathrm{N-H})$。",
+          "代入公式：$2254-6E(\\mathrm{N-H})=-92.4$，得 $6E(\\mathrm{N-H})=2346.4$，$E(\\mathrm{N-H})\\approx391\\ \\mathrm{kJ\\cdot mol^{-1}}$，A 对。",
+          "逐项排查：B 是把 $\\Delta H$ 的符号用反（$2254-6x=+92.4$ 解得 $x\\approx360$）；C 是只按 3 个 $\\mathrm{N-H}$ 计（$2346.4\\div3\\approx782$）；D 是只按 2 个 $\\mathrm{N-H}$ 计（$2346.4\\div2\\approx1173$）。"
+        ],
+        "conclusion": "选 A。键能式必须“断键吸 − 成键放”，$\\Delta H<0$ 代入时不能去掉负号；键数要按 $2\\ \\mathrm{mol}\\ \\mathrm{NH_3}\\times3$ 算成 6 个。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-reaction-rate",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-reaction-rate",
+    "title": "化学反应速率与影响因素 · 计量数之比、有效碰撞与活化能",
+    "chapter": "选必一 第2章 · 化学反应速率与影响因素",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "v(B) = \\dfrac{\\Delta c(B)}{\\Delta t} = \\dfrac{\\Delta n(B)}{V\\cdot \\Delta t}\\quad(\\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}})",
+      "mA+nB\\rightleftharpoons pC+qD:\\quad \\dfrac{v(A)}{m}=\\dfrac{v(B)}{n}=\\dfrac{v(C)}{p}=\\dfrac{v(D)}{q}",
+      "E_a(\\text{正})=E(\\text{过渡态})-E(\\text{反应物}),\\qquad E_a(\\text{逆})=E(\\text{过渡态})-E(\\text{生成物})",
+      "\\Delta H = E_a(\\text{正}) - E_a(\\text{逆})",
+      "1\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}} = \\dfrac{1}{60}\\ \\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}"
+    ],
+    "intuition": "把分子想成一群要“撞出火花”的小球：只有能量足够（翻过活化能这座山）、取向合适的碰撞才是有效碰撞。升温 = 让更多分子翻过山（活化分子百分数增大）；加催化剂 = 把山削低（改走一条 $E_a$ 更低的路径）；增大浓度或压缩体积 = 让单位时间单位体积里的碰撞次数变多。三条路最后都落到同一件事：单位时间、单位体积内的有效碰撞次数增多，速率变大。",
+    "boundaries": [
+      "由 $v=\\Delta c/\\Delta t$ 得到的是一段时间内的平均速率；要瞬时速率须用极限或图像切线。",
+      "固体与纯液体的浓度视为常数，不写进速率表达式，也不能用它们的浓度变化求 $v$；但固体的表面积仍会影响速率。",
+      "“速率之比 = 计量数之比”只在同一反应、同一时间段（或同一瞬间）、同一容器内成立，不能跨反应比较。",
+      "升温时 $v_{\\text{正}}$ 与 $v_{\\text{逆}}$ 都增大（增大倍数不同）；催化剂同等程度降低 $E_{a(\\text{正})}$ 与 $E_{a(\\text{逆})}$，不改变 $\\Delta H$，也不改变平衡位置。",
+      "容器体积变化会改变浓度：恒容充惰气浓度不变、速率不变；恒压充惰气体积增大、浓度减小、速率减小。"
+    ],
+    "commonMistakes": [
+      "把速率比写成与计量数成反比，如把 $v(\\mathrm{SO_2}):v(\\mathrm{O_2})$ 写成 $1:2$。",
+      "直接用物质的量变化求速率而不除以容器体积（$2\\ \\mathrm{L}$ 容器里 $\\Delta n$ 当成 $\\Delta c$）。",
+      "认为催化剂能提高平衡转化率或改变 $\\Delta H$。",
+      "认为升温只加快吸热方向的速率、放热方向速率减小。",
+      "时间单位不统一（秒与分钟混用），或答案漏写单位。"
+    ],
+    "prerequisites": ["chem-hess-law"],
+    "errorTags": ["chem.equilibrium"],
+    "example": {
+      "prompt": "在 $2\\ \\mathrm{L}$ 恒容密闭容器中发生反应 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$，$2\\ \\mathrm{min}$ 内 $\\mathrm{SO_2}$ 的物质的量由 $2.0\\ \\mathrm{mol}$ 减少到 $1.2\\ \\mathrm{mol}$。求这段时间内 $v(\\mathrm{SO_2})$、$v(\\mathrm{O_2})$、$v(\\mathrm{SO_3})$。",
+      "steps": [
+        "$\\Delta n(\\mathrm{SO_2})=2.0-1.2=0.8\\ \\mathrm{mol}$，换算为浓度变化：$\\Delta c(\\mathrm{SO_2})=\\dfrac{0.8\\ \\mathrm{mol}}{2\\ \\mathrm{L}}=0.4\\ \\mathrm{mol\\cdot L^{-1}}$。",
+        "$\\Delta t=2\\ \\mathrm{min}$，故 $v(\\mathrm{SO_2})=\\dfrac{0.4}{2}=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$。",
+        "按计量数之比 $2:1:2$：$v(\\mathrm{O_2})=\\dfrac{1}{2}v(\\mathrm{SO_2})=0.1\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，$v(\\mathrm{SO_3})=v(\\mathrm{SO_2})=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$。"
+      ],
+      "answer": "$v(\\mathrm{SO_2})=0.2$、$v(\\mathrm{O_2})=0.1$、$v(\\mathrm{SO_3})=0.2$，单位均为 $\\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 化学反应速率的表示",
+        "body": "通常用单位时间内反应物浓度的减少量或生成物浓度的增加量（均取正值）来表示化学反应速率：$v=\\Delta c/\\Delta t$，常用单位 $\\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}$ 或 $\\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$。同一反应的速率可以用不同物质表示，数值可以不同，但意义相同；固体和纯液体的浓度是常数，不参与表示。速率有平均速率与瞬时速率之分，中学阶段多用电解质溶液和气体体系的平均速率。",
+        "formulas": [
+          "v(B)=\\dfrac{\\Delta c(B)}{\\Delta t}=\\dfrac{\\Delta n(B)}{V\\cdot\\Delta t}",
+          "\\text{单位：}\\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}\\ (\\text{或}\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 有效碰撞理论与活化能",
+        "condition": "温度一定，反应在气体或溶液中按分子碰撞的方式进行。",
+        "conclusion": "分子必须碰撞才可能反应，但只有有效碰撞才能引发反应：碰撞分子需具有足够能量（不低于活化能 $E_a$）且取向合适。单位时间、单位体积内的有效碰撞次数越多，反应速率越大。$E_a$ 越小，活化分子百分数越大，速率越大。能量图上：$E_{a(\\text{正})}=E(\\text{过渡态})-E(\\text{反应物})$，$E_{a(\\text{逆})}=E(\\text{过渡态})-E(\\text{生成物})$，$\\Delta H=E_{a(\\text{正})}-E_{a(\\text{逆})}$。",
+        "proof": "速率正比于单位时间单位体积内的有效碰撞次数，而有效碰撞次数 = 总碰撞次数 × 有效碰撞分数。升温使分子能量分布曲线右移，曲线中超过 $E_a$ 的部分（活化分子百分数）显著增大，有效碰撞分数提高，故 $v$ 增大；增大浓度或压缩体积使单位体积内分子总数增多，总碰撞次数变多，故 $v$ 增大；催化剂改变反应途径、提供 $E_a$ 更低的路径，有效碰撞分数提高，故 $v$ 增大，但催化剂同等程度降低正逆两条路径的 $E_a$，起始与终了能级差不变，所以 $\\Delta H=E_{a(\\text{正})}-E_{a(\\text{逆})}$ 不变。放热反应的生成物能级低于反应物，故 $E_{a(\\text{正})}<E_{a(\\text{逆})}$，与 $\\Delta H<0$ 一致。",
+        "formulas": [
+          "E_{a(\\text{正})}=E(\\text{过渡态})-E(\\text{反应物}),\\ E_{a(\\text{逆})}=E(\\text{过渡态})-E(\\text{生成物})",
+          "\\Delta H=E_{a(\\text{正})}-E_{a(\\text{逆})}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 速率之比等于化学计量数之比",
+        "condition": "同一反应 $mA+nB\\rightleftharpoons pC+qD$ 中，取同一时间段（或同一瞬间）比较各物质的速率。",
+        "conclusion": "$v(A):v(B):v(C):v(D)=m:n:p:q$，等价地 $\\dfrac{v(A)}{m}=\\dfrac{v(B)}{n}=\\dfrac{v(C)}{p}=\\dfrac{v(D)}{q}$。已知一个速率即可按系数比换出其余三个；反之，各物质速率除以其系数后相等，也是判断已达平衡的一个标志。",
+        "proof": "设某时间段 $\\Delta t$ 内 A 消耗 $m\\xi\\ \\mathrm{mol}$（$\\xi$ 为反应进度），则由化学计量关系，B、C、D 的物质的量变化分别为 $n\\xi$、$p\\xi$、$q\\xi$（符号按左右统一）。在恒容容器中 $\\Delta c=\\Delta n/V$，故各物质浓度变化依次为 $m\\xi/V$、$n\\xi/V$、$p\\xi/V$、$q\\xi/V$，除以同一 $\\Delta t$ 后得 $v(A):v(B):v(C):v(D)=m:n:p:q$。前提是 $\\Delta t$ 取同一段、体积相同；跨反应或跨时间段比较，比例关系不成立。",
+        "formulas": [
+          "\\dfrac{v(A)}{m}=\\dfrac{v(B)}{n}=\\dfrac{v(C)}{p}=\\dfrac{v(D)}{q}",
+          "v(A)=\\dfrac{m}{n}\\,v(B)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 速率之比写成计量数的反比",
+        "claim": "在 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$ 中，$v(\\mathrm{SO_2}):v(\\mathrm{O_2})=1:2$。",
+        "flaw": "错在方向。计量数之比 $2:1$ 直接决定速率之比，$\\mathrm{SO_2}$ 消耗得比 $\\mathrm{O_2}$ 快一倍，比例应为 $2:1$ 而不是 $1:2$。",
+        "example": "若 $v(\\mathrm{O_2})=0.1\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，则 $v(\\mathrm{SO_2})=2\\times0.1=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，$v(\\mathrm{SO_3})=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$。用物质的量检验：$\\Delta n(\\mathrm{SO_2})=2\\Delta n(\\mathrm{O_2})$，比例关系与 $2:1$ 吻合。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 催化剂使转化率变大、升温只加快吸热方向",
+        "claim": "① 加入催化剂降低了正反应活化能，所以平衡正向移动、$\\mathrm{SO_2}$ 转化率变大；② 升高温度时，吸热方向的速率增大而放热方向的速率减小。",
+        "flaw": "两处都错。① 催化剂同等程度降低 $E_{a(\\text{正})}$ 与 $E_{a(\\text{逆})}$，正逆速率同倍数增大，$\\Delta H$ 与平衡常数均不变，平衡不移动，转化率不变；② 升温使活化分子百分数普遍增大，$v_{\\text{正}}$、$v_{\\text{逆}}$ 都增大，只是增大倍数不同（吸热方向增大得更多），因此平衡才向吸热方向移动。",
+        "example": "合成氨工业用铁触媒，只能缩短达到平衡所需时间；平衡时 $\\mathrm{NH_3}$ 的含量由温度、压强与投料比决定，与是否使用催化剂无关。同样，升温后 $v_{\\text{正}}$、$v_{\\text{逆}}$ 的数值都变大，图像上表现为两条速率曲线同时上移，而不是一升一降。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 求速率与判断影响因素的四步",
+        "steps": [
+          "先明确“谁、体积多大、多长时间”：把物质的量变化除以容器体积得浓度变化，把时间统一为 $\\mathrm{s}$ 或 $\\mathrm{min}$。",
+          "代入 $v=\\Delta c/\\Delta t$ 并写出单位；固体与纯液体不参与速率表示。",
+          "需要其他物质的速率时按计量数之比换算：$v(\\text{待求})=\\dfrac{\\text{待求系数}}{\\text{已知系数}}\\times v(\\text{已知})$。",
+          "判断影响因素时逐条对照：浓度（单位体积分子数）、压强（对气体而言看体积是否改变）、温度（$v_{\\text{正}}$、$v_{\\text{逆}}$ 都增大）、催化剂（降 $E_a$，$\\Delta H$ 不变）。"
+        ],
+        "warning": "两个高频丢分点：① 用物质的量代替浓度（$2\\ \\mathrm{L}$ 容器里 $\\Delta n=0.8\\ \\mathrm{mol}$ 直接当 $0.8\\ \\mathrm{mol\\cdot L^{-1}}$）；② 把“升温只加快吸热方向”“催化剂使平衡右移”当成正确说法。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由活化能能量图求 $E_a$ 与 $\\Delta H$，并比较催化剂的影响",
+        "prompt": "某反应的能量图（以反应物能量为零点）显示：反应物 0、过渡态（活化配合物）$150$、生成物 $60$，单位 $\\mathrm{kJ\\cdot mol^{-1}}$。求 $E_{a(\\text{正})}$、$E_{a(\\text{逆})}$ 与 $\\Delta H$，并说明使用催化剂后这三个量中哪个变、哪个不变。",
+        "steps": [
+          "$E_{a(\\text{正})}=E(\\text{过渡态})-E(\\text{反应物})=150-0=150\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "$E_{a(\\text{逆})}=E(\\text{过渡态})-E(\\text{生成物})=150-60=90\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
+          "$\\Delta H=E(\\text{生成物})-E(\\text{反应物})=60-0=+60\\ \\mathrm{kJ\\cdot mol^{-1}}$（吸热）；用 $\\Delta H=E_{a(\\text{正})}-E_{a(\\text{逆})}=150-90=+60$ 交叉验证，一致。",
+          "加催化剂只是改走一条过渡态能级更低的路径：若峰值降低 $40$，则 $E_{a(\\text{正})}=110$、$E_{a(\\text{逆})}=50$，两者同时变小；而反应物与生成物的能级没变，$\\Delta H$ 仍为 $+60\\ \\mathrm{kJ\\cdot mol^{-1}}$。"
+        ],
+        "answer": "$E_{a(\\text{正})}=150$、$E_{a(\\text{逆})}=90\\ \\mathrm{kJ\\cdot mol^{-1}}$，$\\Delta H=+60\\ \\mathrm{kJ\\cdot mol^{-1}}$（吸热）；催化剂使正逆活化能同时减小，$\\Delta H$ 不变。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-reaction-rate-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 速率计算、计量数之比与催化剂对活化能的影响",
+        "level": "L3",
+        "prompt": "一定温度下，向 $2\\ \\mathrm{L}$ 恒容密闭容器中充入 $\\mathrm{A(g)}$ 与 $\\mathrm{B(g)}$，发生反应 $\\mathrm{A(g)+3B(g)\\rightleftharpoons 2C(g)}$，起始 $c(\\mathrm{A})=1.0\\ \\mathrm{mol\\cdot L^{-1}}$。$2\\ \\mathrm{min}$ 后测得 $c(\\mathrm{A})=0.6\\ \\mathrm{mol\\cdot L^{-1}}$。下列说法正确的是",
+        "options": [
+          "$0\\sim2\\ \\mathrm{min}$ 内 $v(\\mathrm{A})=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$",
+          "$0\\sim2\\ \\mathrm{min}$ 内 $v(\\mathrm{B})=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$",
+          "$0\\sim2\\ \\mathrm{min}$ 内生成 $\\mathrm{C}$ 的物质的量为 $0.8\\ \\mathrm{mol}$",
+          "加入催化剂能降低正反应活化能，并使反应的 $\\Delta H$ 减小"
+        ],
+        "answer": [0],
+        "hint": "先求 $\\Delta c$、再除时间；换算其他物质时乘系数比；最后别忘了容器体积才能把浓度变化变成物质的量。",
+        "steps": [
+          "$\\Delta c(\\mathrm{A})=1.0-0.6=0.4\\ \\mathrm{mol\\cdot L^{-1}}$，$v(\\mathrm{A})=\\dfrac{0.4}{2}=0.2\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，A 对。",
+          "由计量数之比 $1:3:2$：$v(\\mathrm{B})=3v(\\mathrm{A})=0.6\\ \\mathrm{mol\\cdot L^{-1}\\cdot min^{-1}}$，B 错（错把 $\\mathrm{B}$ 与 $\\mathrm{A}$ 看成速率相同）。",
+          "$\\Delta c(\\mathrm{C})=2\\Delta c(\\mathrm{A})=0.8\\ \\mathrm{mol\\cdot L^{-1}}$，容器体积 $2\\ \\mathrm{L}$，故 $\\Delta n(\\mathrm{C})=0.8\\times2=1.6\\ \\mathrm{mol}$，C 错（错在把浓度变化直接当成物质的量）。",
+          "催化剂同等程度降低正、逆反应活化能，$\\Delta H=E_{a(\\text{正})}-E_{a(\\text{逆})}$ 不变，D 错。"
+        ],
+        "conclusion": "选 A。速率先除时间、再按计量数比换算，最后乘容器体积才能得到物质的量；催化剂只改活化能、不改 $\\Delta H$。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-balance-law",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-balance-law",
+    "title": "化学平衡常数与勒夏特列原理 · 三段式、浓度商 $Q$ 与多重平衡",
+    "chapter": "选必一 第2章 · 化学平衡常数与勒夏特列原理",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "K = \\dfrac{c^{p}(C)\\,c^{q}(D)}{c^{m}(A)\\,c^{n}(B)}\\quad(\\text{对 } mA(g)+nB(g)\\rightleftharpoons pC(g)+qD(g))",
+      "Q = \\dfrac{c^{p}(C)\\,c^{q}(D)}{c^{m}(A)\\,c^{n}(B)}\\Big|_{\\text{任意时刻}}",
+      "Q<K \\Rightarrow \\text{正向移动}；\\quad Q=K \\Rightarrow \\text{已达平衡}；\\quad Q>K \\Rightarrow \\text{逆向移动}",
+      "K_p = \\dfrac{p^{p}(C)\\,p^{q}(D)}{p^{m}(A)\\,p^{n}(B)}\\quad(\\text{用平衡分压代入})",
+      "K_{①+②}=K_1K_2,\\quad K_{①-②}=\\dfrac{K_1}{K_2},\\quad K(\\text{系数}\\times n)=K^{n},\\quad K(\\text{逆})=\\dfrac{1}{K}"
+    ],
+    "intuition": "$K$ 是这个反应的“脾气”：只由温度与反应本身（按写定的方程式）决定，与投料多少无关。$Q$ 是“此刻的快照”，与 $K$ 表达式形式一模一样，只是代入当前浓度（或分压）。两者一比就知道该往哪走：$Q$ 偏小说明产物的份额还不够，反应向正向走；$Q$ 偏大说明产物堆得太满，反应向逆向走。三段式负责算出平衡组成，$Q$ 与 $K$ 的比较负责判方向，这两把钥匙把天平这一章串起来。",
+    "boundaries": [
+      "$K$ 只随温度改变（对写定的方程式）；改浓度、改体积压强（等温）、加催化剂都不能改变 $K$。",
+      "固体与纯液体不写入 $K$ 的表达式，例如 $\\mathrm{C(s)+H_2O(g)\\rightleftharpoons CO(g)+H_2(g)}$ 中只有 $\\mathrm{H_2O}$、$\\mathrm{CO}$、$\\mathrm{H_2}$ 出现。",
+      "$K$ 用浓度（或分压）而不用物质的量；容器体积改变时务必先换成浓度再代入。",
+      "$K$ 的大小只说明反应的限度（进行程度），不能与速率快慢画等号：$K$ 很大但速率可能极慢。",
+      "勒夏特列原理说的是“向减弱这种改变的方向移动”，不是“把改变完全抵消”：恒容下增大反应物 A 的量，新平衡时 $c(A)$ 仍比原平衡大，只是 $\\alpha(A)$ 下降。",
+      "多重平衡叠加前必须先确认方程式能相加且中间物消去，再按相乘/相除/取倒数/取幂处理，$\\Delta H$ 同理。"
+    ],
+    "commonMistakes": [
+      "把固体、纯液体当成浓度写进 $K$ 的表达式。",
+      "用物质的量而不是浓度算 $K$（$2\\ \\mathrm{L}$ 容器直接代 $n$）。",
+      "由 $Q$ 判方向时分子分母颠倒，或误以为 $Q>K$ 就正向移动。",
+      "认为加压（或加催化剂）能使 $K$ 变大。",
+      "多重平衡叠加时把 $K$ 相加而不是相乘。"
+    ],
+    "prerequisites": ["chem-reaction-rate"],
+    "errorTags": ["chem.equilibrium"],
+    "example": {
+      "prompt": "恒温下，向 $1\\ \\mathrm{L}$ 密闭容器中充入 $\\mathrm{CO}$ 与 $\\mathrm{H_2O(g)}$ 各 $1.0\\ \\mathrm{mol}$，发生反应 $\\mathrm{CO(g)+H_2O(g)\\rightleftharpoons CO_2(g)+H_2(g)}$。平衡时测得 $c(\\mathrm{CO_2})=0.6\\ \\mathrm{mol\\cdot L^{-1}}$。求该温度下的 $K$ 与 $\\mathrm{CO}$ 的平衡转化率。",
+      "steps": [
+        "三段式（$\\mathrm{mol\\cdot L^{-1}}$，容器 $1\\ \\mathrm{L}$ 故数值同物质的量）：$\\mathrm{CO}$ 起始 $1.0$、变化 $-0.6$、平衡 $0.4$；$\\mathrm{H_2O}$ 起始 $1.0$、变化 $-0.6$、平衡 $0.4$；$\\mathrm{CO_2}$ 与 $\\mathrm{H_2}$ 起始 $0$、变化 $+0.6$、平衡 $0.6$。",
+        "$K=\\dfrac{c(\\mathrm{CO_2})\\,c(\\mathrm{H_2})}{c(\\mathrm{CO})\\,c(\\mathrm{H_2O})}=\\dfrac{0.6\\times0.6}{0.4\\times0.4}=\\dfrac{0.36}{0.16}=2.25$。",
+        "$\\mathrm{CO}$ 的转化率 $\\alpha=\\dfrac{0.6}{1.0}\\times100\\%=60\\%$。"
+      ],
+      "answer": "$K=2.25$；$\\mathrm{CO}$ 的平衡转化率为 $60\\%$。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 化学平衡状态与平衡常数 $K$",
+        "body": "在一定条件下的可逆反应中，正、逆反应速率相等，反应物与生成物的浓度（或百分含量）不再随时间变化，这时反应达到化学平衡状态；它是动态平衡，$v_{\\text{正}}=v_{\\text{逆}}\\neq0$。一定温度下，达平衡时各组分平衡浓度（或分压）之间的关系是一个常数：对 $mA(g)+nB(g)\\rightleftharpoons pC(g)+qD(g)$，$K=\\dfrac{c^{p}(C)c^{q}(D)}{c^{m}(A)c^{n}(B)}$。$K$ 的数值越大，说明该温度下反应进行得越彻底。",
+        "formulas": [
+          "K=\\dfrac{c^{p}(C)\\,c^{q}(D)}{c^{m}(A)\\,c^{n}(B)}",
+          "\\text{平衡判据：}v_{\\text{正}}=v_{\\text{逆}},\\ \\text{各组分浓度不再变化}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 勒夏特列原理（平衡移动方向的判断）",
+        "condition": "已达平衡的可逆反应，只改变影响平衡的一个条件（浓度、压强、温度）。",
+        "conclusion": "① 增大反应物浓度或减小生成物浓度，平衡正向移动；② 增大压强（缩小体积），平衡向气体分子数减少的方向移动，$\\Delta n(\\text{gas})=0$ 时不移动；③ 升高温度，平衡向吸热方向移动；④ 使用催化剂，平衡不移动，只缩短达到平衡的时间。概括为勒夏特列原理：改变影响平衡的一个条件，平衡就向能减弱这种改变的方向移动。",
+        "proof": "浓度与压强都可用 $K$ 推导。等温下增大 $c(A)$，此刻 $Q=\\dfrac{c^{p}(C)c^{q}(D)}{c^{m}(A)c^{n}(B)}$ 的分母变大，$Q<K$，故反应正向进行、生成物增多，直到 $Q$ 重新等于 $K$——这正好“减弱”了 A 浓度增大的改变。压强方面：若 $\\Delta n(\\text{gas})=(p+q)-(m+n)<0$，等温压缩使各浓度同乘 $k>1$，则 $Q'=Q\\cdot k^{\\Delta n(\\text{gas})}$，因 $\\Delta n(\\text{gas})<0$ 得 $k^{\\Delta n(\\text{gas})}<1$，故 $Q'<K$，平衡正向移动；$\\Delta n(\\text{gas})=0$ 时 $Q'=Q=K$，不移动。温度的影响体现在 $K$ 本身：实验测得放热反应升温 $K$ 减小，此刻 $Q$ 未来得及变而 $Q>K$，故平衡逆向移动。催化剂同等程度降低正逆活化能，既不改变 $K$ 也不改变 $Q$，故不移动。",
+        "formulas": [
+          "Q' = Q\\cdot k^{\\Delta n(\\text{gas})}\\quad(k=\\text{各组分浓度同乘的倍数})",
+          "\\text{升温：}K(\\text{放热反应})\\downarrow\\ \\Rightarrow\\ \\text{逆向移动}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 浓度商 $Q$ 判方向与多重平衡的 $K$ 运算",
+        "condition": "同一温度下、对写定的可逆反应；多重平衡中目标方程式可由已知方程式线性组合得到。",
+        "conclusion": "① $Q$ 与 $K$ 的表达式形式完全相同，只是 $Q$ 代入任意时刻的浓度（或分压）：$Q<K$ 正向移动，$Q=K$ 平衡，$Q>K$ 逆向移动。② 平衡时令 $Q=K$，配三段式即可解出平衡组成。③ 多重平衡：方程式相加 $\\Rightarrow K$ 相乘；相减 $\\Rightarrow K$ 相除；反向 $\\Rightarrow K$ 取倒数；系数乘 $n\\Rightarrow K$ 变为 $K^{n}$；$\\Delta H$ 做同样的运算。",
+        "proof": "① 由定义，$K$ 就是 $Q$ 在平衡时的取值。在温度与体积不变、只靠反应推进改变浓度的条件下，反应正向进行会使 $Q$ 变大（分子增大、分母减小）、逆向会使 $Q$ 变小，而体系只在 $Q=K$ 时停止变化，因此 $Q$ 与 $K$ 的大小关系直接确定移动方向。② 因为等温下 $K$ 是常数，平衡时必须满足“代入的 $Q$”等于 $K$，这个方程配合三段式给出的浓度表达式，即可解出反应进度。③ 设反应 ①、② 的平衡常数为 $K_1$、$K_2$。若 $③=①+②$，则 $Q_3=Q_1\\cdot Q_2$（浓度指数相加），平衡时 $K_3=K_1K_2$；若 $③=①-②$，指数相减，得 $K_3=K_1/K_2$；方程反向即把分母分子对调，故 $K$ 取倒数；系数乘 $n$ 使每个浓度指数乘 $n$，故 $K$ 变为 $K^{n}$。",
+        "formulas": [
+          "Q<K\\ \\text{正向}；\\ Q=K\\ \\text{平衡}；\\ Q>K\\ \\text{逆向}",
+          "K_{①+②}=K_1K_2,\\quad K_{①-②}=\\dfrac{K_1}{K_2},\\quad K(n\\text{ 倍系数})=K^{n}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · $Q>K$ 却说成正向移动",
+        "claim": "某时刻算得 $Q=4$，而该温度下 $K=2.25$。因为 $Q>K$ 表示产物“份额大”，所以反应正向移动。",
+        "flaw": "错在方向。$Q>K$ 说明此刻产物的相对份额已经超过平衡时的水平，体系必须消耗产物、补回反应物才能回到 $Q=K$，因此是逆向移动（$v_{\\text{逆}}>v_{\\text{正}}$）；只有 $Q<K$ 才是正向移动。",
+        "example": "对 $\\mathrm{CO(g)+H_2O(g)\\rightleftharpoons CO_2(g)+H_2(g)}$，$K=2.25$。某时刻测得 $c(\\mathrm{CO})=c(\\mathrm{H_2O})=0.20$、$c(\\mathrm{CO_2})=c(\\mathrm{H_2})=0.40\\ \\mathrm{mol\\cdot L^{-1}}$，则 $Q=\\dfrac{0.40\\times0.40}{0.20\\times0.20}=4>2.25$，反应逆向进行，$\\mathrm{CO_2}$ 与 $\\mathrm{H_2}$ 被消耗、$\\mathrm{CO}$ 与 $\\mathrm{H_2O}$ 增多。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 等温压缩体积使 $K$ 变大",
+        "claim": "对 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$，恒温下把容器体积压缩为原来的一半，压强增大，$K$ 变大，平衡正向移动。",
+        "flaw": "$K$ 只随温度改变，等温压缩不改变 $K$；真正变化的是 $Q$——各物质浓度同乘 $k$，$Q$ 按 $Q'=Q\\cdot k^{\\Delta n(\\text{gas})}$ 变化，由 $Q'$ 与 $K$ 的大小关系来决定移动方向。",
+        "example": "该反应 $\\Delta n(\\text{gas})=2-3=-1$。压缩使浓度乘 $k=2$，则 $Q'=K\\cdot2^{-1}=\\dfrac{K}{2}<K$，故平衡正向移动；但 $K$ 本身仍是原温度下的数值，一点没变。若温度为另一值，$K$ 会变，但那是温度造成的，与压缩无关。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 三段式列算五步",
+        "steps": [
+          "写出配平的方程式，标出固体与纯液体（它们不进 $K$ 的表达式，但可作三段式的参考）。",
+          "列三行：起始（已知浓度，或物质的量并注明容器体积）、变化（设为 $x$，按计量数之比写）、平衡（起始 ± 变化）。",
+          "把平衡行的浓度表达式代入 $K$ 的表达式（指数就是计量数），列出方程；若题给分压则用 $K_p$。",
+          "解方程并取合理根：浓度必须为正，变化量不得超过起始量。",
+          "回代检验（所求浓度代回是否满足 $Q=K$），再按需计算 $\\alpha=\\dfrac{\\text{变化量}}{\\text{起始量}}\\times100\\%$。"
+        ],
+        "warning": "① 三段式的数值必须是浓度（$\\mathrm{mol\\cdot L^{-1}}$），或写清物质的量同时配上容器体积；直接把物质的量代进 $K$ 是最常见的错。② 变化量之比必须等于计量数之比，符号要统一。③ 判方向题一定先算 $Q$ 再比 $K$，不要凭“产物多/少”的直觉下结论。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用 $Q$ 判方向 + 多重平衡的 $K$ 换算",
+        "prompt": "已知某温度下：① $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$，$K_1=1.0\\times10^{4}$；求 ② $\\mathrm{SO_3(g)\\rightleftharpoons SO_2(g)+\\tfrac{1}{2}O_2(g)}$ 的 $K_2$。若在恒容容器某时刻测得 $c(\\mathrm{SO_2})=0.20$、$c(\\mathrm{O_2})=0.10$、$c(\\mathrm{SO_3})=0.40\\ \\mathrm{mol\\cdot L^{-1}}$，判断此刻反应 ① 向哪个方向进行。",
+        "steps": [
+          "比较方程式：反应 ② 是反应 ① 先反向、再把系数乘 $\\tfrac{1}{2}$，即 $②=-(\\tfrac{1}{2})\\times①$。",
+          "反向 $K$ 取倒数、系数乘 $\\tfrac{1}{2}$ 再开平方：$K_2=\\left(\\dfrac{1}{K_1}\\right)^{1/2}=\\left(\\dfrac{1}{1.0\\times10^{4}}\\right)^{1/2}=1.0\\times10^{-2}$。",
+          "对反应 ① 算浓度商：$Q_1=\\dfrac{c^{2}(\\mathrm{SO_3})}{c^{2}(\\mathrm{SO_2})\\cdot c(\\mathrm{O_2})}=\\dfrac{0.40^{2}}{0.20^{2}\\times0.10}=\\dfrac{0.16}{0.004}=40$。",
+          "$Q_1=40<K_1=1.0\\times10^{4}$，故此刻反应 ① 正向进行（$v_{\\text{正}}>v_{\\text{逆}}$）。"
+        ],
+        "answer": "$K_2=1.0\\times10^{-2}$；此刻反应 ① 正向进行（$Q_1=40<K_1$）。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-balance-law-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 三段式求 $K$、$Q$ 判方向与 $K$ 只随温度改变",
+        "level": "L3",
+        "prompt": "恒温下，向 $1\\ \\mathrm{L}$ 密闭容器中充入 $\\mathrm{CO}$ 与 $\\mathrm{H_2O(g)}$ 各 $1.0\\ \\mathrm{mol}$，发生反应 $\\mathrm{CO(g)+H_2O(g)\\rightleftharpoons CO_2(g)+H_2(g)}\\ K=2.25$。下列说法正确的是",
+        "options": [
+          "平衡时 $c(\\mathrm{CO_2})=0.6\\ \\mathrm{mol\\cdot L^{-1}}$",
+          "该温度下再充入 $1.0\\ \\mathrm{mol}\\ \\mathrm{CO}$ 后重新达到平衡，$K$ 变大",
+          "若某时刻测得 $c(\\mathrm{CO})=c(\\mathrm{H_2O})=0.20$、$c(\\mathrm{CO_2})=c(\\mathrm{H_2})=0.20\\ \\mathrm{mol\\cdot L^{-1}}$，则反应逆向进行",
+          "恒温下把体积压缩到 $0.5\\ \\mathrm{L}$，平衡正向移动且 $K$ 变为原来的 4 倍"
+        ],
+        "answer": [0],
+        "hint": "用三段式解出 $x$ 后再算 $K$；判方向先算 $Q$ 与 $K$ 比；$K$ 只随温度变。",
+        "steps": [
+          "三段式（$1\\ \\mathrm{L}$）：设 $\\mathrm{CO_2}$ 平衡浓度为 $x$，则 $c(\\mathrm{CO})=c(\\mathrm{H_2O})=1.0-x$，$c(\\mathrm{H_2})=x$。由 $K=\\dfrac{x\\cdot x}{(1.0-x)^{2}}=2.25$ 得 $\\dfrac{x}{1.0-x}=1.5$，解得 $x=0.6\\ \\mathrm{mol\\cdot L^{-1}}$，A 对。",
+          "B 错：$K$ 只随温度改变，同温度下再充入 $\\mathrm{CO}$ 只改变 $Q$ 与平衡组成，$K$ 仍为 $2.25$。",
+          "C 错：此时 $Q=\\dfrac{0.20\\times0.20}{0.20\\times0.20}=1<2.25$，应为正向进行。",
+          "D 错：该反应 $\\Delta n(\\text{gas})=1+1-1-1=0$，压缩体积各浓度同倍数增大而 $Q$ 不变（$Q=K$），平衡不移动；$K$ 也不变（等温）。"
+        ],
+        "conclusion": "选 A。三段式解出 $x=0.6$ 是基础；判方向一律先算 $Q$ 再比 $K$；$K$ 只随温度改变，加压、加料、加催化剂都不改 $K$。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-balance-graph",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-balance-graph",
+    "title": "平衡图像与转化率分析 · 先拐先平数值大、定一议二与恒压恒容加气",
+    "chapter": "选必一 第2章 · 化学平衡图像与转化率",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{先拐先平数值大：先折平的曲线其 } T\\ (\\text{或 } p)\\ \\text{更大（速率更大）}",
+      "\\alpha(A)=\\dfrac{n_{\\text{已变化}}(A)}{n_{\\text{起始}}(A)}\\times100\\%",
+      "\\text{恒温恒容充惰气：各 } c\\ \\text{不变}\\Rightarrow\\text{不移动}；\\quad \\text{恒温恒压充惰气：}V\\uparrow\\Rightarrow\\text{按减压处理}",
+      "\\Delta n(\\text{gas})<0\\ \\text{的反应：恒温加压}\\Rightarrow\\text{正向移动},\\ \\alpha\\uparrow",
+      "\\text{恒容再充入一种反应物：该反应物}\\ \\alpha\\downarrow,\\ \\text{另一反应物}\\ \\alpha\\uparrow"
+    ],
+    "intuition": "读平衡图像像读病历：先看坐标轴（横轴是时间还是温度？纵轴是速率、浓度还是体积分数？），再看标签（哪条曲线温度高）。三条经验：① 先拐先平数值大——最快折平的那条反应最快，说明它温度更高或压强更大；② 定一议二——有多条曲线时先固定一个条件，再讨论另一个变量；③ 拐点才是刚达平衡的时刻，拐点之后的平台高度才是平衡值。加气题则要先分清容器：恒容只是加料，恒压还带来体积膨胀。",
+    "boundaries": [
+      "“先拐先平数值大”只在温度、压强引起速率差异时使用；催化剂也会使曲线先拐，但平衡值不变，不能据此说转化率变大。",
+      "恒容充惰气：各反应物、生成物的浓度与分压都不变，平衡不移动；恒压充惰气：体积增大、浓度同比例减小，按减压处理（$\\Delta n(\\text{gas})=0$ 时仍不移动）。",
+      "比较转化率必须保证起始条件可比：恒容与恒压容器、投料比不同时不能直接比高低。",
+      "把拐点处的量当成平衡量是常见错误：拐点只是刚达平衡（$v_{\\text{正}}=v_{\\text{逆}}$），曲线水平后的值才稳定不变。",
+      "速率—时间图中，$v_{\\text{正}}$、$v_{\\text{逆}}$ 突然同等程度增大对应催化剂（或 $\\Delta n(\\text{gas})=0$ 时的加压）；只有一方突增则对应浓度改变或 $\\Delta n(\\text{gas})\\neq0$ 时的加压。"
+    ],
+    "commonMistakes": [
+      "把“先拐先平”直接理解成“平衡值更大”。",
+      "恒容充入惰气后认为压强增大、平衡正向移动。",
+      "恒容下再充入一种反应物，认为该反应物的转化率增大（实际下降）。",
+      "比较不同曲线的平衡值时不看温度/压强标签，凭曲线高低乱判。",
+      "把浓度—时间图中的曲线交点当作平衡（应看水平段）。"
+    ],
+    "prerequisites": ["chem-balance-law"],
+    "errorTags": ["chem.equilibrium"],
+    "example": {
+      "prompt": "恒温下，在密闭容器中进行反应 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$，达平衡后分别操作：① 恒容下充入 $\\mathrm{He}$；② 恒压下充入 $\\mathrm{He}$。判断两种操作下平衡是否移动、若移动向哪边。",
+      "steps": [
+        "先算气体分子数变化：$\\Delta n(\\text{gas})=2-(2+1)=-1<0$，即正反应使气体分子数减少。",
+        "① 恒容充 $\\mathrm{He}$：容器体积不变，$\\mathrm{SO_2}$、$\\mathrm{O_2}$、$\\mathrm{SO_3}$ 的浓度与分压都不变，$Q$ 不变且仍等于 $K$，故平衡不移动（总压增大只是惰气贡献的）。",
+        "② 恒压充 $\\mathrm{He}$：为保持压强不变，容器体积必然增大，三种气体的浓度同乘 $k<1$，相当于减压。由 $Q'=Q\\cdot k^{\\Delta n(\\text{gas})}=K\\cdot k^{-1}>K$，故平衡逆向移动。",
+        "结论：② 中平衡向气体分子数增多的方向（逆向）移动，$\\mathrm{SO_2}$ 的转化率减小。"
+      ],
+      "answer": "① 不移动；② 逆向移动（相当于减压，向气体分子数增多的方向移动）。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 化学平衡图像的类型与读图要素",
+        "body": "平衡图像把速率、浓度、转化率或体积分数与时间、温度、压强画成曲线，常见四类：① 速率—时间图（$v-t$），看正逆速率如何变化、何时相等；② 浓度（或物质的量）—时间图（$c-t$），看各组分如何趋于水平；③ 转化率或体积分数—温度（压强）图，曲线上的平台值就是该条件下的平衡值；④ 含量—时间图。读图三要素：坐标轴的含义与单位、曲线的特殊点（起点、交点、拐点、平台）、曲线的条件标签（温度、压强、催化剂）。拐点对应刚达到平衡的时刻，此后浓度不再变化，曲线水平。",
+        "formulas": [
+          "\\alpha(A)=\\dfrac{\\Delta n(A)}{n_0(A)}\\times100\\%",
+          "\\text{拐点：刚达平衡}(v_{\\text{正}}=v_{\\text{逆}})；\\text{水平段高度：平衡值}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "规律 · 先拐先平数值大与定一议二",
+        "condition": "同一可逆反应、起始投料相同，在不同温度或压强下测得的一组曲线。",
+        "conclusion": "① 先拐先平数值大：几条曲线中先出现拐点、先进入水平平台的那条，其反应速率最大，对应温度更高或压强更大（或使用了催化剂）。② 定一议二：多条曲线并存时，先固定一个条件不变，再比较另一个变量——例如两条曲线的压强标签相同时，就只由“谁先拐”定 $T$ 高低、由“谁平台高”定升温对平衡的影响。③ 平台高度差反映平衡值相对大小，可结合 $\\Delta H$ 符号或 $\\Delta n(\\text{gas})$ 符号反推吸放热与气体分子数变化。",
+        "proof": "① 反应速率越大，达到平衡所需时间越短，曲线越早折平；升温、增压、加催化剂都能提高单位时间单位体积内的有效碰撞次数，故“先拐”对应 $T$、$p$ 更大（或用了催化剂）。② 因此讨论前必须固定条件：若两条曲线只差温度标签（压强、投料相同），则由“谁先拐”定 $T$ 的高低，再由“谁的平台高”定升温使平衡向哪边移，最后用“升温平衡向吸热方向移动”定出 $\\Delta H$ 符号。③ 举例：$\\mathrm{2SO_2+O_2\\rightleftharpoons 2SO_3}$（$\\Delta H<0$，$\\Delta n(\\text{gas})=-1$）。若曲线 Ⅰ 比 Ⅱ 先折平但平台更低，则由①知 $T_Ⅰ>T_Ⅱ$，由②知升温使生成物减少，平衡逆向，故正反应放热，$\\Delta H<0$，与题设一致；若曲线 Ⅰ 先折平且平台更高，则应判为正反应吸热。",
+        "formulas": [
+          "t_{\\text{平衡}}(Ⅰ)<t_{\\text{平衡}}(Ⅱ)\\ \\Rightarrow\\ T_Ⅰ>T_Ⅱ\\ (\\text{或 }p_Ⅰ>p_Ⅱ)",
+          "\\text{平台高度}\\Rightarrow\\text{平衡值}\\Rightarrow\\text{结合 }\\Delta H\\ \\text{或}\\ \\Delta n(\\text{gas})\\ \\text{反推}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 恒压/恒容充气对平衡与转化率的影响",
+        "condition": "已达平衡的 $aA(g)+bB(g)\\rightleftharpoons cC(g)+dD(g)$，记 $\\Delta n(\\text{gas})=(c+d)-(a+b)$。",
+        "conclusion": "① 恒温恒容充入无关惰气：各物质浓度与分压都不变，平衡不移动，转化率不变。② 恒温恒压充入惰气：体积增大、各浓度同倍数减小，等效减压；$\\Delta n(\\text{gas})<0$ 时逆向移动，$\\Delta n(\\text{gas})>0$ 时正向移动，$\\Delta n(\\text{gas})=0$ 时不动。③ 恒容下单独再充入一种反应物（如 A）：平衡正向移动，但 $\\alpha(A)$ 反而降低，另一反应物 $\\alpha(B)$ 升高。④ 恒温恒压下再充入一种反应物：体积随总物质的量增大，等效稀释减压，$\\Delta n(\\text{gas})\\neq0$ 时平衡逆向移动，该反应物的转化率降低。",
+        "proof": "设体积变化使各物质浓度同乘 $k$，则 $Q'=Q\\cdot k^{(c+d)-(a+b)}=Q\\cdot k^{\\Delta n(\\text{gas})}$。压缩（$k>1$）时若 $\\Delta n(\\text{gas})<0$，则 $Q'<Q=K$，平衡正向；膨胀（$k<1$）时 $Q'>K$，平衡逆向。恒容充惰气 $k=1$，$Q'=Q=K$，不移动。恒压充惰气时各物质的物质的量没变而体积增大，$k<1$，故结论同“膨胀”。恒容下单独再充入 A：可把这一操作虚拟地拆成“先把容器按比例扩大、再加入一份 A，最后压缩回原体积”——压缩这一步使平衡向气体分子数减少的方向移动，等效于加压；但 A 的起始量本身增加了，由 $\\alpha(A)=\\Delta n(A)/n_0(A)$，$\\Delta n(A)$ 虽增大，$n_0(A)$ 增大得更多，所以 $\\alpha(A)$ 下降；而 B 被“拉动”消耗得更多，$\\alpha(B)$ 升高。一个可复核的算例：反应 $\\mathrm{2SO_2+O_2\\rightleftharpoons 2SO_3}$，取该温度下 $K\\approx1.6$、$1\\ \\mathrm{L}$ 恒容容器。起始 $2\\ \\mathrm{mol}\\ \\mathrm{SO_2}$ 与 $2\\ \\mathrm{mol}\\ \\mathrm{O_2}$，设生成 $x\\ \\mathrm{mol}\\ \\mathrm{SO_3}$，由 $\\dfrac{x^{2}}{(2-x)^{2}(2-x/2)}=1.6$ 解得 $x\\approx1.20$，故 $\\alpha(\\mathrm{SO_2})\\approx\\dfrac{1.20}{2}=60\\%$，$\\alpha(\\mathrm{O_2})=\\dfrac{1.20/2}{2}=30\\%$。同温度下恒容再充入 $2\\ \\mathrm{mol}\\ \\mathrm{SO_2}$（起始 $4\\ \\mathrm{mol}\\ \\mathrm{SO_2}$ 与 $2\\ \\mathrm{mol}\\ \\mathrm{O_2}$），同法解 $\\dfrac{y^{2}}{(4-y)^{2}(2-y/2)}=1.6$ 得 $y\\approx2.19$，于是 $\\alpha(\\mathrm{SO_2})=\\dfrac{2.19}{4}\\approx55\\%$（下降），而 $\\alpha(\\mathrm{O_2})=\\dfrac{2.19/2}{2}\\approx55\\%$（由 $30\\%$ 上升）。",
+        "formulas": [
+          "Q'=Q\\cdot k^{\\Delta n(\\text{gas})},\\quad k=\\dfrac{V_{\\text{原}}}{V_{\\text{新}}}",
+          "\\text{恒容再加反应物：}\\alpha(\\text{该物质})\\downarrow,\\ \\alpha(\\text{另一物质})\\uparrow"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 先拐的那条曲线平衡值一定更大",
+        "claim": "同一反应的两条 $\\alpha-t$ 曲线中，先达到平衡（先折平）的那条曲线，平衡时的转化率 $\\alpha$ 一定更大。",
+        "flaw": "“先拐”只说明该条件下速率大（$T$ 或 $p$ 更大），与平衡值高低没有必然联系。若正反应放热，升温虽使曲线先折平，平衡却逆向移动，平台反而更低——两者必须分别读取，不能互相代替。",
+        "example": "对 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}\\ \\Delta H<0$，曲线 Ⅰ（$T_1$）比曲线 Ⅱ（$T_2$）先折平，但 $T_1$ 下 $\\mathrm{SO_3}$ 的体积分数更小：由先拐得 $T_1>T_2$，由平台更低得升温平衡逆向，二者结合才判出正反应放热。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 恒容充惰气“压强增大所以正向移动”",
+        "claim": "恒温恒容下向已达平衡的 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}$ 中充入 $\\mathrm{Ar}$，容器内压强增大，平衡正向移动。",
+        "flaw": "恒容充入无关气体只是增大了总压，各反应物、生成物的浓度与分压都没变，$Q$ 仍等于 $K$，平衡不移动。勒夏特列原理里的“增大压强”必须是通过压缩体积或加入参与反应的气体实现的。",
+        "example": "要让平衡移动，正确的做法是：恒压充 $\\mathrm{Ar}$（体积增大、分压下降 $\\Rightarrow$ 逆向移动），或恒容下按原比例增大反应物的浓度（等效加压 $\\Rightarrow$ 正向移动）。三种操作结果不同，判据始终是 $Q$ 与 $K$ 的比较，而不是“总压变大”这句话。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 平衡图像与加气题四步",
+        "steps": [
+          "定坐标轴与标签：横轴、纵轴各是什么；每条曲线的 $T$ 或 $p$ 标签是否标明，谁高谁低。",
+          "找拐点与平台：拐点是刚达平衡（$v_{\\text{正}}=v_{\\text{逆}}$），平台高度是平衡值；先拐的曲线说明速率大、$T$ 或 $p$ 数值大。",
+          "定一议二：先固定一个条件，再用另一个条件解释平台高低——升温平衡向吸热方向、加压平衡向气体分子数减少方向，据此反推 $\\Delta H$ 或 $\\Delta n(\\text{gas})$ 的符号。",
+          "加气题先问“恒容还是恒压、充的是惰气还是反应物”：恒容充惰气不移动；恒压充惰气按减压；恒容再充反应物按等效加压，注意该物质自身转化率下降。"
+        ],
+        "warning": "两个高频坑：① 把“先拐先平”当成“平衡值更大”；② 恒容充惰气误判为加压正向移动。另外，催化剂也能使曲线先拐但平衡值不变，图中若没有“催化剂”字样就按 $T$ 或 $p$ 处理。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 定一议二：由图像判断温度高低与吸放热",
+        "prompt": "某恒压容器中发生反应 $a\\mathrm{A(g)}+b\\mathrm{B(g)}\\rightleftharpoons c\\mathrm{C(g)}$，起始投料相同。测得不同温度下 $\\mathrm{B}$ 的转化率 $\\alpha(\\mathrm{B})$ 随时间 $t$ 的变化：曲线 Ⅰ（$T_1$）先出现拐点并折平，平衡时 $\\alpha(\\mathrm{B})=0.40$；曲线 Ⅱ（$T_2$）后折平，平衡时 $\\alpha(\\mathrm{B})=0.55$。判断 $T_1$ 与 $T_2$ 的大小，并说明该正反应是吸热还是放热。",
+        "steps": [
+          "先拐先平数值大：曲线 Ⅰ 先折平，说明 $T_1$ 条件下速率更大，故 $T_1>T_2$。",
+          "定一议二：两条曲线投料相同、同为恒压、只有温度不同，因此可以只就温度讨论——从 $T_2$ 升到 $T_1$ 时 $\\alpha(\\mathrm{B})$ 由 $0.55$ 降到 $0.40$，即升温使平衡逆向移动。",
+          "升温平衡向吸热方向移动，现在逆向移动，说明逆向吸热、正向放热，故 $\\Delta H<0$。",
+          "自查：如果曲线 Ⅰ 折平后平台更高（$\\alpha$ 更大），则应判正反应吸热——所以必须同时用“谁先拐”和“谁平台高”两条信息，少一条都可能判反。"
+        ],
+        "answer": "$T_1>T_2$；该正反应为放热反应（$\\Delta H<0$）。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-balance-graph-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 恒压恒容充惰气与恒容加反应物对转化率的影响",
+        "level": "L3",
+        "prompt": "一定温度下，在恒容密闭容器中进行反应 $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons 2SO_3(g)}\\ \\Delta H<0$，达到平衡。下列说法正确的是",
+        "options": [
+          "恒温恒容下再充入 $1\\ \\mathrm{mol}\\ \\mathrm{O_2}$，$\\mathrm{SO_2}$ 的转化率增大",
+          "恒温恒容下充入 $1\\ \\mathrm{mol}\\ \\mathrm{Ar}$，容器内压强增大，平衡正向移动",
+          "恒温恒压下充入 $1\\ \\mathrm{mol}\\ \\mathrm{Ar}$，$\\mathrm{SO_3}$ 的体积分数增大",
+          "升高温度，$v_{\\text{正}}$、$v_{\\text{逆}}$ 都增大，$\\mathrm{SO_3}$ 的体积分数增大"
+        ],
+        "answer": [0],
+        "hint": "逐个选项先问“容器是恒容还是恒压”“充进去的是反应物还是惰气”，最后一项单独用升温对放热反应的影响判断。",
+        "steps": [
+          "A：恒容下增加一种反应物 $\\mathrm{O_2}$ 的量，平衡正向移动，$\\mathrm{SO_2}$ 被消耗得更多，$\\alpha(\\mathrm{SO_2})$ 增大（$\\mathrm{O_2}$ 自身的转化率则下降），A 对。",
+          "B：恒容充 $\\mathrm{Ar}$ 只使总压增大，各反应物、生成物的浓度与分压都不变，$Q$ 仍等于 $K$，平衡不移动，B 错。",
+          "C：恒压充 $\\mathrm{Ar}$ 时体积增大，各气体浓度同比例减小，相当于减压；该反应 $\\Delta n(\\text{gas})=2-3=-1<0$，故平衡逆向移动，$\\mathrm{SO_3}$ 的体积分数减小，C 错。",
+          "D：升温 $v_{\\text{正}}$、$v_{\\text{逆}}$ 都增大，但由于 $\\Delta H<0$（放热），升温平衡逆向移动，$\\mathrm{SO_3}$ 的体积分数减小，D 错。"
+        ],
+        "conclusion": "选 A。加气题先分清“恒容还是恒压、充的是惰气还是反应物”：恒容充惰气不影响平衡，恒压充惰气按减压处理；恒容加反应物时该物质的转化率要看它是不是被“过量”的那一方。"
+      }
+    ]
+  }
+]

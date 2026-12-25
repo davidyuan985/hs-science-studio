@@ -11,7 +11,7 @@ import {BRAND} from '../platform/brand'
 import {badge,title as lessonTitle} from '../Foundation'
 import {readExamProgress,summarizeExamItems} from '../adaptive/examProgress'
 import type {KnowledgeLevel,SubjectId} from '../platform/schema'
-import {PHYSICS_MODULES} from '../platform/subjectCatalog'
+import {BIOLOGY_MODULES,CHEMISTRY_MODULES,PHYSICS_MODULES} from '../platform/subjectCatalog'
 import './outline.css'
 
 /** 课时深度层级参考徽章：L1 基础 / L2 进阶 / L3 综合（替代旧版 0～40 分档） */
@@ -60,7 +60,7 @@ function nameOf(id:string){
 export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
  if(cacheBySubject[subject])return cacheBySubject[subject]!
  if(subject!=='math'){
-  const metaList=subject==='physics'?PHYSICS_MODULES:[]
+  const metaList=subject==='physics'?PHYSICS_MODULES:subject==='chemistry'?CHEMISTRY_MODULES:subject==='biology'?BIOLOGY_MODULES:[]
   const result=metaList.map(meta=>({
    module:meta.title,
    entries:knowledgeCards

@@ -5,7 +5,7 @@ import { courses } from '../content'
 import { parts } from '../courseParts'
 import { getKnowledgeByLesson, knowledgeCards } from './knowledge'
 import type { KnowledgeLevel, SubjectId } from './schema'
-import { PHYSICS_MODULES } from './subjectCatalog'
+import { BIOLOGY_MODULES, CHEMISTRY_MODULES, PHYSICS_MODULES } from './subjectCatalog'
 import { badge, progress as lessonProgress } from '../Foundation'
 import { readExamProgress, summarizeExamItems } from '../adaptive/examProgress'
 import { readCardMap } from '../adaptive/cardRead'
@@ -74,7 +74,7 @@ const MODULE_META: Array<{ id: string; title: string; subtitle: string; descript
     id: 'functions',
     title: '函数与不等式',
     subtitle: '必修一 · 核心主线',
-    description: '一次/二次函数、指数与对数函数、单调性、奇偶周期与基本不等式。',
+    description: '函数概念与性质、二次函数与一元二次不等式、指数与对数函数、基本不等式与比大小。',
     match: (m) => (m.includes('函数') && !m.includes('三角') && !m.includes('导数')) || m.includes('指数') || m.includes('不等式'),
   },
   {
@@ -252,9 +252,33 @@ export function buildModules(): KnowledgeModule[] {
     .filter(m => m.lessons.length > 0)
 }
 
+function plainTip(raw: string, maxLen = 44): string {
+  const clean = raw
+    .replace(/\\(?:mathrm|text|textbf|mathbf)\{([^}]*)\}/g, '$1')
+    .replace(/\\(?:frac|dfrac)\{([^}]*)\}\{([^}]*)\}/g, '$1/$2')
+    .replace(/\\(?:to|rightarrow|Rightarrow)/g, '→')
+    .replace(/\\(?:le|leq)/g, '≤')
+    .replace(/\\(?:ge|geq)/g, '≥')
+    .replace(/\\times/g, '×')
+    .replace(/\\cdot/g, '·')
+    .replace(/\\[,;! ]/g, '')
+    .replace(/\\[a-zA-Z]+/g, '')
+    .replace(/[$^{}]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return clean.length > maxLen ? clean.slice(0, maxLen) + '…' : clean
+}
+
 export function buildModulesFor(subject: SubjectId): KnowledgeModule[] {
   if (subject === 'math') return buildModules()
-  const metaList = subject === 'physics' ? PHYSICS_MODULES : []
+  const metaList =
+    subject === 'physics'
+      ? PHYSICS_MODULES
+      : subject === 'chemistry'
+        ? CHEMISTRY_MODULES
+        : subject === 'biology'
+          ? BIOLOGY_MODULES
+          : []
   if (!metaList.length) return []
 
   const examMap = readExamProgress()
@@ -267,11 +291,11 @@ export function buildModulesFor(subject: SubjectId): KnowledgeModule[] {
         const exam = summarizeExamItems(card.examItems, examMap)
         const isRead = !!readMap[card.lessonId] || exam.mastered > 0 || exam.review > 0
         const lvlList: KnowledgeLevel[] = card.levels?.length ? card.levels : [levelFromStage(card.stage)]
-        const tipRaw = card.intuition || ''
+        const tip = plainTip(card.intuition || '')
         return {
           id: card.lessonId,
           name: card.title,
-          tip: tipRaw.length > 40 ? tipRaw.slice(0, 40) + '…' : tipRaw,
+          tip,
           exam: card.chapter,
           stage: card.stage,
           level: levelFromStage(card.stage),

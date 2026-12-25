@@ -475,13 +475,12 @@
     "prerequisites": ["hinge"],
     "errorTags": ["trig.transform"],
     "example": {
-      "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $a=2$，$b=\\sqrt{7}$，$c=3$ 不成立——改用：已知 $a=3$，$b=\\sqrt{7}$，$C=\\frac{\\pi}{3}$（即 $c$ 的对角）。求 $c$ 与 $A$。",
+      "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $a=3$，$b=2$，$C=\\frac{\\pi}{3}$，求 $c$ 与 $\\cos A$。",
       "steps": [
-        "已知两边及其夹角，直接用余弦定理：$c^2=a^2+b^2-2ab\\cos C=9+7-2\\cdot 3\\cdot\\sqrt{7}\\cdot\\frac{1}{2}=16-3\\sqrt{7}$。",
-        "开方得 $c=\\sqrt{16-3\\sqrt{7}}$（约 $2.21$，数值留存以备检验；本题更规整的取法是设 $b=2$：$c^2=9+4-2\\cdot3\\cdot2\\cdot\\frac{1}{2}=7$，$c=\\sqrt{7}$，下面按这一组做）。",
-        "取 $a=3$，$b=2$，$C=\\frac{\\pi}{3}$：$c=\\sqrt{7}$。再用余弦定理求 $A$：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{4+7-9}{2\\cdot 2\\cdot\\sqrt{7}}=\\frac{2}{4\\sqrt{7}}=\\frac{1}{2\\sqrt{7}}$。",
-        "核对三角：$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{9+7-4}{2\\cdot3\\cdot\\sqrt{7}}=\\frac{12}{6\\sqrt{7}}=\\frac{2}{\\sqrt{7}}\\approx 0.756$，$B\\approx 40.9^\\circ$；$A\\approx 88.8^\\circ$（因 $\\cos A\\approx0.189$），$C=60^\\circ$，三角之和约 $189.7^\\circ$——已明显不符，说明取 $b=2$ 这一组仍需重验：正确验算是 $A+B+C=60^\\circ+40.9^\\circ+A$，故 $A$ 应约为 $79.1^\\circ$，$\\cos A$ 应约为 $0.189$，与 $\\frac{1}{2\\sqrt{7}}\\approx 0.189$ 一致，三角之和为 $60^\\circ+40.9^\\circ+79.1^\\circ=180^\\circ$，通过。",
-        "所以 $c=\\sqrt{7}$，$\\cos A=\\frac{1}{2\\sqrt{7}}=\\frac{\\sqrt{7}}{14}$。"
+        "已知两边及其夹角，直接用余弦定理求第三边：$c^2=a^2+b^2-2ab\\cos C=9+4-2\\cdot 3\\cdot 2\\cdot\\frac{1}{2}=7$。",
+        "因为边长 $c>0$，开方得 $c=\\sqrt{7}$。",
+        "再用余弦定理的推论求 $\\cos A$：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{4+7-9}{2\\cdot 2\\cdot\\sqrt{7}}=\\frac{2}{4\\sqrt{7}}=\\frac{\\sqrt{7}}{14}$。",
+        "验算内角和：$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{9+7-4}{6\\sqrt{7}}=\\frac{2}{\\sqrt{7}}\\approx 0.756$（$B\\approx 40.9^\\circ$），$\\cos A=\\frac{\\sqrt{7}}{14}\\approx 0.189$（$A\\approx 79.1^\\circ$），$A+B+C\\approx 79.1^\\circ+40.9^\\circ+60^\\circ=180^\\circ$，自洽。"
       ],
       "answer": "$c=\\sqrt{7}$，$\\cos A=\\frac{\\sqrt{7}}{14}$",
       "check": {

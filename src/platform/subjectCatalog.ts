@@ -66,11 +66,77 @@ export const PHYSICS_MODULES: SubjectModuleMeta[] = [
   },
 ]
 
+export const CHEMISTRY_MODULES: SubjectModuleMeta[] = [
+  {
+    id: 'chem-structure',
+    title: '物质结构与周期律',
+    subtitle: '必修一/二 · 选必二',
+    description: '核外电子排布、元素周期律位构性、化学键与分子构型、物质的量与阿伏加德罗常数陷阱。',
+  },
+  {
+    id: 'chem-equilibrium',
+    title: '化学反应速率与平衡',
+    subtitle: '选必一 · 第1–2章',
+    description: '盖斯定律与焓变计算、速率影响因素、勒夏特列原理与平衡常数 K、平衡图像拐点判读。',
+  },
+  {
+    id: 'chem-electrolyte',
+    title: '电解质溶液',
+    subtitle: '选必一 · 第3章',
+    description: '弱电解质电离平衡、水的电离与 pH 计算、盐类水解与三大守恒、沉淀溶解平衡 Ksp。',
+  },
+  {
+    id: 'chem-electrochem',
+    title: '电化学',
+    subtitle: '选必一 · 第4章',
+    description: '原电池盐桥与燃料电池、电解池离子放电顺序与溶液复原、金属腐蚀防护与二次电池。',
+  },
+  {
+    id: 'chem-organic',
+    title: '有机化学基础',
+    subtitle: '选必三 · 第1–5章',
+    description: '烃类与取代加成消去、官能团转化网络、同分异构体等效氢计数、有机合成路线设计。',
+  },
+]
+
+export const BIOLOGY_MODULES: SubjectModuleMeta[] = [
+  {
+    id: 'bio-cell',
+    title: '分子与细胞',
+    subtitle: '必修一 · 第1–6章',
+    description: '细胞器分工与生物膜系统、跨膜运输与质壁分离、细胞呼吸计算、光合作用与 C3/C5 瞬时变化。',
+  },
+  {
+    id: 'bio-genetics',
+    title: '遗传与进化',
+    subtitle: '必修二 · 第1–6章',
+    description: '减数分裂与染色体行为、孟德尔定律与 9:3:3:1 变式、伴性遗传系谱、中心法则与现代进化。',
+  },
+  {
+    id: 'bio-regulation',
+    title: '稳态与调节',
+    subtitle: '选必一 · 第1–5章',
+    description: '内环境稳态、神经冲动传导与突触传递、体液免疫分级负反馈、植物激素两重性与协同拮抗。',
+  },
+  {
+    id: 'bio-ecology',
+    title: '生物与环境',
+    subtitle: '选必二 · 第1–4章',
+    description: '种群数量 J/S 型增长与 K 值、群落种间关系与演替、生态系统能量流动效率与碳循环。',
+  },
+  {
+    id: 'bio-biotech',
+    title: '生物技术与工程',
+    subtitle: '选必三 · 第1–3章',
+    description: '传统发酵与微生物无菌培养、植物组培与单克隆抗体、基因工程四步与 PCR 引物扩增。',
+  },
+]
+
 export const SUBJECT_HOTKEYS: Record<SubjectId, string[]> = {
   math: mathHotKeys,
   physics: ['匀变速', '牛顿定律', '平抛', '圆周', '动量', '电场', '电磁感应', '光电效应'],
-  chemistry: [],
-  biology: [],
+  chemistry: ['周期律', '化学平衡', '水解', 'Ksp', '原电池', '电解池', '同分异构', '有机合成'],
+  biology: ['光合作用', '呼吸', '减数分裂', '孟德尔', '伴性遗传', '突触', '免疫', '基因工程'],
 }
 
 export const SUBJECT_ROUTES: Record<SubjectId, SubjectRoute | null> = {
@@ -86,6 +152,16 @@ export const SUBJECT_ROUTES: Record<SubjectId, SubjectRoute | null> = {
     secondModuleId: 'phy-dynamics',
     secondLabel: '再进牛顿运动定律',
   },
-  chemistry: null,
-  biology: null,
+  chemistry: {
+    firstModuleId: 'chem-structure',
+    firstLabel: '先学物质结构与周期律',
+    secondModuleId: 'chem-equilibrium',
+    secondLabel: '再进化学平衡与速率',
+  },
+  biology: {
+    firstModuleId: 'bio-cell',
+    firstLabel: '先学分子与细胞',
+    secondModuleId: 'bio-genetics',
+    secondLabel: '再进遗传与进化',
+  },
 }

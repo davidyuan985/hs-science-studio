@@ -22,6 +22,14 @@ export type ErrorTagId =
   | 'solid.spatial'
   | 'prob.model'
   | 'vec.algebra'
+  | 'phy.kinematics'
+  | 'phy.dynamics'
+  | 'phy.curvilinear'
+  | 'phy.conservation'
+  | 'phy.waves'
+  | 'phy.electric'
+  | 'phy.magnetic'
+  | 'phy.thermoModern'
 
 export type ErrorTagMeta = {
   id: ErrorTagId

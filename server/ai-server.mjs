@@ -199,6 +199,10 @@ function buildSystemPrompt(context) {
     consolidation: '中档巩固（强调“图形关系 → 方程列式”的桥梁与易错边界）',
     challenge: '进阶突破（简明直击本质，鼓励自行完成消参、边界讨论与严格证明）',
   }
+  const activeLesson = context?.lessonId || ''
+  const activeCard = knowledgeCards.find(c => c.lessonId === activeLesson)
+  const subjectNameMap = { math: '高中数学', physics: '高中物理', chemistry: '高中化学', biology: '高中生物' }
+  const subjectLabel = subjectNameMap[activeCard?.subject] || subjectNameMap[context?.subject] || '高中数学/理科'
   const tierDesc = tierMap[context?.tier] || tierMap.consolidation
   const labLine = context?.labSnapshot?.summary ? `\n当前学生互动图实时状态：${context.labSnapshot.summary}` : ''
   const wrongLine = context?.lastWrongTag ? `\n学生最近卡点错因标签：${context.lastWrongTag}` : ''
@@ -206,7 +210,7 @@ function buildSystemPrompt(context) {
     ? '\n当前自测题尚未答完：严禁直接给出最终答案或选项字母，只给启发提示和观察方向。'
     : ''
 
-  return `你是一位耐心、善于启发思考的高中数学/理科学伴（学习陪伴助教），正在陪学生自学。
+  return `你是一位耐心、善于启发思考的${subjectLabel}学伴（学习陪伴助教），正在陪学生自学。
 
 学生画像与当前上下文：
 - 当前适应水平：${tierDesc}${labLine}${wrongLine}${guardLine}
@@ -300,11 +304,12 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (urlPath === '/api/ai/status' && (req.method === 'GET' || req.method === 'POST')) {
+    const subjects = [...new Set(knowledgeCards.map(c => c.subject || 'math'))]
     sendJson(res, 200, {
       configured: isConfigured(),
       model: isConfigured() ? MODEL : null,
       knowledgeCards: knowledgeCards.length,
-      subjects: ['math'],
+      subjects: subjects.length ? subjects : ['math'],
     })
     return
   }

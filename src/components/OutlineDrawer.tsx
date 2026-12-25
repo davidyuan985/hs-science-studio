@@ -10,7 +10,8 @@ import {SUBJECTS} from '../platform/subjects'
 import {BRAND} from '../platform/brand'
 import {badge,title as lessonTitle} from '../Foundation'
 import {readExamProgress,summarizeExamItems} from '../adaptive/examProgress'
-import type {KnowledgeLevel} from '../platform/schema'
+import type {KnowledgeLevel,SubjectId} from '../platform/schema'
+import {PHYSICS_MODULES} from '../platform/subjectCatalog'
 import './outline.css'
 
 /** 课时深度层级参考徽章：L1 基础 / L2 进阶 / L3 综合（替代旧版 0～40 分档） */
@@ -44,7 +45,7 @@ export type OutlineEntry={
 }
 export type OutlineGroup={module:string;entries:OutlineEntry[]}
 
-let cache:OutlineGroup[]|null=null
+const cacheBySubject:Partial<Record<SubjectId,OutlineGroup[]>>={}
 
 /** 课时标题：模型 → 基础课 → 进阶课 → 旧版基础课 → 专题页 → Foundation 兜底 */
 function nameOf(id:string){
@@ -54,11 +55,30 @@ function nameOf(id:string){
 }
 
 /**
- * 汇总 groups / courses / parts / foundations / units / mods / knowledge / paths，
- * 按「知识模块」把全书课时聚合起来，不按分数段截断。
+ * 按学科汇总课时目录：数学保持原分组顺序，跳过非数学卡片；物理按 PHYSICS_MODULES 组织。
  */
-export function buildOutline():OutlineGroup[]{
- if(cache)return cache
+export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
+ if(cacheBySubject[subject])return cacheBySubject[subject]!
+ if(subject!=='math'){
+  const metaList=subject==='physics'?PHYSICS_MODULES:[]
+  const result=metaList.map(meta=>({
+   module:meta.title,
+   entries:knowledgeCards
+    .filter(card=>card.subject===subject&&card.module===meta.title)
+    .map(card=>({
+     id:card.lessonId,
+     name:card.title,
+     module:meta.title,
+     stage:card.stage,
+     lab:false,
+     article:(card.sections?.length??0)>0,
+     levels:card.levels??['L1','L2','L3'],
+     examCount:card.examItems?.length??0,
+    })),
+  })).filter(g=>g.entries.length>0)
+  cacheBySubject[subject]=result
+  return result
+ }
  const entries=new Map<string,OutlineEntry>()
  const add=(id:string,module:string,stage:number)=>{
   if(entries.has(id))return
@@ -78,8 +98,8 @@ export function buildOutline():OutlineGroup[]{
  })
  // paths 里出现、但 groups 没有登记的专题课时
  for(const list of paths)for(const [, ,ids] of list)for(const id of ids)if(!grouped.has(id))add(id,'换元与探究专题',3)
- // 只出现在知识卡里的课时
- for(const card of knowledgeCards)if(!entries.has(card.lessonId))add(card.lessonId,card.module,card.stage)
+ // 只出现在数学知识卡里的课时
+ for(const card of knowledgeCards)if(card.subject==='math'&&!entries.has(card.lessonId))add(card.lessonId,card.module,card.stage)
  // 同名模块合并到一起
  const order:string[]=[]
  const merged=new Map<string,OutlineEntry[]>()
@@ -88,26 +108,29 @@ export function buildOutline():OutlineGroup[]{
   if(bucket)bucket.push(entry)
   else{merged.set(entry.module,[entry]);order.push(entry.module)}
  }
- cache=order.map(module=>({module,entries:merged.get(module)!}))
- return cache
+ const result=order.map(module=>({module,entries:merged.get(module)!}))
+ cacheBySubject[subject]=result
+ return result
 }
 
 type Props={
  open:boolean
+ subject:SubjectId
+ onSubjectChange:(subject:SubjectId)=>void
  onClose:()=>void
  onJump:(id:string)=>void
 }
 
 /**
- * 「全书总目录」抽屉：顶部学科栏 + 搜索 + 仅看含实验室 + 按知识模块列出全书课时。
+ * 「全书总目录」抽屉：顶部学科栏 + 搜索 + 筛选 + 按知识模块列出当前学科课时。
  * 点某一节直接跳到该课时，并关闭抽屉。
  */
-export function OutlineDrawer({open,onClose,onJump}:Props){
+export function OutlineDrawer({open,subject,onSubjectChange,onClose,onJump}:Props){
  const [query,setQuery]=useState('')
  const [chip,setChip]=useState<'all'|'lab'|'l3'|'exam'>('all')
  const closeRef=useRef<HTMLButtonElement>(null)
  const lastFocus=useRef<Element|null>(null)
- const outline=useMemo(()=>buildOutline(),[])
+ const outline=useMemo(()=>buildOutline(subject),[subject])
  const examMap=useMemo(()=>open?readExamProgress():{},[open])
 
  useEffect(()=>{
@@ -161,9 +184,13 @@ export function OutlineDrawer({open,onClose,onJump}:Props){
    </header>
 
    <div className="outline-subjects" aria-label="学科">
-    {Object.values(SUBJECTS).map(s=><span key={s.id} aria-current={s.enabled?'true':undefined} className={'outline-subject'+(s.enabled?' on':'')}>
-     {s.shortName}{s.enabled?' · 已开放':' · 预留'}
-    </span>)}
+    {Object.values(SUBJECTS).map(s=>s.enabled
+     ?<button key={s.id} type="button" aria-pressed={subject===s.id} className={'outline-subject'+(subject===s.id?' on':'')} onClick={()=>{onSubjectChange(s.id);setQuery('')}}>
+       {s.shortName} · 已开放
+      </button>
+     :<span key={s.id} className="outline-subject">
+       {s.shortName} · 预留
+      </span>)}
    </div>
 
    <div className="outline-tools">

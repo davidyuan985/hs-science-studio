@@ -29,6 +29,12 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
     setProfile(empty)
   }
 
+  const visibleTags = TAG_LIST.filter(tag => {
+    if (tag.subject === 'math') return true
+    const st = profile.tags[tag.id]
+    return !!st && st.right + st.wrong > 0
+  })
+
   return (
     <details className="profile-panel" onToggle={e => { if ((e.currentTarget as HTMLDetailsElement).open) refresh() }}>
       <summary>
@@ -41,7 +47,7 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
           {profile.tierOverride ? '（当前为手动档位）' : '（当前由正确率与提示次数自动评估）'}
         </p>
 
-        {TAG_LIST.map(tag => {
+        {visibleTags.map(tag => {
           const st = profile.tags[tag.id]
           const sum = (st?.right || 0) + (st?.wrong || 0)
           const pct = sum > 0 ? Math.round(((st?.right || 0) / sum) * 100) : 0

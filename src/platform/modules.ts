@@ -4,9 +4,11 @@ import { units } from '../units'
 import { courses } from '../content'
 import { parts } from '../courseParts'
 import { getKnowledgeByLesson, knowledgeCards } from './knowledge'
-import type { KnowledgeLevel } from './schema'
+import type { KnowledgeLevel, SubjectId } from './schema'
+import { PHYSICS_MODULES } from './subjectCatalog'
 import { badge, progress as lessonProgress } from '../Foundation'
 import { readExamProgress, summarizeExamItems } from '../adaptive/examProgress'
+import { readCardMap } from '../adaptive/cardRead'
 
 export type ModuleStatus = 'in_progress' | 'completed' | 'not_started'
 
@@ -202,7 +204,7 @@ export function buildModules(): KnowledgeModule[] {
     }
   }
   for (const card of knowledgeCards) {
-    add(card.lessonId, card.module, card.stage)
+    if (card.subject === 'math') add(card.lessonId, card.module, card.stage)
   }
 
   return MODULE_META
@@ -245,6 +247,79 @@ export function buildModules(): KnowledgeModule[] {
         examReview,
         levels: levels.length ? levels : (['L1'] as KnowledgeLevel[]),
         isBridge: meta.isBridge,
+      }
+    })
+    .filter(m => m.lessons.length > 0)
+}
+
+export function buildModulesFor(subject: SubjectId): KnowledgeModule[] {
+  if (subject === 'math') return buildModules()
+  const metaList = subject === 'physics' ? PHYSICS_MODULES : []
+  if (!metaList.length) return []
+
+  const examMap = readExamProgress()
+  const readMap = readCardMap()
+
+  return metaList
+    .map(meta => {
+      const cards = knowledgeCards.filter(card => card.subject === subject && card.module === meta.title)
+      const lessons: ModuleLesson[] = cards.map(card => {
+        const exam = summarizeExamItems(card.examItems, examMap)
+        const isRead = !!readMap[card.lessonId] || exam.mastered > 0 || exam.review > 0
+        const lvlList: KnowledgeLevel[] = card.levels?.length ? card.levels : [levelFromStage(card.stage)]
+        const tipRaw = card.intuition || ''
+        return {
+          id: card.lessonId,
+          name: card.title,
+          tip: tipRaw.length > 40 ? tipRaw.slice(0, 40) + '…' : tipRaw,
+          exam: card.chapter,
+          stage: card.stage,
+          level: levelFromStage(card.stage),
+          levels: lvlList,
+          lab: false,
+          article: (card.sections?.length ?? 0) > 0,
+          examTotal: exam.total,
+          examMastered: exam.mastered,
+          examReview: exam.review,
+          status: isRead ? '已读' : '',
+          read: isRead,
+        }
+      })
+      const articleCount = lessons.filter(l => l.article).length
+      const labCount = lessons.filter(l => l.lab).length
+      const readCount = lessons.filter(l => l.read).length
+      const examTotal = lessons.reduce((n, l) => n + l.examTotal, 0)
+      const examMastered = lessons.reduce((n, l) => n + l.examMastered, 0)
+      const examReview = lessons.reduce((n, l) => n + l.examReview, 0)
+      const levelSet = new Set<KnowledgeLevel>()
+      for (const l of lessons) for (const lv of l.levels) levelSet.add(lv)
+      const levels = (['L1', 'L2', 'L3'] as KnowledgeLevel[]).filter(lv => levelSet.has(lv))
+
+      const isCompleted = lessons.length > 0 && readCount === lessons.length && (examTotal === 0 || examMastered === examTotal)
+      const status: ModuleStatus = isCompleted
+        ? 'completed'
+        : (readCount > 0 || examMastered > 0 || examReview > 0)
+          ? 'in_progress'
+          : 'not_started'
+      const currentLesson = lessons.find(l => l.read && l.examReview > 0)
+        || lessons.find(l => l.read)
+        || null
+
+      return {
+        id: meta.id,
+        title: meta.title,
+        subtitle: meta.subtitle,
+        description: meta.description,
+        lessons,
+        status,
+        currentLesson,
+        articleCount,
+        labCount,
+        readCount,
+        examTotal,
+        examMastered,
+        examReview,
+        levels: levels.length ? levels : (['L1'] as KnowledgeLevel[]),
       }
     })
     .filter(m => m.lessons.length > 0)

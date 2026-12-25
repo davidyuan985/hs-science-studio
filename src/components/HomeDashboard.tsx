@@ -1,11 +1,16 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search, ListTree, ChevronRight, ArrowLeft, BookOpen } from 'lucide-react'
 import type { KnowledgeModule, ModuleLesson } from '../platform/modules'
+import type { SubjectId } from '../platform/schema'
+import type { SubjectRoute } from '../platform/subjectCatalog'
 import { SUBJECTS } from '../platform/subjects'
 import { BRAND } from '../platform/brand'
 import './home-dashboard.css'
 
 export type HomeDashboardProps = {
+  subject: SubjectId
+  onSubjectChange: (s: SubjectId) => void
+  route: SubjectRoute | null
   modules: KnowledgeModule[]
   selectedModuleId: string | null
   onSelectModule: (id: string | null) => void
@@ -71,6 +76,9 @@ function percentOf(done: number, total: number): number {
 }
 
 export function HomeDashboard({
+  subject,
+  onSubjectChange,
+  route,
   modules,
   selectedModuleId,
   onSelectModule,
@@ -147,13 +155,8 @@ export function HomeDashboard({
     })).filter(group => group.lessons.length > 0)
   }, [selected])
 
-  const routeStart = modules.find(module => module.id === 'sets-logic') ?? modules[0] ?? null
-  const routeConics =
-    modules.find(module => module.id === 'conics') ??
-    modules.find(module => module.labCount > 0) ??
-    null
-
   const query = searchQuery.trim()
+  const activeSubject = SUBJECTS[subject]
 
   /* ───────────── 态 2：模块内页 ───────────── */
   if (selected) {
@@ -168,7 +171,7 @@ export function HomeDashboard({
           <header className="hd-detail-head">
             <p className="hd-detail-kicker">
               <BookOpen size={16} aria-hidden="true" />
-              {SUBJECTS.math.name} · 知识模块
+              {activeSubject.name} · 知识模块
             </p>
             <h2 className="hd-detail-title">{selected.title}</h2>
             <p className="hd-detail-sub">{selected.subtitle}</p>
@@ -258,33 +261,47 @@ export function HomeDashboard({
     <div className="hd">
       <div className="hd-inner">
         <header className="hd-hero">
+          <nav className="hd-subjects" aria-label="切换学科">
+            {Object.values(SUBJECTS).map(item => (
+              <button
+                key={item.id}
+                type="button"
+                className="hd-subject-tab"
+                data-subject={item.id}
+                aria-pressed={subject === item.id}
+                disabled={!item.enabled}
+                onClick={() => { if (item.enabled) onSubjectChange(item.id) }}
+              >
+                {item.shortName}
+                {!item.enabled && <small className="hd-subject-soon">下一轮</small>}
+              </button>
+            ))}
+          </nav>
           <p className="hd-brand-sub">{BRAND.subtitle}</p>
           <h2 className="hd-brand-name">{BRAND.name}</h2>
           <div className="hd-route">
-            <span className="hd-route-label">推荐路线：</span>
-            <button
-              type="button"
-              className="hd-route-btn"
-              disabled={!routeStart}
-              onClick={() => {
-                if (routeStart) onSelectModule(routeStart.id)
-              }}
-            >
-              先看集合与常用逻辑
-            </button>
-            <span className="hd-arrow" aria-hidden="true">
-              →
-            </span>
-            <button
-              type="button"
-              className="hd-route-btn"
-              disabled={!routeConics}
-              onClick={() => {
-                if (routeConics) onSelectModule(routeConics.id)
-              }}
-            >
-              再进圆锥曲线实验
-            </button>
+            {route && (
+              <>
+                <span className="hd-route-label">推荐路线：</span>
+                <button
+                  type="button"
+                  className="hd-route-btn"
+                  disabled={!modules.some(m => m.id === route.firstModuleId)}
+                  onClick={() => onSelectModule(route.firstModuleId)}
+                >
+                  {route.firstLabel}
+                </button>
+                <span className="hd-arrow" aria-hidden="true">→</span>
+                <button
+                  type="button"
+                  className="hd-route-btn"
+                  disabled={!modules.some(m => m.id === route.secondModuleId)}
+                  onClick={() => onSelectModule(route.secondModuleId)}
+                >
+                  {route.secondLabel}
+                </button>
+              </>
+            )}
             <button type="button" className="hd-hero-outline" onClick={onOpenOutline}>
               <ListTree size={17} aria-hidden="true" />
               全书总目录
@@ -403,7 +420,7 @@ export function HomeDashboard({
         </p>
 
         <section className="hd-grid-wrap" aria-label="知识模块">
-          <h3 className="hd-section-title">{SUBJECTS.math.name} · 知识模块</h3>
+          <h3 className="hd-section-title">{activeSubject.name} · 知识模块</h3>
           {visible.length === 0 ? (
             <p className="hd-empty">这个筛选下还没有模块，切回「全部」看看。</p>
           ) : (
@@ -474,7 +491,7 @@ export function HomeDashboard({
           )}
         </section>
 
-        {bridgeModules.length > 0 && (
+        {subject === 'math' && bridgeModules.length > 0 && (
           <details className="hd-reserved">
             <summary>
               可选衔接：计算与代数基础（{bridgeModules.reduce((n, m) => n + m.lessons.length, 0)} 节初中运算工具，默认折叠）

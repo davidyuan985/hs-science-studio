@@ -300,7 +300,7 @@ export function buildModulesFor(subject: SubjectId): KnowledgeModule[] {
           stage: card.stage,
           level: levelFromStage(card.stage),
           levels: lvlList,
-          lab: false,
+          lab: !!card.labMode,
           article: (card.sections?.length ?? 0) > 0,
           examTotal: exam.total,
           examMastered: exam.mastered,

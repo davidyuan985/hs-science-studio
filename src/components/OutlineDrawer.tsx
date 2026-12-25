@@ -70,7 +70,7 @@ export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
      name:card.title,
      module:meta.title,
      stage:card.stage,
-     lab:false,
+     lab:!!card.labMode,
      article:(card.sections?.length??0)>0,
      levels:card.levels??['L1','L2','L3'],
      examCount:card.examItems?.length??0,

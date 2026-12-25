@@ -1,6 +1,6 @@
 import {storage} from './storage'
 import {QuestionArt,Citation,Enlarge} from './Visual'
-import {lazy,Suspense,useState} from 'react'
+import {useState} from 'react'
 import {Text} from './ui'
 import {BasicVisual,Table} from './BasicVisual'
 import {foundations} from './foundations'
@@ -19,8 +19,7 @@ import {TIER_LABELS,getEffectiveTier,readProfile,recordAttempt,recordHelperOpen,
 import {CompanionPanel} from './companion/CompanionPanel'
 import {LessonArticle} from './components/LessonArticle'
 import {ExamPractice} from './components/ExamPractice'
-
-const ConicLab = lazy(() => import('./labs/conics/ConicLab'))
+import {renderLabSlot} from './labs/registry'
 
 const day=86400000
 const steps=['理解','原理','真题','自测']
@@ -69,7 +68,7 @@ export function Foundation({id,link,exit}:{id:string;link:(id:string)=>void;exit
  if(conicTags.length>0)setProfile(recordAttempt(id,conicTags,ok,hint))
  answer(j)
  }
- const renderLab=()=>knowledge?.labMode?<Enlarge><Suspense fallback={<p>正在加载二次曲线三联动实验…</p>}><ConicLab lessonId={id} mode={knowledge.labMode} preset={knowledge.labPreset} onSnapshot={setLabSnapshot}/></Suspense></Enlarge>:null
+ const renderLab=()=>knowledge?.labMode?renderLabSlot(knowledge,setLabSnapshot):null
  const hasArticle=!!knowledge?.sections?.length
  const stepNames=stepsFor(id)
  const depthLabel=knowledge?.levels?.length?knowledge.levels.join(' / '):f.stage<=1?'L1 基础':f.stage<=3?'L2 进阶':'L3 综合'

@@ -998,9 +998,10 @@ html[data-theme="dark"] .trial {
   color: #e6edf3;
 }
 html[data-theme="dark"] .trial > header {
-  background: rgba(13, 17, 23, .92);
+  background: rgba(13, 17, 23, .96);
   border-bottom: 1px solid #30363d;
   backdrop-filter: blur(8px);
+  z-index: 40;
 }
 html[data-theme="dark"] .trial > header .brand,
 html[data-theme="dark"] .trial > header small {
@@ -1054,6 +1055,16 @@ html[data-theme="dark"] .trial > header button:not(.outline-open) {
 html[data-theme="dark"] .trial > header button:not(.outline-open):hover {
   border-color: #58a6ff;
   color: #ffffff;
+}
+html[data-theme="dark"] .trial .visual-panel .visual-bar button {
+  background: #1c232c;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+html[data-theme="dark"] .trial .visual-panel .visual-bar button:hover {
+  background: #263140;
+  border-color: #58a6ff;
+  color: #f0f6fc;
 }
 /* 课程正文与可视化实验：暗色模式统一为 Primer 深色卡片，仅 SVG/JSXGraph 画布保留高对比浅底 */
 html[data-theme="dark"] .trial .leaf {
@@ -1203,7 +1214,7 @@ html[data-theme="dark"] .trial .leaf .ep-filter[aria-pressed="true"] {
   color: #fff;
 }
 /* 保持 JSXGraph / SVG / iframe 数学图形为高对比浅底，避免坐标轴与公式线看不清 */
-html[data-theme="dark"] .trial .leaf .visual-panel,
+html[data-theme="dark"] .trial .leaf .visual-panel:not(:has(.slab)),
 html[data-theme="dark"] .trial .leaf .conic-lab,
 html[data-theme="dark"] .trial .leaf iframe,
 html[data-theme="dark"] .trial .leaf svg[viewBox="0 0 340 220"] {

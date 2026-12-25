@@ -7,7 +7,11 @@
     "title": "安培力与磁感应强度 · 左手定则、弯曲导线有效长度与斜面平衡",
     "chapter": "选择性必修第二册 第1章 磁感应强度与安培力",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "B = \\frac{F}{IL}\\quad(\\text{导线与磁场垂直})",
       "F = BIL\\sin\\theta\\quad(\\theta\\ \\text{为电流方向与磁场方向的夹角})",
@@ -32,7 +36,9 @@
       "斜面平衡漏掉安培力的分解，直接写 $BIL = mg\\sin\\theta$（把水平安培力当成了沿斜面），或者把电流与磁场的夹角 $\\theta$ 和斜面倾角混为一谈。"
     ],
     "prerequisites": [],
-    "errorTags": ["phy.magnetic"],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "在倾角 $\\theta = 37^{\\circ}$ 的光滑绝缘斜面上，横放一根与斜面底边平行、长 $L = 0.50\\ \\mathrm{m}$、质量 $m = 0.20\\ \\mathrm{kg}$ 的导体棒，棒中通有 $I = 2.0\\ \\mathrm{A}$ 的电流，整个装置处在竖直向上的匀强磁场中，导体棒恰好静止在斜面上。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 磁感应强度 $B$ 的大小；(2) 棒对斜面的压力大小。",
       "steps": [
@@ -161,7 +167,9 @@
           "$0.94\\ \\mathrm{N}$",
           "$1.2\\ \\mathrm{N}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "弯曲导线的安培力按“起点到终点”的等效直导线算，长度取两端点连线（在垂直于磁场平面内的投影），不是弧长。",
         "steps": [
           "有效长度：半圆两端点连线就是直径，$L_{\\text{有效}} = 2r = 0.40\\ \\mathrm{m}$（磁场已垂直于半圆平面，不需要再投影）。",
@@ -180,7 +188,11 @@
     "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦",
     "chapter": "选择性必修第二册 第1章 洛伦兹力与圆周轨迹",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f = qvB\\sin\\theta",
       "f = qvB\\quad(v\\perp B)",
@@ -203,8 +215,12 @@
       "把 $t = \\frac{\\theta}{2\\pi}T$ 里的 $\\theta$ 用成弦切角或偏向角的余角，时间算错一半。",
       "认为速度越大在磁场中运动时间越长：垂直射入直边界的半圆情形时间恒为 $\\frac{T}{2}$，与速率无关。"
     ],
-    "prerequisites": ["phy-ampere-force"],
-    "errorTags": ["phy.magnetic"],
+    "prerequisites": [
+      "phy-ampere-force"
+    ],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "一带电粒子（电荷量 $q = 1.6\\times10^{-19}\\ \\mathrm{C}$，质量 $m = 3.2\\times10^{-27}\\ \\mathrm{kg}$，不计重力）以 $v = 4.0\\times10^{6}\\ \\mathrm{m/s}$ 垂直于某直线边界射入匀强磁场，磁感应强度 $B = 0.50\\ \\mathrm{T}$，磁场只存在于边界一侧、方向垂直纸面向里。求：(1) 轨迹半径；(2) 周期；(3) 出射点在边界上的位置以及在磁场中运动的时间。",
       "steps": [
@@ -225,6 +241,12 @@
           "f\\perp v\\ \\Rightarrow\\ \\text{洛伦兹力不做功}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "洛伦兹力轨迹实验室 · 有界矩形磁场偏转",
+        "caption": "调节 v₀、B 与磁场宽度 d，观察半径 R=mv/(qB) 与穿出边界突变。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -333,7 +355,9 @@
           "$60^{\\circ}$，$5.2\\times10^{-8}\\ \\mathrm{s}$",
           "$60^{\\circ}$，$1.05\\times10^{-7}\\ \\mathrm{s}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先算半径并与磁场宽度比较；能穿过时偏向角满足 $\\sin\\theta = \\frac{d}{r}$，时间按圆心角占整圆的比例取 $T$。",
         "steps": [
           "$r = \\frac{mv}{qB} = \\frac{1.6\\times10^{-27}\\times1.0\\times10^{6}}{1.6\\times10^{-19}\\times0.10} = \\frac{1.6\\times10^{-21}}{1.6\\times10^{-20}} = 0.10\\ \\mathrm{m}$。因 $r = 0.10\\ \\mathrm{m} > d = 0.05\\ \\mathrm{m}$，粒子从另一条边界射出，不会转半圈返回。",
@@ -342,7 +366,11 @@
         ],
         "conclusion": "选 B。$\\sin\\theta = \\frac{d}{r} = 0.5$ 给出偏向角（圆心角）$30^{\\circ}$，时间 $t = \\frac{30^{\\circ}}{360^{\\circ}}T = \\frac{T}{12} \\approx 5.2\\times10^{-8}\\ \\mathrm{s}$。把 $\\sin\\theta = 0.5$ 误读成 $60^{\\circ}$ 会选 C、D；把 $30^{\\circ}$ 对应的时间误算成 $\\frac{T}{6} \\approx 1.05\\times10^{-7}\\ \\mathrm{s}$ 会选 A、D。"
       }
-    ]
+    ],
+    "labMode": "phy-lorentz",
+    "labPreset": {
+      "subMode": "magnetic-region"
+    }
   },
   {
     "id": "physics-phy-composite-field",
@@ -352,7 +380,11 @@
     "title": "复合场与现代电磁仪器 · 速度选择器、质谱仪、回旋加速器与霍尔效应",
     "chapter": "选择性必修第二册 第1章 复合场与现代电磁仪器",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "F_E = qE,\\qquad f = qvB",
       "qE = qvB\\ \\Rightarrow\\ v = \\frac{E}{B}\\quad(\\text{速度选择器，与 }q\\text{、}m\\text{ 无关})",
@@ -377,8 +409,12 @@
       "回旋加速器里把粒子的最大半径写成 D 形盒直径（应为半径 $R$）。",
       "霍尔效应里把厚度 $d$ 与宽度 $h$ 张冠李戴，导致 $U_H$ 与错的那一维成反比。"
     ],
-    "prerequisites": ["phy-lorentz"],
-    "errorTags": ["phy.magnetic"],
+    "prerequisites": [
+      "phy-lorentz"
+    ],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "速度选择器中匀强电场 $E = 1.0\\times10^{4}\\ \\mathrm{V/m}$、匀强磁场 $B_1 = 0.050\\ \\mathrm{T}$，二者互相垂直。一束带正电的粒子沿水平方向射入并沿直线通过，随后垂直边界进入磁感应强度 $B_2 = 0.20\\ \\mathrm{T}$ 的匀强磁场中做圆周运动，测得圆半径 $r = 0.10\\ \\mathrm{m}$。求：(1) 粒子的速度；(2) 粒子的比荷 $q/m$；(3) 粒子在 $B_2$ 中运动的周期。",
       "steps": [
@@ -400,6 +436,12 @@
           "W_{\\text{电场}} = qU,\\qquad W_{\\text{洛伦兹力}} = 0"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "速度选择器实验室 · 验证 v = E / B",
+        "caption": "调节 E、B 与 v₀，当 v₀ = E/B 时粒子匀速直线穿过正交复合场。",
+        "level": "L3"
       },
       {
         "kind": "theorem",
@@ -520,7 +562,9 @@
           "$4.0\\times10^{6}\\ \\mathrm{C/kg}$",
           "$8.0\\times10^{6}\\ \\mathrm{C/kg}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "由 $qU = \\frac{1}{2}mv^{2}$ 与 $r = \\frac{mv}{qB}$ 消去 $v$ 得 $\\frac{q}{m} = \\frac{2U}{B^{2}r^{2}}$；注意题目给的是直径，半径要除以 2。",
         "steps": [
           "半径：$r = \\frac{d}{2} = \\frac{0.10}{2} = 0.050\\ \\mathrm{m}$。",
@@ -530,7 +574,11 @@
         ],
         "conclusion": "选 C。$\\frac{q}{m} = \\frac{2U}{B^{2}r^{2}} = \\frac{400}{1.0\\times10^{-4}} = 4.0\\times10^{6}\\ \\mathrm{C/kg}$。若把直径 $0.10\\ \\mathrm{m}$ 直接当半径代入，会得到 $1.0\\times10^{6}\\ \\mathrm{C/kg}$（选项 A）；漏掉分子上的系数 2 会得到 $2.0\\times10^{6}\\ \\mathrm{C/kg}$（选项 B）；把 2 误写成 4 会得到 $8.0\\times10^{6}\\ \\mathrm{C/kg}$（选项 D）。"
       }
-    ]
+    ],
+    "labMode": "phy-lorentz",
+    "labPreset": {
+      "subMode": "velocity-selector"
+    }
   },
   {
     "id": "physics-phy-induction-law",
@@ -540,7 +588,11 @@
     "title": "楞次定律与法拉第电磁感应定律 · 增反减同、感生动生与电量公式",
     "chapter": "选择性必修第二册 第2章 楞次定律与法拉第电磁感应定律",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\Phi = BS\\quad(B\\perp S)",
       "E = n\\frac{\\Delta\\Phi}{\\Delta t}",
@@ -565,8 +617,12 @@
       "切割公式 $E = BLv$ 里 $L$ 取弧长或斜长，而不是有效长度。",
       "把平均值与有效值混用：算电量要用 $\\bar{E} = n\\frac{\\Delta\\Phi}{\\Delta t}$，算热量要用有效值。"
     ],
-    "prerequisites": ["phy-ampere-force"],
-    "errorTags": ["phy.magnetic"],
+    "prerequisites": [
+      "phy-ampere-force"
+    ],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "匝数 $n = 100$ 的线圈，面积 $S = 0.020\\ \\mathrm{m^{2}}$，回路总电阻 $R = 4.0\\ \\Omega$。线圈处在与线圈平面垂直的匀强磁场中，磁感应强度在 $\\Delta t = 0.20\\ \\mathrm{s}$ 内从 $0.10\\ \\mathrm{T}$ 均匀增大到 $0.30\\ \\mathrm{T}$。求：(1) 感应电动势；(2) 感应电流；(3) 这段时间内通过导线某横截面的电荷量。",
       "steps": [
@@ -693,7 +749,9 @@
           "$1.25\\ \\mathrm{A}$，$0.50\\ \\mathrm{C}$",
           "$2.50\\ \\mathrm{A}$，$0.50\\ \\mathrm{C}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先算每一匝的磁通量变化 $\\Delta\\Phi = S\\Delta B$，再乘匝数得电动势 $E = n\\frac{\\Delta\\Phi}{\\Delta t}$；电量用 $q = \\frac{n\\Delta\\Phi}{R}$，别忘了匝数 $n$。",
         "steps": [
           "每匝磁通量变化：$\\Delta\\Phi = S\\Delta B = 0.050\\times(0.30-0.10) = 0.050\\times0.20 = 0.010\\ \\mathrm{Wb}$。",
@@ -713,7 +771,11 @@
     "title": "电磁感应导轨模型 · 单杆收尾速度、动量定理求电量与双杆动量守恒",
     "chapter": "选择性必修第二册 第2章 电磁感应导轨单双杆综合模型",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "E = BLv,\\qquad I = \\frac{BLv}{R_{\\text{总}}}",
       "F_{\\text{安}} = BIL = \\frac{B^{2}L^{2}v}{R_{\\text{总}}}",
@@ -738,8 +800,12 @@
       "求焦耳热时漏掉外力做的功，或把总热量全算到一根棒上。",
       "有外力拉动时仍对双杆使用动量守恒。"
     ],
-    "prerequisites": ["phy-induction-law"],
-    "errorTags": ["phy.magnetic"],
+    "prerequisites": [
+      "phy-induction-law"
+    ],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "光滑水平导轨间距 $L = 0.50\\ \\mathrm{m}$，处于竖直方向、$B = 0.40\\ \\mathrm{T}$ 的匀强磁场中（磁场与导轨平面垂直）。质量 $m = 0.20\\ \\mathrm{kg}$ 的导体棒垂直跨放在导轨上，回路总电阻 $R = 1.0\\ \\Omega$，导轨电阻不计。给棒一个初速度 $v_0 = 5.0\\ \\mathrm{m/s}$，此后不再施加外力。求：(1) 棒全过程滑行的距离；(2) 全过程通过电阻的电荷量；(3) 回路产生的总焦耳热。",
       "steps": [
@@ -856,7 +922,9 @@
           "$4.0\\ \\mathrm{m/s}$，$1.6\\ \\mathrm{J}$",
           "$2.0\\ \\mathrm{m/s}$，$0.80\\ \\mathrm{J}$"
         ],
-        "answer": [3],
+        "answer": [
+          3
+        ],
         "hint": "两棒串联、电流相同，安培力等大反向，系统动量守恒；总焦耳热等于动能损失，再按电阻比例分给两根棒。",
         "steps": [
           "动量守恒：$m_av_0 = (m_a+m_b)v_{\\text{共}}$ ⇒ $0.20\\times6.0 = (0.20+0.40)v_{\\text{共}}$ ⇒ $v_{\\text{共}} = \\frac{1.2}{0.60} = 2.0\\ \\mathrm{m/s}$。",
@@ -876,7 +944,11 @@
     "title": "交变电流与理想变压器 · 四值辨析、等效电阻与远距离输电",
     "chapter": "选择性必修第二册 第3章 交变电流与理想变压器",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "e = E_m\\sin\\omega t,\\qquad E_m = NBA\\omega",
       "E = \\frac{E_m}{\\sqrt{2}},\\qquad I = \\frac{I_m}{\\sqrt{2}}\\quad(\\text{正弦式交变电流})",
@@ -901,8 +973,12 @@
       "输电损耗写成 $P_{\\text{损}} = \\frac{U^{2}}{R_{\\text{线}}}$（把输电电压当成导线上的电压）。",
       "等效电阻用成 $R_{\\text{等}} = \\frac{n_2}{n_1}R$ 或 $\\left(\\frac{n_2}{n_1}\\right)^{2}R$（方向反了）。"
     ],
-    "prerequisites": ["phy-induction-law"],
-    "errorTags": ["phy.magnetic"],
+    "prerequisites": [
+      "phy-induction-law"
+    ],
+    "errorTags": [
+      "phy.magnetic"
+    ],
     "example": {
       "prompt": "某发电机产生的交变电动势为 $e = 100\\sin100\\pi t\\ \\mathrm{V}$，外接 $R = 10\\ \\Omega$ 的纯电阻（其他电阻不计）。求：(1) 电动势与电流的有效值；(2) 一个周期内电阻上产生的热量；(3) 从 $t = 0$（线圈位于中性面）转过 $90^{\\circ}$ 的过程中的平均电动势与通过电阻的电荷量。",
       "steps": [
@@ -1044,7 +1120,9 @@
           "$t = 0.005\\ \\mathrm{s}$ 时电动势的瞬时值为 $200\\ \\mathrm{V}$",
           "一个周期内电阻 $R$ 上产生的热量为 $8.0\\ \\mathrm{J}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "由 $\\omega = 100\\pi$ 求频率；有效值等于最大值除以 $\\sqrt{2}$；瞬时值把 $t$ 代入正弦式；热量必须用有效值算。",
         "steps": [
           "频率：$\\omega = 100\\pi\\ \\mathrm{rad/s}$ ⇒ $f = \\frac{\\omega}{2\\pi} = 50\\ \\mathrm{Hz}$，选项 A 错。",

@@ -96,6 +96,17 @@ export type ExamItem = {
   conclusion: string
 }
 
+export type LabMode =
+  | 'line-ellipse'
+  | 'focus-eccentricity'
+  | 'fixed-invariant'
+  | 'math-deriv-tangent'
+  | 'math-solid-proj'
+  | 'phy-projectile'
+  | 'phy-lorentz'
+  | 'chem-equilibrium'
+  | 'bio-punnett'
+
 export type KnowledgeCard = {
   id: string
   subject: SubjectId
@@ -117,13 +128,13 @@ export type KnowledgeCard = {
   levels?: KnowledgeLevel[]
   /** 真题与区域模拟题练习（可随时看解析，独立答对才算已过关） */
   examItems?: ExamItem[]
-  labMode?: 'line-ellipse' | 'focus-eccentricity' | 'fixed-invariant'
+  labMode?: LabMode
   labPreset?: Record<string, number | string>
   externalSources?: ExternalSource[]
 }
 
 export type LabSnapshot = {
-  mode: 'line-ellipse' | 'focus-eccentricity' | 'fixed-invariant'
+  mode: LabMode
   lessonId: string
   params: Record<string, number | string>
   summary: string

@@ -7,7 +7,11 @@
     "title": "导数与函数单调性 · 单调的充要条件怎么用",
     "chapter": "导数及其应用 · 导数与函数单调性",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f'(x)>0\\ (x\\in I) \\Rightarrow f \\text{ 在 } I \\text{ 上单调递增}",
       "f \\text{ 在 } I \\text{ 上单调递增} \\Rightarrow f'(x)\\ge 0",
@@ -29,8 +33,12 @@
       "把两个单调区间用 $\\cup$ 连起来，断言在该并集上单调。",
       "不写定义域，把 $f(x)=\\ln x-x$ 的递增区间写成 $(-\\infty,1)$。"
     ],
-    "prerequisites": ["domain"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "domain"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "已知函数 $f(x)=\\frac{1}{3}x^3-\\frac{1}{2}x^2+(a-1)x+1$ 在 $\\mathbb{R}$ 上单调递增，求实数 $a$ 的取值范围。",
       "steps": [
@@ -51,6 +59,12 @@
           "x_1<x_2 \\Rightarrow f(x_1)<f(x_2)\\quad(\\text{严格递增})"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "导数双图联动 · 观察 f′(x) 符号与单调区间",
+        "caption": "拖动切点 x₀ 观察上图中切线斜率与下图中 f′(x) 正负的对应关系。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -134,7 +148,9 @@
           "$a\\le 12$",
           "$a\\ge 3$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先由 $f'(x)\\ge 0$ 在 $(1,2)$ 上恒成立把 $a$ 分离出来，取“$3x^2$ 的下确界”，再把边界参数代回去检验有没有出现 $f'$ 恒为 $0$ 的退化情形。",
         "steps": [
           "$f'(x)=3x^2-a$。$f$ 在 $[1,2]$ 上递增的必要条件是 $f'(x)\\ge 0$ 对一切 $x\\in(1,2)$ 成立，即 $a\\le 3x^2$ 对一切 $x\\in(1,2)$ 成立。",
@@ -143,7 +159,13 @@
         ],
         "conclusion": "选 A。选项 B 把边界 $a=3$ 丢了，而 $a=3$ 时 $f'=3(x^2-1)$ 只在端点 $x=1$ 为零，单调性成立；选项 C 错把右端点处的 $3\\cdot 2^2=12$ 当成了界——“$a$ 不超过 $3x^2$”要看最小值，不是最大值。"
       }
-    ]
+    ],
+    "labMode": "math-deriv-tangent",
+    "labPreset": {
+      "curve": "cubic",
+      "a": 0,
+      "x0": 1
+    }
   },
   {
     "id": "math-derivative-tangent",
@@ -153,7 +175,11 @@
     "title": "切线方程与求导法则 · 在某点与过某点",
     "chapter": "导数及其应用 · 切线方程与求导法则",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f'(x_0)=\\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}",
       "y-f(x_0)=f'(x_0)(x-x_0)",
@@ -177,8 +203,12 @@
       "复合函数链式法则漏乘内层导数，如把 $(e^{2x})'$ 写成 $e^{2x}$、把 $(\\ln 2x)'$ 写成 $\\frac{1}{2x}$。",
       "$(uv)'$ 写成 $u'v'$；$(\\frac uv)'$ 的分子写成 $u'v+uv'$。"
     ],
-    "prerequisites": ["derivMono"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "derivMono"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "已知曲线 $y=x^3-3x$，求过点 $(2,2)$ 的切线方程。",
       "steps": [
@@ -200,6 +230,12 @@
           "y-f(x_0)=f'(x_0)(x-x_0)"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "导数切线实验室 · 拖动切点看临界相切",
+        "caption": "固定 a≈e 时拖动 x₀=1 观察 y=eˣ 与 y=ex 相切位置。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -275,7 +311,9 @@
           "$2$ 条",
           "$3$ 条"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先确认 $(0,-2)$ 不在曲线上，于是必须设切点 $(t,t^3-3t)$；代入后得到一个关于 $t$ 的三次方程，用截距函数 $h(t)$ 的单调性数根。",
         "steps": [
           "先看点是否在曲线上：$f(0)=0\\ne -2$，所以 $(0,-2)$ 不在曲线上，不能直接用 $f'(0)$ 写切线。设切点 $(t,t^3-3t)$，$f'(t)=3t^2-3$，切线为 $y=(3t^2-3)(x-t)+(t^3-3t)$。",
@@ -285,7 +323,13 @@
         ],
         "conclusion": "选 B。最大的陷阱是拿 $f'(0)=-3$ 写出 $y=-3x-2$——$y=-3x-2$ 只是曲线在 $x=0$ 附近的割线方向，并不是曲线的切线；$(0,-2)$ 不在曲线上，必须先设切点。"
       }
-    ]
+    ],
+    "labMode": "math-deriv-tangent",
+    "labPreset": {
+      "curve": "exp-ax",
+      "a": 2.72,
+      "x0": 1
+    }
   },
   {
     "id": "math-derivative-derivExt",
@@ -295,7 +339,11 @@
     "title": "极值与闭区间最值 · 三次函数的对称中心与极值点偏移",
     "chapter": "导数及其应用 · 极值与闭区间最值",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "x_0 \\text{ 是极值点} \\iff f'(x_0)=0 \\text{ 且 } f' \\text{ 在 } x_0 \\text{ 两侧变号}",
       "f'(x_0)=0 \\not\\Rightarrow x_0 \\text{ 是极值点}\\ (\\text{如 } f(x)=x^3,\\ x_0=0)",
@@ -319,8 +367,12 @@
       "把“极值”与“最值”混说，写“最大值是 $f(x_0)$”却不说 $x_0$ 在哪。",
       "讨论含参三次函数时漏掉 $f'$ 无实根（无极值点）的情形。"
     ],
-    "prerequisites": ["derivMono"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "derivMono"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "求函数 $f(x)=x^3-3x$ 在闭区间 $[0,3]$ 上的最大值与最小值。",
       "steps": [
@@ -341,6 +393,12 @@
           "\\text{最大值：}f(x)\\le f(M)\\ (x\\in I)"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "极值点变号实验室 · 对比 x·eˣ 极小值",
+        "caption": "拖动 x₀ 穿过 -1，观察导数由负变正对应的极小值点。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -436,7 +494,9 @@
           "$3$",
           "$\\frac{3}{2}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先写出 $(0,0)$ 处的切线（注意 $f'(0)=0$，是一条水平线），再解方程 $f(x)=$ 切线；也可以直接用 $2t+s=3x_0$ 校验。",
         "steps": [
           "$f'(x)=3x^2-6x$，所以 $f'(0)=0$ 且 $f(0)=0$，在 $(0,0)$ 处的切线是水平线 $y=0$。",
@@ -445,7 +505,13 @@
         ],
         "conclusion": "选 C。切点在 $(0,0)$，而对称中心横坐标是 $1$，第三交点并不落成“关于 $1$ 的镜像点”（那样会得到 $x=2$），而是 $s=3x_0-2t=3$——这正是三次函数极值点偏移的初等形式。"
       }
-    ]
+    ],
+    "labMode": "math-deriv-tangent",
+    "labPreset": {
+      "curve": "x-exp",
+      "a": 0,
+      "x0": -1
+    }
   },
   {
     "id": "math-derivative-commonTan",
@@ -455,7 +521,11 @@
     "title": "公切线问题 · 设两个切点、同斜率同截距",
     "chapter": "导数及其应用 · 公切线问题",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{公切线在两曲线上的切点：}(x_1,f(x_1)),\\ (x_2,g(x_2))",
       "f'(x_1)=g'(x_2)=k",
@@ -477,8 +547,12 @@
       "消元时代入出错：把 $x_2=\\varphi(x_1)$ 错代进 $g'(x_2)$ 或错代进 $g(x_2)$ 的位置。",
       "最后答案只写一条直线，漏掉对称的另一条；或反过来把重根算成两条。"
     ],
-    "prerequisites": ["tangent"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "tangent"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "求曲线 $f(x)=x^2+1$ 与 $g(x)=-x^2$ 的公切线方程。",
       "steps": [
@@ -584,7 +658,9 @@
           "$2$",
           "$\\dfrac{1}{2}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "设两个切点，同斜率给出 $u=-t$，同截距给出一个只含 $t^2$ 的方程；“有且仅有一条”意味着这个方程恰有一个不同的实根。",
         "steps": [
           "设公切线切 $f$ 于 $(t,t^2+1)$、切 $g$ 于 $(u,-u^2+c)$。由 $f'(x)=2x$ 得 $f$ 的切线 $y=2tx+1-t^2$；由 $g'(x)=-2x$ 得 $g$ 的切线 $y=-2ux+u^2+c$。",
@@ -605,7 +681,11 @@
     "title": "参变分离与恒成立 · 分母变号与端点效应",
     "chapter": "导数及其应用 · 参变分离与恒成立",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f(x)\\ge a\\ \\ \\forall x\\in D \\iff a\\le \\inf_{x\\in D}f(x)",
       "h(x)>0\\ \\text{在} D \\text{上恒成立} \\Rightarrow \\left[a\\ge\\frac{g(x)}{h(x)}\\ \\forall x\\in D \\iff a\\ge\\sup_{D}\\frac{g(x)}{h(x)}\\right]",
@@ -628,8 +708,12 @@
       "开区间上端点取不到，却把 $a<2$ 写成 $a\\le 2$。",
       "存在性与恒成立混淆：$\\exists x$ 使 $f(x)\\ge a$ 应是 $a\\le f_{\\max}$，不是 $f_{\\min}$。"
     ],
-    "prerequisites": ["derivExt"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "derivExt"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "对任意 $x\\in(0,1)$，不等式 $(x-1)a+x^2-1\\ge 0$ 恒成立，求实数 $a$ 的取值范围。",
       "steps": [
@@ -733,7 +817,9 @@
           "$[1,+\\infty)$",
           "$\\varnothing$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "不等式在 $x=0$ 处恰好取等，先用端点效应把 $k$ 压到一个值；再用 $x>0$ 与 $x<0$ 两段分别参变分离——注意 $x<0$ 时除以 $x$ 要变号。",
         "steps": [
           "$f(0)=0$，不等式在 $x=0$ 处取等；$f$ 在 $\\mathbb{R}$ 上可导，若 $f\\ge 0$ 恒成立则 $x=0$ 处必为极小值点，故 $f'(0)=0$，即 $e^0-k=0$，得 $k=1$。（这是必要条件，先把范围压到一个点。）",
@@ -753,7 +839,11 @@
     "title": "函数零点与含参讨论 · 隐零点设而不求",
     "chapter": "导数及其应用 · 函数零点与含参讨论",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f(x)=0 \\text{ 的实根} \\iff f \\text{ 的零点} \\iff \\text{图象与 } x \\text{ 轴交点横坐标}",
       "f \\text{ 在 } [a,b] \\text{ 连续},\\ f(a)f(b)<0 \\Rightarrow \\exists c\\in(a,b),\\ f(c)=0",
@@ -778,8 +868,13 @@
       "由相切求出参数后不检验零点个数，等号取舍搞错。",
       "分离参数后忘记比较端点极限，把 $a<e$ 误写成 $a\\le e$。"
     ],
-    "prerequisites": ["derivExt", "derivParam"],
-    "errorTags": ["deriv.analysis"],
+    "prerequisites": [
+      "derivExt",
+      "derivParam"
+    ],
+    "errorTags": [
+      "deriv.analysis"
+    ],
     "example": {
       "prompt": "讨论函数 $f(x)=e^x-ax$ 的零点个数（$a\\in\\mathbb{R}$）。",
       "steps": [
@@ -801,6 +896,12 @@
           "f=g-h:\\ f(x)=0 \\iff g \\text{ 与 } h \\text{ 的图象相交}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "含参零点实验室 · 拖动 a 观察零点突变",
+        "caption": "分别把 a 拖到负数、0、1、e、4，核对 eˣ−ax 的零点个数变化。",
+        "level": "L3"
       },
       {
         "kind": "theorem",
@@ -885,7 +986,9 @@
           "$\\left(\\dfrac{1}{e},+\\infty\\right)$",
           "$(0,e)$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "定义域 $x>0$，把方程写成 $a=\\frac{\\ln x}{x}$，研究 $\\Phi(x)=\\frac{\\ln x}{x}$ 的单调性与端点极限，数水平线 $y=a$ 与 $\\Phi$ 图象的交点个数。",
         "steps": [
           "定义域 $x>0$。$f(x)=0\\iff a=\\frac{\\ln x}{x}$，令 $\\Phi(x)=\\frac{\\ln x}{x}$。",
@@ -895,6 +998,12 @@
         ],
         "conclusion": "选 A。$a=\\frac{1}{e}$ 对应直线与 $\\Phi$ 在 $(e,\\frac1e)$ 处相切的临界位置，此时恰有 1 个零点（$x=e$），必须排除，这就是选项 B 的陷阱；选项 D 错把最大值 $\\frac1e$ 与 $x=e$ 的位置混成一体。"
       }
-    ]
+    ],
+    "labMode": "math-deriv-tangent",
+    "labPreset": {
+      "curve": "exp-ax",
+      "a": 2.72,
+      "x0": 1
+    }
   }
 ]

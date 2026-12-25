@@ -83,7 +83,7 @@ export function LessonArticle({card,renderLab}:{card:KnowledgeCard;renderLab:()=
  return <div className="lesson-article">
   <header className="la-head">
    <small>{card.chapter}{card.levels?.length?' · '+card.levels.join(' / '):''}</small>
-   <h2>{card.title}</h2>
+   <h2><Text text={card.title}/></h2>
    {formulas.length>0&&<Formulas items={formulas.slice(0,3)}/>}
   </header>
   {sections.map((s,i)=><Block key={i} section={s} renderLab={renderLab}/>)}

@@ -12,6 +12,7 @@ import {ExamWalkthrough} from './ExamWalkthrough'
 import {MascotCard,personas,pickPersona} from './Mascot'
 import {getKnowledgeByLesson} from './platform/knowledge'
 import {LessonArticle} from './components/LessonArticle'
+import {renderLabSlot} from './labs/registry'
 import {ExamPractice} from './components/ExamPractice'
 const teal='#057664',blue='#3264ad',red='#c6491a',gray='#93a9b5'
 const {cos,sin,PI,sqrt,acos}=Math,deg=PI/180
@@ -139,7 +140,7 @@ export function Focus({id,link,lab}:{id:string;link:(id:string)=>void;lab:React.
  <div className="pathway">{[...u.steps.map((_,j)=>'第 '+(j+1)+' 步'),'真题回练'].map((title,j)=><button key={title} aria-pressed={j===i} onClick={()=>stage(j)}>{title}</button>)}</div>
  {i<last?<><h2>{u.steps[i][0]}</h2><p>{u.steps[i][1]}</p>
  <Enlarge>{id==='area'?lab:setup[id]?<Figure id={id} i={i}/>:<Explore id={id} i={i}/>}</Enlarge>
- {i===0&&knowledge?.sections?.length?<LessonArticle card={knowledge} renderLab={()=>null}/>:null}
+ {i===0&&knowledge?.sections?.length?<LessonArticle card={knowledge} renderLab={()=>knowledge.labMode?renderLabSlot(knowledge):null}/>:null}
  </>:<><h2>真题可视化讲解与自查</h2><small>按原卷考法拆解，先想一想，随时展开下方可视化原题讲解（不用翻试卷）。</small><p>{u.ask}</p><Citation source={u.questionSource}/><QuestionArt figures={u.figures} answered={!!msg} wrong={!!msg&&!msg.includes('结果正确')}/><ReadPrompt id={id}/>
  {knowledge?.examItems?.length?<ExamPractice items={knowledge.examItems}/>:null}
  {test&&<details><summary>可选：心算核对（{test[0]}）</summary><form onSubmit={e=>{e.preventDefault();const a=entry.trim().replaceAll(' ','').replace('−','-').replace('／','/').replace('°','')

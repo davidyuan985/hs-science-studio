@@ -7,7 +7,11 @@
     "title": "线面平行与面面平行 · 先在面里找条平行的线，再把两个面降级成两条交线",
     "chapter": "立体几何 · 线面平行与面面平行的判定",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "a\\not\\subset\\alpha,\\ b\\subset\\alpha,\\ a\\parallel b \\Rightarrow a\\parallel\\alpha",
       "a\\parallel\\alpha,\\ a\\subset\\beta,\\ \\alpha\\cap\\beta=b \\Rightarrow a\\parallel b",
@@ -29,7 +33,9 @@
       "从“线线平行”一步跳到“面面平行”，中间缺了线面平行的桥。"
     ],
     "prerequisites": [],
-    "errorTags": ["solid.spatial"],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$、$F$ 分别是 $AB$、$BC$ 的中点，求证 $EF\\parallel$ 平面 $A_1C_1D$。",
       "steps": [
@@ -143,7 +149,9 @@
           "若 $m\\subset\\alpha$，$n\\subset\\alpha$，$m\\cap n=P$，且 $m\\parallel\\beta$，$n\\parallel\\beta$，则 $\\alpha\\parallel\\beta$",
           "若 $\\alpha\\parallel\\beta$，$m\\subset\\alpha$，$n\\subset\\beta$，则 $m\\parallel n$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "逐个检查“条件是否写全”：线面平行缺不缺 $m\\not\\subset\\alpha$，面面平行有没有“两条相交直线”。",
         "steps": [
           "A 错：漏了 $m\\not\\subset\\alpha$。正方体中取 $n=DC\\subset$ 平面 $ABCD$、$m=AB$，则 $m\\parallel n$，但 $m\\subset\\alpha$，不是 $m\\parallel\\alpha$。",
@@ -163,7 +171,11 @@
     "title": "线面垂直与面面垂直 · 一条线立起来，两个面互相撑住",
     "chapter": "立体几何 · 线面垂直与面面垂直的判定",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "l\\perp\\alpha \\iff l\\perp a\\ \\ (\\forall a\\subset\\alpha)",
       "m\\subset\\alpha,\\ n\\subset\\alpha,\\ m\\cap n=P,\\ l\\perp m,\\ l\\perp n \\Rightarrow l\\perp\\alpha",
@@ -185,8 +197,12 @@
       "由 $\\alpha\\perp\\beta$ 直接断言 $\\alpha$ 内任一条直线都垂直于 $\\beta$。",
       "面面垂直判定忘写 $l\\subset\\beta$：线不在这个平面内，得不出两面垂直。"
     ],
-    "prerequisites": ["parallel"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "parallel"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，求证 $AC\\perp$ 平面 $BDD_1B_1$。",
       "steps": [
@@ -300,7 +316,9 @@
           "$A_1B$",
           "$B_1C$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先找 $A_1O$ 在底面的射影（就是 $AO$，也就是 $AC$ 所在直线），再用三垂线定理。",
         "steps": [
           "几何看法：$AA_1\\perp$ 平面 $ABCD$，$A$ 是 $A_1$ 的射影，所以 $AO$（即 $AC$ 所在直线）是 $A_1O$ 在底面的射影。底面是正方形，故 $BD\\perp AC$，即 $BD\\perp AO$；由三垂线定理得 $BD\\perp A_1O$。",
@@ -319,7 +337,11 @@
     "title": "空间直角坐标系 · 建系只为让每个点都能说话",
     "chapter": "立体几何 · 空间直角坐标系与建系策略",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\overrightarrow{AB}=(x_2-x_1,\\ y_2-y_1,\\ z_2-z_1)",
       "|\\overrightarrow{AB}|=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}",
@@ -341,8 +363,12 @@
       "斜棱柱里把 $z$ 轴取在侧棱上（侧棱与底面不垂直，坐标全错）。",
       "求出负坐标就不敢用，或把两点坐标相加当成向量坐标。"
     ],
-    "prerequisites": ["normal"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "normal"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，棱长为 $2$，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建立空间直角坐标系，写出各顶点坐标，并求 $\\overrightarrow{BD_1}$ 与 $|\\overrightarrow{BD_1}|$。",
       "steps": [
@@ -362,6 +388,12 @@
           "|\\overrightarrow{AB}|=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "3D 建系投影实验室 · 正方体顶点与向量",
+        "caption": "拖拽正方体观察体对角线 A₁C 与底面坐标关系。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -457,7 +489,9 @@
           "$(1,\\sqrt3,2)$",
           "$(2,2,0)$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "$\\angle ABC=60^\\circ$ 时菱形的钝角在 $A$ 处，即 $\\angle BAD=120^\\circ$——先定准 $AD$ 的方向，再加向量。",
         "steps": [
           "由 $AB=BC=2$ 且 $\\angle ABC=60^\\circ$，$\\triangle ABC$ 是正三角形，故 $\\angle BAC=60^\\circ$，$|AC|=2$。",
@@ -466,7 +500,11 @@
         ],
         "conclusion": "选 A。选项 B $(3,\\sqrt3,0)$ 是把 $\\angle BAD$ 误当 $60^\\circ$（即误把 $\\angle ABC$ 当 $120^\\circ$）算出来的；选项 C 的 $z$ 坐标错在把底面点写出了高度。写完坐标用边长回代检验，这类错当场就能抓住。"
       }
-    ]
+    ],
+    "labMode": "math-solid-proj",
+    "labPreset": {
+      "preset": "cube-diag"
+    }
   },
   {
     "id": "math-solid-vecNormal",
@@ -476,7 +514,11 @@
     "title": "空间法向量 · 一次叉乘拿下整个平面",
     "chapter": "立体几何 · 平面的法向量与速算",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\vec n\\perp\\alpha \\iff \\vec n\\perp a\\ \\text{且}\\ \\vec n\\perp b\\quad(a\\cap b=P,\\ a,b\\subset\\alpha)",
       "\\vec n=(y_1z_2-z_1y_2,\\ z_1x_2-x_1z_2,\\ x_1y_2-y_1x_2)\\quad(\\vec u=(x_1,y_1,z_1),\\ \\vec v=(x_2,y_2,z_2))",
@@ -497,8 +539,12 @@
       "设 $\\vec n=(x,y,z)$ 列方程组时，联立后忘记自由给一个分量赋值，得到的是参数形式，用不上。",
       "算出法向量后不验算点积，把错的法向量带进后面的夹角、距离计算。"
     ],
-    "prerequisites": ["vecCoord"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "vecCoord"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点，$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系。求平面 $A_1BD$ 的一个法向量，并写出该平面的方程。",
       "steps": [
@@ -519,6 +565,12 @@
           "\\lambda\\vec n\\ (\\lambda\\ne0)\\ \\text{都是}\\ \\alpha\\ \\text{的法向量}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "法向量垂直实验室 · AC₁ ⊥ 平面 A₁BD",
+        "caption": "旋转视角核对体对角线与截面法向量 n 是否共线。",
+        "level": "L3"
       },
       {
         "kind": "theorem",
@@ -614,7 +666,9 @@
           "$(1,1,0)$",
           "$(0,0,1)$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先把四个顶点的坐标写出来（注意 $C$ 在底面 $z=0$ 上），再用两个向量交叉相乘，最后做双点积验算。",
         "steps": [
           "坐标：$A_1(0,0,2)$、$B_1(2,0,2)$、$C(2,2,0)$、$D(0,2,0)$。取 $\\overrightarrow{A_1B_1}=(2,0,0)$，$\\overrightarrow{A_1D}=(0,2,-2)$。",
@@ -624,7 +678,11 @@
         ],
         "conclusion": "选 B。这个对角面的法向量只涉及 $y,z$ 两个分量，说明该平面平行于 $x$ 轴方向——因为 $A_1B_1\\parallel AB$ 就在面内。选项 A 正是第二分量反号的高频错解，用双点积验算一眼就能排掉。"
       }
-    ]
+    ],
+    "labMode": "math-solid-proj",
+    "labPreset": {
+      "preset": "cube-plane"
+    }
   },
   {
     "id": "math-solid-distance",
@@ -634,7 +692,11 @@
     "title": "空间距离 · 法向量投影与等体积，两条通道互相当裁判",
     "chapter": "立体几何 · 点面距、线面距与面面距",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}\\quad(P\\ \\text{为平面外一点},\\ A\\in\\alpha,\\ \\vec n\\ \\text{为}\\ \\alpha\\ \\text{的法向量})",
       "d(l,\\alpha)=d(P,\\alpha)\\quad(l\\parallel\\alpha,\\ P\\in l)",
@@ -656,8 +718,12 @@
       "等体积法里选的底面和顶点不配套，把某个面的面积乘了不相干的高。",
       "把“平行”的前提忘掉，直接对相交的线面用线面距。"
     ],
-    "prerequisites": ["vecNormal"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "vecNormal"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系，求点 $A$ 到平面 $A_1BD$ 的距离。",
       "steps": [
@@ -678,6 +744,12 @@
           "d(\\alpha,\\beta)=d(P,\\beta)\\quad(\\alpha\\parallel\\beta,\\ P\\in\\alpha)"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "点面距离实验室 · 法向量投影求距",
+        "caption": "切换不同截面预设，核对点到平面距离公式代入过程。",
+        "level": "L3"
       },
       {
         "kind": "theorem",
@@ -773,7 +845,9 @@
           "$\\frac{\\sqrt3}{3}$",
           "$\\frac{\\sqrt3}{2}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先求平面 $A_1BD$ 的法向量（约简为 $(1,1,1)$），再用 $d=\\frac{|\\vec n\\cdot\\overrightarrow{AP}|}{|\\vec n|}$；别忘了除以 $\\sqrt3$。",
         "steps": [
           "$A_1(0,0,2)$、$B(2,0,0)$、$D(0,2,0)$、$E(0,0,1)$。由叉乘 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 得 $\\vec n=(-4,-4,-4)$，约简为 $(1,1,1)$，$|\\vec n|=\\sqrt3$；平面方程为 $x+y+z=2$。",
@@ -783,7 +857,11 @@
         ],
         "conclusion": "选 C。选项 A $\\frac{2\\sqrt3}{3}$ 是点 $A(0,0,0)$ 到该平面的距离（$z=0$ 比 $E$ 的 $z=1$ 更远），选它说明把 $E$ 的坐标写成了 $(0,0,0)$；选项 D 多除了一个 $2$。等体积法独立核验，两个数对得上才算稳。"
       }
-    ]
+    ],
+    "labMode": "math-solid-proj",
+    "labPreset": {
+      "preset": "cube-diag"
+    }
   },
   {
     "id": "math-solid-angle",
@@ -793,7 +871,11 @@
     "title": "空间角 · 线线角取绝对值、线面角取正弦、二面角要判锐钝",
     "chapter": "立体几何 · 异面直线所成角、线面角与二面角",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\cos\\theta=\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a||\\vec b|}\\qquad(\\text{异面直线所成角},\\ \\theta\\in(0,\\frac{\\pi}{2}])",
       "\\sin\\theta=\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}\\qquad(\\text{线面角},\\ \\theta\\in[0,\\frac{\\pi}{2}])",
@@ -815,8 +897,12 @@
       "异面直线所成角求出 $\\cos=-\\frac{\\sqrt3}{3}$ 直接当答案，没有取绝对值折回锐角。",
       "二面角顶点写在错误的半平面上（写 $A_1-BD-A$ 却按 $A_1-BD-C$ 算），结果差一个负号。"
     ],
-    "prerequisites": ["vecNormal"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "vecNormal"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "在正方体 $ABCD-A_1B_1C_1D_1$（棱长 $2$）中，以 $A$ 为原点、$AB,AD,AA_1$ 所在直线为 $x,y,z$ 轴建系，求二面角 $A_1-BD-A$ 的余弦值。",
       "steps": [
@@ -837,6 +923,12 @@
           "\\text{二面角 }\\ \\alpha-l-\\beta:\\ O\\in l,\\ OA\\perp l,\\ OB\\perp l\\ \\Rightarrow\\ \\angle AOB\\ \\text{为其平面角}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "线面角实验室 · B₁C 与截面 A₁BD",
+        "caption": "拖拽 3D 模型观察线向量与法向量夹角和线面角互余关系。",
+        "level": "L3"
       },
       {
         "kind": "theorem",
@@ -933,7 +1025,9 @@
           "$\\frac{\\sqrt6}{3}$",
           "$\\frac{1}{2}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先算 $|\\cos\\theta|$，再用棱的中点取出两个垂直于棱的向量，看它们的点积正负来判锐钝。",
         "steps": [
           "建系：$A(0,0,0)$、$B(2,0,0)$、$D(0,2,0)$、$A_1(0,0,2)$。平面 $A_1BD$ 的法向量由 $\\overrightarrow{BA_1}=(-2,0,2)$、$\\overrightarrow{BD}=(-2,2,0)$ 叉乘得 $(-4,-4,-4)$，约简 $\\vec n_1=(1,1,1)$；底面 $ABD$ 的法向量 $\\vec n_2=(0,0,1)$。",
@@ -943,7 +1037,11 @@
         ],
         "conclusion": "选 B。选项 A 是忘了判锐钝的结果：叉乘原样取 $\\vec n_1=(-4,-4,-4)$ 时 $\\vec n_1\\cdot\\vec n_2=-4$，直接除以模长会算出 $-\\frac{\\sqrt3}{3}$。法向量的正负是人选的，符号必须靠几何观察定。"
       }
-    ]
+    ],
+    "labMode": "math-solid-proj",
+    "labPreset": {
+      "preset": "prism-angle"
+    }
   },
   {
     "id": "math-solid-circumSphere",
@@ -953,7 +1051,11 @@
     "title": "外接球与内切球 · 球心是一条直线上的唯一一点，找线比找点快",
     "chapter": "立体几何 · 几何体的外接球与内切球",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{墙角模型：}2R=\\sqrt{a^2+b^2+c^2}",
       "\\text{直棱柱：}R^2=r^2+\\left(\\frac{h}{2}\\right)^2",
@@ -978,8 +1080,13 @@
       "内切球用全面积减成侧面积；或把外接球半径当成内切球半径代回等体积公式。",
       "球的表面积与体积记混：表面积 $4\\pi R^2$，体积 $\\frac{4}{3}\\pi R^3$。"
     ],
-    "prerequisites": ["vecNormal", "angle"],
-    "errorTags": ["solid.spatial"],
+    "prerequisites": [
+      "vecNormal",
+      "angle"
+    ],
+    "errorTags": [
+      "solid.spatial"
+    ],
     "example": {
       "prompt": "三棱锥 $P-ABC$ 中，$PA$、$PB$、$PC$ 两两垂直，且 $PA=2$，$PB=3$，$PC=6$，求这个三棱锥外接球的半径与体积。",
       "steps": [
@@ -1097,7 +1204,9 @@
           "$16\\pi$",
           "$12\\pi$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先求底面外接圆半径 $r=\\frac{a}{\\sqrt3}$，再用直棱柱公式 $R^2=r^2+\\left(\\frac h2\\right)^2$——注意是 $\\frac h2$。",
         "steps": [
           "底面正三角形边长 $a=2\\sqrt3$，其外接圆半径 $r=\\frac{a}{2\\sin60^\\circ}=\\frac{2\\sqrt3}{\\sqrt3}=2$（也可记 $r=\\frac{a}{\\sqrt3}$）。",

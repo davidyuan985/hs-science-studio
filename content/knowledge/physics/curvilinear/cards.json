@@ -7,7 +7,11 @@
     "title": "曲线运动的条件 · 合力指向凹侧与运动的合成分解",
     "chapter": "必修第二册 第5章 曲线运动与运动的合成",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\vec{v}\\ \\text{沿轨迹切线方向}",
       "F_{\\text{合}}\\ \\text{与}\\ \\vec{v}\\ \\text{不共线} \\Rightarrow \\text{轨迹向合力一侧（凹侧）弯曲}",
@@ -31,7 +35,9 @@
       "认为曲线运动的加速度方向一定变化；又或者认为曲线运动一定是变加速运动。"
     ],
     "prerequisites": [],
-    "errorTags": ["phy.curvilinear"],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "小船在宽 $d = 60\\ \\mathrm{m}$ 的河中渡河，船在静水中的速度 $v_{\\text{船}} = 5\\ \\mathrm{m/s}$，水流速度 $v_{\\text{水}} = 3\\ \\mathrm{m/s}$。求：(1) 渡河的最短时间及此时的合位移；(2) 渡河的最短位移、此时船头与上游河岸的夹角以及渡河时间。",
       "steps": [
@@ -51,6 +57,12 @@
           "F_{\\text{合}}\\ \\text{与}\\ \\vec{v}\\ \\text{不共线} \\Rightarrow \\text{曲线运动}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "斜抛轨迹实验室 · 速度矢量与轨迹切线",
+        "caption": "播放动画观察任意时刻瞬时速度方向均沿轨迹切线。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -145,7 +157,9 @@
           "$75\\ \\mathrm{m}$，$12\\ \\mathrm{s}$",
           "$100\\ \\mathrm{m}$，$25\\ \\mathrm{s}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先比较船速与水速：船速小于水速时不可能垂直到达正对岸，最短位移要大于河宽，此时取船速与合速度垂直的临界姿态。",
         "steps": [
           "先比大小：$v_{\\text{船}} = 4\\ \\mathrm{m/s} < v_{\\text{水}} = 5\\ \\mathrm{m/s}$，船速不够大，合速度无法与河岸垂直，最短位移一定大于河宽 $d = 60\\ \\mathrm{m}$。",
@@ -155,7 +169,13 @@
         ],
         "conclusion": "选 B。$v_{\\text{船}} < v_{\\text{水}}$ 时最短位移是 $s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}} = \\frac{60\\times5}{4} = 75\\ \\mathrm{m}$，且 $t = \\frac{s_{\\min}}{\\sqrt{v_{\\text{水}}^{2}-v_{\\text{船}}^{2}}} = \\frac{75}{3} = 25\\ \\mathrm{s}$。选项 A 把最短位移错当成河宽（它的 $15\\ \\mathrm{s}$ 其实是最短时间 $\\frac{60}{4}$）；选项 C 的 $12\\ \\mathrm{s}$ 是误用 $\\frac{d}{v_{\\text{水}}} = \\frac{60}{5}$；选项 D 的 $100\\ \\mathrm{m}$ 是把临界角错算成 $37^{\\circ}$（$\\sin37^{\\circ} = 0.6$）后 $\\frac{60}{0.6} = 100$，而正确临界角满足 $\\sin\\alpha = 0.8$。"
       }
-    ]
+    ],
+    "labMode": "phy-projectile",
+    "labPreset": {
+      "v0": 20,
+      "angleDeg": 37,
+      "h0": 0
+    }
   },
   {
     "id": "physics-phy-projectile",
@@ -165,7 +185,11 @@
     "title": "平抛运动 · 偏转角的两倍关系与斜面落点",
     "chapter": "必修第二册 第5章 平抛运动",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "x = v_0 t,\\qquad y = \\frac{1}{2}gt^{2}",
       "v_x = v_0,\\qquad v_y = gt,\\qquad v = \\sqrt{v_0^{2}+g^{2}t^{2}}",
@@ -189,8 +213,12 @@
       "求斜面平抛时间后忘了校核落点是否还在斜面上（斜面长度不够时会落在别处）。",
       "用位移算时间、用速度算位移，两套公式混搭导致量纲都对但结果错。"
     ],
-    "prerequisites": ["phy-curve-cond"],
-    "errorTags": ["phy.curvilinear"],
+    "prerequisites": [
+      "phy-curve-cond"
+    ],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "从倾角 $\\theta = 37^{\\circ}$ 的足够长斜面顶端，将一小球以 $v_0 = 4\\ \\mathrm{m/s}$ 沿水平方向抛出，小球落在斜面上。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 飞行时间；(2) 落点到抛出点的距离；(3) 落到斜面时速度方向与水平方向夹角 $\\alpha$ 的正切值。",
       "steps": [
@@ -210,6 +238,12 @@
           "\\tan\\alpha = \\frac{gt}{v_0},\\qquad \\tan\\theta = \\frac{gt}{2v_0}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "平抛/斜抛实验室 · 实时验证 tanα = 2 tanβ",
+        "caption": "调节初速度 v₀ 与高度 h₀，播放轨迹观察速度偏转角与位移偏转角。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -302,7 +336,9 @@
           "$\\tan\\alpha = 3.0$",
           "$\\tan\\alpha = 0.375$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "落点在斜面上，位移偏角就是斜面倾角；先由 $\\tan\\theta = \\frac{gt}{2v_0}$ 求时间，再求速度偏角。",
         "steps": [
           "落点在斜面上 ⇒ 位移偏角等于斜面倾角：$\\tan\\theta = \\frac{y}{x} = \\frac{gt}{2v_0} = \\frac{10t}{8} = 0.75$，得 $t = 0.6\\ \\mathrm{s}$。",
@@ -311,7 +347,13 @@
         ],
         "conclusion": "选 B。$\\tan\\alpha = 2\\tan\\theta = 1.5$。选项 A 的 $0.75$ 是位移偏角（也就是斜面倾角）的正切，把位移偏角当成了速度偏角；选项 D 的 $0.375$ 是 $\\frac{\\tan\\theta}{2}$，把两倍关系记反了；选项 C 的 $3.0$ 相当于 $4\\tan\\theta$，把系数又乘了一次 2。"
       }
-    ]
+    ],
+    "labMode": "phy-projectile",
+    "labPreset": {
+      "v0": 15,
+      "angleDeg": 0,
+      "h0": 20
+    }
   },
   {
     "id": "physics-phy-circular",
@@ -321,7 +363,11 @@
     "title": "圆周运动 · 传动装置、转盘临界与圆锥摆",
     "chapter": "必修第二册 第6章 圆周运动与向心力",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "v = \\frac{2\\pi r}{T} = \\omega r,\\qquad \\omega = \\frac{2\\pi}{T} = 2\\pi n",
       "a = \\frac{v^{2}}{r} = \\omega^{2}r = \\frac{4\\pi^{2}}{T^{2}}r",
@@ -344,8 +390,12 @@
       "转盘临界里认为质量大的先滑（质量被约掉，实际是半径大的先滑）。",
       "圆锥摆用 $r = L$，或把向心加速度写成 $g\\sin\\theta$（应为 $g\\tan\\theta$）。"
     ],
-    "prerequisites": ["phy-curve-cond"],
-    "errorTags": ["phy.curvilinear"],
+    "prerequisites": [
+      "phy-curve-cond"
+    ],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "长 $L = 0.5\\ \\mathrm{m}$ 的细线一端固定，另一端系质量 $m = 0.4\\ \\mathrm{kg}$ 的小球，小球在水平面内做匀速圆周运动，细线与竖直方向成 $\\theta = 37^{\\circ}$。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 细线的拉力；(2) 小球的角速度、线速度和运动周期。",
       "steps": [
@@ -470,7 +520,9 @@
           "$1:2:4$",
           "$2:1:2$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先按“皮带不打滑 → 线速度相同”定 A、B，再按“同轴 → 角速度相同”定 B、C，最后用 $a = \\omega v$ 或 $a = \\omega^{2}r$ 比较。",
         "steps": [
           "皮带不打滑 ⇒ 轮缘线速度相等：$v_A = v_B$。由 $v = \\omega r$ 得 $\\omega_A R_1 = \\omega_B R_2$，即 $\\omega_B = \\frac{R_1}{R_2}\\omega_A = \\frac{0.2}{0.1}\\omega_A = 2\\omega_A$。",
@@ -490,7 +542,11 @@
     "title": "竖直面圆周运动 · 绳与杆的最高点临界",
     "chapter": "必修第二册 第6章 竖直面圆周运动",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{绳（单侧）最高点}:\\ mg+N = m\\frac{v^{2}}{R},\\ N\\ge0 \\Rightarrow v\\ge\\sqrt{gR}",
       "\\text{杆/管（双侧）最高点}:\\ mg\\pm N = m\\frac{v^{2}}{R} \\Rightarrow v\\ge0",
@@ -513,8 +569,12 @@
       "只写 $mg = m\\frac{v^{2}}{R}$ 求最低点速度，忘了最低点是 $T - mg = m\\frac{v^{2}}{R}$。",
       "认为“恰好通过最高点”意味着最高点速度为零（绳模型是 $\\sqrt{gR}$，杆模型才是 $0$）。"
     ],
-    "prerequisites": ["phy-circular"],
-    "errorTags": ["phy.curvilinear"],
+    "prerequisites": [
+      "phy-circular"
+    ],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "长 $L = 0.4\\ \\mathrm{m}$ 的轻杆一端固定在水平轴上，另一端固定质量 $m = 0.5\\ \\mathrm{kg}$ 的小球，小球在竖直面内做圆周运动，取 $g = 10\\ \\mathrm{m/s^{2}}$。求小球经过最高点时杆对小球的作用力：(1) $v = 2\\ \\mathrm{m/s}$；(2) $v = 1\\ \\mathrm{m/s}$；(3) $v = 3\\ \\mathrm{m/s}$。",
       "steps": [
@@ -616,7 +676,9 @@
           "大小为 $0$",
           "大小为 $18\\ \\mathrm{N}$，方向竖直向上"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先算出临界速度 $\\sqrt{gL}$，比较 $v$ 决定杆是“拉”还是“托”，再列 $mg \\pm N = m\\frac{v^{2}}{L}$。",
         "steps": [
           "临界速度 $v_0 = \\sqrt{gL} = \\sqrt{10\\times0.5} = \\sqrt{5}\\approx2.24\\ \\mathrm{m/s}$。本题 $v = 2\\ \\mathrm{m/s} < v_0$，所需向心力小于重力，杆应向上托住小球。",
@@ -635,7 +697,11 @@
     "title": "万有引力定律 · 黄金代换、质量密度与双星",
     "chapter": "必修第二册 第7章 万有引力定律与开普勒定律",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "F = G\\frac{m_1m_2}{r^{2}},\\qquad G = 6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^{2}/kg^{2}}",
       "\\frac{a^{3}}{T^{2}} = k\\quad(\\text{开普勒第三定律，}k\\ \\text{只与中心天体有关})",
@@ -658,8 +724,12 @@
       "双星题把引力距离写成 $r_1$（应为 $L$），或写成 $G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}L$（漏掉 $r_1$）。",
       "求密度时把轨道半径 $r$ 当成天体半径 $R$，或忘了乘 $\\frac{4}{3}\\pi$。"
     ],
-    "prerequisites": ["phy-circular"],
-    "errorTags": ["phy.curvilinear"],
+    "prerequisites": [
+      "phy-circular"
+    ],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "某双星系统由两颗恒星组成，质量分别为 $m_1 = 3m$、$m_2 = m$，两星中心间距为 $L$，它们绕连线上的某点 $O$ 做匀速圆周运动。求：(1) 两星到 $O$ 的距离 $r_1$、$r_2$；(2) 两星的线速度大小之比；(3) 系统的运动周期 $T$。",
       "steps": [
@@ -799,7 +869,9 @@
           "两星的向心加速度大小之比 $a_1:a_2 = 2:1$",
           "两星做圆周运动的周期不相等"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "双星只认两个式子：$m_1r_1 = m_2r_2$ 与 $r_1+r_2 = L$；两星角速度（周期）必然相同。",
         "steps": [
           "两星角速度相同、彼此引力大小相等，故 $m_1\\omega^{2}r_1 = m_2\\omega^{2}r_2$ ⇒ $2m\\,r_1 = m\\,r_2$ ⇒ $r_2 = 2r_1$；再配合 $r_1+r_2 = L$ 得 $r_1 = \\frac{L}{3}$、$r_2 = \\frac{2L}{3}$，A 正确。",
@@ -819,7 +891,11 @@
     "title": "人造卫星与变轨 · 高轨低速大周期",
     "chapter": "必修第二册 第7章 人造卫星与变轨",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "v = \\sqrt{\\frac{GM}{r}},\\quad \\omega = \\sqrt{\\frac{GM}{r^{3}}},\\quad T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}},\\quad a = \\frac{GM}{r^{2}}",
       "\\text{高轨低速大周期}:\\ v\\propto r^{-\\frac{1}{2}},\\quad \\omega\\propto r^{-\\frac{3}{2}},\\quad T\\propto r^{\\frac{3}{2}}",
@@ -842,8 +918,13 @@
       "用 $\\sqrt{gR}$ 算第一宇宙速度时 $g$ 取 $10$ 却写 $7.9\\ \\mathrm{km/s}$（$g = 10$ 得 $8.0\\ \\mathrm{km/s}$，$7.9$ 对应 $g = 9.8$）。",
       "把第二宇宙速度 $11.2\\ \\mathrm{km/s}$ 当成脱离太阳系的速度（脱离太阳系是第三宇宙速度 $16.7\\ \\mathrm{km/s}$），或把 $7.9\\ \\mathrm{km/s}$ 当成“只能达到的速度”。"
     ],
-    "prerequisites": ["phy-circular", "phy-gravitation"],
-    "errorTags": ["phy.curvilinear"],
+    "prerequisites": [
+      "phy-circular",
+      "phy-gravitation"
+    ],
+    "errorTags": [
+      "phy.curvilinear"
+    ],
     "example": {
       "prompt": "已知地球半径 $R = 6.4\\times10^{6}\\ \\mathrm{m}$，取 $g = 10\\ \\mathrm{m/s^{2}}$（忽略自转）。(1) 求第一宇宙速度；(2) 求近地卫星的运行周期；(3) 某卫星在距地面高 $h = 3R$ 的圆轨道上运行，求它的线速度与周期。",
       "steps": [
@@ -965,7 +1046,9 @@
           "卫星在半径 $2r$ 轨道上的向心加速度是半径 $r$ 轨道上的 $2$ 倍",
           "卫星在半径 $2r$ 轨道上的角速度是半径 $r$ 轨道上的 $\\frac{1}{2}$ 倍"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "把四个量都写成 $r$ 的幂次：$v\\propto r^{-\\frac{1}{2}}$、$\\omega\\propto r^{-\\frac{3}{2}}$、$T\\propto r^{\\frac{3}{2}}$、$a\\propto r^{-2}$，再把 $r$ 换成 $2r$。",
         "steps": [
           "线速度：由 $G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r}$ 得 $v = \\sqrt{\\frac{GM}{r}}$，$\\frac{v_2}{v_1} = \\sqrt{\\frac{r}{2r}} = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$，是变小而不是变大的 $\\sqrt{2}$ 倍，A 错。",

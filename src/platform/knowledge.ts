@@ -17,15 +17,19 @@ import phyElectricCards from '../../content/knowledge/physics/electric/cards.jso
 import phyMagneticCards from '../../content/knowledge/physics/magnetic/cards.json'
 import phyThermoModernCards from '../../content/knowledge/physics/thermo-modern/cards.json'
 import chemStructureCards from '../../content/knowledge/chemistry/structure/cards.json'
+import chemInorganicCards from '../../content/knowledge/chemistry/inorganic/cards.json'
 import chemEquilibriumCards from '../../content/knowledge/chemistry/equilibrium/cards.json'
 import chemElectrolyteCards from '../../content/knowledge/chemistry/electrolyte/cards.json'
 import chemElectrochemCards from '../../content/knowledge/chemistry/electrochem/cards.json'
 import chemOrganicCards from '../../content/knowledge/chemistry/organic/cards.json'
+import chemExperimentCards from '../../content/knowledge/chemistry/experiment/cards.json'
+import bioCellBasisCards from '../../content/knowledge/biology/cell-basis/cards.json'
 import bioCellCards from '../../content/knowledge/biology/cell/cards.json'
 import bioGeneticsCards from '../../content/knowledge/biology/genetics/cards.json'
 import bioRegulationCards from '../../content/knowledge/biology/regulation/cards.json'
 import bioEcologyCards from '../../content/knowledge/biology/ecology/cards.json'
 import bioBiotechCards from '../../content/knowledge/biology/biotech/cards.json'
+import bioExperimentCards from '../../content/knowledge/biology/experiment/cards.json'
 import type { KnowledgeCard, SubjectId } from './schema'
 
 export const knowledgeCards: KnowledgeCard[] = [
@@ -47,16 +51,20 @@ export const knowledgeCards: KnowledgeCard[] = [
   ...(phyElectricCards as unknown as KnowledgeCard[]),
   ...(phyMagneticCards as unknown as KnowledgeCard[]),
   ...(phyThermoModernCards as unknown as KnowledgeCard[]),
+  ...(chemInorganicCards as unknown as KnowledgeCard[]),
   ...(chemStructureCards as unknown as KnowledgeCard[]),
   ...(chemEquilibriumCards as unknown as KnowledgeCard[]),
   ...(chemElectrolyteCards as unknown as KnowledgeCard[]),
   ...(chemElectrochemCards as unknown as KnowledgeCard[]),
   ...(chemOrganicCards as unknown as KnowledgeCard[]),
+  ...(chemExperimentCards as unknown as KnowledgeCard[]),
+  ...(bioCellBasisCards as unknown as KnowledgeCard[]),
   ...(bioCellCards as unknown as KnowledgeCard[]),
   ...(bioGeneticsCards as unknown as KnowledgeCard[]),
   ...(bioRegulationCards as unknown as KnowledgeCard[]),
   ...(bioEcologyCards as unknown as KnowledgeCard[]),
   ...(bioBiotechCards as unknown as KnowledgeCard[]),
+  ...(bioExperimentCards as unknown as KnowledgeCard[]),
 ]
 
 const byLesson = new Map<string, KnowledgeCard>()

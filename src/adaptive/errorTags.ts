@@ -265,6 +265,38 @@ export const CONIC_ERROR_TAGS: Record<ErrorTagId, ErrorTagMeta> = {
     description: '稀释涂布与平板划线用途、单克隆抗体两次筛选目标、双酶切防自连或 PCR 引物方向与循环数错。',
     remedyLessonId: 'bio-gene-engineering',
   },
+  'chem.inorganic': {
+    id: 'chem.inorganic',
+    subject: 'chemistry',
+    label: '元素化合物与工业流程',
+    shortLabel: '元素与流程',
+    description: '氧化还原得失电子配平、Fe²⁺/Fe³⁺ 转化、SO₂/NOₓ 反应条件、流程调 pH 除杂或晶胞均摊密度计算错。',
+    remedyLessonId: 'chem-industrial-flow',
+  },
+  'chem.experiment': {
+    id: 'chem.experiment',
+    subject: 'chemistry',
+    label: '化学实验基础与探究',
+    shortLabel: '化学实验',
+    description: '气体除杂干燥顺序颠倒、防倒吸装置误选、滴定俯仰视误差判反或离子检验漏排除干扰。',
+    remedyLessonId: 'chem-titration',
+  },
+  'bio.cellBasis': {
+    id: 'bio.cellBasis',
+    subject: 'biology',
+    label: '细胞的分子组成与生命历程',
+    shortLabel: '分子与周期',
+    description: '脱水缩合肽键与游离基数算错、酶曲线失活与抑制混淆、有丝分裂染色体/DNA 曲线判错。',
+    remedyLessonId: 'bio-mitosis-cycle',
+  },
+  'bio.experiment': {
+    id: 'bio.experiment',
+    subject: 'biology',
+    label: '生物学高频实验与变异育种',
+    shortLabel: '实验与育种',
+    description: '高倍镜操作与色素层析顺序错、单/多倍体育种混淆、系谱图概率拆分漏条件或对照变量不唯一。',
+    remedyLessonId: 'bio-exp-design',
+  },
 }
 
 export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
@@ -414,6 +446,23 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'bio-fermentation': ['bio.biotech'],
   'bio-cell-engineering': ['bio.biotech'],
   'bio-gene-engineering': ['bio.biotech'],
+  'chem-redox-ionic': ['chem.inorganic'],
+  'chem-metals-na-al-fe': ['chem.inorganic'],
+  'chem-nonmetals-cl-s-n': ['chem.inorganic'],
+  'chem-industrial-flow': ['chem.inorganic'],
+  'chem-crystal-complex': ['chem.inorganic'],
+  'chem-lab-prep-purify': ['chem.experiment'],
+  'chem-titration': ['chem.experiment'],
+  'chem-substance-test': ['chem.experiment'],
+  'chem-experiment-design': ['chem.experiment'],
+  'bio-biomolecules': ['bio.cellBasis'],
+  'bio-enzyme-atp': ['bio.cellBasis'],
+  'bio-mitosis-cycle': ['bio.cellBasis'],
+  'bio-diff-aging': ['bio.cellBasis'],
+  'bio-microscopy-staining': ['bio.experiment'],
+  'bio-mutation-breeding': ['bio.experiment'],
+  'bio-pedigree-probability': ['bio.experiment'],
+  'bio-exp-design': ['bio.experiment'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

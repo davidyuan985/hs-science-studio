@@ -35,11 +35,15 @@ export type ErrorTagId =
   | 'chem.electrolyte'
   | 'chem.electrochem'
   | 'chem.organic'
+  | 'chem.inorganic'
+  | 'chem.experiment'
   | 'bio.cell'
+  | 'bio.cellBasis'
   | 'bio.genetics'
   | 'bio.regulation'
   | 'bio.ecology'
   | 'bio.biotech'
+  | 'bio.experiment'
 
 export type ErrorTagMeta = {
   id: ErrorTagId

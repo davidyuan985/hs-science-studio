@@ -1,0 +1,876 @@
+[
+  {
+    "id": "chemistry-chem-redox-ionic",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-redox-ionic",
+    "title": "氧化还原反应与离子共存 · 电子守恒配平、强弱规律与离子方程式正误判断",
+    "chapter": "必修第一册 第1章 / 选择性必修1 第4章 · 氧化还原反应与离子反应",
+    "stage": 2,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\text{得失电子守恒：}n(\\text{氧化剂})\\times\\Delta e_{\\text{降}}=n(\\text{还原剂})\\times\\Delta e_{\\text{升}}",
+      "2\\mathrm{MnO_4^-}+5\\mathrm{H_2C_2O_4}+6\\mathrm{H^+}=2\\mathrm{Mn^{2+}}+10\\mathrm{CO_2}\\uparrow+8\\mathrm{H_2O}",
+      "\\text{氧化性：}\\mathrm{MnO_4^-(H^+)}>\\mathrm{Cl_2}>\\mathrm{Br_2}>\\mathrm{Fe^{3+}}>\\mathrm{I_2}",
+      "\\text{还原性：}\\mathrm{SO_2}>\\mathrm{I^-}>\\mathrm{Fe^{2+}}>\\mathrm{Br^-}>\\mathrm{Cl^-}",
+      "\\mathrm{MnO_4^-}\\xrightarrow{+5e^-}\\mathrm{Mn^{2+}},\\qquad \\mathrm{H_2C_2O_4}\\xrightarrow{-2e^-}2\\mathrm{CO_2}"
+    ],
+    "intuition": "氧化还原的通用语言是电子：谁失电子谁被氧化（化合价升高），谁得电子谁被还原（化合价降低），得失总数必须相等。配平像记账，先算清每个分子（离子）升降了几价、差几个电子，把升降总数对齐，再用 $\\mathrm{H^+}$、$\\mathrm{OH^-}$、$\\mathrm{H_2O}$ 补齐电荷与原子。离子共存考察的是另一件事：同一杯水里这些离子能不能相安无事——只要两两之间能生成沉淀、气体、弱电解质，或者能发生氧化还原、双水解，就不能大量共存。",
+    "boundaries": [
+      "电子守恒只管“数目对”：配平之后还必须逐项核验电荷守恒与 H、O 原子守恒；酸性介质用 $\\mathrm{H^+}$ 与 $\\mathrm{H_2O}$ 补齐，碱性介质用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 补齐，介质不能混用。",
+      "氧化性、还原性的强弱由具体条件下的实验事实决定，浓度、酸碱性、温度都会改变它：稀硝酸的氧化性弱于浓硝酸，$\\mathrm{NO_3^-}$ 在中性、碱性溶液中氧化性很弱，只有在酸性条件下才表现出强氧化性。",
+      "强弱规律的用法是“强生弱且不可逆”：氧化性 氧化剂 > 氧化产物，还原性 还原剂 > 还原产物；能写得出一个自发进行的反应，才算真正比较出了强弱。",
+      "离子共存必须先落实附加条件再逐对排查：无色排除有色离子，酸性、碱性限定环境，由水电离出的 $c(\\mathrm{H^+})$ 决定溶液可能呈酸性也可能呈碱性，之后才查沉淀、气体、弱电解质、氧化还原与双水解。",
+      "同一反应中氧化剂与还原剂可以是同一种物质（歧化反应，如 $\\mathrm{Cl_2}$ 与碱、$\\mathrm{Na_2O_2}$ 与水），此时电子转移数按“真正变价的那部分原子”计算，不能把整个分子都算进去。",
+      "微溶物在离子方程式中要看清状态与浓度：澄清石灰水拆成 $\\mathrm{Ca^{2+}}$ 与 $\\mathrm{OH^-}$，石灰乳保留化学式；$\\mathrm{CaSO_4}$、$\\mathrm{Ag_2SO_4}$ 作生成物时一般写化学式。"
+    ],
+    "commonMistakes": [
+      "只按原子守恒硬凑系数，写出 $2\\mathrm{MnO_4^-}+3\\mathrm{H_2C_2O_4}$ 这类式子，忽略 Mn 与 C 的化合价变化并不匹配。",
+      "判断共存时只想到复分解反应，忽略 $\\mathrm{Fe^{3+}}$ 与 $\\mathrm{I^-}$、$\\mathrm{S^{2-}}$、$\\mathrm{SO_3^{2-}}$ 之间的氧化还原，以及 $\\mathrm{Fe^{3+}}$、$\\mathrm{Al^{3+}}$ 与 $\\mathrm{HCO_3^-}$、$\\mathrm{AlO_2^-}$ 之间的双水解。",
+      "书写离子方程式时把 $\\mathrm{CaCO_3}$、$\\mathrm{BaSO_4}$ 这类难溶物和 $\\mathrm{CH_3COOH}$、$\\mathrm{NH_3\\cdot H_2O}$、$\\mathrm{HClO}$、$\\mathrm{H_2SO_3}$ 这类弱电解质拆成离子。",
+      "按金属活动性顺序类推氧化性，误认为 $\\mathrm{Cu^{2+}}$ 能氧化 $\\mathrm{Fe^{2+}}$，或以为 $\\mathrm{Fe^{3+}}$ 能氧化 $\\mathrm{Br^-}$。",
+      "漏看题目的隐含条件（无色、遇淀粉-KI 变蓝、使甲基橙变红），导致 $\\mathrm{Fe^{3+}}$、$\\mathrm{Cu^{2+}}$、$\\mathrm{MnO_4^-}$ 这类有色离子的判断出错。",
+      "歧化反应的电子转移数算错：把 $1\\ \\mathrm{mol}\\ \\mathrm{Cl_2}$ 与足量 NaOH 溶液反应转移的电子数写成 $2\\ \\mathrm{mol}$（实为 $1\\ \\mathrm{mol}$）。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "①配平离子方程式 $\\mathrm{MnO_4^-}+\\mathrm{H_2C_2O_4}+\\mathrm{H^+}\\rightarrow\\mathrm{Mn^{2+}}+\\mathrm{CO_2}\\uparrow+\\mathrm{H_2O}$；②判断 $\\mathrm{Fe^{2+}}$ 能否在酸性 $\\mathrm{NO_3^-}$ 溶液中大量存在，并写出相应离子方程式；③写出 $\\mathrm{Fe^{3+}}$ 溶液中不能大量共存的两种阴离子，并指出它们各属哪类反应。",
+      "steps": [
+        "标价态：Mn 由 +7 降到 +2，每个 $\\mathrm{MnO_4^-}$ 得 5 个电子；草酸中每个 C 由 +3 升到 +4，一个 $\\mathrm{H_2C_2O_4}$ 共失 2 个电子。",
+        "配电子守恒：取 5 与 2 的最小公倍数 10，得 $2\\mathrm{MnO_4^-}\\sim5\\mathrm{H_2C_2O_4}$，同时生成 $2\\mathrm{Mn^{2+}}$ 与 $10\\mathrm{CO_2}$。",
+        "平电荷与原子：左边电荷为 $2\\times(-1)=-2$，右边为 $2\\times(+2)=+4$，差 6 个正电荷，酸性条件在左边补 $6\\mathrm{H^+}$；再由 H 守恒在右边补 $8\\mathrm{H_2O}$；核 O：左 $8+20=28$，右 $20+8=28$，配平完成。",
+        "②不能大量存在。酸性条件下 $\\mathrm{NO_3^-}$ 具强氧化性，把 $\\mathrm{Fe^{2+}}$ 氧化为 $\\mathrm{Fe^{3+}}$：$3\\mathrm{Fe^{2+}}+\\mathrm{NO_3^-}+4\\mathrm{H^+}=3\\mathrm{Fe^{3+}}+\\mathrm{NO}\\uparrow+2\\mathrm{H_2O}$，核电荷：左 $6-1+4=+9$，右 $3\\times(+3)=+9$；核 O：左 3，右 $1+2=3$。",
+        "③可取 $\\mathrm{HCO_3^-}$（与 $\\mathrm{Fe^{3+}}$ 双水解生成 $\\mathrm{Fe(OH)_3}$ 与 $\\mathrm{CO_2}$），也可取 $\\mathrm{I^-}$、$\\mathrm{S^{2-}}$、$\\mathrm{SO_3^{2-}}$（与 $\\mathrm{Fe^{3+}}$ 发生氧化还原反应）。"
+      ],
+      "answer": "$2\\mathrm{MnO_4^-}+5\\mathrm{H_2C_2O_4}+6\\mathrm{H^+}=2\\mathrm{Mn^{2+}}+10\\mathrm{CO_2}\\uparrow+8\\mathrm{H_2O}$；②不能，$3\\mathrm{Fe^{2+}}+\\mathrm{NO_3^-}+4\\mathrm{H^+}=3\\mathrm{Fe^{3+}}+\\mathrm{NO}\\uparrow+2\\mathrm{H_2O}$；③$\\mathrm{HCO_3^-}$（双水解）、$\\mathrm{I^-}$（氧化还原）。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 氧化还原反应、离子反应与离子共存",
+        "body": "凡有电子转移（包括电子得失与共用电子对偏移）的反应叫氧化还原反应，外在标志是元素化合价发生变化，内在本质是电子转移。失去电子、化合价升高的物质是还原剂，它被氧化、得到氧化产物；得到电子、化合价降低的物质是氧化剂，它被还原、得到还原产物；两者在同一反应中同时存在，得失电子总数必然相等。常见氧化剂有 $\\mathrm{Cl_2}$、$\\mathrm{HNO_3}$、浓硫酸、$\\mathrm{KMnO_4}$、$\\mathrm{FeCl_3}$、$\\mathrm{H_2O_2}$、$\\mathrm{Na_2O_2}$ 等；常见还原剂有活泼金属、C、CO、$\\mathrm{H_2}$、$\\mathrm{H_2S}$、HI、$\\mathrm{SO_2}$、$\\mathrm{Na_2SO_3}$、$\\mathrm{Fe^{2+}}$ 等。有离子参加或生成的反应叫离子反应，用实际参加反应的离子符号写出的式子叫离子方程式。离子共存指同一溶液中各离子之间不发生生成沉淀、气体、弱电解质或配合物的反应，也不发生氧化还原反应与双水解，因而可以大量共存。",
+        "formulas": [
+          "\\text{还原剂}-ne^-\\rightarrow\\text{氧化产物（被氧化）}",
+          "\\text{氧化剂}+ne^-\\rightarrow\\text{还原产物（被还原）}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 电子守恒配平的三步法与介质补齐规则",
+        "condition": "已知氧化还原反应的骨架（主要反应物与产物已确定），介质为酸性、碱性或中性。",
+        "conclusion": "① 标价态：标出变价元素的化合价，算出每个分子（离子）的得失电子数 $\\Delta$；② 配系数：令氧化剂得电子总数等于还原剂失电子总数，即 $n_1\\Delta_1=n_2\\Delta_2$；③ 平电荷与原子：酸性介质用 $\\mathrm{H^+}$ 与 $\\mathrm{H_2O}$ 补齐，碱性介质用 $\\mathrm{OH^-}$ 与 $\\mathrm{H_2O}$ 补齐，最后核验电荷守恒、H 守恒、O 守恒三项全过。经验口诀是“升降配平—电荷补齐—氢氧收尾”。",
+        "proof": "电子守恒的根据是电荷守恒与质量守恒：反应前后元素种类与原子个数不变，而变价元素化合价升高的总数与降低的总数必须相等（这是原子守恒在价态上的推论），故 $n(\\text{氧化剂})\\times\\Delta e_{\\text{降}}=n(\\text{还原剂})\\times\\Delta e_{\\text{升}}$。电荷守恒则因为反应前后溶液所带总电荷必须一致。以 $\\mathrm{MnO_4^-}$ 与 $\\mathrm{H_2C_2O_4}$ 为例：Mn 由 +7 降到 +2，每个 $\\mathrm{MnO_4^-}$ 得 5 电子；草酸中每个 C 由 +3 升到 +4，一个 $\\mathrm{H_2C_2O_4}$ 共失 2 电子；最小公倍数 10 给出 $2\\mathrm{MnO_4^-}\\sim5\\mathrm{H_2C_2O_4}$。此时左边电荷 $-2$、右边电荷 $+4$，相差 6 个正电荷，酸性条件在左边补 $6\\mathrm{H^+}$；再由 H 守恒在右边补 $8\\mathrm{H_2O}$；核 O：左 $2\\times4+5\\times4=28$，右 $10\\times2+8=28$，与左一致，配平可靠。若在碱性介质中配平，须在两边都配 $\\mathrm{OH^-}$，最后用 $\\mathrm{H_2O}$ 收尾，不许同时出现 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$。",
+        "formulas": [
+          "n_1\\Delta_1=n_2\\Delta_2\\quad(\\Delta\\ \\text{为每个化学式对应的电子转移数})",
+          "\\text{酸性：补 }\\mathrm{H^+}\\ \\text{与}\\ \\mathrm{H_2O};\\qquad \\text{碱性：补 }\\mathrm{OH^-}\\ \\text{与}\\ \\mathrm{H_2O}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 由“强生弱”判断氧化性、还原性的强弱",
+        "condition": "已知一个能自发进行的氧化还原反应：氧化剂 + 还原剂 → 还原产物 + 氧化产物。",
+        "conclusion": "氧化性：氧化剂 > 氧化产物；还原性：还原剂 > 还原产物；该关系不可逆转（不能用弱氧化剂制得强氧化剂）。据此得到常用排序：氧化性 $\\mathrm{MnO_4^-(H^+)}>\\mathrm{Cl_2}>\\mathrm{Br_2}>\\mathrm{Fe^{3+}}>\\mathrm{I_2}$；还原性 $\\mathrm{SO_2}>\\mathrm{I^-}>\\mathrm{Fe^{2+}}>\\mathrm{Br^-}>\\mathrm{Cl^-}$。应用方式：题给“X 能把 Y 氧化”即得氧化性 X > 氧化产物；题给“两种离子能大量共存”即说明二者之间不发生氧化还原。",
+        "proof": "反应能自发进行，说明氧化剂得电子的能力强于氧化产物得电子的能力；若氧化产物的氧化性反而更强，它就会立刻把还原产物重新氧化回去，净反应无法发生。因此从“能反应”必能推出氧化性 氧化剂 > 氧化产物、还原性 还原剂 > 还原产物。实例：$2\\mathrm{Fe^{3+}}+2\\mathrm{I^-}=2\\mathrm{Fe^{2+}}+\\mathrm{I_2}$ 能自发进行，故氧化性 $\\mathrm{Fe^{3+}}>\\mathrm{I_2}$、还原性 $\\mathrm{I^-}>\\mathrm{Fe^{2+}}$；而 $\\mathrm{I_2}$ 不能把 $\\mathrm{Fe^{2+}}$ 氧化，向 $\\mathrm{Fe^{2+}}$ 溶液中滴加碘水不反应。由还原性 $\\mathrm{Fe^{2+}}>\\mathrm{Br^-}$ 知 $\\mathrm{Br_2}$ 能氧化 $\\mathrm{Fe^{2+}}$（$\\mathrm{Br_2}+2\\mathrm{Fe^{2+}}=2\\mathrm{Br^-}+2\\mathrm{Fe^{3+}}$），而 $\\mathrm{Fe^{3+}}$ 不能氧化 $\\mathrm{Br^-}$；由还原性 $\\mathrm{SO_2}>\\mathrm{I^-}$ 知 $\\mathrm{SO_2}$ 能被 $\\mathrm{I_2}$ 氧化（$\\mathrm{SO_2}+\\mathrm{I_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HI}$），稀硫酸不能氧化 $\\mathrm{SO_2}$。",
+        "formulas": [
+          "\\text{氧化性：氧化剂}>\\text{氧化产物}",
+          "\\text{还原性：还原剂}>\\text{还原产物}",
+          "\\mathrm{Cl_2}>\\mathrm{Br_2}>\\mathrm{Fe^{3+}}>\\mathrm{I_2}\\quad\\Longleftrightarrow\\quad\\mathrm{I^-}>\\mathrm{Fe^{2+}}>\\mathrm{Br^-}>\\mathrm{Cl^-}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 歧化反应的电子转移数（Cl₂、Na₂O₂、NO₂）",
+        "condition": "同一物质中同种元素既升价又降价，如 $\\mathrm{Cl_2}$ 与 NaOH 溶液、$\\mathrm{Na_2O_2}$ 与 $\\mathrm{H_2O}$ 或 $\\mathrm{CO_2}$、$\\mathrm{NO_2}$ 与 $\\mathrm{H_2O}$。",
+        "conclusion": "电子转移数等于“被氧化（或被还原）那一半原子”的物质的量：$1\\ \\mathrm{mol}\\ \\mathrm{Cl_2}$ 与足量 NaOH 溶液完全反应转移 $1\\ \\mathrm{mol}$ 电子；$1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 与足量 $\\mathrm{H_2O}$ 或 $\\mathrm{CO_2}$ 完全反应转移 $1\\ \\mathrm{mol}$ 电子并放出 $0.5\\ \\mathrm{mol}\\ \\mathrm{O_2}$；$1\\ \\mathrm{mol}\\ \\mathrm{NO_2}$ 与足量水完全反应转移 $\\dfrac{2}{3}\\ \\mathrm{mol}$ 电子。氧化剂与还原剂为同一物质时，二者物质的量之比为 1:1。",
+        "proof": "$\\mathrm{Cl_2}+2\\mathrm{OH^-}=\\mathrm{Cl^-}+\\mathrm{ClO^-}+\\mathrm{H_2O}$ 中，1 个 Cl(0) 降到 $-1$（得 1 电子），另 1 个 Cl(0) 升到 $+1$（失 1 电子），整个分子只发生 1 个电子的转移，故 $1\\ \\mathrm{mol}\\ \\mathrm{Cl_2}$ 转移 $1\\ \\mathrm{mol}$ 电子。$\\mathrm{Na_2O_2}$ 中 O 为 $-1$，2 个氧中 1 个升到 0（生成 $\\mathrm{O_2}$）、1 个降到 $-2$（进入 $\\mathrm{OH^-}$），故 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $1\\ \\mathrm{mol}$ 电子，这也解释了 $2\\mathrm{Na_2O_2}\\sim\\mathrm{O_2}$ 的计量关系。$3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$ 中，3 个 N(+4) 有 2 个升到 +5、1 个降到 +2，共转移 2 个电子，故 $1\\ \\mathrm{mol}\\ \\mathrm{NO_2}$ 转移 $\\dfrac{2}{3}\\ \\mathrm{mol}$ 电子。若氧化剂与还原剂是不同物质（如 $\\mathrm{Na_2O_2}$ 与 $\\mathrm{SO_2}$ 得 $\\mathrm{Na_2SO_4}$），则按变价总数全额计算，$1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $2\\ \\mathrm{mol}$ 电子。",
+        "formulas": [
+          "\\mathrm{Cl_2}+2\\mathrm{OH^-}=\\mathrm{Cl^-}+\\mathrm{ClO^-}+\\mathrm{H_2O},\\quad 1\\ \\mathrm{mol}\\ \\mathrm{Cl_2}\\sim1\\ \\mathrm{mol}\\ e^-",
+          "2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow,\\quad n(\\mathrm{Na_2O_2}):n(e^-)=1:1",
+          "3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO},\\quad n(\\mathrm{NO_2}):n(e^-)=3:2"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 强氧化性离子在缺少 H⁺ 时也可以共存",
+        "claim": "因为 $\\mathrm{NO_3^-}$ 有强氧化性，所以任何含 $\\mathrm{NO_3^-}$ 的溶液都不能与 $\\mathrm{Fe^{2+}}$、$\\mathrm{I^-}$ 共存。",
+        "flaw": "忽略介质条件。$\\mathrm{NO_3^-}$ 只有在酸性条件下（有足够 $\\mathrm{H^+}$）才表现出强氧化性；在中性、碱性溶液中它几乎不表现氧化性，$\\mathrm{Fe^{2+}}$、$\\mathrm{I^-}$ 都可以与之共存。",
+        "example": "把 $\\mathrm{Fe(NO_3)_2}$ 溶于水配成溶液，滴入 KSCN 溶液不变红，说明 $\\mathrm{Fe^{2+}}$ 未被氧化；若再滴加稀硫酸酸化，$\\mathrm{Fe^{2+}}$ 随即被氧化为 $\\mathrm{Fe^{3+}}$，溶液变黄，离子方程式为 $3\\mathrm{Fe^{2+}}+\\mathrm{NO_3^-}+4\\mathrm{H^+}=3\\mathrm{Fe^{3+}}+\\mathrm{NO}\\uparrow+2\\mathrm{H_2O}$。因此判断氧化性强弱必须带上条件：氧化性 $\\mathrm{NO_3^-}(\\mathrm{H^+})\\gg\\mathrm{NO_3^-}$（中性）。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 只查沉淀与气体，漏掉双水解",
+        "claim": "$\\mathrm{Fe^{3+}}$ 与 $\\mathrm{HCO_3^-}$ 之间既不生成沉淀也不生成气体，所以能在同一溶液中大量共存。",
+        "flaw": "漏掉双水解。$\\mathrm{Fe^{3+}}$ 水解使溶液显酸性，$\\mathrm{HCO_3^-}$ 水解使溶液显碱性，两者相互促进，生成 $\\mathrm{Fe(OH)_3}$ 沉淀并放出 $\\mathrm{CO_2}$，反应进行得相当彻底。",
+        "example": "$\\mathrm{Fe^{3+}}+3\\mathrm{HCO_3^-}=\\mathrm{Fe(OH)_3}\\downarrow+3\\mathrm{CO_2}\\uparrow$（电荷：左 $+3-3=0$，右 0；C 与 O 均守恒）。同类组合还有 $\\mathrm{Al^{3+}}$ 与 $\\mathrm{HCO_3^-}$、$\\mathrm{AlO_2^-}$，$\\mathrm{NH_4^+}$ 与 $\\mathrm{AlO_2^-}$，$\\mathrm{Fe^{3+}}$ 与 $\\mathrm{CO_3^{2-}}$。判断口诀：弱酸的酸根或酸式酸根遇上高价金属阳离子，先想双水解。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 离子方程式正误判断的四步检查",
+        "steps": [
+          "查“拆”：强酸、强碱、可溶性盐拆成离子；单质、氧化物、气体、难溶物、弱电解质（$\\mathrm{CH_3COOH}$、$\\mathrm{NH_3\\cdot H_2O}$、$\\mathrm{HClO}$、$\\mathrm{H_2SO_3}$、$\\mathrm{C_6H_5OH}$）一律保留化学式。",
+          "查守恒：电荷守恒与原子守恒（尤其是 H、O 个数）必须同时对；有缺项时通常是 $\\mathrm{H^+}$、$\\mathrm{OH^-}$ 或 $\\mathrm{H_2O}$，补完必须回头核电荷。",
+          "查原理：反应能否发生、产物是否符合事实（$\\mathrm{Fe^{2+}}$ 与 Cu 不反应，Al 与 NaOH 溶液却能反应生成 $\\mathrm{AlO_2^-}$ 与 $\\mathrm{H_2}$），以及介质是否与题设一致。",
+          "查配比：与用量、滴加顺序有关的式子按“以少定多”处理——把少量物质定为 1 mol，用它去决定另一物质的用量，再配平。",
+          "查隐含条件：'无色''能使淀粉-KI 溶液变蓝''使紫色石蕊变红'这类描述要先翻译成离子层面的约束，再回到选项。"
+        ],
+        "warning": "三个高频失分点：① 澄清石灰水拆成 $\\mathrm{Ca^{2+}}$ 与 $\\mathrm{OH^-}$，石灰乳保留化学式；② $\\mathrm{HCO_3^-}$ 不能拆成 $\\mathrm{H^+}$ 与 $\\mathrm{CO_3^{2-}}$，弱酸的酸式酸根只拆掉金属阳离子；③ 少量 $\\mathrm{CO_2}$ 通入澄清石灰水写 $\\mathrm{Ca^{2+}}+2\\mathrm{OH^-}+\\mathrm{CO_2}=\\mathrm{CaCO_3}\\downarrow+\\mathrm{H_2O}$，过量 $\\mathrm{CO_2}$ 时写 $\\mathrm{OH^-}+\\mathrm{CO_2}=\\mathrm{HCO_3^-}$，两者不可混写。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 电子守恒配平与共存判断连做",
+        "prompt": "①配平 $\\mathrm{MnO_4^-}+\\mathrm{H_2C_2O_4}+\\mathrm{H^+}\\rightarrow\\mathrm{Mn^{2+}}+\\mathrm{CO_2}\\uparrow+\\mathrm{H_2O}$；②判断 $\\mathrm{Fe^{2+}}$ 能否在酸性 $\\mathrm{NO_3^-}$ 溶液中大量存在；③写出 $\\mathrm{Fe^{3+}}$ 溶液中不能大量共存的两种阴离子及对应的反应类型。",
+        "steps": [
+          "标价态：Mn 由 +7 降到 +2，每个 $\\mathrm{MnO_4^-}$ 得 5 电子；草酸中 C 由 +3 升到 +4，每个 $\\mathrm{H_2C_2O_4}$ 失 2 电子。",
+          "配系数：5 与 2 的最小公倍数为 10，得 $2\\mathrm{MnO_4^-}\\sim5\\mathrm{H_2C_2O_4}$，同时生成 $2\\mathrm{Mn^{2+}}$ 与 $10\\mathrm{CO_2}$。",
+          "补项核验：左边电荷 $-2$、右边电荷 $+4$，酸性条件左边补 $6\\mathrm{H^+}$；H 守恒在右边补 $8\\mathrm{H_2O}$；O 守恒 $8+20=20+8$ 成立。",
+          "②不能。酸性条件下 $\\mathrm{NO_3^-}$ 氧化 $\\mathrm{Fe^{2+}}$：$3\\mathrm{Fe^{2+}}+\\mathrm{NO_3^-}+4\\mathrm{H^+}=3\\mathrm{Fe^{3+}}+\\mathrm{NO}\\uparrow+2\\mathrm{H_2O}$，电荷与原子均守恒。",
+          "③$\\mathrm{HCO_3^-}$ 与 $\\mathrm{Fe^{3+}}$ 发生双水解，$\\mathrm{I^-}$ 与 $\\mathrm{Fe^{3+}}$ 发生氧化还原（$2\\mathrm{Fe^{3+}}+2\\mathrm{I^-}=2\\mathrm{Fe^{2+}}+\\mathrm{I_2}$），二者都不能大量共存。"
+        ],
+        "answer": "$2\\mathrm{MnO_4^-}+5\\mathrm{H_2C_2O_4}+6\\mathrm{H^+}=2\\mathrm{Mn^{2+}}+10\\mathrm{CO_2}\\uparrow+8\\mathrm{H_2O}$；②不能共存；③$\\mathrm{HCO_3^-}$（双水解）与 $\\mathrm{I^-}$（氧化还原）。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-redox-ionic-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 指定条件下离子共存与隐含条件的综合判断",
+        "level": "L3",
+        "prompt": "下列各组离子在指定条件下能大量共存的是",
+        "options": [
+          "常温下 $c(\\mathrm{H^+})=0.1\\ \\mathrm{mol/L}$ 的溶液中：$\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{SO_4^{2-}}$、$\\mathrm{NO_3^-}$",
+          "无色透明溶液中：$\\mathrm{Fe^{3+}}$、$\\mathrm{NH_4^+}$、$\\mathrm{Cl^-}$、$\\mathrm{SO_4^{2-}}$",
+          "与 Al 反应放出 $\\mathrm{H_2}$ 的溶液中：$\\mathrm{Na^+}$、$\\mathrm{NO_3^-}$、$\\mathrm{HSO_3^-}$、$\\mathrm{K^+}$",
+          "由水电离出的 $c(\\mathrm{H^+})=1\\times10^{-13}\\ \\mathrm{mol/L}$ 的溶液中：$\\mathrm{Na^+}$、$\\mathrm{AlO_2^-}$、$\\mathrm{Cl^-}$、$\\mathrm{HCO_3^-}$"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "四个条件分别要做一步翻译：无色排除有色离子；与 Al 反应放 $\\mathrm{H_2}$ 的溶液可能呈强酸性也可能呈强碱性；由水电离的 $c(\\mathrm{H^+})$ 偏小说明溶液被酸或碱抑制，同样有两种可能。",
+        "steps": [
+          "A：四种离子之间不生成沉淀、气体与弱电解质，酸性溶液中 $\\mathrm{NO_3^-}$ 与 $\\mathrm{SO_4^{2-}}$ 也没有可氧化的对象，可以大量共存，A 正确。",
+          "B：$\\mathrm{Fe^{3+}}$ 在水溶液中呈棕黄色，与“无色透明”矛盾，B 错误。",
+          "C：能与 Al 反应放出 $\\mathrm{H_2}$ 的溶液呈强酸性或强碱性。强酸性时 $\\mathrm{NO_3^-}$ 把 $\\mathrm{HSO_3^-}$ 氧化为 $\\mathrm{SO_4^{2-}}$；强碱性时 $\\mathrm{HSO_3^-}$ 与 $\\mathrm{OH^-}$ 反应生成 $\\mathrm{SO_3^{2-}}$ 与 $\\mathrm{H_2O}$，两种情况都不能共存，C 错误。",
+          "D：由水电离出的 $c(\\mathrm{H^+})=1\\times10^{-13}\\ \\mathrm{mol/L}$ 说明水的电离被抑制，溶液呈强酸性（pH＝1）或强碱性（pH＝13）。强酸性时 $\\mathrm{HCO_3^-}$ 与 $\\mathrm{AlO_2^-}$ 都与 $\\mathrm{H^+}$ 反应；强碱性时 $\\mathrm{HCO_3^-}$ 与 $\\mathrm{OH^-}$ 反应生成 $\\mathrm{CO_3^{2-}}$ 与 $\\mathrm{H_2O}$，D 错误。"
+        ],
+        "conclusion": "选 A。离子共存题的关键在于先把条件翻译成溶液环境，再逐对排查沉淀、气体、弱电解质、氧化还原与双水解；含 $\\mathrm{Fe^{3+}}$ 的选项一旦出现“无色”就可直接排除。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-metals-na-al-fe",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-metals-na-al-fe",
+    "title": "钠、铝、铁及其重要化合物 · Na₂O₂ 歧化、两性氢氧化物与 Fe²⁺/Fe³⁺ 转化检验",
+    "chapter": "必修第一册 第3章 / 第5章 · 金属及其化合物",
+    "stage": 1,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow,\\qquad 2\\mathrm{Na_2O_2}+2\\mathrm{CO_2}=2\\mathrm{Na_2CO_3}+\\mathrm{O_2}",
+      "\\mathrm{Al(OH)_3}+3\\mathrm{HCl}=\\mathrm{AlCl_3}+3\\mathrm{H_2O},\\qquad \\mathrm{Al(OH)_3}+\\mathrm{NaOH}=\\mathrm{NaAlO_2}+2\\mathrm{H_2O}",
+      "2\\mathrm{Al}+2\\mathrm{OH^-}+2\\mathrm{H_2O}=2\\mathrm{AlO_2^-}+3\\mathrm{H_2}\\uparrow,\\qquad n(\\mathrm{Al}):n(e^-)=1:1",
+      "\\mathrm{Fe^{3+}}+3\\mathrm{SCN^-}\\rightleftharpoons \\mathrm{Fe(SCN)_3}\\ (\\text{血红色}),\\qquad 2\\mathrm{Fe^{2+}}+\\mathrm{Cl_2}=2\\mathrm{Fe^{3+}}+2\\mathrm{Cl^-}",
+      "\\text{氧化性：}\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{Fe^{2+}};\\qquad \\text{还原性：}\\mathrm{Fe}>\\mathrm{Fe^{2+}}>\\mathrm{Fe^{3+}}"
+    ],
+    "intuition": "钠是“极度不挑食”的还原剂，遇水、遇氧立刻反应，所以它在溶液中永远先和水打交道，轮不到置换金属。铝的脾气是“两头都能凑合”：Al、Al₂O₃、Al(OH)₃ 都既能与强酸又能与强碱反应，因此铝盐加 NaOH 会出现“先沉后溶”的曲折，而改用氨水就只沉不溶。铁的核心是变价：Fe²⁺ 与 Fe³⁺ 像两个可互相换乘的站台，加氧化剂往 +3 走（Cl₂、H₂O₂、酸性 NO₃⁻），加还原剂往 +2 走（Fe、Cu、I⁻），检验则靠 KSCN 变血红色与沉淀颜色变化这两把钥匙。",
+    "boundaries": [
+      "$\\mathrm{Na_2O_2}$ 中氧为 $-1$ 价，与水、$\\mathrm{CO_2}$ 反应时 $-1$ 价氧一半升至 0（生成 $\\mathrm{O_2}$）、一半降至 $-2$（进入 $\\mathrm{OH^-}$ 或 $\\mathrm{CO_3^{2-}}$），因此 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 只转移 $1\\ \\mathrm{mol}$ 电子，氧化剂与还原剂的物质的量之比为 1:1；遇 $\\mathrm{SO_2}$ 这类还原剂时它只作氧化剂，得 $\\mathrm{Na_2SO_4}$，此时 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $2\\ \\mathrm{mol}$ 电子。",
+      "钠投入盐溶液中先与水反应生成 NaOH 与 $\\mathrm{H_2}$，NaOH 再与盐发生复分解，因此从 $\\mathrm{CuSO_4}$ 溶液中得不到铜；要用溶液置换法得到铜，应选铁、锌等金属。",
+      "Al 既溶于盐酸也溶于强碱溶液，但常温下遇浓硝酸、浓硫酸会钝化；钝化是表面生成致密氧化膜而阻止进一步反应，铝并没有全部溶解，加热则反应继续。",
+      "两性氢氧化物专指既溶于强酸又溶于强碱的氢氧化物（$\\mathrm{Al(OH)_3}$、$\\mathrm{Zn(OH)_2}$）；它们不溶于弱酸（如碳酸）也不溶于弱碱（如氨水），因此实验室用铝盐与氨水制取 $\\mathrm{Al(OH)_3}$。",
+      "检验 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Fe^{3+}}$ 要选对试剂与顺序：$\\mathrm{Fe^{3+}}$ 直接加 KSCN 变血红色；$\\mathrm{Fe^{2+}}$ 需先加 KSCN 无现象、再滴氯水变血红，或用 NaOH 观察“白色沉淀→灰绿色→红褐色”的全过程，只看到红褐色沉淀不能证明是 $\\mathrm{Fe^{2+}}$。",
+      "铁与硝酸的产物由相对用量决定：铁过量生成 $\\mathrm{Fe^{2+}}$，硝酸过量生成 $\\mathrm{Fe^{3+}}$；常温下铁遇浓硝酸、浓硫酸同样钝化。"
+    ],
+    "commonMistakes": [
+      "把 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 与足量水反应转移的电子数写成 $2\\ \\mathrm{mol}$（实为 $1\\ \\mathrm{mol}$），或把方程式配成 $\\mathrm{Na_2O_2}+\\mathrm{H_2O}=2\\mathrm{NaOH}+\\mathrm{O_2}$。",
+      "认为 $\\mathrm{Al(OH)_3}$ 能溶于氨水或碳酸，误写 $\\mathrm{Al(OH)_3}+\\mathrm{NH_3\\cdot H_2O}$ 的反应，或在制备 $\\mathrm{Al(OH)_3}$ 时选用过量 NaOH 溶液。",
+      "用 NaOH 溶液鉴别 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Fe^{3+}}$ 时忘记观察沉淀由白变灰绿再变红褐的过程，只写“生成红褐色沉淀”。",
+      "铝盐加 NaOH 的定量题忽略“过量碱会溶解 $\\mathrm{Al(OH)_3}$”，把沉淀量误算成随碱量单调增大；也常把 $1\\ \\mathrm{mol}\\ \\mathrm{Al}$ 与 NaOH 溶液反应生成的 $\\mathrm{H_2}$ 写成 $1\\ \\mathrm{mol}$（应为 $1.5\\ \\mathrm{mol}$）。",
+      "把 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Fe^{3+}}$ 的氧化性、还原性判断写反：氧化性 $\\mathrm{Fe^{3+}}>\\mathrm{Fe^{2+}}$，还原性 $\\mathrm{Fe^{2+}}>\\mathrm{Fe^{3+}}$。",
+      "忽略 $\\mathrm{Na_2O_2}$ 的强氧化性，以为 $\\mathrm{Na_2O_2}$ 通入 $\\mathrm{SO_2}$ 会得到 $\\mathrm{Na_2SO_3}$（实为 $\\mathrm{Na_2SO_4}$）。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "向 $100\\ \\mathrm{mL}$ 某 $\\mathrm{Al_2(SO_4)_3}$ 溶液中逐滴加入 $1.0\\ \\mathrm{mol/L}$ 的 NaOH 溶液，当加入 $300\\ \\mathrm{mL}$ 时沉淀量达到最大；继续滴加至 $400\\ \\mathrm{mL}$ 时沉淀恰好完全溶解。①求该 $\\mathrm{Al_2(SO_4)_3}$ 溶液的物质的量浓度；②写出沉淀溶解过程的离子方程式；③若把 NaOH 溶液换成 $1.0\\ \\mathrm{mol/L}$ 氨水并滴加至过量，最多可得沉淀多少克。",
+      "steps": [
+        "沉淀最大时发生 $\\mathrm{Al^{3+}}+3\\mathrm{OH^-}=\\mathrm{Al(OH)_3}\\downarrow$，此时 $n(\\mathrm{OH^-})=0.300\\ \\mathrm{L}\\times1.0\\ \\mathrm{mol/L}=0.30\\ \\mathrm{mol}$，故 $n(\\mathrm{Al^{3+}})=0.30/3=0.10\\ \\mathrm{mol}$。",
+        "每摩尔 $\\mathrm{Al_2(SO_4)_3}$ 含 2 mol $\\mathrm{Al^{3+}}$，故 $n[\\mathrm{Al_2(SO_4)_3}]=0.10/2=0.050\\ \\mathrm{mol}$，浓度 $c=0.050\\ \\mathrm{mol}/0.100\\ \\mathrm{L}=0.50\\ \\mathrm{mol/L}$。",
+        "检验题给数据：溶解 0.10 mol $\\mathrm{Al(OH)_3}$ 需 0.10 mol $\\mathrm{OH^-}$，总耗 $0.30+0.10=0.40\\ \\mathrm{mol}$，对应 $400\\ \\mathrm{mL}$，与题设吻合，说明沉淀最大时的读数可靠。",
+        "②溶解过程发生 $\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$（电荷：左 $-1$，右 $-1$；O：$3+1=2+2$，守恒）。",
+        "③氨水是弱碱，$\\mathrm{Al(OH)_3}$ 只溶于强碱而不溶于弱碱，故过量氨水也只能得到 $0.10\\ \\mathrm{mol}$ 沉淀，$m=0.10\\ \\mathrm{mol}\\times78\\ \\mathrm{g/mol}=7.8\\ \\mathrm{g}$。"
+      ],
+      "answer": "$c[\\mathrm{Al_2(SO_4)_3}]=0.50\\ \\mathrm{mol/L}$；②$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$；③最多得 $\\mathrm{Al(OH)_3}$ 沉淀 $7.8\\ \\mathrm{g}$。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 钠、铝、铁及其重要化合物的性质谱系",
+        "body": "钠是银白色、密度比水小、熔点低的活泼金属，常温下与 $\\mathrm{O_2}$ 生成 $\\mathrm{Na_2O}$，加热时生成淡黄色的 $\\mathrm{Na_2O_2}$；$\\mathrm{Na_2O_2}$ 中氧为 $-1$ 价，既有氧化性又有还原性，与水、$\\mathrm{CO_2}$ 反应都放出 $\\mathrm{O_2}$，可作供氧剂与漂白剂。铝表面的致密氧化膜使它耐腐蚀；$\\mathrm{Al_2O_3}$ 与 $\\mathrm{Al(OH)_3}$ 都是两性化合物，既能与强酸反应又能与强碱反应；铝热反应（$2\\mathrm{Al}+\\mathrm{Fe_2O_3}\\xrightarrow{\\text{高温}}2\\mathrm{Fe}+\\mathrm{Al_2O_3}$）可用于焊接钢轨。铁是变价金属，常见价态为 $+2$、$+3$：$\\mathrm{Fe^{2+}}$ 以还原性为主，$\\mathrm{Fe^{3+}}$ 氧化性较强；$\\mathrm{Fe(OH)_2}$ 为白色、极易被氧化，现象是白色→灰绿色→红褐色；$\\mathrm{Fe(OH)_3}$ 为红褐色，受热分解得 $\\mathrm{Fe_2O_3}$。铝及其化合物还能互变：$\\mathrm{Al_2O_3}$、$\\mathrm{Al(OH)_3}$ 溶于强碱都得 $\\mathrm{AlO_2^-}$，铝盐与偏铝酸盐的相互转化靠 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 调节。",
+        "formulas": [
+          "2\\mathrm{Na}+\\mathrm{O_2}\\xrightarrow{\\Delta}\\mathrm{Na_2O_2};\\qquad 4\\mathrm{Na}+\\mathrm{O_2}=2\\mathrm{Na_2O}",
+          "\\mathrm{Al_2O_3}+6\\mathrm{HCl}=2\\mathrm{AlCl_3}+3\\mathrm{H_2O},\\qquad \\mathrm{Al_2O_3}+2\\mathrm{NaOH}=2\\mathrm{NaAlO_2}+\\mathrm{H_2O}",
+          "\\mathrm{AlO_2^-}+\\mathrm{H^+}+\\mathrm{H_2O}=\\mathrm{Al(OH)_3}\\downarrow,\\qquad \\mathrm{Al(OH)_3}+3\\mathrm{H^+}=\\mathrm{Al^{3+}}+3\\mathrm{H_2O}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · Na₂O₂ 与 H₂O、CO₂、SO₂ 反应的歧化规律与定量关系",
+        "condition": "$\\mathrm{Na_2O_2}$ 分别与 $\\mathrm{H_2O}$、$\\mathrm{CO_2}$、$\\mathrm{SO_2}$ 完全反应。",
+        "conclusion": "① $2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow$；② $2\\mathrm{Na_2O_2}+2\\mathrm{CO_2}=2\\mathrm{Na_2CO_3}+\\mathrm{O_2}$；③ $\\mathrm{Na_2O_2}+\\mathrm{SO_2}=\\mathrm{Na_2SO_4}$。前两个反应中 $\\mathrm{Na_2O_2}$ 既是氧化剂又是还原剂，氧化剂与还原剂物质的量之比为 1:1，$1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $1\\ \\mathrm{mol}$ 电子、放出 $0.5\\ \\mathrm{mol}\\ \\mathrm{O_2}$；第三个反应中 $\\mathrm{Na_2O_2}$ 只作氧化剂，$1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $2\\ \\mathrm{mol}$ 电子。定量关系：$2\\mathrm{Na_2O_2}\\sim\\mathrm{O_2}\\sim2e^-$。",
+        "proof": "$\\mathrm{Na_2O_2}$ 中氧为 $-1$，处于 0 与 $-2$ 之间，既可能被氧化也可能被还原。在 $2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow$ 中，4 个 $-1$ 价氧有 2 个升到 0（生成 1 个 $\\mathrm{O_2}$，共失 2 电子），另 2 个降到 $-2$（进入 2 个 $\\mathrm{OH^-}$，共得 2 电子），故 $2\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 转移 $2\\ \\mathrm{mol}$ 电子，即每摩尔转移 $1\\ \\mathrm{mol}$。由此可直接做定量题：$7.8\\ \\mathrm{g}$ 即 $0.1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 与足量水完全反应，放出 $0.05\\ \\mathrm{mol}\\ \\mathrm{O_2}$（标准状况 $1.12\\ \\mathrm{L}$）、转移 $0.1\\ \\mathrm{mol}$ 电子，溶液增重 $7.8\\ \\mathrm{g}-0.05\\times32\\ \\mathrm{g}=6.2\\ \\mathrm{g}$。与 $\\mathrm{CO_2}$ 反应时同理，每摩尔 $\\mathrm{CO_2}$ 被吸收后净增重 $44-16=28\\ \\mathrm{g}$。若遇到还原性气体 $\\mathrm{SO_2}$，$-1$ 价氧全部降到 $-2$ 进入 $\\mathrm{Na_2SO_4}$，$\\mathrm{SO_2}$ 中 $+4$ 价硫升到 $+6$，$\\mathrm{Na_2O_2}$ 给出 2 个电子，故 $1\\ \\mathrm{mol}\\ \\mathrm{SO_2}$ 恰好消耗 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$。",
+        "formulas": [
+          "2\\mathrm{Na_2O_2}\\sim\\mathrm{O_2}\\sim2e^-\\quad\\Longrightarrow\\quad n(\\mathrm{Na_2O_2}):n(e^-)=1:1",
+          "\\mathrm{Na_2O_2}+\\mathrm{SO_2}=\\mathrm{Na_2SO_4}\\quad(n(\\mathrm{Na_2O_2}):n(e^-)=1:2)",
+          "\\Delta m=7.8-1.6=6.2\\ \\mathrm{g}\\quad(0.1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}\\ \\text{与足量水})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 铝及其化合物的“量—沉淀”关系与转折点",
+        "condition": "向 $\\mathrm{Al^{3+}}$ 的强酸盐溶液中逐滴加入 NaOH 溶液至过量；或向 $\\mathrm{AlO_2^-}$ 的强碱性溶液中逐滴加入盐酸至过量。",
+        "conclusion": "沉淀量先增多后减少，两步反应为 $\\mathrm{Al^{3+}}+3\\mathrm{OH^-}=\\mathrm{Al(OH)_3}\\downarrow$、$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$。沉淀最多时 $n(\\mathrm{OH^-})=3n(\\mathrm{Al^{3+}})$，沉淀恰好完全溶解时 $n(\\mathrm{OH^-})=4n(\\mathrm{Al^{3+}})$。逆向操作（$\\mathrm{AlO_2^-}$ 加盐酸）同理：$\\mathrm{AlO_2^-}+\\mathrm{H^+}+\\mathrm{H_2O}=\\mathrm{Al(OH)_3}\\downarrow$、$\\mathrm{Al(OH)_3}+3\\mathrm{H^+}=\\mathrm{Al^{3+}}+3\\mathrm{H_2O}$，沉淀最多时 $n(\\mathrm{H^+})=n(\\mathrm{AlO_2^-})$，完全溶解时 $n(\\mathrm{H^+})=4n(\\mathrm{AlO_2^-})$。若碱换成氨水，$\\mathrm{Al(OH)_3}$ 不溶于过量氨水，沉淀量只增不减，最大值由 $\\mathrm{Al^{3+}}$ 的量决定。",
+        "proof": "$\\mathrm{Al^{3+}}$ 先与 $\\mathrm{OH^-}$ 按 1:3 生成 $\\mathrm{Al(OH)_3}$；继续加碱时 $\\mathrm{Al(OH)_3}$ 表现为弱酸性，与 $\\mathrm{OH^-}$ 按 1:1 生成 $\\mathrm{AlO_2^-}$（严格写作 $\\mathrm{Al(OH)_4^-}$）而溶解。所以 $1\\ \\mathrm{mol}\\ \\mathrm{Al^{3+}}$ 生成 $1\\ \\mathrm{mol}\\ \\mathrm{Al(OH)_3}$（$78\\ \\mathrm{g}$）耗 $3\\ \\mathrm{mol}\\ \\mathrm{OH^-}$，再溶解耗 $1\\ \\mathrm{mol}$，共 $4\\ \\mathrm{mol}$，曲线呈“升—平—降”的形状。氨水是弱碱，而 $\\mathrm{Al(OH)_3}$ 只溶于强碱，故沉淀不随氨水过量而溶解，这也是实验室制取 $\\mathrm{Al(OH)_3}$ 选氨水的理由。混合体系中若同时含 $\\mathrm{Mg^{2+}}$ 与 $\\mathrm{Al^{3+}}$，加过量 NaOH 后 $\\mathrm{Mg(OH)_2}$ 留在沉淀中、铝以 $\\mathrm{AlO_2^-}$ 进入溶液，过滤后向滤液通入足量 $\\mathrm{CO_2}$ 可再得 $\\mathrm{Al(OH)_3}$（$\\mathrm{AlO_2^-}+\\mathrm{CO_2}+2\\mathrm{H_2O}=\\mathrm{Al(OH)_3}\\downarrow+\\mathrm{HCO_3^-}$）。",
+        "formulas": [
+          "n_{\\max}(\\mathrm{Al(OH)_3})=n(\\mathrm{Al^{3+}}),\\quad n(\\mathrm{OH^-})=3n(\\mathrm{Al^{3+}})\\ \\text{时最大}",
+          "n(\\mathrm{OH^-})=4n(\\mathrm{Al^{3+}})\\ \\text{时恰好完全溶解}",
+          "\\mathrm{AlO_2^-}+\\mathrm{CO_2}+2\\mathrm{H_2O}=\\mathrm{Al(OH)_3}\\downarrow+\\mathrm{HCO_3^-}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · Fe²⁺ 与 Fe³⁺ 的检验路线与相互转化",
+        "condition": "溶液中含有 $\\mathrm{Fe^{2+}}$、$\\mathrm{Fe^{3+}}$ 或两者共存，需要检验并实现相互转化。",
+        "conclusion": "检验：$\\mathrm{Fe^{3+}}$ 加 KSCN 溶液变血红色（$\\mathrm{Fe^{3+}}+3\\mathrm{SCN^-}\\rightleftharpoons\\mathrm{Fe(SCN)_3}$）；$\\mathrm{Fe^{2+}}$ 先加 KSCN 无明显现象，再滴氯水变血红色，即可证明含 $\\mathrm{Fe^{2+}}$；也可加 NaOH 溶液，现象为白色沉淀迅速变灰绿色、最终变红褐色。转化：$\\mathrm{Fe^{2+}}\\to\\mathrm{Fe^{3+}}$ 加氧化剂（$\\mathrm{Cl_2}$、$\\mathrm{H_2O_2}$、酸性 $\\mathrm{KMnO_4}$、酸性 $\\mathrm{NO_3^-}$、$\\mathrm{O_2}$）；$\\mathrm{Fe^{3+}}\\to\\mathrm{Fe^{2+}}$ 加还原剂（Fe、Cu、$\\mathrm{I^-}$）。核心方程式：$2\\mathrm{Fe^{2+}}+\\mathrm{Cl_2}=2\\mathrm{Fe^{3+}}+2\\mathrm{Cl^-}$、$2\\mathrm{Fe^{3+}}+\\mathrm{Fe}=3\\mathrm{Fe^{2+}}$、$2\\mathrm{Fe^{3+}}+\\mathrm{Cu}=2\\mathrm{Fe^{2+}}+\\mathrm{Cu^{2+}}$、$2\\mathrm{Fe^{3+}}+2\\mathrm{I^-}=2\\mathrm{Fe^{2+}}+\\mathrm{I_2}$。",
+        "proof": "$\\mathrm{Fe^{3+}}$ 与 $\\mathrm{SCN^-}$ 生成血红色配合物，灵敏度高，是首选检验方法；$\\mathrm{Fe^{2+}}$ 没有类似的显色反应，只能用“先证明无 $\\mathrm{Fe^{3+}}$、再氧化出 $\\mathrm{Fe^{3+}}$”的间接法，或借沉淀颜色的连续变化来判断。转化方向来自氧化性顺序：氧化性 $\\mathrm{Fe^{3+}}>\\mathrm{Cu^{2+}}>\\mathrm{Fe^{2+}}$，所以 Fe、Cu 都能把 $\\mathrm{Fe^{3+}}$ 还原到 $\\mathrm{Fe^{2+}}$；还原性 $\\mathrm{Fe^{2+}}>\\mathrm{Br^-}>\\mathrm{Cl^-}$，所以 $\\mathrm{Cl_2}$ 能把 $\\mathrm{Fe^{2+}}$ 氧化到 $\\mathrm{Fe^{3+}}$，$\\mathrm{Fe^{3+}}$ 却不能氧化 $\\mathrm{Br^-}$ 与 $\\mathrm{Cl^-}$。用铁粉除去 $\\mathrm{FeCl_2}$ 溶液中的 $\\mathrm{FeCl_3}$ 时，过量铁粉把 $\\mathrm{Fe^{3+}}$ 全部转化为 $\\mathrm{Fe^{2+}}$，过滤即可，多余的铁不引入杂质。保存 $\\mathrm{FeSO_4}$ 溶液需加少量铁粉并加稀硫酸抑制水解，就是为了防止 $\\mathrm{Fe^{2+}}$ 被空气氧化与自身水解。",
+        "formulas": [
+          "\\mathrm{Fe^{3+}}+3\\mathrm{SCN^-}\\rightleftharpoons\\mathrm{Fe(SCN)_3}\\ (\\text{血红色})",
+          "4\\mathrm{Fe(OH)_2}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{Fe(OH)_3}",
+          "2\\mathrm{Fe^{3+}}+\\mathrm{Cu}=2\\mathrm{Fe^{2+}}+\\mathrm{Cu^{2+}},\\quad 2\\mathrm{Fe^{3+}}+2\\mathrm{I^-}=2\\mathrm{Fe^{2+}}+\\mathrm{I_2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 钠投入 CuSO₄ 溶液得不到铜",
+        "claim": "钠比铜活泼，把它投入 $\\mathrm{CuSO_4}$ 溶液中会置换出红色的铜。",
+        "flaw": "忽略钠与水的反应。钠的还原性极强，与水反应比与 $\\mathrm{Cu^{2+}}$ 反应快得多，先消耗水生成 NaOH 与 $\\mathrm{H_2}$，生成的 NaOH 再与 $\\mathrm{Cu^{2+}}$ 生成 $\\mathrm{Cu(OH)_2}$ 沉淀，得不到铜。",
+        "example": "反应为 $2\\mathrm{Na}+2\\mathrm{H_2O}=2\\mathrm{NaOH}+\\mathrm{H_2}\\uparrow$、$2\\mathrm{NaOH}+\\mathrm{CuSO_4}=\\mathrm{Cu(OH)_2}\\downarrow+\\mathrm{Na_2SO_4}$，现象是钠熔成小球四处游动、放出气体、溶液中出现蓝色沉淀。要在水溶液中置换出铜，应选铁、锌这类比铜活泼但不如钠活泼的金属（$\\mathrm{Fe}+\\mathrm{Cu^{2+}}=\\mathrm{Fe^{2+}}+\\mathrm{Cu}$）。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · Al(OH)₃ 不溶于氨水与碳酸",
+        "claim": "$\\mathrm{Al(OH)_3}$ 是两性氢氧化物，所以能溶于氨水和碳酸这类弱酸弱碱。",
+        "flaw": "误读“两性”的含义。两性指既能与强酸反应又能与强碱反应；$\\mathrm{Al(OH)_3}$ 的碱性极弱，不溶于弱碱（氨水），酸性也很弱，不溶于碳酸，甚至不溶于硅酸。",
+        "example": "实验室制取 $\\mathrm{Al(OH)_3}$ 用铝盐与氨水：$\\mathrm{Al^{3+}}+3\\mathrm{NH_3\\cdot H_2O}=\\mathrm{Al(OH)_3}\\downarrow+3\\mathrm{NH_4^+}$，氨水过量沉淀也不溶解；若改用 NaOH 溶液，碱过量时会生成 $\\mathrm{AlO_2^-}$ 而使沉淀溶解（$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$），这就是制备时必须选氨水的原因。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 钠、铝、铁定量计算的五个关系式",
+        "steps": [
+          "$\\mathrm{Na_2O_2}$ 与水或 $\\mathrm{CO_2}$：用 $2\\mathrm{Na_2O_2}\\sim\\mathrm{O_2}\\sim2e^-$，$1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 放 $0.5\\ \\mathrm{mol}\\ \\mathrm{O_2}$、转移 $1\\ \\mathrm{mol}$ 电子；与 $\\mathrm{CO_2}$ 反应时按每摩尔 $\\mathrm{CO_2}$ 净增重 $28\\ \\mathrm{g}$、与水反应时按每摩尔 $\\mathrm{H_2O}$ 净增重 $2\\ \\mathrm{g}$ 计算。",
+          "钠与盐溶液：一律先写钠与水的反应，再写 NaOH 与盐的复分解，不写金属置换；钠与熔融盐可置换，但条件是“无水、熔融”。",
+          "$\\mathrm{Al}$ 与 NaOH 溶液：用 $2\\mathrm{Al}\\sim2\\mathrm{OH^-}\\sim3\\mathrm{H_2}$，即 $1\\ \\mathrm{mol}\\ \\mathrm{Al}$ 耗 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$、放 $1.5\\ \\mathrm{mol}\\ \\mathrm{H_2}$；别忘了反应还需 $2\\mathrm{H_2O}$ 参与。",
+          "铝的沉淀图像：分段取点，先按 $n(\\mathrm{OH^-})/n(\\mathrm{Al^{3+}})=3$ 定沉淀最大量，再按 4 定完全溶解；若溶液中有余酸，必须先扣掉中和酸消耗的碱。",
+          "铁与硝酸：铁过量生成 $\\mathrm{Fe^{2+}}$（$3\\mathrm{Fe}+8\\mathrm{HNO_3}(稀)=3\\mathrm{Fe(NO_3)_2}+2\\mathrm{NO}\\uparrow+4\\mathrm{H_2O}$），硝酸过量生成 $\\mathrm{Fe^{3+}}$（$\\mathrm{Fe}+4\\mathrm{HNO_3}(稀)=\\mathrm{Fe(NO_3)_3}+\\mathrm{NO}\\uparrow+2\\mathrm{H_2O}$）；电子守恒可用 $3n(\\mathrm{Fe})=n(\\mathrm{NO})\\times3$ 或按 $\\mathrm{Fe^{2+}}$、$\\mathrm{Fe^{3+}}$ 的价态分别核算。"
+        ],
+        "warning": "三个高频坑：① 把 $1\\ \\mathrm{mol}\\ \\mathrm{Na_2O_2}$ 与足量水反应转移的电子数写成 $2\\ \\mathrm{mol}$；② 铝的沉淀图像只看起点与终点，忘了过量 NaOH 会把 $\\mathrm{Al(OH)_3}$ 溶掉，转折点算错；③ 铁与稀硝酸计算时不分铁过量还是硝酸过量，一律按 $\\mathrm{Fe^{3+}}$ 处理。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由沉淀曲线的转折点反推浓度",
+        "prompt": "向 $100\\ \\mathrm{mL}$ 某 $\\mathrm{Al_2(SO_4)_3}$ 溶液中逐滴加入 $1.0\\ \\mathrm{mol/L}$ NaOH 溶液，加入 $300\\ \\mathrm{mL}$ 时沉淀量最大，加至 $400\\ \\mathrm{mL}$ 时沉淀恰好完全溶解。求溶液的浓度、写出溶解过程的离子方程式，并比较改用过量氨水时的最大沉淀质量。",
+        "steps": [
+          "沉淀最大时 $n(\\mathrm{OH^-})=0.300\\times1.0=0.30\\ \\mathrm{mol}$，由 $\\mathrm{Al^{3+}}+3\\mathrm{OH^-}=\\mathrm{Al(OH)_3}\\downarrow$ 得 $n(\\mathrm{Al^{3+}})=0.10\\ \\mathrm{mol}$。",
+          "每摩尔 $\\mathrm{Al_2(SO_4)_3}$ 给出 2 mol $\\mathrm{Al^{3+}}$，故 $n[\\mathrm{Al_2(SO_4)_3}]=0.050\\ \\mathrm{mol}$，$c=0.050/0.100=0.50\\ \\mathrm{mol/L}$。",
+          "溶解 $0.10\\ \\mathrm{mol}$ 沉淀需 $0.10\\ \\mathrm{mol}\\ \\mathrm{OH^-}$，总耗 $0.40\\ \\mathrm{mol}$，对应 $400\\ \\mathrm{mL}$，与题设吻合。",
+          "溶解方程式：$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$。",
+          "改用氨水：$\\mathrm{Al(OH)_3}$ 不溶于过量弱碱，最多得 $0.10\\ \\mathrm{mol}$ 即 $7.8\\ \\mathrm{g}$ 沉淀。"
+        ],
+        "answer": "$c[\\mathrm{Al_2(SO_4)_3}]=0.50\\ \\mathrm{mol/L}$；$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$；改用过量氨水最多得 $7.8\\ \\mathrm{g}$ 沉淀。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · Na₂O₂ 的气体放出量与电子转移计算",
+        "prompt": "将 $7.8\\ \\mathrm{g}\\ \\mathrm{Na_2O_2}$ 投入足量水中，充分反应。①求标准状况下放出 $\\mathrm{O_2}$ 的体积；②求转移电子的物质的量；③求反应后溶液的质量比投入前增加了多少。",
+        "steps": [
+          "$M(\\mathrm{Na_2O_2})=78\\ \\mathrm{g/mol}$，$n=7.8/78=0.10\\ \\mathrm{mol}$。",
+          "由 $2\\mathrm{Na_2O_2}+2\\mathrm{H_2O}=4\\mathrm{NaOH}+\\mathrm{O_2}\\uparrow$ 得 $n(\\mathrm{O_2})=0.10/2=0.05\\ \\mathrm{mol}$，标准状况下 $V=0.05\\times22.4=1.12\\ \\mathrm{L}$。",
+          "歧化反应中每摩尔 $\\mathrm{Na_2O_2}$ 转移 $1\\ \\mathrm{mol}$ 电子，故转移 $0.10\\ \\mathrm{mol}$ 电子（氧化剂与还原剂各 $0.05\\ \\mathrm{mol}$）。",
+          "质量守恒核账：投入 $7.8\\ \\mathrm{g}$、放出 $0.05\\times32=1.6\\ \\mathrm{g}$ 气体，溶液净增重 $7.8-1.6=6.2\\ \\mathrm{g}$；同时生成 $n(\\mathrm{NaOH})=0.20\\ \\mathrm{mol}$（$8.0\\ \\mathrm{g}$），与 $0.20\\ \\mathrm{mol}\\ \\mathrm{H_2O}$ 参与反应相吻合。"
+        ],
+        "answer": "$V(\\mathrm{O_2})=1.12\\ \\mathrm{L}$（标准状况）；转移电子 $0.10\\ \\mathrm{mol}$；溶液净增重 $6.2\\ \\mathrm{g}$。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-metals-na-al-fe-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 钠、铝、铁定量关系与胶体概念综合判断",
+        "level": "L2",
+        "prompt": "设 $N_A$ 为阿伏加德罗常数的值。下列说法正确的是",
+        "options": [
+          "$7.8\\ \\mathrm{g}\\ \\mathrm{Na_2O_2}$ 与足量 $\\mathrm{CO_2}$ 完全反应，转移电子数为 $0.2N_A$",
+          "$0.1\\ \\mathrm{mol}\\ \\mathrm{Al}$ 与足量 NaOH 溶液完全反应，生成 $\\mathrm{H_2}$ 的分子数为 $0.15N_A$",
+          "将 $1\\ \\mathrm{L}\\ 0.1\\ \\mathrm{mol/L}\\ \\mathrm{FeCl_3}$ 溶液滴入沸水中，制得胶体粒子的数目为 $0.1N_A$",
+          "$5.6\\ \\mathrm{g}\\ \\mathrm{Fe}$ 与足量稀硝酸完全反应，转移电子数为 $0.2N_A$"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "逐个找到“物质的量→电子数”“物质的量→气体分子数”的关系式：$\\mathrm{Na_2O_2}$ 用 $2\\mathrm{Na_2O_2}\\sim2e^-$，铝用 $2\\mathrm{Al}\\sim3\\mathrm{H_2}$，铁跟足量稀硝酸按 $\\mathrm{Fe^{3+}}$ 计，胶体粒子数是“粒子数少于离子数”。",
+        "steps": [
+          "A：$n(\\mathrm{Na_2O_2})=7.8/78=0.10\\ \\mathrm{mol}$，由 $2\\mathrm{Na_2O_2}\\sim2e^-$ 知转移 $0.10\\ \\mathrm{mol}$ 电子，应为 $0.1N_A$，A 错误。",
+          "B：由 $2\\mathrm{Al}+2\\mathrm{OH^-}+2\\mathrm{H_2O}=2\\mathrm{AlO_2^-}+3\\mathrm{H_2}\\uparrow$ 得 $0.1\\ \\mathrm{mol}\\ \\mathrm{Al}$ 生成 $0.15\\ \\mathrm{mol}\\ \\mathrm{H_2}$，即 $0.15N_A$ 个分子，B 正确。",
+          "C：$\\mathrm{Fe^{3+}}$ 水解生成 $\\mathrm{Fe(OH)_3}$ 胶体的程度有限，且每个胶粒由多个 $\\mathrm{Fe(OH)_3}$ 聚成，故胶粒数远小于 $0.1N_A$，C 错误。",
+          "D：$n(\\mathrm{Fe})=5.6/56=0.10\\ \\mathrm{mol}$，稀硝酸足量时铁被氧化为 $\\mathrm{Fe^{3+}}$，转移 $0.30\\ \\mathrm{mol}$ 电子即 $0.3N_A$，D 错误。"
+        ],
+        "conclusion": "选 B。钠、铝、铁的定量题都是“先写关系式、再代物质的量”：$2\\mathrm{Na_2O_2}\\sim2e^-$、$2\\mathrm{Al}\\sim3\\mathrm{H_2}$、$\\mathrm{Fe}\\to\\mathrm{Fe^{3+}}$ 转移 3 电子，代错关系式是最常见的失分点。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-nonmetals-cl-s-n",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-nonmetals-cl-s-n",
+    "title": "氯、硫、氮及其重要化合物 · 氯水漂白、SO₂ 的漂白与还原性、NOx 与喷泉尾气计算",
+    "chapter": "必修第一册 第2章、第4章 / 必修第二册 第5章 · 非金属及其化合物",
+    "stage": 1,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\mathrm{Cl_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCl}+\\mathrm{HClO},\\qquad 2\\mathrm{HClO}\\xrightarrow{\\text{光照}}2\\mathrm{HCl}+\\mathrm{O_2}\\uparrow",
+      "\\mathrm{SO_2}+\\mathrm{Cl_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HCl}",
+      "3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO},\\qquad 4\\mathrm{NO_2}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3}",
+      "4\\mathrm{NO}+3\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3},\\qquad \\mathrm{NO_2}+\\mathrm{NO}+2\\mathrm{NaOH}=2\\mathrm{NaNO_2}+\\mathrm{H_2O}",
+      "\\text{喷泉溶液浓度：}c=\\dfrac{V/22400}{V/1000}=\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}"
+    ],
+    "intuition": "氯、硫、氮三家的脾气截然不同。氯气遇水先自我歧化，一半成盐酸、一半成次氯酸，真正漂白的是次氯酸，所以久置氯水见光分解后就变成稀盐酸、失去漂白能力。二氧化硫的漂白靠与有色物质化合生成不稳定的无色物质，受热还能复原；同时它是 $+4$ 价的硫，很愿意被氧化到 $+6$ 价，所以能让溴水、酸性高锰酸钾溶液褪色，这里起作用的是还原性，跟漂白性无关。氮氧化物主要做算术：$\\mathrm{NO}$ 不溶于水，$\\mathrm{NO_2}$ 与水反应后体积缩为原来的三分之一，配上 $\\mathrm{O_2}$ 就能全部变成硝酸，喷泉实验与尾气计算考的正是这套体积关系。",
+    "boundaries": [
+      "漂白机理必须分清：$\\mathrm{HClO}$ 靠强氧化性破坏有色物质的结构，褪色后加热不能复原；$\\mathrm{SO_2}$ 靠化合生成不稳定无色物质，加热后恢复原色；活性炭靠吸附，也能部分复原。同样叫“褪色”，机理不同。",
+      "新制氯水中含 3 种分子（$\\mathrm{Cl_2}$、$\\mathrm{H_2O}$、$\\mathrm{HClO}$）与 4 种离子（$\\mathrm{H^+}$、$\\mathrm{Cl^-}$、$\\mathrm{ClO^-}$、$\\mathrm{OH^-}$）：酸性来自 $\\mathrm{H^+}$，漂白来自 $\\mathrm{HClO}$，把 $\\mathrm{I^-}$ 氧化成 $\\mathrm{I_2}$ 的是 $\\mathrm{Cl_2}$ 与 $\\mathrm{HClO}$；完全干燥的 $\\mathrm{Cl_2}$ 不能漂白干燥有色布条。",
+      "$\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 按 1:1（物质的量之比）混合通入水中恰好完全反应生成 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{HCl}$，漂白性同时消失；只有 $\\mathrm{SO_2}$ 过量时品红才会褪色。",
+      "$\\mathrm{NO_2}$ 溶于水同时生成 $\\mathrm{HNO_3}$ 与 $\\mathrm{NO}$，所以它不属于酸性氧化物；$\\mathrm{NO}$ 既不溶于水也不与碱反应，只能经氧化成 $\\mathrm{NO_2}$ 或被氧化性吸收剂处理。",
+      "气体体积比较必须注明同温同压；$\\mathrm{NO_2}$、$\\mathrm{NO}$ 混合气体通入水时只有 $\\mathrm{NO_2}$ 反应，每 3 体积 $\\mathrm{NO_2}$ 变成 1 体积 $\\mathrm{NO}$，故总体积减少量等于原有 $\\mathrm{NO_2}$ 体积的三分之二。",
+      "喷泉实验成立的条件是气体极易溶于水（$\\mathrm{NH_3}$、$\\mathrm{HCl}$）或能与吸收剂迅速反应（$\\mathrm{NO_2}$、$\\mathrm{SO_2}$ 配 NaOH 溶液），同时要求装置气密、烧瓶干燥并充满气体、能形成足够大的压强差。",
+      "尾气吸收剂有讲究：$\\mathrm{Cl_2}$ 用 NaOH 溶液，$\\mathrm{SO_2}$ 用 NaOH 溶液或氨水；澄清石灰水中 $\\mathrm{Ca(OH)_2}$ 溶解度小、浓度太低，不能用于吸收尾气。纯 $\\mathrm{NO}$ 无法被碱液吸收，须先与氧或 $\\mathrm{NO_2}$ 配比后再吸收。"
+    ],
+    "commonMistakes": [
+      "认为氯气本身有漂白性或认为液氯能使有色布条褪色，忘了起漂白作用的是 $\\mathrm{HClO}$，干燥氯气对干燥有色布条无漂白作用。",
+      "把 $\\mathrm{SO_2}$ 使溴水、酸性 $\\mathrm{KMnO_4}$ 溶液褪色说成漂白性，实为还原性；也常把 $\\mathrm{SO_2}$ 使品红褪色后加热复原的现象说成“不可逆”。",
+      "用澄清石灰水吸收氯气或 $\\mathrm{SO_2}$ 尾气，忽略 $\\mathrm{Ca(OH)_2}$ 溶解度小、吸收不完全，应改用 NaOH 溶液。",
+      "在 $\\mathrm{NO_x}$ 体积计算中把 $3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$ 的体积减少量写成一半或三分之一（应为原有 $\\mathrm{NO_2}$ 的三分之二）。",
+      "喷泉实验后算溶液浓度时误以为溶质被稀释而把浓度算成 $(2/3)\\times(1/22.4)$，实际上溶质与溶液体积同比缩小，浓度仍为 $1/22.4\\ \\mathrm{mol/L}$。",
+      "把 $\\mathrm{NO_2}$ 当作酸性氧化物，或把 $\\mathrm{NO_2}$ 与 $\\mathrm{N_2O_4}$ 的共存当成一种纯净气体来算；标准状况下 $\\mathrm{NO_2}$ 已液化，不能用 22.4 L/mol 换算其体积。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "①写出氯气与水反应的化学方程式，并指出新制氯水中起漂白作用的微粒；②将等物质的量的 $\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 同时通入品红溶液，说明现象与理由；③标准状况下，672 mL 由 $\\mathrm{NO_2}$、$\\mathrm{NO}$、$\\mathrm{O_2}$ 组成的混合气体通入足量水中恰好完全被吸收，其中 $\\mathrm{NO_2}$ 与 $\\mathrm{NO}$ 的物质的量相等，求三者的物质的量与生成 $\\mathrm{HNO_3}$ 的物质的量。",
+      "steps": [
+        "①$\\mathrm{Cl_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCl}+\\mathrm{HClO}$，漂白微粒是 $\\mathrm{HClO}$，$\\mathrm{Cl_2}$ 本身无漂白作用。",
+        "②$\\mathrm{SO_2}+\\mathrm{Cl_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HCl}$，S 由 $+4$ 升到 $+6$（失 2 电子）、$\\mathrm{Cl_2}$ 中 Cl 由 0 降到 $-1$（共得 2 电子），1:1 恰好完全反应，两种具有漂白性的气体同时耗尽，品红不褪色。",
+        "③$n(总)=0.672\\ \\mathrm{L}/22.4\\ \\mathrm{L/mol}=0.030\\ \\mathrm{mol}$。设 $n(\\mathrm{NO_2})=n(\\mathrm{NO})=x$、$n(\\mathrm{O_2})=y$。",
+        "由 $4\\mathrm{NO_2}+\\mathrm{O_2}$ 知 $x\\ \\mathrm{mol}\\ \\mathrm{NO_2}$ 需 $x/4\\ \\mathrm{mol}\\ \\mathrm{O_2}$；由 $4\\mathrm{NO}+3\\mathrm{O_2}$ 知 $x\\ \\mathrm{mol}\\ \\mathrm{NO}$ 需 $3x/4\\ \\mathrm{mol}\\ \\mathrm{O_2}$；两式相加得 $y=x/4+3x/4=x$。",
+        "由 $x+x+y=0.030$ 且 $y=x$ 得 $3x=0.030$，$x=0.010\\ \\mathrm{mol}$，故 $n(\\mathrm{NO_2})=n(\\mathrm{NO})=n(\\mathrm{O_2})=0.010\\ \\mathrm{mol}$。",
+        "两个吸收反应都是 4 mol 氮氧化物对应 4 mol $\\mathrm{HNO_3}$，故 $n(\\mathrm{HNO_3})=0.010+0.010=0.020\\ \\mathrm{mol}$。"
+      ],
+      "answer": "①$\\mathrm{Cl_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCl}+\\mathrm{HClO}$，漂白微粒为 $\\mathrm{HClO}$；②品红不褪色，因两者按 1:1 恰好反应生成 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{HCl}$；③$n(\\mathrm{NO_2})=n(\\mathrm{NO})=n(\\mathrm{O_2})=0.010\\ \\mathrm{mol}$，$n(\\mathrm{HNO_3})=0.020\\ \\mathrm{mol}$。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 氯、硫、氮单质及重要化合物的性质谱系",
+        "body": "氯气是黄绿色、有刺激性气味的有毒气体，密度比空气大，常温下 1 体积水约能溶解 2 体积氯气；它与水发生可逆的歧化反应，生成盐酸与次氯酸，次氯酸是弱酸、不稳定、具强氧化性，见光分解放出氧气。工业制漂白粉的反应为 $2\\mathrm{Cl_2}+2\\mathrm{Ca(OH)_2}=\\mathrm{CaCl_2}+\\mathrm{Ca(ClO)_2}+2\\mathrm{H_2O}$，有效成分是 $\\mathrm{Ca(ClO)_2}$，使用时须在酸性或潮湿条件下才放出 $\\mathrm{HClO}$。硫是淡黄色固体，与变价金属反应时把金属氧化到较低价态（$\\mathrm{Fe}+\\mathrm{S}\\xrightarrow{\\Delta}\\mathrm{FeS}$、$2\\mathrm{Cu}+\\mathrm{S}\\xrightarrow{\\Delta}\\mathrm{Cu_2S}$）。二氧化硫是无色、有刺激性气味、易液化的气体，易溶于水得亚硫酸，属于酸性氧化物，同时具有漂白性、还原性与弱氧化性；三氧化硫与水反应得硫酸。氮气分子中 $\\mathrm{N\\equiv N}$ 键能大，常温下极稳定；氨气极易溶于水，水溶液显弱碱性；一氧化氮无色难溶于水，遇氧气立即变红棕色；二氧化氮红棕色、易溶于水并与水反应；浓硝酸见光或受热分解，须保存在棕色瓶中并置于阴凉处。$\\mathrm{SO_2}$ 与 $\\mathrm{NO_x}$ 都是主要大气污染物，分别形成硫酸型与硝酸型酸雨。",
+        "formulas": [
+          "2\\mathrm{Ca(OH)_2}+2\\mathrm{Cl_2}=\\mathrm{CaCl_2}+\\mathrm{Ca(ClO)_2}+2\\mathrm{H_2O}",
+          "\\mathrm{Fe}+\\mathrm{S}\\xrightarrow{\\Delta}\\mathrm{FeS},\\qquad 2\\mathrm{Cu}+\\mathrm{S}\\xrightarrow{\\Delta}\\mathrm{Cu_2S}",
+          "\\mathrm{SO_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H_2SO_3},\\qquad \\mathrm{SO_3}+\\mathrm{H_2O}=\\mathrm{H_2SO_4}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 新制氯水的成分与漂白机理，以及 SO₂ 与 Cl₂ 的定量关系",
+        "condition": "室温下氯气的饱和水溶液（新制氯水）；含等物质的量的 $\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 的混合气体通入品红溶液。",
+        "conclusion": "新制氯水中含分子 $\\mathrm{Cl_2}$、$\\mathrm{H_2O}$、$\\mathrm{HClO}$ 与离子 $\\mathrm{H^+}$、$\\mathrm{Cl^-}$、$\\mathrm{ClO^-}$、$\\mathrm{OH^-}$（极少量）。漂白性由 $\\mathrm{HClO}$ 造成，故干燥氯气不能漂白干燥的有色布条；久置氯水因 $2\\mathrm{HClO}\\xrightarrow{\\text{光照}}2\\mathrm{HCl}+\\mathrm{O_2}\\uparrow$ 而逐渐变成稀盐酸。比较两种漂白：$\\mathrm{HClO}$ 的漂白为氧化过程，不可逆；$\\mathrm{SO_2}$ 的漂白为化合过程，生成不稳定无色物质，加热后恢复原色。若把 $\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 按 1:1（物质的量之比）混合通入水中，二者恰好完全反应生成 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{HCl}$，漂白性同时消失。",
+        "proof": "$\\mathrm{Cl_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCl}+\\mathrm{HClO}$ 是歧化反应：Cl 由 0 价一半降到 $-1$（成 $\\mathrm{HCl}$）、一半升到 $+1$（成 $\\mathrm{HClO}$），得失电子相等，故方程式配平为 1:1:1:1。$\\mathrm{HClO}$ 中 Cl 为 $+1$ 价，是氧化性极强的价态，能氧化有色物质的分子结构，使褪色不可逆；由于 $\\mathrm{HClO}$ 见光分解放出 $\\mathrm{O_2}$，氯水必须现用现配并盛于棕色瓶中。$\\mathrm{SO_2}$ 的漂白是 $\\mathrm{SO_2}$ 与有色物质化合生成不稳定的无色物质，受热分解后可重新显色，故“品红褪色、加热复原”是 $\\mathrm{SO_2}$ 的特征性质。两者混合时的定量关系来自电子守恒：$\\mathrm{SO_2}$ 中 S 由 $+4$ 升到 $+6$（失 2 电子），$\\mathrm{Cl_2}$ 中两个 Cl 由 0 降到 $-1$（共得 2 电子），所以 $n(\\mathrm{SO_2}):n(\\mathrm{Cl_2})=1:1$；核 H 与 O：$\\mathrm{SO_2}+\\mathrm{Cl_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HCl}$ 左右 H 均为 4、O 均为 4，成立。因此等物质的量混合后两种气体的漂白性同时消失，得不出“漂白能力更强”的结论。",
+        "formulas": [
+          "\\mathrm{Cl_2}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HCl}+\\mathrm{HClO}\\quad(\\text{歧化},\\ 1:1:1:1)",
+          "2\\mathrm{HClO}\\xrightarrow{\\text{光照}}2\\mathrm{HCl}+\\mathrm{O_2}\\uparrow",
+          "n(\\mathrm{SO_2}):n(\\mathrm{Cl_2})=1:1\\ \\text{时漂白性同时消失}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · NOx 与水、氧气反应的体积关系与四条配比",
+        "condition": "同温同压下，$\\mathrm{NO}$、$\\mathrm{NO_2}$、$\\mathrm{O_2}$ 的混合气体通入足量水中（或先与氧气混合再通入水）。",
+        "conclusion": "四个关键反应与配比：$4\\mathrm{NO_2}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3}$（恰好完全吸收时 $V(\\mathrm{NO_2}):V(\\mathrm{O_2})=4:1$）；$4\\mathrm{NO}+3\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3}$（$V(\\mathrm{NO}):V(\\mathrm{O_2})=4:3$）；$3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$（体积缩为原来的三分之一，减少量为原 $\\mathrm{NO_2}$ 的三分之二）；$\\mathrm{NO_2}+\\mathrm{NO}+2\\mathrm{NaOH}=2\\mathrm{NaNO_2}+\\mathrm{H_2O}$（1:1 可被碱液完全吸收）。余量公式：$\\mathrm{NO_2}$ 过量时剩余气体为 $\\mathrm{NO}$，体积 $=\\left[V(\\mathrm{NO_2})-4V(\\mathrm{O_2})\\right]/3$；$\\mathrm{NO}$ 与 $\\mathrm{O_2}$ 混合时，$V(\\mathrm{NO})>\\tfrac{4}{3}V(\\mathrm{O_2})$ 剩 $\\mathrm{NO}$、$V(\\mathrm{O_2})>\\tfrac{3}{4}V(\\mathrm{NO})$ 剩 $\\mathrm{O_2}$。",
+        "proof": "关键在于用 $2\\mathrm{NO}+\\mathrm{O_2}=2\\mathrm{NO_2}$ 与 $3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$ 两条反应消去中间产物 $\\mathrm{NO_2}$。取 4 倍第一式：$4\\mathrm{NO}+2\\mathrm{O_2}=4\\mathrm{NO_2}$；再把 4 mol $\\mathrm{NO_2}$ 代入第二式得 $\\tfrac{8}{3}\\mathrm{HNO_3}+\\tfrac{4}{3}\\mathrm{NO}$，两式相加并整理成 $\\tfrac{8}{3}\\mathrm{NO}+2\\mathrm{O_2}+\\tfrac{4}{3}\\mathrm{H_2O}=\\tfrac{8}{3}\\mathrm{HNO_3}$，同乘以 $\\tfrac{3}{2}$ 即得 $4\\mathrm{NO}+3\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3}$。同理把 $\\mathrm{NO}$ 作为中间产物消去即得 $4\\mathrm{NO_2}+\\mathrm{O_2}+2\\mathrm{H_2O}=4\\mathrm{HNO_3}$。有了这两条“全吸收配比”，任意组成的 $\\mathrm{NO_x}$ 混合气都可以拆成“$\\mathrm{NO_2}$ 部分按 4:1 耗氧、$\\mathrm{NO}$ 部分按 4:3 耗氧”分别计算，再与实际的 $\\mathrm{O_2}$ 量相减即得余量。注意 $\\mathrm{NO_2}$ 过量、氧气不足时的余量算法：先看“$\\mathrm{NO_2}$ 与 $\\mathrm{O_2}$ 按 4:1 完全变成硝酸”这一步，耗掉 $4V(\\mathrm{O_2})$ 的 $\\mathrm{NO_2}$；余下的 $\\mathrm{NO_2}$ 体积为 $V(\\mathrm{NO_2})-4V(\\mathrm{O_2})$，它按 $3\\mathrm{NO_2}\\to\\mathrm{NO}$ 再与水反应，故残留气体是 $\\mathrm{NO}$，体积为 $[V(\\mathrm{NO_2})-4V(\\mathrm{O_2})]/3$。这个“除以 3”直接来自 $3\\mathrm{NO_2}\\sim\\mathrm{NO}$ 的计量比，漏掉这一步就会把余量算成原值的 3 倍。",
+        "formulas": [
+          "V(\\mathrm{NO_2}):V(\\mathrm{O_2})=4:1,\\qquad V(\\mathrm{NO}):V(\\mathrm{O_2})=4:3",
+          "3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}\\quad\\Delta V=\\tfrac{2}{3}V(\\mathrm{NO_2})",
+          "V_{\\text{剩}}(\\mathrm{NO})=\\dfrac{V(\\mathrm{NO_2})-4V(\\mathrm{O_2})}{3}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 喷泉实验后溶液浓度的统一结果",
+        "condition": "同温同压下，用足量水做喷泉实验：烧瓶中分别充满 $\\mathrm{NH_3}$（或 $\\mathrm{HCl}$）与 $\\mathrm{NO_2}$。",
+        "conclusion": "水充满整个烧瓶时（$\\mathrm{NH_3}$、$\\mathrm{HCl}$），$c=\\dfrac{V/22400\\ \\mathrm{mol}}{V/1000\\ \\mathrm{L}}=\\dfrac{1000}{22400}=\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}$。装 $\\mathrm{NO_2}$ 的烧瓶只能充满三分之二，生成 $\\mathrm{HNO_3}$ 的量为 $\\dfrac{2}{3}\\cdot\\dfrac{V}{22400}\\ \\mathrm{mol}$、溶液体积为 $\\dfrac{2}{3}\\cdot\\dfrac{V}{1000}\\ \\mathrm{L}$，两处同时乘 $\\dfrac{2}{3}$ 而抵消，浓度结果同样是 $\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}$。结论：无论气体是易溶型还是反应型，只要溶质与溶液体积同比缩放，喷泉所得溶液浓度均为 $1/22.4\\ \\mathrm{mol/L}$（$\\mathrm{NO_2}$ 型溶质按 $3\\mathrm{NO_2}\\sim2\\mathrm{HNO_3}$ 换算）。",
+        "proof": "设烧瓶容积为 $V\\ \\mathrm{mL}$，溶质物质的量取 $V/22400\\ \\mathrm{mol}$（$\\mathrm{NH_3}$），进入的溶液体积为 $V\\ \\mathrm{mL}=V/1000\\ \\mathrm{L}$，故 $c=(V/22400)/(V/1000)=1/22.4\\ \\mathrm{mol/L}$。对 $\\mathrm{NO_2}$：$n(\\mathrm{NO_2})=V/22400\\ \\mathrm{mol}$，由 $3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$ 得 $n(\\mathrm{HNO_3})=\\dfrac{2}{3}\\cdot\\dfrac{V}{22400}\\ \\mathrm{mol}$；气体缩为三分之一，溶液只充满 $\\dfrac{2}{3}V\\ \\mathrm{mL}=\\dfrac{2}{3}\\cdot\\dfrac{V}{1000}\\ \\mathrm{L}$。相除时 $\\dfrac{2}{3}$ 约去，$c$ 仍为 $1/22.4\\ \\mathrm{mol/L}$。这解释了为什么题目中“烧瓶容积多少毫升”这个数据最终用不上：它是一个与本题结论无关的中间量，因为溶质与溶液体积同比缩放。若气体不纯或装置漏气导致水柱无法充满，则填充体积分数变小，但浓度仍按同一比例关系成立的前提是溶质与溶液体积同比例减少，因此浓度不变、只是总量变少。",
+        "formulas": [
+          "c=\\dfrac{V/22400}{V/1000}=\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}",
+          "n(\\mathrm{HNO_3})=\\dfrac{2}{3}\\cdot\\dfrac{V}{22400},\\quad V_{\\text{溶液}}=\\dfrac{2}{3}V\\ \\mathrm{mL}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · SO₂ 使溴水、酸性 KMnO₄ 溶液褪色是还原性，并非漂白性",
+        "claim": "$\\mathrm{SO_2}$ 能使溴水和酸性 $\\mathrm{KMnO_4}$ 溶液褪色，说明 $\\mathrm{SO_2}$ 具有强漂白性。",
+        "flaw": "混淆了还原性与漂白性。$\\mathrm{SO_2}$ 中硫为 $+4$ 价，能被 $\\mathrm{Br_2}$、$\\mathrm{MnO_4^-}$ 氧化到 $+6$ 价，是 $\\mathrm{SO_2}$ 被氧化（作还原剂），同时把溴、高锰酸钾还原而褪色；漂白性专指与有色物质化合生成不稳定无色物质这一条路径。",
+        "example": "$\\mathrm{SO_2}+\\mathrm{Br_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HBr}$（S 失 2 电子、$\\mathrm{Br_2}$ 得 2 电子，1:1 恰好）。离子方程式：$5\\mathrm{SO_2}+2\\mathrm{MnO_4^-}+2\\mathrm{H_2O}=5\\mathrm{SO_4^{2-}}+2\\mathrm{Mn^{2+}}+4\\mathrm{H^+}$，电荷：左 $-2$、右 $-10+4+4=-2$，S、Mn、O、H 均守恒。判断口诀：褪色若伴有元素化合价变化，属氧化还原（还原性或氧化性）；若只是与有色物质加合成无色物质且加热可复原，才属漂白性。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 两种漂白气体混合并不等于漂白加强",
+        "claim": "$\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 都有漂白性，把它们混合通入品红溶液，漂白效果会更强。",
+        "flaw": "忽略了两种气体之间的氧化还原反应。$\\mathrm{SO_2}$ 是还原性气体，$\\mathrm{Cl_2}$ 是强氧化性气体，相遇后按 1:1 恰好反应生成 $\\mathrm{H_2SO_4}$ 与 $\\mathrm{HCl}$，两者都不具漂白性，品红不褪色。",
+        "example": "$\\mathrm{SO_2}+\\mathrm{Cl_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HCl}$。工业上处理含 $\\mathrm{SO_2}$ 与 $\\mathrm{Cl_2}$ 的混合尾气时，正是利用这一反应把两种气体同时除去，但要事先核算两者的比例：若 $\\mathrm{Cl_2}$ 过量，尾气仍需用碱液吸收，因为过量的氯气吸水后生成 $\\mathrm{HClO}$ 会继续表现漂白与氧化性。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 喷泉实验与 NOx 尾气计算的五步流程",
+        "steps": [
+          "定气体类型：极易溶型（$\\mathrm{NH_3}$、$\\mathrm{HCl}$，常温下 1 体积水可溶数百体积）与反应型（$\\mathrm{NO_2}$、$\\mathrm{SO_2}$、$\\mathrm{Cl_2}$）分开处理，前者水柱能充满烧瓶，后者只能按反应计量比填充。",
+          "定溶液体积：进入烧瓶的液体体积等于被吸收部分的气体体积（同温同压按体积推算）；$\\mathrm{NO_2}$ 只吸收原体积的三分之二。",
+          "定溶质物质的量：易溶气体用 $n=V/22.4$（标准状况下）；$\\mathrm{NO_2}$ 按 $3\\mathrm{NO_2}\\sim2\\mathrm{HNO_3}$ 换算，即 $n(\\mathrm{HNO_3})=\\dfrac{2}{3}n(\\mathrm{NO_2})$。",
+          "算浓度：$c=n/V_{\\text{溶液}}$，注意体积单位换成立升，可直接用 $c=(V/22400)/(V/1000)=1/22.4\\ \\mathrm{mol/L}$ 的结论核对。",
+          "处理尾气：按 $4\\mathrm{NO_2}\\sim\\mathrm{O_2}$、$4\\mathrm{NO}\\sim3\\mathrm{O_2}$ 与 $\\mathrm{NO_2}+\\mathrm{NO}\\sim2\\mathrm{NaOH}$ 三个配比判断能否完全吸收，纯 $\\mathrm{NO}$ 必须补氧或补 $\\mathrm{NO_2}$ 后再用碱液吸收，吸收剂选 NaOH 溶液。"
+        ],
+        "warning": "四个高频坑：① 把 $3\\mathrm{NO_2}+\\mathrm{H_2O}$ 的体积减少量写成一半（应为原 $\\mathrm{NO_2}$ 的三分之二）；② 算喷泉浓度时多乘一个 $\\dfrac{2}{3}$；③ 尾气吸收用澄清石灰水（$\\mathrm{Ca(OH)_2}$ 溶解度小、吸收不完全）；④ 标准状况下用 22.4 L/mol 去换算 $\\mathrm{NO_2}$，而 $\\mathrm{NO_2}$ 在标准状况下已液化，题目给的体积必须在“同温同压”的常温条件下理解。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 氯水成分与 NOx 混合气完全吸收的定量计算",
+        "prompt": "①写出新制氯水中的分子与离子，并说明滴入有色布条后褪色的原因；②标准状况下 672 mL 由 $\\mathrm{NO_2}$、$\\mathrm{NO}$、$\\mathrm{O_2}$ 组成的混合气体通入足量水中恰好完全被吸收，$\\mathrm{NO_2}$ 与 $\\mathrm{NO}$ 的物质的量相等，求三者的物质的量与生成 $\\mathrm{HNO_3}$ 的量。",
+        "steps": [
+          "①分子：$\\mathrm{Cl_2}$、$\\mathrm{H_2O}$、$\\mathrm{HClO}$；离子：$\\mathrm{H^+}$、$\\mathrm{Cl^-}$、$\\mathrm{ClO^-}$ 与极少量 $\\mathrm{OH^-}$。褪色原因是 $\\mathrm{HClO}$ 的强氧化性。",
+          "②$n(总)=0.672/22.4=0.030\\ \\mathrm{mol}$；设 $n(\\mathrm{NO_2})=n(\\mathrm{NO})=x$、$n(\\mathrm{O_2})=y$。",
+          "$x\\ \\mathrm{mol}\\ \\mathrm{NO_2}$ 按 $4\\mathrm{NO_2}+\\mathrm{O_2}$ 耗 $\\mathrm{O_2}$ 为 $x/4$；$x\\ \\mathrm{mol}\\ \\mathrm{NO}$ 按 $4\\mathrm{NO}+3\\mathrm{O_2}$ 耗 $\\mathrm{O_2}$ 为 $3x/4$；合计 $y=x$。",
+          "由 $x+x+y=0.030$ 得 $3x=0.030$，$x=0.010\\ \\mathrm{mol}$，故三者各 $0.010\\ \\mathrm{mol}$。",
+          "每个吸收反应中 4 mol 氮氧化物对应 4 mol $\\mathrm{HNO_3}$，故 $n(\\mathrm{HNO_3})=0.010+0.010=0.020\\ \\mathrm{mol}$。"
+        ],
+        "answer": "①分子 $\\mathrm{Cl_2}$、$\\mathrm{H_2O}$、$\\mathrm{HClO}$，离子 $\\mathrm{H^+}$、$\\mathrm{Cl^-}$、$\\mathrm{ClO^-}$、$\\mathrm{OH^-}$，褪色源于 $\\mathrm{HClO}$ 的强氧化性；②三者各 $0.010\\ \\mathrm{mol}$，$n(\\mathrm{HNO_3})=0.020\\ \\mathrm{mol}$。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 氯气尾气吸收与喷泉溶液浓度",
+        "prompt": "①用 NaOH 溶液吸收标准状况下 2.24 L 氯气，至少需要 1.0 mol/L NaOH 溶液多少体积？②标准状况下 2.24 L $\\mathrm{SO_2}$ 与足量氯水完全反应，转移电子的物质的量是多少？③充满 $\\mathrm{NO_2}$ 的烧瓶做喷泉实验，所得硝酸的物质的量浓度是多少？",
+        "steps": [
+          "①$n(\\mathrm{Cl_2})=2.24/22.4=0.10\\ \\mathrm{mol}$；由 $\\mathrm{Cl_2}+2\\mathrm{NaOH}=\\mathrm{NaCl}+\\mathrm{NaClO}+\\mathrm{H_2O}$ 得 $n(\\mathrm{NaOH})=0.20\\ \\mathrm{mol}$，$V=0.20/1.0=0.20\\ \\mathrm{L}$，即 $200\\ \\mathrm{mL}$。",
+          "②$n(\\mathrm{SO_2})=0.10\\ \\mathrm{mol}$，由 $\\mathrm{SO_2}+\\mathrm{Cl_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HCl}$ 知硫由 $+4$ 升到 $+6$，每摩尔 $\\mathrm{SO_2}$ 失 2 电子，故转移 $0.20\\ \\mathrm{mol}$ 电子。",
+          "③设烧瓶容积 $V\\ \\mathrm{mL}$，$n(\\mathrm{NO_2})=V/22400$，由 $3\\mathrm{NO_2}+\\mathrm{H_2O}=2\\mathrm{HNO_3}+\\mathrm{NO}$ 得 $n(\\mathrm{HNO_3})=\\dfrac{2}{3}\\cdot\\dfrac{V}{22400}$，溶液体积为 $\\dfrac{2}{3}\\cdot\\dfrac{V}{1000}\\ \\mathrm{L}$，故 $c=\\dfrac{1000}{22400}=\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}$。"
+        ],
+        "answer": "①需 $1.0\\ \\mathrm{mol/L}\\ \\mathrm{NaOH}$ 溶液 $200\\ \\mathrm{mL}$；②转移电子 $0.20\\ \\mathrm{mol}$；③$c(\\mathrm{HNO_3})=\\dfrac{1}{22.4}\\approx0.045\\ \\mathrm{mol/L}$。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-nonmetals-cl-s-n-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 氯、硫、氮化合物性质与电子转移的综合判断",
+        "level": "L2",
+        "prompt": "下列有关氯、硫、氮及其化合物的说法正确的是",
+        "options": [
+          "新制氯水应盛放在无色细口试剂瓶中并置于阴凉处保存",
+          "干燥的氯气能使干燥的红色布条褪色，因氯气有漂白性",
+          "$\\mathrm{SO_2}$ 能使溴水褪色，其原因是 $\\mathrm{SO_2}$ 具有还原性",
+          "标准状况下 2.24 L $\\mathrm{SO_2}$ 与足量氯水反应转移电子 0.1 mol"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "逐项抓三个点：氯水的漂白靠 $\\mathrm{HClO}$ 所以必须避光保存；干燥氯气没有 $\\mathrm{HClO}$ 可用；$\\mathrm{SO_2}$ 与强氧化剂反应时硫的价态要从 $+4$ 升到 $+6$。",
+        "steps": [
+          "A：$\\mathrm{HClO}$ 见光分解为 $\\mathrm{HCl}$ 与 $\\mathrm{O_2}$，新制氯水须盛放在棕色试剂瓶中并置于阴凉处，A 错误。",
+          "B：漂白由 $\\mathrm{HClO}$ 造成，干燥氯气中不存在 $\\mathrm{HClO}$，不能使干燥红布条褪色，B 错误。",
+          "C：$\\mathrm{SO_2}+\\mathrm{Br_2}+2\\mathrm{H_2O}=\\mathrm{H_2SO_4}+2\\mathrm{HBr}$，硫由 $+4$ 升到 $+6$，$\\mathrm{SO_2}$ 作还原剂，C 正确。",
+          "D：$n(\\mathrm{SO_2})=2.24/22.4=0.10\\ \\mathrm{mol}$，每摩尔 $\\mathrm{SO_2}$ 失 2 电子，转移电子应为 $0.20\\ \\mathrm{mol}$，D 错误。"
+        ],
+        "conclusion": "选 C。氯水的漂白性归 $\\mathrm{HClO}$ 而非 $\\mathrm{Cl_2}$；$\\mathrm{SO_2}$ 的褪色要按“是否伴随价态变化”区分漂白性与还原性；电子转移数一律用 $\\mathrm{SO_2}\\to\\mathrm{H_2SO_4}$ 的 2 电子关系核算。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-industrial-flow",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-industrial-flow",
+    "title": "化工工艺流程分析 · 浸出率调控、调 pH 除杂区间、氧化还原除杂与产率计算",
+    "chapter": "必修第二册 第8章 / 选择性必修1 第3章 · 化工生产流程与物质的分离提纯",
+    "stage": 2,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\text{浸出率}=\\dfrac{m_{\\text{浸出}}}{m_{\\text{总}}}\\times100\\%",
+      "\\mathrm{Fe^{3+}}\\text{ 沉淀完全}:\\ c(\\mathrm{OH^-})=\\sqrt[3]{\\dfrac{K_{sp}}{1.0\\times10^{-5}}}",
+      "\\mathrm{Cu^{2+}}\\text{ 开始沉淀}:\\ c(\\mathrm{OH^-})=\\sqrt{\\dfrac{K_{sp}}{c(\\mathrm{Cu^{2+}})}}",
+      "2\\mathrm{Fe^{2+}}+\\mathrm{H_2O_2}+2\\mathrm{H^+}=2\\mathrm{Fe^{3+}}+2\\mathrm{H_2O}",
+      "\\text{产率}=\\dfrac{m_{\\text{实际}}}{m_{\\text{理论}}}\\times100\\%,\\qquad m_{\\text{理论}}=n(\\text{目的元素})\\times M(\\text{产品})"
+    ],
+    "intuition": "工业流程题的骨架只有四句话：把矿石或废液里的目的元素“请出来”（浸出），把不想要的杂质“请走”（净化除杂），把目的元素“收干净”（结晶分离），把收来的产品“算清楚”（产率）。每一步试剂都有明确任务：加酸是把难溶物变成可溶离子，加 $\\mathrm{H_2O_2}$ 是把 $\\mathrm{Fe^{2+}}$ 提到 $\\mathrm{Fe^{3+}}$ 以便在低 pH 下沉掉，加 $\\mathrm{CuO}$ 是消耗 $\\mathrm{H^+}$ 又不带入新离子，加乙醇是让晶体少溶一点。判断任何一步操作对不对，就问三句话：杂质除掉了吗、产品损失了吗、新杂质进来了吗。",
+    "boundaries": [
+      "浸出率说的是“目的元素进入溶液的比例”，与“浸出液浓度”是两个量：多加水只降低浓度，提高浸出率靠的是充分粉碎、足够温度、充分搅拌与足够的反应时间。",
+      "调 pH 的区间由两端共同确定：下限＝待除离子沉淀完全（残留浓度 $\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$），上限＝需保留离子开始沉淀；只看下限而忽略上限，会把目标离子一起沉淀。",
+      "氧化还原除杂与调 pH 的顺序有讲究，通常先氧化后调 pH：氧化不改变介质酸碱性；先调 pH 会把 $\\mathrm{Fe^{2+}}$ 留在滤液中，随后再加氧化剂又让已沉淀的杂质夹带进来。",
+      "“沉淀完全”在定量计算里指残留离子浓度 $\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$，与“恰好沉淀完全”“浓度为零”是不同概念，答题时必须写出这一判据。",
+      "结晶方式由溶解度随温度的变化决定：$\\mathrm{NaCl}$ 这类变化极小的用蒸发结晶（出现大量晶体即停止加热），带结晶水的 $\\mathrm{CuSO_4\\cdot5H_2O}$、$\\mathrm{FeSO_4\\cdot7H_2O}$ 用蒸发浓缩、冷却结晶；高温蒸干会失去结晶水甚至分解。",
+      "两次过滤的产物方向相反：除杂段的滤渣是杂质沉淀（如 $\\mathrm{Fe(OH)_3}$），结晶段的滤饼才是产品晶体，答题时不可把两者混淆。"
+    ],
+    "commonMistakes": [
+      "把“适当升温可提高浸出率”答成“温度越高越好”，漏掉 $\\mathrm{H_2O_2}$ 高温分解、盐酸挥发、$\\mathrm{NH_4HCO_3}$ 分解这三类上限。",
+      "除杂时写加 $\\mathrm{NaOH}$ 或 $\\mathrm{KOH}$ 调 pH，引入了 $\\mathrm{Na^+}$、$\\mathrm{K^+}$ 新杂质；规范做法是用目标金属的氧化物、氢氧化物或碱式碳酸盐，如 $\\mathrm{CuO}$、$\\mathrm{Cu(OH)_2}$、$\\mathrm{Cu_2(OH)_2CO_3}$。",
+      "忘记先把 $\\mathrm{Fe^{2+}}$ 氧化为 $\\mathrm{Fe^{3+}}$ 就调 pH，结果要么亚铁除不干净，要么把 $\\mathrm{Cu^{2+}}$ 一并沉淀。",
+      "产率公式写反（写成理论产量÷实际产量），或算理论产量时没有用关系式法、漏乘结晶水的摩尔质量。",
+      "洗涤只答“用水洗”，漏掉“用冰水或乙醇洗涤、减少溶解损失、便于干燥”，也没有回答如何检验是否洗净。",
+      "把蒸发结晶与冷却结晶用反：$\\mathrm{CuSO_4}$ 溶液直接蒸干得到白色无水 $\\mathrm{CuSO_4}$，与预期产品 $\\mathrm{CuSO_4\\cdot5H_2O}$ 不符。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "某酸性废液 1.00 L，其中 $c(\\mathrm{Cu^{2+}})=0.20\\ \\mathrm{mol/L}$、$c(\\mathrm{Fe^{2+}})=0.10\\ \\mathrm{mol/L}$。用下列流程回收 $\\mathrm{CuSO_4\\cdot5H_2O}$：①加 $\\mathrm{H_2O_2}$ 氧化；②加 $\\mathrm{CuO}$ 调 pH 至 3~4，过滤；③滤液蒸发浓缩、冷却结晶、过滤；④用乙醇洗涤、低温干燥。已知 $K_{sp}[\\mathrm{Cu(OH)_2}]=2.2\\times10^{-20}$、$K_{sp}[\\mathrm{Fe(OH)_3}]=2.8\\times10^{-39}$、$M(\\mathrm{CuSO_4\\cdot5H_2O})=250\\ \\mathrm{g/mol}$。求：(1) 步骤①理论上需 $\\mathrm{H_2O_2}$ 的物质的量；(2) 步骤②应控制的 pH 范围；(3) 若实际得到晶体 42.5 g，求产率。",
+      "steps": [
+        "(1) 氧化反应为 $2\\mathrm{Fe^{2+}}+\\mathrm{H_2O_2}+2\\mathrm{H^+}=2\\mathrm{Fe^{3+}}+2\\mathrm{H_2O}$。$n(\\mathrm{Fe^{2+}})=0.10\\ \\mathrm{mol/L}\\times1.00\\ \\mathrm{L}=0.10\\ \\mathrm{mol}$，由 $2\\mathrm{Fe^{2+}}\\sim\\mathrm{H_2O_2}$ 得理论需 $n(\\mathrm{H_2O_2})=0.050\\ \\mathrm{mol}$（实际可取 1.1~1.2 倍，过量部分加热分解除去）。",
+        "(2) 下限：$\\mathrm{Fe^{3+}}$ 沉淀完全需 $c(\\mathrm{Fe^{3+}})\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$，故 $c^3(\\mathrm{OH^-})\\ge2.8\\times10^{-39}/1.0\\times10^{-5}=2.8\\times10^{-34}$，$c(\\mathrm{OH^-})\\ge6.5\\times10^{-12}\\ \\mathrm{mol/L}$，$\\mathrm{pOH}\\approx11.2$，$\\mathrm{pH}\\approx2.8$。",
+        "(2) 上限：$\\mathrm{Cu^{2+}}$ 开始沉淀需 $c(\\mathrm{OH^-})=\\sqrt{2.2\\times10^{-20}/0.20}=\\sqrt{1.1\\times10^{-19}}\\approx3.3\\times10^{-10}\\ \\mathrm{mol/L}$，$\\mathrm{pOH}\\approx9.5$，$\\mathrm{pH}\\approx4.5$。故应控制 $2.8\\le\\mathrm{pH}<4.5$，操作上取 3~4 留出裕量；加 $\\mathrm{CuO}$ 的作用是消耗 $\\mathrm{H^+}$ 且不引入新杂质：$\\mathrm{CuO}+2\\mathrm{H^+}=\\mathrm{Cu^{2+}}+\\mathrm{H_2O}$。",
+        "(3) 目的元素 $\\mathrm{Cu}$ 的量 $n(\\mathrm{Cu^{2+}})=0.20\\ \\mathrm{mol}$，按元素守恒理论上可得 $n(\\mathrm{CuSO_4\\cdot5H_2O})=0.20\\ \\mathrm{mol}$，$m_{\\text{理论}}=0.20\\ \\mathrm{mol}\\times250\\ \\mathrm{g/mol}=50.0\\ \\mathrm{g}$。",
+        "(3) 产率 $=\\dfrac{42.5}{50.0}\\times100\\%=85.0\\%$。检验洗涤是否洗净：取最后一次洗涤液滴加 KSCN 溶液，不变红说明 $\\mathrm{Fe^{3+}}$ 已洗净。"
+      ],
+      "answer": "(1) $n(\\mathrm{H_2O_2})=0.050\\ \\mathrm{mol}$；(2) 应控制 $2.8\\le\\mathrm{pH}<4.5$（实际操作取 pH 3~4），加 $\\mathrm{CuO}$ 既消耗 $\\mathrm{H^+}$ 又不引入新杂质；(3) $m_{\\text{理论}}=50.0\\ \\mathrm{g}$，产率 $=\\dfrac{42.5}{50.0}\\times100\\%=85.0\\%$。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 化工流程的四段结构与浸出率",
+        "body": "一套化工生产工艺流程通常按“原料预处理 → 浸出（酸浸、碱浸或水浸）→ 净化除杂 → 产品分离提纯”四段展开。预处理是粉碎、球磨、焙烧，目的是增大固液接触面积或改变矿物结构（例如把难溶的硫化物焙烧成氧化物，便于后续酸浸）；浸出是用浸取剂把目的元素由固相转入液相；净化除杂依靠调节 pH 使杂质成氢氧化物沉淀、投加氧化剂或还原剂改变价态、加入沉淀剂（$\\mathrm{Na_2S}$、$\\mathrm{NH_4HCO_3}$ 等）、萃取与离子交换，把杂质离子逐一分离；产品分离靠蒸发浓缩、冷却结晶、过滤、洗涤、干燥得到晶体。浸出率定义为进入溶液的目的元素占原料中该元素总量的百分比：$\\text{浸出率}=\\dfrac{m_{\\text{浸出}}}{m_{\\text{总}}}\\times100\\%$。整道流程题的全部设问都落在三条守恒上：元素守恒（目的元素的全程去向要说得清）、电子守恒（氧化还原必须配平）、溶度积计算（定量控制 pH 与试剂用量）。",
+        "formulas": [
+          "\\text{浸出率}=\\dfrac{m_{\\text{浸出}}}{m_{\\text{总}}}\\times100\\%",
+          "\\text{流程骨架：预处理}\\rightarrow\\text{浸出}\\rightarrow\\text{净化除杂}\\rightarrow\\text{结晶分离}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 调 pH 除杂的区间判据与定量算法",
+        "condition": "溶液中同时含待除离子 M 与需保留离子 N，二者均以氢氧化物形式沉淀，用相应金属的氧化物或氢氧化物调节 pH，不计配位与分级水解的影响。",
+        "conclusion": "除杂的 pH 必须落在一个区间内：下限由待除离子沉淀完全决定，上限由需保留离子开始沉淀决定。沉淀完全取残留浓度 $c(\\mathrm{M})\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$，对应 $c(\\mathrm{OH^-})=\\sqrt[n]{K_{sp}/1.0\\times10^{-5}}$；保留离子开始沉淀时 $c(\\mathrm{OH^-})=\\sqrt[n]{K_{sp}/c(\\mathrm{N})}$（$n$ 为该氢氧化物中 $\\mathrm{OH^-}$ 的个数）。两者各自换算成 pH，即得 $\\mathrm{pH}_{\\text{下限}}\\le\\mathrm{pH}<\\mathrm{pH}_{\\text{上限}}$。25 ℃ 常用近似数据（$c\\approx0.1\\ \\mathrm{mol/L}$ 起算，斜杠两端分别为开始沉淀与沉淀完全的 pH，所取 $K_{sp}$ 依次为 $2.8\\times10^{-39}$、$1.3\\times10^{-33}$、$2.2\\times10^{-20}$、$4.9\\times10^{-17}$、$5.6\\times10^{-12}$）：$\\mathrm{Fe(OH)_3}$ 1.5/2.8、$\\mathrm{Al(OH)_3}$ 3.4/4.7、$\\mathrm{Cu(OH)_2}$ 4.7/6.7、$\\mathrm{Fe(OH)_2}$ 6.3/8.3、$\\mathrm{Mg(OH)_2}$ 8.9/10.9；不同资料因 $K_{sp}$ 取值不同会有 0.2~0.3 的出入，答题一律以题给数据为准。",
+        "proof": "以 $K_{sp}(\\mathrm{Fe(OH)_3})=2.8\\times10^{-39}$ 为例：要求 $c(\\mathrm{Fe^{3+}})\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$，则 $c^3(\\mathrm{OH^-})\\ge\\dfrac{2.8\\times10^{-39}}{1.0\\times10^{-5}}=2.8\\times10^{-34}$，$c(\\mathrm{OH^-})\\ge6.5\\times10^{-12}\\ \\mathrm{mol/L}$，$\\mathrm{pOH}\\approx11.18$，$\\mathrm{pH}\\approx2.82$，即 $\\mathrm{Fe^{3+}}$ 在强酸性条件下就能沉淀完全。再算 $\\mathrm{Cu^{2+}}$：$c(\\mathrm{Cu^{2+}})=0.20\\ \\mathrm{mol/L}$、$K_{sp}[\\mathrm{Cu(OH)_2}]=2.2\\times10^{-20}$，则 $c(\\mathrm{OH^-})=\\sqrt{1.1\\times10^{-19}}\\approx3.3\\times10^{-10}\\ \\mathrm{mol/L}$，$\\mathrm{pOH}\\approx9.48$，$\\mathrm{pH}\\approx4.52$。两条界限夹出的窗口是 2.82~4.52，工程上取 pH 3~4 操作，既保证 $\\mathrm{Fe^{3+}}$ 残留低于 $1.0\\times10^{-5}\\ \\mathrm{mol/L}$，又远未触及 $\\mathrm{Cu^{2+}}$ 的沉淀线。若误把 pH 调到 5 以上，$\\mathrm{Cu^{2+}}$ 已经开始沉淀，产率与纯度同时下降。",
+        "formulas": [
+          "c(\\mathrm{OH^-})=\\sqrt[n]{\\dfrac{K_{sp}}{c_{\\text{残留}}}},\\qquad \\mathrm{pH}=14-\\mathrm{pOH}\\ (25\\ ^{\\circ}\\mathrm{C})",
+          "\\mathrm{Fe^{3+}}\\text{ 沉淀完全}:\\ \\mathrm{pH}\\approx2.8;\\qquad \\mathrm{Cu^{2+}}\\text{ 开始沉淀}:\\ \\mathrm{pH}\\approx4.5"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 先氧化再除铁的理由与氧化剂的三条选择原则",
+        "condition": "溶液中共存 $\\mathrm{Fe^{2+}}$ 与 $\\mathrm{Cu^{2+}}$ 等二价金属离子，需要在保留 $\\mathrm{Cu^{2+}}$ 的前提下去铁。",
+        "conclusion": "① $\\mathrm{Fe^{2+}}$ 必须先氧化为 $\\mathrm{Fe^{3+}}$ 再调 pH：$\\mathrm{Fe(OH)_3}$ 沉淀完全只需 pH≈2.8，而 $\\mathrm{Fe(OH)_2}$ 沉淀完全要 pH≈8.3，远高于 $\\mathrm{Cu^{2+}}$ 开始沉淀的 4.5，直接调 pH 除亚铁会把 $\\mathrm{Cu^{2+}}$ 一并沉淀。② 氧化剂选择三条原则：氧化能力足够把 $\\mathrm{Fe^{2+}}$ 彻底氧化；还原产物无害且不引入新杂质，首选 $\\mathrm{H_2O_2}$（还原产物为 $\\mathrm{H_2O}$）；过量部分容易除去，$\\mathrm{H_2O_2}$ 过量后加热即分解为 $\\mathrm{H_2O}$ 与 $\\mathrm{O_2}$。③ 用量按电子守恒：$2\\mathrm{Fe^{2+}}\\sim\\mathrm{H_2O_2}$，每 1 mol $\\mathrm{Fe^{2+}}$ 理论消耗 0.5 mol $\\mathrm{H_2O_2}$，实际取 1.1~1.2 倍以保证氧化完全。④ 替代氧化剂中 $\\mathrm{NaClO}$、$\\mathrm{Cl_2}$ 会引入 $\\mathrm{Cl^-}$，$\\mathrm{KMnO_4}$ 会引入 $\\mathrm{K^+}$ 与 $\\mathrm{Mn^{2+}}$，都不如 $\\mathrm{H_2O_2}$ 干净。",
+        "proof": "调 pH 除杂的依据是“谁的氢氧化物先达到饱和就先沉淀”。从 $K_{sp}$ 表达式看，$\\mathrm{Fe(OH)_3}$ 中 $\\mathrm{OH^-}$ 以三次方进入，且 $K_{sp}$ 为 $10^{-39}$ 量级，故 $\\mathrm{Fe^{3+}}$ 在 pH 2.8 就已降到 $1.0\\times10^{-5}\\ \\mathrm{mol/L}$ 以下；$\\mathrm{Fe(OH)_2}$ 的 $K_{sp}$ 为 $10^{-17}$ 量级、$\\mathrm{OH^-}$ 只以二次方进入，要到 pH 8.3 才沉淀完全。把 $\\mathrm{Fe^{2+}}$ 氧化成 $\\mathrm{Fe^{3+}}$，除铁窗口由 8.3 以上降到 2.8 以上，与 $\\mathrm{Cu^{2+}}$ 的 4.5 之间便留出可操作的分离区间。电子守恒则直接给出氧化剂用量：每摩尔 $\\mathrm{Fe^{2+}}$ 失 1 mol 电子，每摩尔 $\\mathrm{H_2O_2}$ 得 2 mol 电子（$\\mathrm{H_2O_2}+2\\mathrm{H^+}+2e^-=2\\mathrm{H_2O}$），故 $n(\\mathrm{H_2O_2})=\\dfrac{1}{2}n(\\mathrm{Fe^{2+}})$。",
+        "formulas": [
+          "2\\mathrm{Fe^{2+}}+\\mathrm{H_2O_2}+2\\mathrm{H^+}=2\\mathrm{Fe^{3+}}+2\\mathrm{H_2O},\\qquad n(\\mathrm{H_2O_2})=\\dfrac{1}{2}n(\\mathrm{Fe^{2+}})",
+          "2\\mathrm{H_2O_2}\\xlongequal{\\ \\ \\Delta\\ \\ }2\\mathrm{H_2O}+\\mathrm{O_2}\\uparrow\\quad(\\text{过量氧化剂的除去})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “温度越高，浸出率与氧化速率同时最大”",
+        "claim": "浸出与氧化步骤只要把温度提到 100 ℃，浸出率与反应速率就能同时达到最大值。",
+        "flaw": "温度对浸出率的作用有平台也有上限。升温确实加快扩散与反应，但超过一定温度会出现三类损失：氧化剂分解、浸取剂挥发、沉淀剂分解；同时能耗、酸耗与杂质溶出量一起上升，后段除杂负担变重。",
+        "example": "$\\mathrm{H_2O_2}$ 在 40 ℃ 以上就明显分解：$2\\mathrm{H_2O_2}=2\\mathrm{H_2O}+\\mathrm{O_2}\\uparrow$，溶液中的 $\\mathrm{Fe^{3+}}$ 与痕量重金属离子还会催化这一分解，100 ℃ 时氧化剂几乎失效，$\\mathrm{Fe^{2+}}$ 氧化不完全，残留在滤液中随母液进入产品。用浓盐酸浸出时高温下 HCl 挥发，酸耗与尾气处理成本上升；用 $\\mathrm{NH_4HCO_3}$ 作沉淀剂时 36 ℃ 以上即开始分解。规范答法是“适当升高温度可提高浸出率与反应速率，温度过高会使 $\\mathrm{H_2O_2}$ 分解、盐酸挥发，故须控制温度（如 50~60 ℃）”。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “pH 调得越高，除杂越彻底、产率越高”",
+        "claim": "调 pH 除杂时把 pH 尽量调高，杂质离子沉淀得越彻底，产品产率也越高。",
+        "flaw": "pH 只能在区间内取值：下限由待除离子沉淀完全决定，上限由需保留离子开始沉淀决定。越过上限，目标离子跟着沉淀，产率反而下降；另外 $\\mathrm{Al(OH)_3}$、$\\mathrm{Zn(OH)_2}$、$\\mathrm{Cr(OH)_3}$ 属于两性氢氧化物，pH 过高时会生成 $\\mathrm{AlO_2^-}$、$\\mathrm{ZnO_2^{2-}}$ 重新溶解，出现“除掉了又回来”的现象。",
+        "example": "含 $\\mathrm{Al^{3+}}$ 的溶液调 pH 至 5 左右时 $\\mathrm{Al(OH)_3}$ 沉淀完全，但调到 10 以上：$\\mathrm{Al(OH)_3}+\\mathrm{OH^-}=\\mathrm{AlO_2^-}+2\\mathrm{H_2O}$，沉淀重新溶解，铝由滤渣回到滤液；$\\mathrm{Zn(OH)_2}$ 同理溶于过量强碱生成 $\\mathrm{ZnO_2^{2-}}$。又如 $\\mathrm{Cu^{2+}}$ 溶液在 pH≈4.5 开始沉淀、pH≈6.7 沉淀完全，此时所谓“除杂”已把产品一起除去。规范做法是用 $\\mathrm{CuO}$、$\\mathrm{Cu(OH)_2}$ 或 $\\mathrm{Cu_2(OH)_2CO_3}$ 调节 pH：$\\mathrm{CuO}+2\\mathrm{H^+}=\\mathrm{Cu^{2+}}+\\mathrm{H_2O}$，既消耗 $\\mathrm{H^+}$ 又不引入新杂质。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 流程题四步法与除杂、洗涤、产率答题模板",
+        "steps": [
+          "翻译原料与目标：写出原料主要成分、目标产品化学式及各元素的价态，逐步标出加入的试剂与产物去向（进入滤液还是滤渣）。",
+          "逐段设问：每加一种试剂先问“加的是什么、与谁反应、生成什么、为什么用它”，重点盯三类反应——氧化还原（化合价变不变）、沉淀（生成什么难溶物）、pH 调控（先后顺序）。",
+          "用三条守恒核对：元素守恒（目的元素的全程去向，含结晶水）、电子守恒（氧化剂用量 $2\\mathrm{Fe^{2+}}\\sim\\mathrm{H_2O_2}$）、溶度积定量（pH 区间与残留浓度 $1.0\\times10^{-5}\\ \\mathrm{mol/L}$）。",
+          "除杂三原则：不引入新杂质（用目标金属的氧化物、氢氧化物、碱式碳酸盐）、不损失目标产物、生成的杂质便于分离；氧化还原除杂还要答出“先氧化后调 pH”的理由。",
+          "洗涤与检验：用冰水或乙醇洗涤，理由是减少晶体溶解损失并便于干燥；检验是否洗净取最后一次洗涤液加特征试剂——$\\mathrm{Fe^{3+}}$ 用 KSCN 溶液、$\\mathrm{SO_4^{2-}}$ 用 $\\mathrm{BaCl_2}$ 溶液、$\\mathrm{Cl^-}$ 用 $\\mathrm{AgNO_3}$ 溶液和稀 $\\mathrm{HNO_3}$。",
+          "产率：$\\text{产率}=\\dfrac{m_{\\text{实际}}}{m_{\\text{理论}}}\\times100\\%$，理论产量用关系式法由方程式计量关系算出，别忘了结晶水的摩尔质量。"
+        ],
+        "warning": "四个高频失分点：① 从溶液中得到带结晶水的晶体写成蒸发结晶，应为蒸发浓缩、冷却结晶；② 洗涤只写“水洗”，漏掉试剂选择与检验方法；③ 用 $\\mathrm{NaOH}$、$\\mathrm{KOH}$ 调 pH 却未意识到引入新杂质；④ 产率写成理论产量除以实际产量，或忘记乘 100%。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 氧化还原除杂、pH 区间与产率的连算",
+        "prompt": "某酸性废液 1.00 L，$c(\\mathrm{Cu^{2+}})=0.20\\ \\mathrm{mol/L}$、$c(\\mathrm{Fe^{2+}})=0.10\\ \\mathrm{mol/L}$。流程：加 $\\mathrm{H_2O_2}$ 氧化 → 加 $\\mathrm{CuO}$ 调 pH 至 3~4、过滤 → 滤液蒸发浓缩、冷却结晶、过滤 → 乙醇洗涤、低温干燥。已知 $K_{sp}[\\mathrm{Cu(OH)_2}]=2.2\\times10^{-20}$、$K_{sp}[\\mathrm{Fe(OH)_3}]=2.8\\times10^{-39}$、$M(\\mathrm{CuSO_4\\cdot5H_2O})=250\\ \\mathrm{g/mol}$。求 (1) 理论需 $\\mathrm{H_2O_2}$ 的物质的量；(2) 应控制的 pH 范围；(3) 实际得晶体 42.5 g 时的产率。",
+        "steps": [
+          "氧化：$2\\mathrm{Fe^{2+}}+\\mathrm{H_2O_2}+2\\mathrm{H^+}=2\\mathrm{Fe^{3+}}+2\\mathrm{H_2O}$，$n(\\mathrm{Fe^{2+}})=0.10\\ \\mathrm{mol}$，故 $n(\\mathrm{H_2O_2})=0.050\\ \\mathrm{mol}$。",
+          "下限：由 $c(\\mathrm{Fe^{3+}})\\le1.0\\times10^{-5}\\ \\mathrm{mol/L}$ 得 $c(\\mathrm{OH^-})\\ge(2.8\\times10^{-34})^{1/3}\\approx6.5\\times10^{-12}\\ \\mathrm{mol/L}$，$\\mathrm{pH}\\approx2.82$。",
+          "上限：由 $c(\\mathrm{OH^-})=\\sqrt{2.2\\times10^{-20}/0.20}\\approx3.3\\times10^{-10}\\ \\mathrm{mol/L}$ 得 $\\mathrm{pH}\\approx4.52$。故 $2.82\\le\\mathrm{pH}<4.52$，操作取 3~4。",
+          "产率：$n(\\mathrm{CuSO_4\\cdot5H_2O})=n(\\mathrm{Cu^{2+}})=0.20\\ \\mathrm{mol}$，$m_{\\text{理论}}=50.0\\ \\mathrm{g}$，产率 $=\\dfrac{42.5}{50.0}\\times100\\%=85.0\\%$。",
+          "加 $\\mathrm{CuO}$ 的作用：$\\mathrm{CuO}+2\\mathrm{H^+}=\\mathrm{Cu^{2+}}+\\mathrm{H_2O}$，消耗 $\\mathrm{H^+}$ 且不引入新杂质；乙醇洗涤减少溶解损失，KSCN 检验最后一次洗涤液不变红即证明 $\\mathrm{Fe^{3+}}$ 已洗净。"
+        ],
+        "answer": "(1) $0.050\\ \\mathrm{mol}$；(2) $2.82\\le\\mathrm{pH}<4.52$，实际操作取 pH 3~4；(3) $m_{\\text{理论}}=50.0\\ \\mathrm{g}$，产率 $85.0\\%$。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-industrial-flow-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 浸出率调控、氧化除杂顺序与 pH 区间综合判断",
+        "level": "L3",
+        "prompt": "以含 $\\mathrm{Fe^{2+}}$、$\\mathrm{Cu^{2+}}$ 的酸性废液为原料制备 $\\mathrm{CuSO_4\\cdot5H_2O}$，流程为：加 $\\mathrm{H_2O_2}$ 氧化 → 加 $\\mathrm{CuO}$ 调 pH 至 3~4、过滤 → 滤液蒸发浓缩、冷却结晶、过滤 → 乙醇洗涤、低温干燥。下列说法正确的是",
+        "options": [
+          "浸出与氧化都在 100 ℃ 下进行可同时提高浸出率与反应速率",
+          "加 H₂O₂ 的目的是将 Fe²⁺ 氧化为 Fe³⁺，使其在较低 pH 下沉淀完全",
+          "调 pH 至 3~4 时 Cu²⁺ 已完全沉淀，过滤所得固体主要是 CuSO₄",
+          "乙醇洗涤能增大晶体的溶解度，产率按 理论产量÷实际产量 计算"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "四个选项分别对应浸出温度上限、氧化除杂顺序、pH 区间的上下限、洗涤与产率公式，逐条判断即可。",
+        "steps": [
+          "A：温度过高时 $\\mathrm{H_2O_2}$ 分解（$2\\mathrm{H_2O_2}=2\\mathrm{H_2O}+\\mathrm{O_2}\\uparrow$）且能耗上升，浸出与氧化一般控制在 50~60 ℃，故 A 错。",
+          "B：$2\\mathrm{Fe^{2+}}+\\mathrm{H_2O_2}+2\\mathrm{H^+}=2\\mathrm{Fe^{3+}}+2\\mathrm{H_2O}$；$\\mathrm{Fe^{3+}}$ 在 pH≈2.8 即沉淀完全，而 $\\mathrm{Fe^{2+}}$ 要到 pH≈8.3 才沉淀完全，若不先氧化，调 pH 时会把 $\\mathrm{Cu^{2+}}$（pH≈4.5 开始沉淀）一并沉淀，故 B 对。",
+          "C：pH 3~4 时沉淀的是 $\\mathrm{Fe(OH)_3}$，$\\mathrm{Cu^{2+}}$ 此时尚未开始沉淀（其开始沉淀的 pH≈4.5），过滤所得固体为 $\\mathrm{Fe(OH)_3}$，故 C 错。",
+          "D：乙醇洗涤是降低晶体在洗涤液中的溶解损失并便于干燥，与增大溶解度相反；产率 $=\\dfrac{m_{\\text{实际}}}{m_{\\text{理论}}}\\times100\\%$，D 把分子分母写反，故 D 错。"
+        ],
+        "conclusion": "选 B。流程题的胜负手是把“先氧化后调 pH”讲出道理：$\\mathrm{Fe(OH)_3}$ 沉淀完全只需 pH≈2.8，而 $\\mathrm{Fe(OH)_2}$ 要 pH≈8.3，若不先氧化，除铁就会把 $\\mathrm{Cu^{2+}}$ 一起带走；下限决定除杂是否彻底，上限决定产品是否损失。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-crystal-complex",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-crystal-complex",
+    "title": "配合物与晶体类型比较 · 配位键与配位数、四类晶体的熔沸点、晶胞均摊法与密度计算",
+    "chapter": "选择性必修2 第2章、第3章 · 分子结构、配合物与晶体结构",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\text{配位键：}\\mathrm{A}\\rightarrow\\mathrm{B}\\quad(\\mathrm{A}\\ \\text{提供孤对电子},\\ \\mathrm{B}\\ \\text{提供空轨道})",
+      "\\text{配位数}=\\text{与中心离子直接以配位键结合的配位原子数目}",
+      "\\rho=\\dfrac{Z\\cdot M}{N_A\\cdot a^3},\\qquad 1\\ \\mathrm{pm}=10^{-10}\\ \\mathrm{cm}",
+      "a_{\\text{面心立方}}=2\\sqrt{2}\\,r,\\qquad a_{\\text{体心立方}}=\\dfrac{4r}{\\sqrt{3}},\\qquad a_{\\text{简单立方}}=2r",
+      "\\text{均摊法：顶点}\\ \\dfrac{1}{8},\\ \\text{棱}\\ \\dfrac{1}{4},\\ \\text{面心}\\ \\dfrac{1}{2},\\ \\text{体心}\\ 1"
+    ],
+    "intuition": "结构题要分清两个世界。配位键的世界里，$\\mathrm{NH_3}$、$\\mathrm{H_2O}$、$\\mathrm{CN^-}$、$\\mathrm{Cl^-}$ 自带孤对电子，$\\mathrm{Cu^{2+}}$、$\\mathrm{Ag^+}$、$\\mathrm{Fe^{3+}}$、$\\mathrm{Al^{3+}}$ 有空轨道，一凑就配上了，配位键形成之后与普通共价键没有区别，所以它会具有方向性与饱和性，配位数就是“直接挂上去的配位原子个数”。晶体的世界里，熔沸点高低由“熔化时要拆掉什么”决定：拆共价键最费劲，拆离子键次之，拆分子间作用力最省事，拆金属键则视价电子多少而定，从汞到钨跨越三千多摄氏度。晶胞计算只有一个动作要点：数粒子用均摊法，算密度先统一单位。",
+    "boundaries": [
+      "配位键仍属于共价键（本质是 $\\sigma$ 键），不要把它当成离子键或特殊作用力；$[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}$ 中 $\\mathrm{Cu^{2+}}$ 与 $\\mathrm{NH_3}$ 之间是配位键，配离子与 $\\mathrm{SO_4^{2-}}$ 之间才是离子键。",
+      "四类晶体的熔沸点没有绝对排序：金属晶体跨度极大（$\\mathrm{Hg}$ 熔点 $-38.8$ ℃、$\\mathrm{W}$ 熔点 3410 ℃），导热、导电性强也不能当作判断晶体类型的唯一依据。",
+      "分子晶体的熔沸点不能只按相对分子质量排，先看有无分子间氢键（$\\mathrm{H_2O}$ 100 ℃ 远高于 $\\mathrm{H_2Te}$ 约 $-2$ ℃），再看相对分子质量，同分异构体还要看支链多少。",
+      "均摊法只对晶胞边界的微粒打折扣（顶点 $1/8$、棱 $1/4$、面心 $1/2$、体心 $1$），晶胞内部的微粒不能打折；用“顶点数×1/8＋面心数×1/2”之外还要逐个核对粒子位置。",
+      "密度公式中的 $a$ 必须换算成 cm 再立方（$1\\ \\mathrm{pm}=10^{-10}\\ \\mathrm{cm}$），直接把 pm 数值代入会得到差 30 个数量级的结果。",
+      "石墨层内碳原子以共价键连成平面六元环、层间靠范德华力结合，属于混合型晶体；以“层内共价键”为根据说它是共价晶体，是以偏概全。"
+    ],
+    "commonMistakes": [
+      "说反配位键的供受关系：$[\\mathrm{Cu(NH_3)_4}]^{2+}$ 中由 $\\mathrm{NH_3}$ 的 N 提供孤对电子、$\\mathrm{Cu^{2+}}$ 提供空轨道，其余情况常被写反。",
+      "把配位数与“配体个数”混淆：多齿配体按配位原子数计，$[\\mathrm{Cu(en)_2}]^{2+}$ 只有 2 个配体，配位数却是 4。",
+      "把 $[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}$ 当作能电离出自由 $\\mathrm{Cu^{2+}}$ 的盐，错判“加 NaOH 生成蓝色沉淀”；实际上自由 $\\mathrm{Cu^{2+}}$ 几乎不存在，只有外界 $\\mathrm{SO_4^{2-}}$ 能立刻与 $\\mathrm{BaCl_2}$ 反应。",
+      "熔沸点排序只按相对分子质量，忽略氢键与晶体类型：把 $\\mathrm{H_2O}$ 排在 $\\mathrm{H_2S}$ 之后，或把干冰排在冰之前。",
+      "用均摊法把顶点数当成晶胞粒子数：面心立方晶胞写 8 个原子（实为 $8\\times\\frac{1}{8}+6\\times\\frac{1}{2}=4$），$\\mathrm{NaCl}$ 晶胞写 4 个 $\\mathrm{Na^+}$、4 个 $\\mathrm{Cl^-}$ 之外又重复计数。",
+      "密度计算不做单位换算，或把 $Z$ 取错：$\\mathrm{NaCl}$ 晶胞含 4 个 NaCl 结构单元，$Z=4$ 而不是 8。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "chem.inorganic"
+    ],
+    "example": {
+      "prompt": "(1) 已知 $[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}=[\\mathrm{Cu(NH_3)_4}]^{2+}+\\mathrm{SO_4^{2-}}$，指出它的内界、外界、中心离子与配位数，并说明滴加 $\\mathrm{BaCl_2}$ 溶液与稀 $\\mathrm{NaOH}$ 溶液的现象。(2) 将金刚石、$\\mathrm{NaCl}$、冰、干冰按熔点（或升华温度）由高到低排序。(3) 已知 $\\mathrm{NaCl}$ 晶胞参数 $a=564\\ \\mathrm{pm}$，$M(\\mathrm{NaCl})=58.5\\ \\mathrm{g/mol}$，$N_A=6.02\\times10^{23}\\ \\mathrm{mol^{-1}}$，求晶体密度，并指出每个 $\\mathrm{Na^+}$ 周围最近且等距的 $\\mathrm{Cl^-}$ 数目。",
+      "steps": [
+        "(1) 内界为配离子 $[\\mathrm{Cu(NH_3)_4}]^{2+}$，外界为 $\\mathrm{SO_4^{2-}}$；中心离子是 $\\mathrm{Cu^{2+}}$，配体是 $\\mathrm{NH_3}$（N 提供孤对电子、$\\mathrm{Cu^{2+}}$ 提供空轨道，形成 4 个配位键），配位数为 4。",
+        "(1) 加 $\\mathrm{BaCl_2}$ 溶液：$\\mathrm{SO_4^{2-}}$ 处于外界、自由存在于溶液中，$\\mathrm{Ba^{2+}}+\\mathrm{SO_4^{2-}}=\\mathrm{BaSO_4}\\downarrow$，立即生成白色沉淀；加稀 $\\mathrm{NaOH}$ 溶液：$\\mathrm{Cu^{2+}}$ 被 $\\mathrm{NH_3}$ 配位包在内界，溶液中几乎没有自由 $\\mathrm{Cu^{2+}}$，不产生 $\\mathrm{Cu(OH)_2}$ 蓝色沉淀。",
+        "(2) 排序：金刚石（共价晶体，熔化要断裂 $\\mathrm{C-C}$ 共价键，熔点约 3550 ℃）＞ $\\mathrm{NaCl}$（离子晶体，熔化要克服离子键，801 ℃）＞ 冰（分子晶体，分子间含氢键，0 ℃）＞ 干冰（分子晶体，只克服范德华力，常压 $-78.5$ ℃ 升华）。",
+        "(3) 均摊：$\\mathrm{Na^+}$ 位于 8 个顶点与 6 个面心，$8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4$；$\\mathrm{Cl^-}$ 位于 12 条棱与体心，$12\\times\\dfrac{1}{4}+1=4$，故一个晶胞含 4 个 NaCl 结构单元，$Z=4$。",
+        "(3) 换算与计算：$a=564\\ \\mathrm{pm}=5.64\\times10^{-8}\\ \\mathrm{cm}$，$V=a^3=(5.64\\times10^{-8})^3\\approx1.79\\times10^{-22}\\ \\mathrm{cm^3}$；$\\rho=\\dfrac{ZM}{N_Aa^3}=\\dfrac{4\\times58.5}{6.02\\times10^{23}\\times1.79\\times10^{-22}}\\approx\\dfrac{234}{108}\\approx2.17\\ \\mathrm{g/cm^3}$，与实测 2.165 吻合。",
+        "(3) 配位数：每个 $\\mathrm{Na^+}$ 周围最近且等距的 $\\mathrm{Cl^-}$ 有 6 个（沿 $\\pm x$、$\\pm y$、$\\pm z$ 三个方向各 1 个），$\\mathrm{Cl^-}$ 周围同样有 6 个 $\\mathrm{Na^+}$，即 $\\mathrm{NaCl}$ 型为 6:6 配位。"
+      ],
+      "answer": "(1) 内界 $[\\mathrm{Cu(NH_3)_4}]^{2+}$、外界 $\\mathrm{SO_4^{2-}}$，中心离子 $\\mathrm{Cu^{2+}}$，配位数 4；加 $\\mathrm{BaCl_2}$ 生成白色沉淀，加稀 $\\mathrm{NaOH}$ 无沉淀。(2) 金刚石 ＞ $\\mathrm{NaCl}$ ＞ 冰 ＞ 干冰。(3) $Z=4$，$\\rho=\\dfrac{4\\times58.5}{6.02\\times10^{23}\\times(5.64\\times10^{-8})^3}\\approx2.17\\ \\mathrm{g/cm^3}$，$\\mathrm{Na^+}$ 的配位数为 6。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 配位键、配合物与四类晶体",
+        "body": "配位键是由一个原子（或离子）提供孤对电子、另一个原子（或离子）提供空轨道，双方共用这对电子而形成的共价键，常写作 $\\mathrm{A}\\rightarrow\\mathrm{B}$（箭头由给出孤对电子的一方指向提供空轨道的一方），如水合氢离子与铵根离子中的 $\\mathrm{O}\\rightarrow\\mathrm{H}$、$\\mathrm{N}\\rightarrow\\mathrm{H}$ 键。含配位键的化合物叫配合物，例如 $[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}$：它由内界与外界构成，内界是配离子（含中心离子与配体），外界是与配离子电荷相反的离子。直接与中心离子以配位键结合的配位原子数目叫配位数，$[\\mathrm{Cu(NH_3)_4}]^{2+}$ 为 4，$[\\mathrm{Fe(CN)_6}]^{3-}$ 为 6，$[\\mathrm{Ag(NH_3)_2}]^+$ 为 2。按构成微粒与微粒间的作用力，晶体分为四类：共价（原子）晶体（金刚石、晶体硅、$\\mathrm{SiC}$、$\\mathrm{SiO_2}$）、离子晶体（$\\mathrm{NaCl}$、$\\mathrm{CsCl}$、$\\mathrm{MgO}$）、分子晶体（干冰、冰、$\\mathrm{I_2}$）与金属晶体（$\\mathrm{Cu}$、$\\mathrm{W}$、$\\mathrm{Hg}$）；熔化时分别要破坏共价键、离子键、分子间作用力与金属键。",
+        "formulas": [
+          "\\mathrm{A}\\rightarrow\\mathrm{B}\\ \\text{（配位键，A 提供孤对电子，B 提供空轨道）}",
+          "[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}=[\\mathrm{Cu(NH_3)_4}]^{2+}+\\mathrm{SO_4^{2-}}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 配位键的形成条件与晶胞密度的计算式",
+        "condition": "配体（如 $\\mathrm{NH_3}$、$\\mathrm{H_2O}$、$\\mathrm{CN^-}$、$\\mathrm{Cl^-}$）中至少有一个原子带孤对电子，中心离子（或原子）具有可接受孤对电子的空轨道；已知晶胞类型、晶胞参数 $a$ 与晶体化学式。",
+        "conclusion": "① 配位键一旦形成，与普通共价键没有区别，本质是 $\\sigma$ 键，具有方向性与饱和性；$[\\mathrm{Cu(NH_3)_4}]^{2+}$ 中 4 个 $\\mathrm{Cu-N}$ 配位键与 12 个 $\\mathrm{N-H}$ 键都是共价键，共 16 个 $\\sigma$ 键。② 晶体中的微粒数用均摊法计算：顶点占 $\\dfrac{1}{8}$、棱占 $\\dfrac{1}{4}$、面心占 $\\dfrac{1}{2}$、体心占 1。③ 晶体密度 $\\rho=\\dfrac{ZM}{N_Aa^3}$，其中 $Z$ 为每个晶胞包含的化学式单元数，$M$ 为其摩尔质量，$a$ 为晶胞边长且必须先换算成 cm。④ 配位数即最近邻数：面心立方 12、体心立方 8、简单立方 6、$\\mathrm{NaCl}$ 型 6:6、$\\mathrm{CsCl}$ 型 8:8、金刚石型 4:4。",
+        "proof": "以 $\\mathrm{NaCl}$ 型晶胞为例验证均摊法与密度公式。$\\mathrm{Na^+}$ 占 8 个顶点与 6 个面心：$8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4$；$\\mathrm{Cl^-}$ 占 12 条棱与 1 个体心：$12\\times\\dfrac{1}{4}+1=4$，故 $Z=4$。密度公式由定义推出：$\\rho=\\dfrac{m}{V}=\\dfrac{Z\\cdot M/N_A}{a^3}=\\dfrac{ZM}{N_Aa^3}$。代入 $a=564\\ \\mathrm{pm}=5.64\\times10^{-8}\\ \\mathrm{cm}$ 得 $V=(5.64\\times10^{-8})^3=1.79\\times10^{-22}\\ \\mathrm{cm^3}$，于是 $\\rho=\\dfrac{4\\times58.5}{6.02\\times10^{23}\\times1.79\\times10^{-22}}=\\dfrac{234}{108.0}\\approx2.17\\ \\mathrm{g/cm^3}$，与实测 2.165 吻合，说明 $Z$ 与单位换算都对。对配位键，$\\mathrm{Cu^{2+}}$ 的空轨道（如 $3d$、$4s$、$4p$ 杂化轨道）接受 $\\mathrm{NH_3}$ 的孤对电子，形成 4 个配位键；配位后电子对为双方共用，与共价键等价，因此 $[\\mathrm{Cu(NH_3)_4}]^{2+}$ 内部不存在离子键。",
+        "formulas": [
+          "\\rho=\\dfrac{ZM}{N_A a^3},\\qquad 1\\ \\mathrm{pm}=10^{-10}\\ \\mathrm{cm}=10^{-12}\\ \\mathrm{m}",
+          "\\mathrm{Na^+}:\\ 8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4,\\qquad \\mathrm{Cl^-}:\\ 12\\times\\dfrac{1}{4}+1=4"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 四类晶体熔沸点比较的三层法",
+        "condition": "比较两种或多种晶体的熔点、沸点或分解温度，晶体类型已知，或可由构成微粒与作用力判断。",
+        "conclusion": "第一层看晶体类型：共价晶体（金刚石约 3550 ℃、$\\mathrm{SiC}$ 约 2700 ℃、晶体硅 1410 ℃）通常最高；离子晶体次之（$\\mathrm{NaCl}$ 801 ℃、$\\mathrm{MgO}$ 2852 ℃）；分子晶体最低（干冰常压 $-78.5$ ℃ 升华、冰 0 ℃、$\\mathrm{I_2}$ 熔点 114 ℃）；金属晶体跨度极大（$\\mathrm{Hg}$ $-38.8$ ℃、$\\mathrm{Na}$ 97.8 ℃、$\\mathrm{Al}$ 660 ℃、$\\mathrm{Cu}$ 1085 ℃、$\\mathrm{W}$ 3410 ℃），必须单独按金属键强弱排。第二层同类内比较：共价晶体比键长与键能（金刚石 ＞ $\\mathrm{SiC}$ ＞ 晶体硅）；离子晶体比离子电荷与半径（$\\mathrm{MgO}>\\mathrm{NaCl}$）；分子晶体先看有无氢键（$\\mathrm{H_2O}$ 100 ℃ ＞ $\\mathrm{H_2Te}$ 约 $-2$ ℃ ＞ $\\mathrm{H_2Se}$ 约 $-41$ ℃ ＞ $\\mathrm{H_2S}$ $-60$ ℃；$\\mathrm{HF}$ 19.5 ℃ ＞ $\\mathrm{HCl}$ $-85$ ℃；$\\mathrm{NH_3}$ $-33$ ℃ ＞ $\\mathrm{PH_3}$ $-88$ ℃），无氢键再比相对分子质量（$\\mathrm{I_2}>\\mathrm{Br_2}>\\mathrm{Cl_2}>\\mathrm{F_2}$），同分异构体再看支链多少。第三层看熔化时克服什么：分子晶体只克服分子间作用力，共价晶体断共价键，离子晶体断离子键，金属晶体断金属键。",
+        "proof": "熔点由熔化时必须克服的作用力强弱决定，作用力强弱必须与结构一一对应。共价晶体熔化时断裂共价键，键能多在 $150\\sim450\\ \\mathrm{kJ/mol}$，故熔点高，且键长越短、键能越大则熔点越高（金刚石中 $\\mathrm{C-C}$ 键最短，熔点最高）。离子晶体断裂离子键，晶格能与离子电荷的乘积成正比、与离子间距成反比：$\\mathrm{MgO}$ 的离子电荷为 $+2/-2$、半径又小于 $\\mathrm{NaCl}$，晶格能大得多，熔点 2852 ℃ 高于 801 ℃。分子晶体只克服范德华力（每摩尔仅数千焦到数十千焦），熔点最低，但分子间氢键（约 $10\\sim40\\ \\mathrm{kJ/mol}$）足以把 $\\mathrm{H_2O}$、$\\mathrm{HF}$、$\\mathrm{NH_3}$ 的熔沸点抬到同族氢化物之上。金属键强弱取决于价电子数与原子半径，因此金属晶体的熔点从 $-38.8$ ℃ 到 3410 ℃ 连续铺开，无法与前三类做统一排序。",
+        "formulas": [
+          "\\text{金刚石}(\\approx3550\\ ^{\\circ}\\mathrm{C})>\\mathrm{SiC}(\\approx2700\\ ^{\\circ}\\mathrm{C})>\\text{晶体硅}(1410\\ ^{\\circ}\\mathrm{C})",
+          "\\mathrm{MgO}(2852\\ ^{\\circ}\\mathrm{C})>\\mathrm{NaCl}(801\\ ^{\\circ}\\mathrm{C})>\\text{冰}(0\\ ^{\\circ}\\mathrm{C})>\\text{干冰}(-78.5\\ ^{\\circ}\\mathrm{C}\\ \\text{升华})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “四类晶体熔点一律按 共价＞离子＞分子＞金属 排序”",
+        "claim": "晶体熔点由类型唯一决定：共价晶体一定最高，金属晶体一定最低。",
+        "flaw": "金属晶体不能固定在某个位置。金属键强弱随价电子数与原子半径变化极大，钨的熔点高于大多数共价晶体与离子晶体，汞的熔点低于多数分子晶体；共价晶体之间也相差悬殊（金刚石约 3550 ℃ 与晶体硅 1410 ℃ 相差两千多摄氏度）。",
+        "example": "$\\mathrm{W}$ 的熔点为 3410 ℃，高于 $\\mathrm{SiC}$（约 2700 ℃）与晶体硅（1410 ℃），也高于 $\\mathrm{MgO}$（2852 ℃）；$\\mathrm{Hg}$ 的熔点为 $-38.8$ ℃，低于冰（0 ℃）与 $\\mathrm{I_2}$（114 ℃），仅高于干冰的升华温度 $-78.5$ ℃。规范答法是先按类型分层比较，遇到金属晶体单独用“价电子数越多、原子半径越小，金属键越强，熔点越高”判断；石墨层内是共价键、层间是范德华力，属混合型晶体，熔点比多数共价晶体还高。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “分子晶体的熔沸点只由相对分子质量决定”",
+        "claim": "$\\mathrm{H_2O}$ 的相对分子质量小于 $\\mathrm{H_2S}$，所以 $\\mathrm{H_2O}$ 的沸点低于 $\\mathrm{H_2S}$。",
+        "flaw": "无氢键的分子晶体可以按相对分子质量（范德华力）比较，但 $\\mathrm{H_2O}$、$\\mathrm{HF}$、$\\mathrm{NH_3}$ 的分子间存在氢键，会把熔沸点显著抬高，使同族递变的规律整体翻转。",
+        "example": "实测沸点：$\\mathrm{H_2O}$ 100 ℃ ＞ $\\mathrm{H_2Te}$ 约 $-2$ ℃ ＞ $\\mathrm{H_2Se}$ 约 $-41$ ℃ ＞ $\\mathrm{H_2S}$ $-60$ ℃，$\\mathrm{H_2O}$ 在同族中最高；$\\mathrm{HF}$ 19.5 ℃ ＞ $\\mathrm{HCl}$ $-85$ ℃；$\\mathrm{NH_3}$ $-33$ ℃ ＞ $\\mathrm{PH_3}$ $-88$ ℃。判断次序是：先看有无分子间氢键，再比相对分子质量，同分异构体之间还要比支链（支链越多、分子越接近球形、范德华力越小，沸点越低）。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 晶胞计算五步与配位数判断",
+        "steps": [
+          "定类型、算 $Z$：先由微粒间作用力判断晶体类型，再用均摊法（顶点 $\\dfrac{1}{8}$、棱 $\\dfrac{1}{4}$、面心 $\\dfrac{1}{2}$、体心 1）求出晶胞内各微粒数，得到化学式单元数 $Z$。",
+          "找几何关系：由晶胞把边长 $a$ 与原子半径 $r$ 挂钩——面心立方 $a=2\\sqrt{2}\\,r$（铜 $a=361\\ \\mathrm{pm}$ 对应 $r\\approx128\\ \\mathrm{pm}$），体心立方 $a=\\dfrac{4r}{\\sqrt{3}}$，简单立方 $a=2r$。",
+          "统一单位：把 pm 换成 cm（$1\\ \\mathrm{pm}=10^{-10}\\ \\mathrm{cm}$）后再立方求 $a^3$；漏掉这一步会让密度差 30 个数量级。",
+          "代公式并核对数量级：$\\rho=\\dfrac{ZM}{N_Aa^3}$，算完与常识对照（$\\mathrm{NaCl}$ 约 2.17、$\\mathrm{Cu}$ 约 9.0 $\\mathrm{g/cm^3}$）。",
+          "数配位数与键数：最近邻数即配位数（面心立方 12、体心立方 8、$\\mathrm{NaCl}$ 6:6、$\\mathrm{CsCl}$ 8:8、金刚石 4:4、$\\mathrm{SiO_2}$ 4:2）；金刚石晶胞含 8 个 C 原子、$\\mathrm{C-C}$ 键 $8\\times4/2=16$ 根，$1\\ \\mathrm{mol}$ 金刚石含 $2\\ \\mathrm{mol}$ $\\mathrm{C-C}$ 键，$1\\ \\mathrm{mol}$ $\\mathrm{SiO_2}$ 含 $4\\ \\mathrm{mol}$ $\\mathrm{Si-O}$ 键。"
+        ],
+        "warning": "三个高频坑：① 把面心立方晶胞的 8 个顶点当作 8 个原子，正确结果是 $8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4$；② $\\mathrm{NaCl}$ 晶胞的 $Z$ 取 4 个 NaCl 结构单元，写成 8 会把密度放大一倍；③ $[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}$ 中 $\\mathrm{Cu^{2+}}$ 与 $\\mathrm{NH_3}$ 之间是配位键（共价键），$\\mathrm{SO_4^{2-}}$ 与配离子之间才是离子键。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 配合物内界判断、熔沸点排序与晶胞密度连做",
+        "prompt": "(1) 已知 $[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}=[\\mathrm{Cu(NH_3)_4}]^{2+}+\\mathrm{SO_4^{2-}}$，指出内界、外界、中心离子与配位数，并说明滴加 $\\mathrm{BaCl_2}$ 溶液与稀 $\\mathrm{NaOH}$ 溶液的现象。(2) 将金刚石、$\\mathrm{NaCl}$、冰、干冰按熔点（或升华温度）由高到低排序。(3) 已知 $\\mathrm{NaCl}$ 晶胞参数 $a=564\\ \\mathrm{pm}$、$M(\\mathrm{NaCl})=58.5\\ \\mathrm{g/mol}$、$N_A=6.02\\times10^{23}\\ \\mathrm{mol^{-1}}$，求晶体密度并指出每个 $\\mathrm{Na^+}$ 周围最近的 $\\mathrm{Cl^-}$ 数目。",
+        "steps": [
+          "内界是配离子 $[\\mathrm{Cu(NH_3)_4}]^{2+}$，外界是 $\\mathrm{SO_4^{2-}}$；中心离子 $\\mathrm{Cu^{2+}}$，配体 $\\mathrm{NH_3}$，N 提供孤对电子、$\\mathrm{Cu^{2+}}$ 提供空轨道，配位数 4。",
+          "加 $\\mathrm{BaCl_2}$：外界 $\\mathrm{SO_4^{2-}}$ 自由存在，$\\mathrm{Ba^{2+}}+\\mathrm{SO_4^{2-}}=\\mathrm{BaSO_4}\\downarrow$ 立即出现白色沉淀；加稀 $\\mathrm{NaOH}$：$\\mathrm{Cu^{2+}}$ 被配位包在内界，溶液中几乎无自由 $\\mathrm{Cu^{2+}}$，不产生蓝色 $\\mathrm{Cu(OH)_2}$ 沉淀。",
+          "熔沸点排序：金刚石（共价晶体，断 $\\mathrm{C-C}$ 键，约 3550 ℃）＞ $\\mathrm{NaCl}$（离子晶体，克服离子键，801 ℃）＞ 冰（分子晶体 + 分子间氢键，0 ℃）＞ 干冰（分子晶体，只克服范德华力，常压 $-78.5$ ℃ 升华）。",
+          "均摊法：$\\mathrm{Na^+}$ 8 个顶点 + 6 个面心，$8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4$；$\\mathrm{Cl^-}$ 12 条棱 + 1 个体心，$12\\times\\dfrac{1}{4}+1=4$，$Z=4$。",
+          "密度：$a=5.64\\times10^{-8}\\ \\mathrm{cm}$，$V=(5.64\\times10^{-8})^3\\approx1.79\\times10^{-22}\\ \\mathrm{cm^3}$，$\\rho=\\dfrac{4\\times58.5}{6.02\\times10^{23}\\times1.79\\times10^{-22}}\\approx2.17\\ \\mathrm{g/cm^3}$；每个 $\\mathrm{Na^+}$ 周围最近且等距的 $\\mathrm{Cl^-}$ 有 6 个，配位数为 6。"
+        ],
+        "answer": "内界 $[\\mathrm{Cu(NH_3)_4}]^{2+}$、外界 $\\mathrm{SO_4^{2-}}$，中心离子 $\\mathrm{Cu^{2+}}$，配位数 4；加 $\\mathrm{BaCl_2}$ 生成白色沉淀，加稀 $\\mathrm{NaOH}$ 无沉淀。熔点：金刚石 ＞ $\\mathrm{NaCl}$ ＞ 冰 ＞ 干冰。$Z=4$，$\\rho\\approx2.17\\ \\mathrm{g/cm^3}$，$\\mathrm{Na^+}$ 的配位数为 6。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-crystal-complex-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 配位键、晶体类型排序与晶胞密度计算综合判断",
+        "level": "L3",
+        "prompt": "下列说法正确的是",
+        "options": [
+          "[Cu(NH₃)₄]SO₄ 中 Cu²⁺ 提供孤对电子、NH₃ 提供空轨道形成配位键",
+          "NaCl 晶胞中 Na⁺ 与 Cl⁻ 均为 4 个，每个 Na⁺ 周围紧邻 8 个 Cl⁻",
+          "干冰的熔沸点高于冰，原因是 CO₂ 的相对分子质量大于 H₂O",
+          "面心立方铜（$a=361$ pm，$M=64$ g/mol）晶体密度约为 9.0 g/cm³"
+        ],
+        "answer": [
+          3
+        ],
+        "hint": "四个选项分别考配位键的供受方向、NaCl 型的配位数、分子间氢键对熔沸点的影响、面心立方密度的实际计算，逐项核对即可。",
+        "steps": [
+          "A：$[\\mathrm{Cu(NH_3)_4}]\\mathrm{SO_4}$ 中由 $\\mathrm{NH_3}$ 的 N 提供孤对电子、$\\mathrm{Cu^{2+}}$ 提供空轨道，供受关系写反，A 错。",
+          "B：$\\mathrm{NaCl}$ 晶胞中 $\\mathrm{Na^+}$ 与 $\\mathrm{Cl^-}$ 各 4 个，但每个 $\\mathrm{Na^+}$ 周围紧邻的 $\\mathrm{Cl^-}$ 为 6 个（6:6 配位），B 错。",
+          "C：冰与干冰同为分子晶体，冰中水分子间存在氢键，熔点 0 ℃ 高于干冰的升华温度 $-78.5$ ℃；用相对分子质量解释方向相反，C 错。",
+          "D：面心立方铜晶胞含铜原子 $8\\times\\dfrac{1}{8}+6\\times\\dfrac{1}{2}=4$ 个，$a=361\\ \\mathrm{pm}=3.61\\times10^{-8}\\ \\mathrm{cm}$，$V=(3.61\\times10^{-8})^3\\approx4.70\\times10^{-23}\\ \\mathrm{cm^3}$，$\\rho=\\dfrac{4\\times64}{6.02\\times10^{23}\\times4.70\\times10^{-23}}\\approx\\dfrac{256}{28.3}\\approx9.0\\ \\mathrm{g/cm^3}$，与实测 8.96 接近，D 对。"
+        ],
+        "conclusion": "选 D。配位键记牢“配体给孤对、中心给空轨道”；配位数看最近邻（NaCl 6:6、面心立方 12）；分子晶体先查氢键再比相对分子质量；晶胞密度只有一条路——均摊法定 $Z$、pm 换 cm、代入 $\\rho=\\dfrac{ZM}{N_Aa^3}$。"
+      }
+    ]
+  }
+]

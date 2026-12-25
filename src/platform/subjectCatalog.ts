@@ -68,6 +68,12 @@ export const PHYSICS_MODULES: SubjectModuleMeta[] = [
 
 export const CHEMISTRY_MODULES: SubjectModuleMeta[] = [
   {
+    id: 'chem-inorganic',
+    title: '元素化合物与工业流程',
+    subtitle: '必修一/二 · 选必二',
+    description: '氧化还原电子守恒、Na/Al/Fe 与 Cl/S/N 转化、化工流程除杂调 pH 与产率、配合物与晶胞密度。',
+  },
+  {
     id: 'chem-structure',
     title: '物质结构与周期律',
     subtitle: '必修一/二 · 选必二',
@@ -97,13 +103,25 @@ export const CHEMISTRY_MODULES: SubjectModuleMeta[] = [
     subtitle: '选必三 · 第1–5章',
     description: '烃类与取代加成消去、官能团转化网络、同分异构体等效氢计数、有机合成路线设计。',
   },
+  {
+    id: 'chem-experiment',
+    title: '化学实验基础与探究',
+    subtitle: '必修 / 选必综合实验',
+    description: '气体制备净化与防倒吸、酸碱/氧化还原滴定误差、离子检验分离提纯、综合实验设计评价。',
+  },
 ]
 
 export const BIOLOGY_MODULES: SubjectModuleMeta[] = [
   {
+    id: 'bio-cell-basis',
+    title: '细胞的分子组成与生命历程',
+    subtitle: '必修一 · 第1–2、6章',
+    description: '糖脂蛋白质核酸与计算、酶特性曲线与 ATP、有丝分裂与减数鉴别、分化衰老凋亡与全能性。',
+  },
+  {
     id: 'bio-cell',
     title: '分子与细胞',
-    subtitle: '必修一 · 第1–6章',
+    subtitle: '必修一 · 第3–5章',
     description: '细胞器分工与生物膜系统、跨膜运输与质壁分离、细胞呼吸计算、光合作用与 C3/C5 瞬时变化。',
   },
   {
@@ -130,13 +148,19 @@ export const BIOLOGY_MODULES: SubjectModuleMeta[] = [
     subtitle: '选必三 · 第1–3章',
     description: '传统发酵与微生物无菌培养、植物组培与单克隆抗体、基因工程四步与 PCR 引物扩增。',
   },
+  {
+    id: 'bio-experiment',
+    title: '生物学高频实验与变异育种',
+    subtitle: '必修 / 选必综合实验',
+    description: '显微镜与色素层析、基因突变与染色体变异育种、遗传系谱概率与电泳、探究实验对照设计。',
+  },
 ]
 
 export const SUBJECT_HOTKEYS: Record<SubjectId, string[]> = {
   math: mathHotKeys,
   physics: ['匀变速', '牛顿定律', '平抛', '圆周', '动量', '电场', '电磁感应', '光电效应'],
-  chemistry: ['周期律', '化学平衡', '水解', 'Ksp', '原电池', '电解池', '同分异构', '有机合成'],
-  biology: ['光合作用', '呼吸', '减数分裂', '孟德尔', '伴性遗传', '突触', '免疫', '基因工程'],
+  chemistry: ['氧化还原', '周期律', '化学平衡', '水解', 'Ksp', '原电池', '滴定', '有机合成'],
+  biology: ['蛋白质', '有丝分裂', '光合作用', '减数分裂', '孟德尔', '突触', '免疫', '基因工程'],
 }
 
 export const SUBJECT_ROUTES: Record<SubjectId, SubjectRoute | null> = {

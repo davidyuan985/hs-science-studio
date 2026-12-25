@@ -1,0 +1,851 @@
+[
+  {
+    "id": "physics-phy-shm",
+    "subject": "physics",
+    "module": "机械振动、机械波与光",
+    "lessonId": "phy-shm",
+    "title": "简谐运动与单摆 · 对称性、半周期路程与等效摆长",
+    "chapter": "选择性必修第一册 第2章 · 简谐运动与单摆",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "x = A\\sin(\\omega t + \\varphi)",
+      "F = -kx,\\quad a = -\\frac{k}{m}x = -\\omega^2 x",
+      "\\omega = \\frac{2\\pi}{T} = 2\\pi f,\\quad T = 2\\pi\\sqrt{\\frac{m}{k}}",
+      "v = \\pm\\omega\\sqrt{A^2 - x^2},\\quad v_{\\max} = \\omega A,\\quad a_{\\max} = \\omega^2 A",
+      "T = 2\\pi\\sqrt{\\frac{l}{g}}\\ (\\text{单摆，小角摆动})",
+      "T = 2\\pi\\sqrt{\\frac{l_{\\text{等效}}}{g_{\\text{等效}}}}"
+    ],
+    "intuition": "把简谐运动想成一个圆上的匀速转动在竖直方向上的投影：振幅 $A$ 是半径，$\\omega t + \\varphi$ 是转过的角，$x = A\\sin(\\omega t + \\varphi)$ 就是投影点的位置。所以越往外拉，回复力 $F = -kx$ 越大、加速度 $|a| = \\omega^2|x|$ 越大；平衡位置处加速度为零、速率最大。对称性也来自这个投影：圆上相隔半圈的两点投影正好反号，于是相隔半个周期的两个状态——位移、速度、加速度全部反号、大小不变。单摆是简谐运动的“原型”：摆角很小时切向回复力正比于弧长位移，等效劲度系数被换成 $mg/l$，周期里就只剩下摆长和重力加速度。",
+    "boundaries": [
+      "$F = -kx$ 里的 $x$ 是相对平衡位置的位移（带正负号），不是弹簧的总长度；$k$ 是等效劲度系数，单摆的等效值是 $k = \\frac{mg}{l}$，不是弹簧的劲度系数。",
+      "$T = 2\\pi\\sqrt{m/k}$ 与振幅无关，但只在回复力严格正比于位移（简谐运动）时成立；$T = 2\\pi\\sqrt{l/g}$ 还要求摆角很小（约 $5^\\circ$ 以内），摆角大时周期会略微变长。",
+      "单摆周期中的 $l$ 是悬点到摆球球心的距离（含球半径），$g$ 是单摆所在环境的等效重力加速度；在加速的电梯里、倾角斜面上、有电场时都要重算，不能照搬 $10\\,\\mathrm{m/s^2}$。",
+      "$a = \\omega^2 A$ 只是最大位移处的加速度极值，一般位置要用 $a = -\\omega^2x$；同理 $|v| = \\omega A$ 只在平衡位置成立，一般位置要用 $v = \\pm\\omega\\sqrt{A^2 - x^2}$。"
+    ],
+    "commonMistakes": [
+      "把“任意四分之一周期内路程等于 $A$”当成普遍结论。实际上只有 $T/2$ 内路程恒为 $2A$；$T/4$ 内等于 $A$ 只发生在从平衡位置或最大位移处起算时。",
+      "求加速度不管位置直接用 $a = \\omega^2A$，或把速度公式记成 $v = \\omega x$。",
+      "单摆摆长漏算摆球半径；把半周期当成一个周期；在加速电梯里仍用 $g = 10\\,\\mathrm{m/s^2}$ 而不换成 $g_{\\text{等效}}$。",
+      "把振幅 $A$ 当成某时刻的位移，或把带符号的位移直接相加当路程（往返段方向相反，路程要按速率累积）。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["phy.waves"],
+    "example": {
+      "prompt": "某单摆摆长为 $l$，在地面上（$g = 10\\,\\mathrm{m/s^2}$，计算取 $\\pi^2 \\approx 10$）测得振动周期 $T = 2.0\\,\\mathrm{s}$。求：(1) 摆长 $l$；(2) 把它搬到以 $a = 2.0\\,\\mathrm{m/s^2}$ 匀加速下降的电梯内，周期 $T'$ 变为多少；(3) 在电梯内让摆球从最大位移处开始计时，经过 $\\frac{T'}{4}$ 摆球通过的路程与所处位置（设振幅 $A = 4.0\\,\\mathrm{cm}$，摆角始终很小）。",
+      "steps": [
+        "地面上的周期公式为 $T = 2\\pi\\sqrt{l/g}$，两边平方反解：$l = \\frac{gT^2}{4\\pi^2} = \\frac{10\\times 2.0^2}{4\\times 10} = 1.0\\,\\mathrm{m}$。",
+        "电梯向下加速，等效重力加速度变小：$g_{\\text{等效}} = g - a = 10 - 2.0 = 8.0\\,\\mathrm{m/s^2}$。摆长不变，故 $T' = 2\\pi\\sqrt{\\frac{l}{g_{\\text{等效}}}} = T\\sqrt{\\frac{g}{g_{\\text{等效}}}} = 2.0\\times\\sqrt{\\frac{10}{8.0}} = 2.0\\times\\frac{\\sqrt5}{2} = \\sqrt5 \\approx 2.24\\,\\mathrm{s}$，周期变长。",
+        "从最大位移处起算，$T'/4$ 这一段正是“最大位移 → 平衡位置”（最大位移处速度为零、平衡位置加速度为零），所以路程 $= A = 4.0\\,\\mathrm{cm}$，计时结束时摆球恰好在平衡位置：相对平衡位置的位移为 $0$，相对起点的位移大小为 $4.0\\,\\mathrm{cm}$。"
+      ],
+      "answer": "(1) $l = 1.0\\,\\mathrm{m}$；(2) $T' = \\sqrt5\\,\\mathrm{s} \\approx 2.24\\,\\mathrm{s}$；(3) 路程 $4.0\\,\\mathrm{cm}$，摆球恰好到达平衡位置"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 简谐运动与描述它的物理量",
+        "body": "物体在跟位移大小成正比、方向总是指向平衡位置的回复力作用下所做的振动叫简谐运动，$F = -kx$ 是它的动力学特征。以平衡位置为原点，位移随时间按正弦（余弦）规律变化：$x = A\\sin(\\omega t + \\varphi)$。其中 $A$ 是振幅（离开平衡位置的最大距离），$T$ 是周期（完成一次全振动所用的时间），$f = 1/T$ 是频率，$\\omega = 2\\pi/T$ 是角频率，$\\omega t + \\varphi$ 是相位、$\\varphi$ 是初相位。描述振动需要振幅、周期（频率）、相位三个量。简谐运动是变加速运动：$a = -\\omega^2x$ 随位置变化，平衡位置速度最大、加速度为零，最大位移处速度为零、加速度最大。单摆在摆角很小（约 $5^\\circ$ 以内）时，振动可看作简谐运动，周期只由摆长和当地重力加速度决定。",
+        "formulas": [
+          "x = A\\sin(\\omega t + \\varphi)",
+          "\\omega = \\frac{2\\pi}{T} = 2\\pi f",
+          "F = -kx"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 简谐运动的运动学、动力学规律（周期与振幅无关）",
+        "condition": "质量为 $m$ 的质点受回复力 $F = -kx$（$k$ 为正常数），在光滑水平面上做简谐运动。",
+        "conclusion": "由牛顿第二定律得 $a = -\\frac{k}{m}x = -\\omega^2x$，其中 $\\omega = \\sqrt{k/m}$；位移 $x = A\\sin(\\omega t + \\varphi)$，速度 $v = \\omega A\\cos(\\omega t+\\varphi)$，加速度 $a = -\\omega^2A\\sin(\\omega t+\\varphi)$。周期 $T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{m}{k}}$，只由质量 $m$ 与劲度系数 $k$ 决定，与振幅无关。平衡位置（$x = 0$）处 $|v| = \\omega A$ 最大而 $a = 0$；最大位移处（$|x| = A$）$v = 0$ 而 $|a| = \\omega^2A$ 最大。",
+        "proof": "由 $ma = -kx$ 得 $a = -\\frac{k}{m}x$：加速度与位移成正比、方向相反，这正是简谐运动的判据。取 $x = A\\sin(\\omega t+\\varphi)$ 求导得 $v = \\omega A\\cos(\\omega t+\\varphi)$，再求导得 $a = -\\omega^2A\\sin(\\omega t+\\varphi) = -\\omega^2x$；与 $a = -\\frac{k}{m}x$ 比较系数得 $\\omega^2 = \\frac{k}{m}$，由 $T = \\frac{2\\pi}{\\omega}$ 即得 $T = 2\\pi\\sqrt{\\frac{m}{k}}$。极值方面：由 $|\\cos|\\le 1$ 知 $|v|_{\\max} = \\omega A$，取到时 $\\sin = 0$ 即 $x = 0$，此时 $a = -\\omega^2x\\cdot 0 = 0$；由 $|\\sin|\\le 1$ 知 $|a|_{\\max} = \\omega^2A$，取到时 $\\cos = 0$ 即 $v = 0$。$T$ 的表达式中不含 $A$，说明改变振幅不会改变周期（等时性）。",
+        "formulas": [
+          "a = -\\omega^2 x",
+          "\\omega = \\sqrt{\\frac{k}{m}}",
+          "T = 2\\pi\\sqrt{\\frac{m}{k}}",
+          "v = \\pm\\omega\\sqrt{A^2 - x^2}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 单摆的简谐运动与周期公式 $T = 2\\pi\\sqrt{l/g}$",
+        "condition": "摆长为 $l$（悬点到摆球球心的距离）、摆球质量为 $m$ 的单摆，摆角很小（约 $\\theta < 5^\\circ$），不计阻力。",
+        "conclusion": "摆球的回复力是重力沿圆弧切线方向的分力 $F = -mg\\sin\\theta$；小角时 $\\sin\\theta \\approx \\theta \\approx \\frac{x}{l}$（$x$ 为相对平衡位置的弧长位移），于是 $F \\approx -\\frac{mg}{l}x$，是简谐运动，等效劲度系数 $k = \\frac{mg}{l}$。代入 $T = 2\\pi\\sqrt{\\frac{m}{k}}$ 得 $T = 2\\pi\\sqrt{\\frac{l}{g}}$：周期与摆球质量无关、在小角范围内与振幅无关，只由摆长 $l$ 与重力加速度 $g$ 决定。",
+        "proof": "摆球受重力与摆线张力。张力沿摆线，重力沿摆线方向的分力 $mg\\cos\\theta$ 与张力共同提供向心力，于是沿圆弧切线方向只剩 $mg\\sin\\theta$，它总指向平衡位置，所以 $F = -mg\\sin\\theta$。摆角很小时弧长 $x \\approx l\\theta$ 且 $\\sin\\theta \\approx \\theta$，得 $F \\approx -\\frac{mg}{l}x$，与 $F = -kx$ 对照得 $k = \\frac{mg}{l}$。代入 $T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{m}{mg/l}} = 2\\pi\\sqrt{\\frac{l}{g}}$，式子里 $m$ 被约掉，所以周期与摆球质量无关。",
+        "formulas": [
+          "F = -mg\\sin\\theta \\approx -\\frac{mg}{l}x",
+          "T = 2\\pi\\sqrt{\\frac{l}{g}}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 对称性、半周期路程 $2A$ 与四分之一周期路程",
+        "condition": "振幅为 $A$ 的简谐运动，$x(t) = A\\sin(\\omega t+\\varphi)$，$\\omega = \\frac{2\\pi}{T}$。",
+        "conclusion": "① 相隔半个周期的两个状态完全反号：$x(t+\\frac{T}{2}) = -x(t)$，$v(t+\\frac{T}{2}) = -v(t)$，$a(t+\\frac{T}{2}) = -a(t)$，大小不变、方向相反。② 任意一个 $\\frac{T}{2}$ 内质点通过的路程恒为 $2A$，与起点在哪个位置无关。③ 从平衡位置或最大位移处起算，$\\frac{T}{4}$ 内的路程恰为 $A$；从其他位置起算的 $\\frac{T}{4}$ 内路程小于 $A$，取值范围是 $\\left[(2-\\sqrt2)A,\\ A\\right]$，最小值出现在从 $x = \\pm\\frac{\\sqrt2}{2}A$ 处起算时。④ 关于平衡位置对称的两点速率相等、加速度大小相等方向相反；质点先后经过关于平衡位置对称的两点且两次速度方向相反时，时间间隔恰为 $\\frac{T}{2}$。",
+        "proof": "① 直接代入：$x(t+\\frac{T}{2}) = A\\sin(\\omega t+\\varphi+\\pi) = -A\\sin(\\omega t+\\varphi) = -x(t)$；速度、加速度是位移对时间的导数，求导后同样多出因子 $-1$。② 路程是速率对时间的累积：路程 $= \\int_t^{t+T/2}|v|\\,\\mathrm{d}t' = A\\int_{\\theta}^{\\theta+\\pi}|\\cos u|\\,\\mathrm{d}u$（记 $\\theta = \\omega t+\\varphi$）。函数 $|\\cos u|$ 的周期是 $\\pi$，任意长为 $\\pi$ 的区间上的积分都等于 $\\int_0^{\\pi}|\\cos u|\\,\\mathrm{d}u = 2$，所以路程恒为 $2A$，与 $\\theta$ 无关。③ 同理路程 $= A\\int_{\\theta}^{\\theta+\\pi/2}|\\cos u|\\,\\mathrm{d}u$。利用 $|\\cos u|$ 以 $\\pi$ 为周期且为偶函数，可把 $\\theta$ 化到 $[0,\\frac{\\pi}{2}]$；此时区间 $[\\theta,\\theta+\\frac{\\pi}{2}]$ 内 $\\cos$ 只在 $\\frac{\\pi}{2}$ 处变号，积分 $= (1-\\sin\\theta)+(1-\\cos\\theta) = 2-\\sin\\theta-\\cos\\theta = 2-\\sqrt2\\sin(\\theta+45^\\circ)$。当 $\\theta = 0$ 或 $\\frac{\\pi}{2}$（从平衡位置或最大位移处起算）时取到最大值 $1$，即路程 $= A$；当 $\\theta = \\frac{\\pi}{4}$（即 $x = \\pm\\frac{\\sqrt2}{2}A$）时取最小值 $2-\\sqrt2 \\approx 0.586$，路程为 $(2-\\sqrt2)A$。④ 位置为 $x_0$、$-x_0$，且速度方向相反，说明两状态的相位差为 $\\pi$（$\\sin$ 与 $\\cos$ 同时变号），故时间间隔 $\\frac{\\pi}{\\omega} = \\frac{T}{2}$。",
+        "formulas": [
+          "x\\left(t+\\frac{T}{2}\\right) = -x(t)",
+          "s_{T/2} = 2A\\ (\\text{任意起点})",
+          "s_{T/4} = A\\ (\\text{从平衡位置或最大位移处起算})",
+          "s_{T/4} \\in \\left[(2-\\sqrt2)A,\\ A\\right]"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 等效摆长与等效重力加速度（单摆的万能写法）",
+        "condition": "单摆做小角摆动，周期统一写成 $T = 2\\pi\\sqrt{\\frac{l_{\\text{等效}}}{g_{\\text{等效}}}}$。",
+        "conclusion": "$l_{\\text{等效}}$ 是摆球绕之做圆弧运动的那个半径：普通单摆取悬点到摆球球心（含球半径）；双线摆（两根长 $L$、悬点相距 $d$ 的线挂同一小球）取 $h = \\sqrt{L^2 - (d/2)^2}$；摆线中途被钉挡住时上下段各自按自己的摆长，全程周期 $T = \\pi\\left(\\sqrt{\\frac{l_1}{g}} + \\sqrt{\\frac{l_2}{g}}\\right)$（两段各走半个周期）。$g_{\\text{等效}}$ 是摆球相对悬点静止时摆线张力与质量之比：电梯向上加速或向下减速取 $g + a$；电梯向下加速或向上减速取 $g - a$；自由落体（完全失重）取 $0$，单摆不再摆动；悬点在倾角 $\\theta$ 的光滑斜面上、摆在斜面内摆动取 $g\\sin\\theta$；悬点装在水平方向以 $a$ 加速的小车上取 $\\sqrt{g^2 + a^2}$；摆球带电 $q$ 在竖直匀强电场 $E$ 中取 $g \\pm \\frac{qE}{m}$（电场力向上取“$-$”）。$g_{\\text{等效}}$ 变大则周期变短，变小则周期变长。",
+        "proof": "单摆的小角回复力为 $F = -mg_{\\text{等效}}\\sin\\theta \\approx -\\frac{mg_{\\text{等效}}}{l_{\\text{等效}}}x$，与 $F = -kx$ 对照得 $k = \\frac{mg_{\\text{等效}}}{l_{\\text{等效}}}$，代入 $T = 2\\pi\\sqrt{\\frac{m}{k}}$ 即得 $T = 2\\pi\\sqrt{\\frac{l_{\\text{等效}}}{g_{\\text{等效}}}}$——公式里真正出现的只有“回复力里的那个等效重力”和“圆弧半径”。电梯情形：摆球相对电梯静止时摆线竖直，张力 $T_0 = m(g\\pm a)$（随加速度方向取号），把 $T_0/m$ 当作 $g_{\\text{等效}}$ 即得 $g \\pm a$。小车水平加速：张力竖直分量 $mg$、水平分量 $ma$，$T_0 = \\sqrt{(mg)^2+(ma)^2}$，故 $g_{\\text{等效}} = \\sqrt{g^2+a^2}$。斜面摆：沿斜面方向的重力分量是 $mg\\sin\\theta$，故 $g_{\\text{等效}} = g\\sin\\theta$。自由落体时 $T_0 = 0$、回复力也为零，单摆失去振动能力。摆线被钉子挡住的情形：以钉子为悬点的下半段摆长只有 $l_2$，它以 $l_2$ 振半个周期、以 $l_1$ 振半个周期，故总周期是两个半周期之和。双线摆：小球绕“两悬点连线”做圆弧运动，圆半径就是 $h$，故 $l_{\\text{等效}} = h$。",
+        "formulas": [
+          "T = 2\\pi\\sqrt{\\frac{l_{\\text{等效}}}{g_{\\text{等效}}}}",
+          "g_{\\text{等效}} = g \\pm a\\ (\\text{竖直加速})",
+          "g_{\\text{等效}} = \\sqrt{g^2 + a^2}\\ (\\text{水平加速})",
+          "g_{\\text{等效}} = g\\sin\\theta\\ (\\text{斜面内摆动})",
+          "T = \\pi\\left(\\sqrt{\\frac{l_1}{g}} + \\sqrt{\\frac{l_2}{g}}\\right)\\ (\\text{摆线被挡})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 任意四分之一周期内路程都等于 $A$ 吗",
+        "claim": "简谐运动的质点在任意四分之一周期内通过的路程都等于振幅 $A$。",
+        "flaw": "把“从平衡位置或最大位移处起算的 $\\frac{T}{4}$”错当成了“任意 $\\frac{T}{4}$”。路程是速率对时间的累积，越靠近平衡位置速率越大，起算点不同，$\\frac{T}{4}$ 内的平均速率就不同。",
+        "example": "取 $x = A\\sin\\frac{2\\pi}{T}t$。从 $t = 0$（平衡位置）起算，$\\frac{T}{4}$ 内由 $0$ 走到 $A$，路程 $= A$；从 $t = \\frac{T}{8}$（此时 $x = \\frac{\\sqrt2}{2}A$，正在上行）起算，$\\frac{T}{4}$ 内它先上到 $A$ 再回到 $\\frac{\\sqrt2}{2}A$，路程 $= \\left(A-\\frac{\\sqrt2}{2}A\\right)+\\left(A-\\frac{\\sqrt2}{2}A\\right) = (2-\\sqrt2)A \\approx 0.586A \\ne A$。而任意 $\\frac{T}{2}$ 内的路程总是 $2A$，这一点才与起点无关。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 电梯里的单摆，摆长没变周期就没变吗",
+        "claim": "把单摆从地面搬到以 $a = 2\\,\\mathrm{m/s^2}$ 匀加速上升的电梯里，摆长没变，所以周期也不变。",
+        "flaw": "漏了等效重力加速度。单摆周期由 $l/g_{\\text{等效}}$ 共同决定：电梯向上加速时摆线张力变大，$g_{\\text{等效}} = g + a$，周期必然变短。",
+        "example": "取 $g = 10\\,\\mathrm{m/s^2}$、$a = 2\\,\\mathrm{m/s^2}$：地上 $T = 2\\pi\\sqrt{\\frac{l}{10}}$，电梯内 $T' = 2\\pi\\sqrt{\\frac{l}{12}}$，两者之比 $\\frac{T'}{T} = \\sqrt{\\frac{10}{12}} \\approx 0.913$，周期变短约 $8.7\\%$。若电梯改为向下加速 $a = 2\\,\\mathrm{m/s^2}$，则 $g_{\\text{等效}} = 8$，$\\frac{T'}{T} = \\sqrt{\\frac{10}{8}} \\approx 1.118$，周期变长。可见“摆长不变”不等于“周期不变”。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 简谐运动与单摆的四步",
+        "steps": [
+          "定模型：先确认回复力是否满足 $F = -kx$（或 $a = -\\omega^2x$）；是单摆还要确认摆角很小（约 $5^\\circ$ 以内）才可以套简谐运动公式。",
+          "抓三要素：从图像或题给数据读出振幅 $A$ 与周期 $T$（$\\omega = \\frac{2\\pi}{T}$）；求位移、加速度用 $x = A\\sin(\\omega t+\\varphi)$、$a = -\\omega^2x$；求速率用 $v = \\pm\\omega\\sqrt{A^2 - x^2}$ 或能量守恒 $\\frac12mv^2 + \\frac12kx^2 = \\frac12kA^2$；速度、加速度的极值才用 $\\omega A$、$\\omega^2A$。",
+          "时间问题一律回到相位：把起点、终点各自标出相位角，用 $\\Delta\\varphi = \\omega\\Delta t$ 换算；只有“平衡位置 ↔ 最大位移”这一段才是 $\\frac{T}{4}$。路程用 $\\frac{T}{2} \\to 2A$、一个完整周期 $\\to 4A$。",
+          "单摆先算两个等效量：$l_{\\text{等效}}$（悬点到摆球球心的半径）与 $g_{\\text{等效}}$（平衡位置处摆线张力除以质量），再代 $T = 2\\pi\\sqrt{\\frac{l_{\\text{等效}}}{g_{\\text{等效}}}}$，最后用“$g$ 变大周期变短”做方向的定性校核。"
+        ],
+        "warning": "三个高频失分点：① 把“$\\frac{T}{4}$ 路程 $= A$”当成任意性结论（反例见上，最小只有 $(2-\\sqrt2)A$）；② 在非极值位置直接用 $a = \\omega^2A$；③ 单摆摆长漏球半径，电梯、斜面、电场里忘记换 $g_{\\text{等效}}$。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 摆长、电梯里的等效重力加速度与 $\\frac{T'}{4}$ 路程",
+        "prompt": "某单摆在地面上（$g = 10\\,\\mathrm{m/s^2}$，取 $\\pi^2 \\approx 10$）的振动周期 $T = 2.0\\,\\mathrm{s}$。求：(1) 摆长 $l$；(2) 把它搬到以 $a = 2.0\\,\\mathrm{m/s^2}$ 匀加速下降的电梯内时的周期 $T'$；(3) 电梯内振幅 $A = 4.0\\,\\mathrm{cm}$，从最大位移处开始计时，经过 $\\frac{T'}{4}$ 摆球通过的路程。",
+        "steps": [
+          "由 $T = 2\\pi\\sqrt{\\frac{l}{g}}$ 反解：$l = \\frac{gT^2}{4\\pi^2} = \\frac{10\\times 4.0}{4\\times 10} = 1.0\\,\\mathrm{m}$。",
+          "电梯向下加速，$g_{\\text{等效}} = g - a = 8.0\\,\\mathrm{m/s^2}$；$T' = T\\sqrt{\\frac{g}{g_{\\text{等效}}}} = 2.0\\times\\sqrt{1.25} = 2.0\\times\\frac{\\sqrt5}{2} = \\sqrt5 \\approx 2.24\\,\\mathrm{s}$，周期变长。",
+          "从最大位移处起算的 $\\frac{T'}{4}$ 恰好是“最大位移 → 平衡位置”，路程 $= A = 4.0\\,\\mathrm{cm}$；末时刻摆球在平衡位置，速率最大、加速度为零。",
+          "校核：也可直接用 $T' = 2\\pi\\sqrt{\\frac{1.0}{8.0}} = 2\\pi\\times 0.3536 \\approx 2.24\\,\\mathrm{s}$（取 $\\pi \\approx 3.162$），与比例法一致。"
+        ],
+        "answer": "$l = 1.0\\,\\mathrm{m}$，$T' = \\sqrt5\\,\\mathrm{s} \\approx 2.24\\,\\mathrm{s}$，路程 $= 4.0\\,\\mathrm{cm}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-shm-adapted-01",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 换个星球，单摆的摆长与周期",
+        "level": "L3",
+        "prompt": "某单摆在地面上做小角摆动，周期 $T_0 = 2.0\\,\\mathrm{s}$。已知地面重力加速度 $g = 10\\,\\mathrm{m/s^2}$（计算取 $\\pi^2 \\approx 10$）。若把该单摆（摆长不变）移到某星球表面，该处重力加速度 $g' = 1.6\\,\\mathrm{m/s^2}$，则摆长与星球上的周期分别为",
+        "options": [
+          "$1.0\\,\\mathrm{m}$、$0.80\\,\\mathrm{s}$",
+          "$1.0\\,\\mathrm{m}$、$2.5\\,\\mathrm{s}$",
+          "$0.16\\,\\mathrm{m}$、$5.0\\,\\mathrm{s}$",
+          "$1.0\\,\\mathrm{m}$、$5.0\\,\\mathrm{s}$"
+        ],
+        "answer": [3],
+        "hint": "先用地面数据算出摆长 $l = \\frac{gT_0^2}{4\\pi^2}$，再用比例关系 $T \\propto \\frac{1}{\\sqrt{g}}$ 求新周期。",
+        "steps": [
+          "地面上：由 $T_0 = 2\\pi\\sqrt{\\frac{l}{g}}$ 得 $l = \\frac{gT_0^2}{4\\pi^2} = \\frac{10\\times 2.0^2}{4\\times 10} = 1.0\\,\\mathrm{m}$。",
+          "摆长不变，新周期 $T' = 2\\pi\\sqrt{\\frac{l}{g'}} = T_0\\sqrt{\\frac{g}{g'}} = 2.0\\times\\sqrt{\\frac{10}{1.6}} = 2.0\\times\\sqrt{6.25} = 2.0\\times 2.5 = 5.0\\,\\mathrm{s}$。",
+          "校核：$2\\pi\\sqrt{\\frac{1.0}{1.6}} \\approx 2\\times 3.162\\times 0.7906 \\approx 5.0\\,\\mathrm{s}$，与比例法一致；$g$ 变为原来的 $0.16$ 倍，$\\sqrt{0.16} = 0.4$，周期变为 $\\frac{2.0}{0.4} = 5.0\\,\\mathrm{s}$。"
+        ],
+        "conclusion": "选 D。$T \\propto \\frac{1}{\\sqrt{g}}$，$g$ 从 $10$ 降到 $1.6$，周期放大 $2.5$ 倍。选项 A 把比例关系用反了（写成 $2.0\\times\\sqrt{0.16} = 0.80$）；选项 B 把倍率 $2.5$ 直接当成了周期；选项 C 的 $0.16\\,\\mathrm{m}$ 是误把地面周期 $2.0\\,\\mathrm{s}$ 当作新周期、代入 $l = \\frac{g'T^2}{4\\pi^2}$ 算出的错摆长。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-wave",
+    "subject": "physics",
+    "module": "机械振动、机械波与光",
+    "lessonId": "phy-wave",
+    "title": "机械波的形成与图像 · 双图联动、上下坡法与多解",
+    "chapter": "选择性必修第一册 第3章 · 机械波的形成与图像",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "v = \\frac{\\lambda}{T} = \\lambda f",
+      "y = A\\sin\\left[\\frac{2\\pi}{T}\\left(t - \\frac{x}{v}\\right) + \\varphi_0\\right]\\ (\\text{沿 }+x\\text{ 传播})",
+      "\\Delta x = v\\,\\Delta t = \\frac{\\Delta t}{T}\\lambda",
+      "\\Delta x = n\\lambda + s\\quad(n = 0,1,2,\\cdots)",
+      "\\left(\\frac{\\partial y}{\\partial t}\\right)_x = -v\\left(\\frac{\\partial y}{\\partial x}\\right)_t\\ (\\text{沿 }+x\\text{ 传播})"
+    ],
+    "intuition": "机械波是把振动“一站一站往下传”：前面的质点先动，带动后面的质点按同样的节拍动，就形成波。真正向前走的是振动这种状态和能量，质点自己只在平衡位置附近原地振动，并不随波迁移。所以有两套节奏必须分清：质点振动的节拍由波源决定（周期 $T$、频率 $f$），波形推进的快慢由介质决定（波速 $v$）；一个周期内波形正好推进一个波长，这就是 $v = \\lambda/T$。波形图是某时刻全体质点的“合影”（横轴是位置，读得出波长），振动图是某一个质点随时间的“日记”（横轴是时间，读得出周期），两张图不能混着读。判断质点往哪动最稳的办法是“把波形沿传播方向小小平移一段，看新位置上移还是下移”。",
+    "boundaries": [
+      "质点不随波迁移：横波质点垂直于传播方向振动，纵波质点沿传播方向振动，但都只在平衡位置附近做受迫振动；波传播的是振动形式和能量。",
+      "波速 $v$ 由介质决定（同一均匀介质中不变），频率 $f$ 由波源决定；波从一种介质进入另一种介质时 $f$ 不变，$v$ 与 $\\lambda$ 一起改变（$\\lambda = v/f$）。",
+      "波形图（$y$-$x$，横轴是位置）读得出振幅与波长、读不出周期；振动图（$y$-$t$，横轴是时间）读得出振幅与周期、读不出波长。图上同样一段水平距离，在两张图里含义不同。",
+      "用 $\\Delta x = n\\lambda + s$ 时 $n$ 是被题目条件限死的（如“$\\Delta t < T$”、“$v$ 不超过某值”）；传播方向未知时必须正、反两个方向各写一套解，只写一组就是漏解。"
+    ],
+    "commonMistakes": [
+      "把波形推进的距离当成质点的位移：一个周期内波形推进 $\\lambda$，而质点路程为 $4A$、净位移为 $0$，并不前进。",
+      "判质点方向时忘了“沿传播方向看”，把上坡点判成向上振动；或方向未给出时只按一个方向作答。",
+      "在波形图上找周期、在振动图上找波长，把 $\\lambda$ 与 $T$ 张冠李戴。",
+      "多解问题只取 $n = 0$，漏掉 $n\\lambda$ 项；或两图“对不上”时没检查时刻是否一致（波形图给的是某时刻位置，振动图给的是某质点的历史）。"
+    ],
+    "prerequisites": ["phy-shm"],
+    "errorTags": ["phy.waves"],
+    "example": {
+      "prompt": "一列简谐横波沿 $x$ 轴正方向传播，波速 $v = 10\\,\\mathrm{m/s}$，$t = 0$ 时刻的波形为 $y = 2\\sin\\left(\\frac{\\pi}{2}x\\right)\\,\\mathrm{cm}$（$x$ 的单位为 $\\mathrm{m}$）。求：(1) 波长、周期与频率；(2) $t = 0$ 时 $x = 2\\,\\mathrm{m}$ 处质点的振动方向；(3) 从 $t = 0$ 起，$x = 2\\,\\mathrm{m}$ 处质点第一次到达最大位移的时刻；(4) 从 $t = 0$ 起经 $\\Delta t = 0.2\\,\\mathrm{s}$ 波形沿 $+x$ 方向平移的距离，以及这段时间内 $x = 2\\,\\mathrm{m}$ 处质点通过的路程。",
+      "steps": [
+        "波形写成 $y = A\\sin\\frac{2\\pi}{\\lambda}x$ 的形式，与 $y = 2\\sin\\frac{\\pi}{2}x$ 对比得 $\\frac{2\\pi}{\\lambda} = \\frac{\\pi}{2}$，故 $\\lambda = 4\\,\\mathrm{m}$，振幅 $A = 2\\,\\mathrm{cm}$；$T = \\frac{\\lambda}{v} = \\frac{4}{10} = 0.4\\,\\mathrm{s}$，$f = \\frac{1}{T} = 2.5\\,\\mathrm{Hz}$。",
+        "$x = 2\\,\\mathrm{m}$ 处：$y = 2\\sin\\left(\\frac{\\pi}{2}\\times 2\\right) = 2\\sin\\pi = 0$，质点正在平衡位置。沿 $+x$ 看波形，$x$ 略大于 $2$ 处 $y < 0$（$\\sin$ 已为负），是“下坡”，所以该质点此刻向上（$+y$ 方向）振动；也可用平移法核对：波形右移一点后，$x = 2\\,\\mathrm{m}$ 处的新位移为正。",
+        "该质点此刻在平衡位置且向上振动，第一次到达最大位移需要 $\\frac{T}{4}$：$\\Delta t = \\frac{0.4}{4} = 0.1\\,\\mathrm{s}$。",
+        "波形平移 $\\Delta x = v\\Delta t = 10\\times 0.2 = 2.0\\,\\mathrm{m} = \\frac{\\lambda}{2}$（波形恰好反相）；$\\Delta t = 0.2\\,\\mathrm{s} = \\frac{T}{2}$，任意 $\\frac{T}{2}$ 内的路程为 $2A$：$s = 2\\times 2\\,\\mathrm{cm} = 4\\,\\mathrm{cm}$（质点由平衡位置上行到 $+2\\,\\mathrm{cm}$ 再回到平衡位置再下行到 $-2\\,\\mathrm{cm}$ 再回到平衡位置，路程 $2+2 = 4\\,\\mathrm{cm}$）。"
+      ],
+      "answer": "(1) $\\lambda = 4\\,\\mathrm{m}$，$T = 0.4\\,\\mathrm{s}$，$f = 2.5\\,\\mathrm{Hz}$；(2) 向上（$+y$ 方向）振动；(3) $0.1\\,\\mathrm{s}$；(4) 平移 $2.0\\,\\mathrm{m}$，路程 $4\\,\\mathrm{cm}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 机械波的形成、横波与纵波、两类图像",
+        "body": "介质中某个质点的振动会带动相邻质点振动，振动在介质中由近及远传开就形成机械波。产生机械波需要波源和介质两个条件。质点振动方向与传播方向垂直的叫横波（如绳波），方向平行的叫纵波（如声波）。波的传播只是振动形式和能量的传播，质点本身不随波迁移。描述波的图像有两个：波形图（纵轴位移 $y$、横轴位置 $x$，是某一时刻全体质点的“合影”，相邻两个波峰的水平距离是波长 $\\lambda$）；振动图（纵轴位移 $y$、横轴时间 $t$，是某一个质点的“时间日记”，相邻两个波峰的时间间隔是周期 $T$）。波速 $v$ 由介质决定，频率 $f$ 由波源决定，三者关系是 $v = \\lambda f = \\lambda/T$。",
+        "formulas": [
+          "v = \\frac{\\lambda}{T} = \\lambda f",
+          "\\lambda\\ (\\text{波形图上读数}),\\quad T\\ (\\text{振动图上读数})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 波速、波长、周期的关系与波动表达式",
+        "condition": "简谐横波在均匀介质中沿 $x$ 轴传播，波速 $v$ 恒定，振幅 $A$、周期 $T$。",
+        "conclusion": "一个周期内波形沿传播方向推进恰好一个波长，故 $v = \\frac{\\lambda}{T} = \\lambda f$；经 $\\Delta t$ 波形平移 $\\Delta x = v\\Delta t = \\frac{\\Delta t}{T}\\lambda$。沿 $+x$ 传播的波可写成 $y(x,t) = A\\sin\\left[\\frac{2\\pi}{T}\\left(t - \\frac{x}{v}\\right)+\\varphi_0\\right]$，沿 $-x$ 传播写成 $y(x,t) = A\\sin\\left[\\frac{2\\pi}{T}\\left(t + \\frac{x}{v}\\right)+\\varphi_0\\right]$。波进入另一种介质时 $f$ 不变，$v$、$\\lambda$ 按 $\\lambda = v/f$ 同比例变化。",
+        "proof": "沿 $+x$ 传播时，$x$ 处质点的相位比原点落后 $\\frac{2\\pi x}{\\lambda}$，故 $y = A\\sin\\left(\\frac{2\\pi t}{T} - \\frac{2\\pi x}{\\lambda} + \\varphi_0\\right)$。考察 $t$ 增加一个周期 $T$：相位增加 $2\\pi$，各点位移与原来完全相同，说明波形的重复周期是 $T$；再考察 $x$ 增加一个 $\\lambda$：空间相位正好相差 $2\\pi$，波形也完全重复，所以波长是 $\\lambda$ 的周期性。把相位写成 $\\frac{2\\pi}{T}\\left(t - \\frac{x}{v}\\right)$（即令 $\\frac{2\\pi}{\\lambda} = \\frac{2\\pi}{Tv}$）得 $v = \\frac{\\lambda}{T}$。物理上更直接：$t$ 时刻位于 $x$ 的相位，到 $t+T$ 出现在 $x+\\lambda$ 处，也就是说相位以速度 $\\frac{\\lambda}{T}$ 前移，这就是波速。频率由波源决定（介质不会改变每秒传入的振动次数），波速由介质决定，于是由 $\\lambda = v/f$ 知波长随介质改变。",
+        "formulas": [
+          "v = \\frac{\\lambda}{T} = \\lambda f",
+          "\\Delta x = \\frac{\\Delta t}{T}\\lambda",
+          "y = A\\sin\\left[\\frac{2\\pi}{T}\\left(t - \\frac{x}{v}\\right)+\\varphi_0\\right]"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 双图联动与上下坡法（判断质点的振动方向）",
+        "condition": "已知 $t_0$ 时刻的波形图（$y$-$x$）与某质点的振动图（$y$-$t$），或已知波形图与传播方向。",
+        "conclusion": "① 分工：波形图读 $\\lambda$、振幅与各质点的瞬时位移；振动图读 $T$、振幅与该质点的历史及“此刻正在往上还是往下”。两图联动的顺序是：波形图给 $\\lambda$、振动图给 $T$，再 $v = \\frac{\\lambda}{T}$；时刻必须对得上（同一 $t = t_0$ 时，被研究质点的位移在两图中要一致）。② 上下坡法：沿波的传播方向看波形，质点位于“上坡”（沿传播方向走 $y$ 在增大的一段）则此刻向下振动；位于“下坡”则向上振动。口诀是“上坡下、下坡上”。③ 更通用的是波形平移法：把波形沿传播方向微移一小段，看该质点新位置在原位置上方还是下方；它不依赖口诀，方向未知时也照样用。④ 定量判据（沿 $+x$ 传播）：$\\left(\\frac{\\partial y}{\\partial t}\\right)_x = -v\\left(\\frac{\\partial y}{\\partial x}\\right)_t$，斜率正（上坡）对应速度为负（向下）。",
+        "proof": "以沿 $+x$ 传播的波 $y = A\\sin\\left(\\frac{2\\pi t}{T} - \\frac{2\\pi x}{\\lambda}\\right)$ 为例，记 $\\theta = \\frac{2\\pi t}{T} - \\frac{2\\pi x}{\\lambda}$。固定 $x$ 对 $t$ 求偏导（这才是质点速度）：$\\frac{\\partial y}{\\partial t} = \\frac{2\\pi A}{T}\\cos\\theta$；固定 $t$ 对 $x$ 求偏导（这是波形在该点的斜率）：$\\frac{\\partial y}{\\partial x} = -\\frac{2\\pi A}{\\lambda}\\cos\\theta$。两式相比得 $\\frac{\\partial y/\\partial t}{\\partial y/\\partial x} = -\\frac{\\lambda}{T} = -v$，即 $\\frac{\\partial y}{\\partial t} = -v\\frac{\\partial y}{\\partial x}$。于是斜率 $\\frac{\\partial y}{\\partial x} > 0$（沿 $+x$ 方向是上坡）时必有 $\\frac{\\partial y}{\\partial t} < 0$，质点向下振动；斜率小于零（下坡）时向上振动——这就是上下坡法。若波沿 $-x$ 传播，表达式变为 $A\\sin\\left(\\frac{2\\pi t}{T} + \\frac{2\\pi x}{\\lambda}\\right)$，同样求导得 $\\frac{\\partial y}{\\partial t} = +v\\frac{\\partial y}{\\partial x}$；但此时“上坡/下坡”要沿 $-x$ 方向看（沿 $-x$ 走时 $y$ 增大的区域才是上坡），结论仍是“上坡下、下坡上”，可见口诀里“沿传播方向看”这句话不能省。平移法成立的理由：$t + \\Delta t$ 时刻的波形就是 $t$ 时刻波形沿传播方向平移 $\\Delta x = v\\Delta t$，所以新位置上移就意味着质点速度向上。",
+        "formulas": [
+          "\\left(\\frac{\\partial y}{\\partial t}\\right)_x = -v\\left(\\frac{\\partial y}{\\partial x}\\right)_t\\ (\\text{沿 }+x)",
+          "\\text{上坡向下、下坡向上（沿传播方向看）}",
+          "v = \\frac{\\lambda}{T}\\ (\\text{两图联立：波形图取 }\\lambda\\text{，振动图取 }T)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 周期性与双向多解（两时刻波形图对不上唯一解）",
+        "condition": "已知 $t_1$、$t_2$ 两个时刻的波形图，$\\Delta t = t_2 - t_1$；传播方向可能已知也可能未知。",
+        "conclusion": "① 沿已知传播方向：把 $t_1$ 的波形沿该方向平移，最少平移 $s$ 就能与 $t_2$ 的波形重合，则真实平移距离为 $\\Delta x = s + n\\lambda$（$n = 0,1,2,\\cdots$），波速 $v = \\frac{s + n\\lambda}{\\Delta t}$。② 方向未知时两种都要写：沿 $+x$ 为 $\\Delta x_+ = s + n\\lambda$；沿 $-x$ 为 $\\Delta x_- = (\\lambda - s) + n\\lambda$（向左移 $\\lambda - s$ 等价于向右移 $s$）。③ 若两图完全重合（$s = 0$），方向无法区分，只能断定 $\\Delta x = n\\lambda$。④ 从时间侧面写同样成立：$\\Delta t = mT + \\tau$（$m = 0,1,2,\\cdots$，$\\tau$ 为完成对应变化的最短时间），给出周期与波速的另一套通式。⑤ 题目若附加“$\\Delta t < T$”“$v < v_0$”“波形只画一个波长”等条件，才用它们把 $n$（或 $m$）限死成唯一解。",
+        "proof": "波形的周期性来自 $\\lambda$：由 $y = A\\sin\\frac{2\\pi}{\\lambda}(x - vt)$ 可知，把 $x$ 换成 $x + \\lambda$ 时相位只差 $2\\pi$，波形完全重复，所以“平移 $s$”与“平移 $s + n\\lambda$”得到的图样一模一样，$t_2$ 时刻的波形对这两种平移都成立，于是 $\\Delta x = s + n\\lambda$，除以 $\\Delta t$ 得 $v = \\frac{s+n\\lambda}{\\Delta t}$。反向同理：沿 $-x$ 平移 $s'$ 与沿 $+x$ 平移 $\\lambda - s'$ 给出同一图样，故 $s' = \\lambda - s$。时间形式的理由相同：$t$ 换成 $t + T$ 时相位差 $2\\pi$，任一时刻的状态都会重复，所以 $\\Delta t$ 与实际所需最短时间 $\\tau$ 可以差若干个周期。",
+        "formulas": [
+          "\\Delta x_+ = s + n\\lambda,\\quad \\Delta x_- = (\\lambda - s) + n\\lambda",
+          "v = \\frac{\\Delta x}{\\Delta t} = \\frac{s + n\\lambda}{\\Delta t}\\ (n = 0,1,2,\\cdots)",
+          "\\Delta t = mT + \\tau\\ (m = 0,1,2,\\cdots)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 质点会跟着波一起往前跑吗",
+        "claim": "机械波在传播过程中质点是随波一起前进的，所以波传播一个波长，质点也前进一个波长。",
+        "flaw": "波的传播是“振动状态的传播”。质点只在平衡位置附近做受迫振动（横波振动方向垂直于传播方向），并不迁移。$v = \\lambda/T$ 描述的是波形推进的快慢，质点的速度是 $v_y = \\omega A\\cos(\\omega t+\\varphi)$，两者是不同的物理量。",
+        "example": "取 $v = 4\\,\\mathrm{m/s}$、$\\lambda = 4\\,\\mathrm{m}$、$T = 1\\,\\mathrm{s}$、$A = 2\\,\\mathrm{cm}$ 的横波：$1\\,\\mathrm{s}$ 内波形前进 $4\\,\\mathrm{m}$，可任一质点只是在平衡位置上下走了一个来回，路程 $4A = 8\\,\\mathrm{cm}$，起点与终点位移都为 $0$，净位移是 $0$。质点的最大振动速率 $v_{\\max} = \\omega A = \\frac{2\\pi}{1}\\times 0.02 = 0.126\\,\\mathrm{m/s}$，与波速 $4\\,\\mathrm{m/s}$ 相差三十多倍，绝不是一回事。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 已知两时刻波形图，波速就唯一吗",
+        "claim": "由 $\\Delta x = v\\Delta t$ 可知，两时刻波形图一定对应唯一的传播距离和唯一的波速。",
+        "flaw": "忽略了波形的周期性。两图对得上只需 $\\Delta x$ 与最小距离 $s$ 相差 $\\lambda$ 的整数倍，$n$ 可以取 $0,1,2,\\cdots$；若传播方向也没给，还要加反向的一组解。不加任何限制就写唯一解是错的。",
+        "example": "设 $\\lambda = 4\\,\\mathrm{m}$，$\\Delta t = 0.5\\,\\mathrm{s}$，$t_1$ 的波形沿 $+x$ 平移 $1\\,\\mathrm{m}$ 就与 $t_2$ 重合（$s = 1\\,\\mathrm{m}$）。沿 $+x$ 传：$\\Delta x = 1 + 4n\\,(\\mathrm{m})$，$v = \\frac{1+4n}{0.5} = 2,\\ 10,\\ 18,\\ \\cdots\\,\\mathrm{m/s}$；沿 $-x$ 传：$\\Delta x = 3 + 4n$，$v = 6,\\ 14,\\ 22,\\ \\cdots\\,\\mathrm{m/s}$。只有补上“沿 $+x$ 传播且 $v < 8\\,\\mathrm{m/s}$”这类条件，才能定出唯一解 $v = 2\\,\\mathrm{m/s}$。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 波动图像题的四步",
+        "steps": [
+          "认图：横轴是 $x$ 的是波形图（读出 $\\lambda$、$A$），横轴是 $t$ 的是振动图（读出 $T$、$A$）；先把 $A$、$\\lambda$、$T$ 抄在旁边，别混着用。",
+          "求波速：$v = \\frac{\\lambda}{T}$。两图联立时，先核对同一时刻的位移是否一致（波形图给 $t_0$ 时刻的位置，振动图给某质点的历史，$t = t_0$ 那一列必须对得上），再算 $v$。",
+          "判方向：先看传播方向是否给出；用波形平移法（沿传播方向微移一小段看上下）与上下坡法（沿传播方向看上坡向下、下坡向上）互为检验；不要只看斜率正负不辨方向。",
+          "处理多解：写出 $\\Delta x = s + n\\lambda$（正、反各一套），再用题给限制（$\\Delta t < T$、$v$ 范围、只画一个波长等）把 $n$ 限死；求质点路程时按 $\\frac{T}{2} \\to 2A$、整周期 $\\to 4A$ 换算，非半周期倍数要回到相位算。"
+        ],
+        "warning": "两处最易丢分：① 方向未知时只写一组解（漏掉 $\\lambda - s$ 那一支）；② 把波形图上的斜率直接当成质点速度方向——斜率只是空间变化率，必须结合传播方向（$\\frac{\\partial y}{\\partial t} = -v\\frac{\\partial y}{\\partial x}$）。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 波形表达式、方向判定与半周期路程",
+        "prompt": "一列简谐横波沿 $x$ 轴正方向传播，波速 $v = 10\\,\\mathrm{m/s}$，$t = 0$ 时波形为 $y = 2\\sin\\left(\\frac{\\pi}{2}x\\right)\\,\\mathrm{cm}$（$x$ 单位 $\\mathrm{m}$）。求：(1) $\\lambda$、$T$、$f$；(2) $t = 0$ 时 $x = 2\\,\\mathrm{m}$ 处质点的振动方向；(3) 该质点第一次到达最大位移的时刻；(4) 经 $\\Delta t = 0.2\\,\\mathrm{s}$ 波形平移的距离与该质点的路程。",
+        "steps": [
+          "$\\frac{2\\pi}{\\lambda} = \\frac{\\pi}{2}$ 得 $\\lambda = 4\\,\\mathrm{m}$；$T = \\frac{\\lambda}{v} = 0.4\\,\\mathrm{s}$，$f = 2.5\\,\\mathrm{Hz}$。",
+          "$x = 2\\,\\mathrm{m}$ 处 $y = 2\\sin\\pi = 0$，在平衡位置；沿 $+x$ 看，$x$ 略大于 $2\\,\\mathrm{m}$ 处 $y < 0$，是下坡，故该质点此刻向上振动（平移法核对一致）。",
+          "从平衡位置向上出发，第一次到最大位移需 $\\frac{T}{4} = 0.1\\,\\mathrm{s}$。",
+          "$\\Delta x = v\\Delta t = 2.0\\,\\mathrm{m} = \\frac{\\lambda}{2}$；$\\Delta t = 0.2\\,\\mathrm{s} = \\frac{T}{2}$，故路程 $= 2A = 4\\,\\mathrm{cm}$，末时刻质点回到平衡位置且向下运动。"
+        ],
+        "answer": "$\\lambda = 4\\,\\mathrm{m}$，$T = 0.4\\,\\mathrm{s}$，$f = 2.5\\,\\mathrm{Hz}$；向上振动；$0.1\\,\\mathrm{s}$；平移 $2.0\\,\\mathrm{m}$、路程 $4\\,\\mathrm{cm}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-wave-adapted-01",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 两时刻波形图，波速的可能性",
+        "level": "L3",
+        "prompt": "一列简谐横波沿 $x$ 轴传播（传播方向未知）。$t = 0$ 时刻的波形为 $y = 2\\sin\\left(\\frac{\\pi}{2}x\\right)\\,\\mathrm{cm}$，$t = 0.3\\,\\mathrm{s}$ 时刻的波形为 $y = 2\\sin\\left[\\frac{\\pi}{2}(x - 1)\\right]\\,\\mathrm{cm}$（$x$ 的单位均为 $\\mathrm{m}$）。则该波的波速可能是",
+        "options": [
+          "$5\\,\\mathrm{m/s}$",
+          "$10\\,\\mathrm{m/s}$",
+          "$20\\,\\mathrm{m/s}$",
+          "$\\frac{40}{3}\\,\\mathrm{m/s}$"
+        ],
+        "answer": [1],
+        "hint": "先由表达式读出波长 $\\lambda = 4\\,\\mathrm{m}$；再把“$t = 0.3\\,\\mathrm{s}$ 后波形与右移 $1\\,\\mathrm{m}$ 相同”翻译成两套方程：向右传 $\\Delta x = 1 + 4n$，向左传 $\\Delta x = 3 + 4n$。",
+        "steps": [
+          "由 $\\frac{2\\pi}{\\lambda} = \\frac{\\pi}{2}$ 得 $\\lambda = 4\\,\\mathrm{m}$，振幅 $A = 2\\,\\mathrm{cm}$。$t = 0.3\\,\\mathrm{s}$ 的波形正是 $t = 0$ 波形沿 $+x$ 方向右移 $1\\,\\mathrm{m}$ 的结果。",
+          "若波沿 $+x$ 传播：右移距离 $\\Delta x = 1 + 4n\\,(\\mathrm{m})$，$v = \\frac{1+4n}{0.3} = \\frac{10}{3},\\ \\frac{50}{3},\\ 30,\\ \\cdots\\ \\mathrm{m/s}$。",
+          "若波沿 $-x$ 传播：左移的距离等价于右移 $4 - 1 = 3\\,\\mathrm{m}$，故 $\\Delta x = 3 + 4n\\,(\\mathrm{m})$，$v = \\frac{3+4n}{0.3} = 10,\\ \\frac{70}{3},\\ \\frac{110}{3},\\ \\cdots\\ \\mathrm{m/s}$。",
+          "把四个选项逐一对照：$5$、$20$、$\\frac{40}{3}\\approx13.3$ 都不在上述任何一列中；$10\\,\\mathrm{m/s}$ 对应“沿 $-x$ 传播，$n = 0$”那一支，成立。"
+        ],
+        "conclusion": "选 B。$v = 10\\,\\mathrm{m/s}$ 对应波沿 $-x$ 方向传播、$0.3\\,\\mathrm{s}$ 内平移到左侧等价于右移 $3\\,\\mathrm{m}$ 的情形（校核：$\\Delta x = v\\Delta t = 3.0\\,\\mathrm{m}$，右移 $3\\,\\mathrm{m}$ 与左移 $1\\,\\mathrm{m}$ 相差一个波长，波形恰好与 $t = 0.3\\,\\mathrm{s}$ 的图一致）。其余三项代入 $\\Delta x = v\\Delta t$ 分别得 $1.5\\,\\mathrm{m}$、$6.0\\,\\mathrm{m}$、$4.0\\,\\mathrm{m}$，都不满足 $\\Delta x \\equiv 1\\ (\\mathrm{mod}\\ 4)$ 或 $\\equiv 3\\ (\\mathrm{mod}\\ 4)$，故不可能。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-wave-interference",
+    "subject": "physics",
+    "module": "机械振动、机械波与光",
+    "lessonId": "phy-wave-interference",
+    "title": "波的干涉、衍射与多普勒效应 · 用波程差判加强与区域计数",
+    "chapter": "选择性必修第一册 第3章 · 波的干涉、衍射与多普勒效应",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\Delta x = |x_2 - x_1|\\quad(\\text{波程差})",
+      "\\Delta x = n\\lambda\\ (n = 0,1,2,\\cdots)\\Rightarrow \\text{振动加强}",
+      "\\Delta x = (2n+1)\\frac{\\lambda}{2}\\ (n = 0,1,2,\\cdots)\\Rightarrow \\text{振动减弱}",
+      "\\Delta\\varphi = \\frac{2\\pi\\Delta x}{\\lambda}\\quad(\\text{两波源同相时})",
+      "\\Delta x = (2n+1)\\frac{\\lambda}{2}\\ (n = 0,1,2,\\cdots)\\Rightarrow \\text{反相波源的加强点}",
+      "f' = f\\frac{v}{v \\mp v_s},\\quad f' = f\\frac{v \\pm v_o}{v}"
+    ],
+    "intuition": "把两个相干波源想成两面按同一节拍敲的鼓。空间里某一点受不受“抬举”，全看它跑到两个鼓那里的距离差：差整数个波长，两列波到这儿步调完全一致（同到波峰、同到波谷），叠加后振幅最大（$A_1+A_2$）；差半波长的奇数倍，两列波恰好反着来，振幅相消（$|A_1-A_2|$）。所以加强、减弱不是“某一瞬间”的事，而是空间里固定下来的一族曲线（以两波源为焦点的双曲线族），波源一动、频率一变，这族曲线就跟着变。衍射是“孔小则绕”：孔或障碍物尺寸小到与波长差不多时，波不再沿直线走，而是绕到后面去。多普勒效应是“追着波跑”：声源向你靠近，波面被挤密、听到的音调变高；远离时波面被拉稀、音调变低，而声源本身的频率并没有变。",
+    "boundaries": [
+      "稳定干涉需要三个条件：两波源频率相同、相位差恒定、振动方向相同（相干波源）。两个独立的电灯不满足，看不到稳定干涉图样。",
+      "波程差判据 $\\Delta x = n\\lambda$ 加强、$\\Delta x = (2n+1)\\frac{\\lambda}{2}$ 减弱，只对同相（初相相同）的两波源成立；若两波源反相（初相差 $\\pi$），两条判据正好互换。",
+      "加强点的振幅是 $A_1 + A_2$、减弱点是 $|A_1 - A_2|$，说的是振幅而不是位移：加强点的位移仍在平衡位置附近按简谐规律在 $-A$ 到 $+A$（合振幅）之间往复变化，并非始终停在最大位移处；振幅相等时减弱点位移始终为零。",
+      "两列波相遇后仍各自按原来的频率、波长、波速传播（独立传播与叠加原理），并不“合成一列新波”；干涉只发生在它们重叠的区域。",
+      "衍射“明显”的条件是障碍物或孔的尺寸跟波长相差不多或比波长更小，而不是“孔越小越好”；多普勒效应中改变的是观察者接收到的频率，波源本身的振动频率没有变。"
+    ],
+    "commonMistakes": [
+      "把波程差算成两段路程之和，或漏绝对值；把“差一个波长”判成减弱。",
+      "两波源反相时仍套同相判据，结论正好判反。",
+      "把加强点理解成“该点位移恒为最大值”，忘了加强点也在做简谐运动。",
+      "只算局部区域的加强点：如两源连线上间隔是 $\\frac{\\lambda}{2}$ 交替变化，需按 $|\\Delta x| \\le d$ 统计个数，并把端点算清楚。",
+      "多普勒公式中 $v$ 与 $v_s$ 搞混：接近时听到的频率变大，必须写成 $f' = \\frac{v}{v - v_s}f$（分母变小、频率变大）。"
+    ],
+    "prerequisites": ["phy-wave"],
+    "errorTags": ["phy.waves"],
+    "example": {
+      "prompt": "在同一均匀介质中有两个同相振动的相干波源 $S_1$、$S_2$，频率均为 $f = 5\\,\\mathrm{Hz}$，该介质中波速 $v = 10\\,\\mathrm{m/s}$，两波源相距 $d = 4.0\\,\\mathrm{m}$。求：(1) 波长；(2) 介质中一点 $P$ 满足 $PS_1 = 3.0\\,\\mathrm{m}$、$PS_2 = 5.0\\,\\mathrm{m}$，判断 $P$ 处是加强还是减弱；(3) 一点 $Q$ 满足 $QS_1 = 3.0\\,\\mathrm{m}$、$QS_2 = 4.0\\,\\mathrm{m}$，判断 $Q$ 处是加强还是减弱；(4) 在 $S_1S_2$ 连线上（含两端）振动加强的点与减弱的点各有多少个（设两波源振幅相等）。",
+      "steps": [
+        "波长由 $\\lambda = \\frac{v}{f}$ 定：$\\lambda = \\frac{10}{5} = 2.0\\,\\mathrm{m}$。",
+        "$P$ 点波程差 $\\Delta x_P = |PS_1 - PS_2| = |3.0 - 5.0| = 2.0\\,\\mathrm{m} = 1\\cdot\\lambda$，是波长的整数倍，且两源同相，故 $P$ 为振动加强点，振幅 $A_1 + A_2$。",
+        "$Q$ 点波程差 $\\Delta x_Q = |3.0 - 4.0| = 1.0\\,\\mathrm{m} = \\frac{\\lambda}{2}$，是半波长的奇数倍（$n = 0$），故 $Q$ 为振动减弱点；两源振幅相等时 $Q$ 处位移始终为零。",
+        "在 $S_1S_2$ 上取点到 $S_1$ 距离为 $x$，则 $\\Delta x = |(d - x) - x| = |4.0 - 2x|$，取值范围是 $[-4.0,\\ 4.0]$。加强：$|4.0 - 2x| = 2n$ 解得 $x = 0,\\ 1.0,\\ 2.0,\\ 3.0,\\ 4.0$，共 5 个（$x = 0$、$4.0$ 即两端点，$\\Delta x = \\pm 4.0 = \\pm 2\\lambda$）；减弱：$|4.0 - 2x| = 1.0,\\ 3.0$ 解得 $x = 0.5,\\ 1.5,\\ 2.5,\\ 3.5$，共 4 个。"
+      ],
+      "answer": "(1) $\\lambda = 2.0\\,\\mathrm{m}$；(2) 加强；(3) 减弱；(4) 加强 5 个、减弱 4 个"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 干涉、衍射与多普勒效应",
+        "body": "两列频率相同、相位差恒定、振动方向相同的波（相干波）相遇时，某些区域的振动始终加强、某些区域的振动始终减弱，形成稳定的叠加图样，这种现象叫波的干涉。两波源在某点引起的波程差 $\\Delta x = |x_2 - x_1|$ 决定该点加强还是减弱。波在传播中遇到障碍物或孔时，绕过障碍物或穿过孔继续向前传播的现象叫衍射；孔的尺寸跟波长相差不多或比波长还小时，衍射现象很明显。波源与观察者相互靠近时，观察者接收到的频率变大；相互远离时频率变小，这种现象叫多普勒效应。干涉、衍射、多普勒效应都是波的特有现象，对一切波（机械波、光波）都成立。",
+        "formulas": [
+          "\\Delta x = |x_2 - x_1|",
+          "\\text{相干条件：同频率、相差恒定、振动方向相同}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 干涉加强、减弱的判据（波程差与相位差）",
+        "condition": "两相干波源 $S_1$、$S_2$ 同频率 $f$、初相相同，在同一均匀介质中，波速 $v$，波长 $\\lambda = v/f$；考察点 $P$ 到两源的波程分别为 $x_1$、$x_2$，振幅分别为 $A_1$、$A_2$。",
+        "conclusion": "两列波到达 $P$ 的相位差 $\\Delta\\varphi = \\frac{2\\pi(x_2 - x_1)}{\\lambda} = \\frac{2\\pi\\Delta x}{\\lambda}$。当 $\\Delta x = n\\lambda$（$n = 0,1,2,\\cdots$，即 $\\Delta\\varphi = 2n\\pi$）时两列波同步，$P$ 为加强点，合振幅 $A = A_1 + A_2$；当 $\\Delta x = (2n+1)\\frac{\\lambda}{2}$（$n = 0,1,2,\\cdots$，即 $\\Delta\\varphi = (2n+1)\\pi$）时两列波反相，$P$ 为减弱点，合振幅 $A = |A_1 - A_2|$（$A_1 = A_2$ 时 $P$ 处位移始终为零）。若两波源初相相反（初相差 $\\pi$），上述两条判据互换。",
+        "proof": "设波源在 $x=0$ 处按 $y_0 = A\\sin(2\\pi ft)$ 振动。传到距波源 $x$ 的点需要时间 $\\frac{x}{v}$，该点的振动为 $y = A\\sin\\left[2\\pi f\\left(t - \\frac{x}{v}\\right)\\right]$，相位比波源落后 $\\frac{2\\pi fx}{v} = \\frac{2\\pi x}{\\lambda}$（这里用了 $v = \\lambda f$）。点 $P$ 同时参与两列波的振动，两列到达 $P$ 的相位差为 $\\Delta\\varphi = \\frac{2\\pi x_2}{\\lambda} - \\frac{2\\pi x_1}{\\lambda} = \\frac{2\\pi \\Delta x}{\\lambda}$。同方向同频率的两个简谐振动叠加仍是同频率的简谐振动，其振幅 $A = \\sqrt{A_1^2 + A_2^2 + 2A_1A_2\\cos\\Delta\\varphi}$：$\\cos\\Delta\\varphi = 1$ 时 $A = A_1+A_2$（最大），此时 $\\Delta\\varphi = 2n\\pi$，即 $\\Delta x = n\\lambda$；$\\cos\\Delta\\varphi = -1$ 时 $A = |A_1-A_2|$（最小），此时 $\\Delta\\varphi = (2n+1)\\pi$，即 $\\Delta x = (2n+1)\\frac{\\lambda}{2}$。若两波源初相相差 $\\pi$，则 $\\Delta\\varphi$ 的表达式要再加上 $\\pi$，于是 $\\cos\\Delta\\varphi$ 取 $+1$、$-1$ 的条件正好互换。",
+        "formulas": [
+          "\\Delta\\varphi = \\frac{2\\pi\\Delta x}{\\lambda}",
+          "A = \\sqrt{A_1^2 + A_2^2 + 2A_1A_2\\cos\\Delta\\varphi}",
+          "\\Delta x = n\\lambda \\Rightarrow A = A_1 + A_2",
+          "\\Delta x = (2n+1)\\frac{\\lambda}{2} \\Rightarrow A = |A_1 - A_2|"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 波程差判据的计数与区域分布",
+        "condition": "同相相干波源 $S_1$、$S_2$ 在同一均匀介质中，间距 $d$，波长 $\\lambda$，振幅相等。",
+        "conclusion": "① 空间中任一点的波程差满足 $0 \\le \\Delta x \\le d$，所以加强点只出现在 $\\Delta x = n\\lambda \\le d$ 的那些情形，减弱点只对应 $\\Delta x = (2n+1)\\frac{\\lambda}{2} \\le d$。② 两波源连线上（含端点）：$\\Delta x = |d - 2x|$（$x$ 为该点到 $S_1$ 的距离）随 $x$ 从 $0$ 变到 $d$ 时由 $d$ 单调变到 $-d$，故加强点个数 $= 2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor + 1$，减弱点个数 $= 2\\left\\lfloor\\frac{d}{\\lambda} + \\frac{1}{2}\\right\\rfloor$（端点是否算加强/减弱，取决于 $d$ 是否为 $\\lambda$ 的整数倍或半波长的奇数倍，按题意取值）。③ 连线上加强点与减弱点交替出现：加强点（$\\Delta x = 0,\\ \\pm\\lambda,\\ \\pm2\\lambda,\\cdots$）彼此相距 $\\frac{\\lambda}{2}$，减弱点（$\\Delta x = \\pm\\frac{\\lambda}{2},\\ \\pm\\frac{3\\lambda}{2},\\cdots$）也彼此相距 $\\frac{\\lambda}{2}$，而一个加强点与相邻的减弱点相距 $\\frac{\\lambda}{4}$；整条连线以 $\\Delta x = 0$ 的中点为中心对称分布。④ 空间中加强点的集合是一族以 $S_1$、$S_2$ 为焦点的双曲线，其中 $\\Delta x = 0$ 的一支就是 $S_1S_2$ 的中垂线，它上面处处加强。⑤ 整个区域里（不止连线）不存在“$\\Delta x$ 超过 $d$”的解，所以波程差判据天然把可解范围限住了。",
+        "proof": "① 由三角不等式，$|x_2 - x_1| \\le S_1S_2 = d$，等号在 $P$ 落在连线上且在两源之外（或取端点）时成立。② 取连线上点到 $S_1$ 的距离为 $x\\ (0\\le x \\le d)$，则 $x_1 = x$，$x_2 = d - x$，$\\Delta x = |d - 2x|$ 是关于 $x$ 的单调函数，把 $[0,d]$ 映到 $[-d,d]$。加强条件 $|d-2x| = n\\lambda$ 对每个满足 $|n|\\lambda \\le d$ 的整数 $n$ 恰给一个 $x$，而 $|n| \\le \\frac{d}{\\lambda}$ 的整数 $n$ 共 $2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor + 1$ 个，故加强点共 $2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor+1$ 个。减弱条件 $|d-2x| = (2m+1)\\frac{\\lambda}{2}$，即 $|k|\\frac{\\lambda}{2} \\le d$ 中 $k$ 取奇数，记 $N = \\frac{2d}{\\lambda}$，$|k| \\le N$ 的奇数 $k$ 个数为 $2\\left\\lfloor\\frac{N+1}{2}\\right\\rfloor = 2\\left\\lfloor\\frac{d}{\\lambda}+\\frac{1}{2}\\right\\rfloor$，每个奇数给一个 $x$。③ 由 $\\Delta x = |d - 2x|$ 可知 $x$ 变化 $\\frac{\\lambda}{4}$ 对应 $\\Delta x$ 变化 $\\frac{\\lambda}{2}$：加强条件 $\\Delta x = n\\lambda$ 解出 $x = \\frac{d}{2} - \\frac{n\\lambda}{2}$（以中点为心、向两侧每隔 $\\frac{\\lambda}{2}$ 一个加强点），减弱条件 $\\Delta x = (2m+1)\\frac{\\lambda}{2}$ 解出 $x = \\frac{d}{2} - \\frac{(2m+1)\\lambda}{4}$（相邻减弱点也相距 $\\frac{\\lambda}{2}$ 但整体错开 $\\frac{\\lambda}{4}$）。于是相邻加强点间距 $\\frac{\\lambda}{2}$，相邻减弱点间距 $\\frac{\\lambda}{2}$，一个加强点与紧邻的减弱点相距 $\\frac{\\lambda}{4}$，加强、减弱交替排列。④ $\\Delta x = \\text{常数}$ 表示“到两定点距离之差为常数”，这是双曲线的定义，$\\Delta x = 0$ 退化为中垂线。⑤ 同①。",
+        "formulas": [
+          "N_{\\text{加强}}(\\text{连线上}) = 2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor + 1",
+          "N_{\\text{减弱}}(\\text{连线上}) = 2\\left\\lfloor\\frac{d}{\\lambda} + \\frac{1}{2}\\right\\rfloor",
+          "\\Delta x = |d - 2x|,\\quad 0 \\le \\Delta x \\le d"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 衍射明显条件与多普勒效应的频率公式",
+        "condition": "波长为 $\\lambda$ 的波遇到尺寸为 $a$ 的孔或障碍物；声源（或观察者）以速率 $v_s$（或 $v_o$）沿两者连线相对介质运动，介质中声速 $v$，波源频率 $f$。",
+        "conclusion": "① 衍射：$a$ 与 $\\lambda$ 相差不多或 $a < \\lambda$ 时衍射明显；$a \\gg \\lambda$ 时可近似看成沿直线传播。单缝衍射的暗纹方向满足 $a\\sin\\theta = k\\lambda$（$k = 1,2,\\cdots$），故 $\\theta = \\arcsin\\frac{\\lambda}{a}$ 是最靠近中央的方向，$\\lambda$ 越大、$a$ 越小、衍射越明显。② 多普勒效应：声源静止、观察者以 $v_o$ 靠近时 $f' = \\frac{v+v_o}{v}f$，远离时 $f' = \\frac{v-v_o}{v}f$；观察者静止、声源以 $v_s$ 靠近时 $f' = \\frac{v}{v - v_s}f$，远离时 $f' = \\frac{v}{v+v_s}f$。相互接近时 $f' > f$（音调升高），相互远离时 $f' < f$（音调降低），但波源振动频率 $f$ 与介质中波速 $v$ 都不变。",
+        "proof": "① 单缝衍射可看成缝上各点发出的子波叠加，缝两边缘的光波程差为 $a\\sin\\theta$；当它等于 $\\lambda$ 的整数倍时，缝上可分成偶数个半波带、两两相消，出现暗纹，故 $a\\sin\\theta = k\\lambda$。若 $a \\ll \\lambda$，则 $\\sin\\theta = \\frac{\\lambda}{a} > 1$ 无解，即不存在暗纹，缝后的波面几乎不受阻挡而向各方向散开，衍射最明显。② 声源不动时，介质中的波面间隔为 $\\lambda = \\frac{v}{f}$，观察者以 $v_o$ 迎着波走，每秒接收到的完整波形数变为 $\\frac{v+v_o}{\\lambda} = \\frac{v+v_o}{v}f$，这就是“接近时频率升高”。声源以 $v_s$ 前移时，它在发出新波面前已经把波形压密，波前方向上的波长为 $\\lambda' = \\frac{v - v_s}{f}$（一个周期内波面前进了 $(v - v_s)T$），静止观察者每秒接收 $\\frac{v}{\\lambda'} = \\frac{v}{v-v_s}f$ 个波形，频率升高。分母里出现的是 $(v - v_s)$ 而不是 $(v_s - v)$，正是为了保证“接近时频率变大”。",
+        "formulas": [
+          "a\\sin\\theta = k\\lambda\\ (k = 1,2,\\cdots)",
+          "f' = \\frac{v + v_o}{v}f,\\quad f' = \\frac{v}{v - v_s}f",
+          "\\lambda' = \\frac{v \\mp v_s}{f}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 加强点的位移始终是最大位移吗",
+        "claim": "振动加强点就是两列波完全抵消不了的“固定波峰”，它的位移始终等于 $2A$。",
+        "flaw": "“加强”指的是合振幅最大，不是位移恒定。加强点仍在做同频率的简谐运动，位移在 $-2A$ 到 $+2A$ 之间往复变化；如果把“加强”误解成位移恒定，就会算出该点“不动”或“始终在波峰”的荒谬结论。",
+        "example": "两个同相相干波源振幅都是 $A = 2\\,\\mathrm{cm}$，在加强点合振幅为 $4\\,\\mathrm{cm}$，该点位移为 $y = 4\\sin(\\omega t + \\varphi)\\,\\mathrm{cm}$，$t = 0$ 时可能恰好是 $0$，$t = \\frac{T}{4}$ 时才是 $+4\\,\\mathrm{cm}$；而在减弱点（两源振幅相等时）位移才真正恒为 $0$，那才是“不动”的点。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 波程差是波长整数倍就一定加强吗",
+        "claim": "只要某点到两波源的波程差等于波长的整数倍，该点就一定是振动加强点。",
+        "flaw": "漏掉了“两波源同相”这个前提。加强、减弱的判据来自两列波的相位差；若两波源的初相差为 $\\pi$（反相波源），两列波到达该点时相位差还要再加 $\\pi$，原来的加强点变成减弱点。",
+        "example": "取 $\\Delta x = 0$ 的中垂线上一点。若两源同相，$\\Delta x = 0 = 0\\cdot\\lambda$ 判为加强（合振幅 $2A$）；若两源反相（如双缝实验里在两缝前加半波片，或两个波源同时反相起振），$\\Delta x = 0$ 处两列波恰好反相，合振幅为 $|A_1 - A_2| = 0$，整条中垂线变为减弱线，而原来 $\\Delta x = \\frac{\\lambda}{2}$ 的点反而加强。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 多普勒效应变的是波源频率吗",
+        "claim": "救护车鸣笛从身边驶过时，音调变低是多普勒效应，所以鸣笛的振动频率随着车动而变低了。",
+        "flaw": "多普勒效应改变的是观察者“每秒接收到的完整波形个数”，即接收频率 $f'$，不是声源本身的振动频率 $f$，也不是介质中的波速 $v$。$f'$ 的改变来自观察者与声源之间的相对运动：靠近时波面被挤密（波长变短），远离时被拉稀（波长变长）。",
+        "example": "设鸣笛频率 $f = 500\\,\\mathrm{Hz}$、声速 $v = 340\\,\\mathrm{m/s}$，车以 $v_s = 20\\,\\mathrm{m/s}$ 行驶。靠近时 $f' = \\frac{340}{340-20}\\times 500 = \\frac{340\\times 500}{320} = 531.25\\,\\mathrm{Hz}$；远离时 $f'' = \\frac{340}{340+20}\\times 500 = \\frac{340\\times 500}{360} \\approx 472.22\\,\\mathrm{Hz}$。向声源靠近时听到 $531\\,\\mathrm{Hz}$、远离时听到 $472\\,\\mathrm{Hz}$，而喇叭振动的 $500\\,\\mathrm{Hz}$ 始终没有改变。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 干涉与衍射题的四步",
+        "steps": [
+          "先锁波长：$\\lambda = \\frac{v}{f}$（若跨介质要记住 $f$ 不变、$\\lambda = v/f$ 随之变）。所有的波程差判据都用 $\\lambda$ 做标尺。",
+          "再算波程差：$\\Delta x = |x_2 - x_1|$（两段路程之差，不是和），并核对两波源是否同相；同相时 $\\Delta x = n\\lambda$ 加强、$\\Delta x = (2n+1)\\frac{\\lambda}{2}$ 减弱，反相时两条判据互换。",
+          "区域计数（连线上）：把 $\\Delta x$ 写成到 $S_1$ 的距离 $x$ 的函数 $\\Delta x = |d - 2x|$，解出满足判据的全部 $x$ 并检验 $0 \\le x \\le d$，或用 $2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor + 1$（加强）与 $2\\left\\lfloor\\frac{d}{\\lambda}+\\frac{1}{2}\\right\\rfloor$（减弱）；连线上相邻加强点（或相邻减弱点）间距 $\\frac{\\lambda}{2}$，加强、减弱交替出现。",
+          "遇衍射、多普勒按“变的是谁”判断：衍射看孔（障碍物）尺寸与 $\\lambda$ 的比较（$a\\sin\\theta = k\\lambda$）；多普勒看相对运动方向（靠近用 $f' = \\frac{v}{v-v_s}f$，分母变小频率变大；远离分母变大），并明确“变的是接收频率，不是波源频率”。"
+        ],
+        "warning": "三个高频失分点：① 波程差算成和、或忘了取绝对值；② 两源反相（初相差 $\\pi$）时仍用同相判据；③ 多普勒公式把 $v - v_s$ 与 $v_s - v$ 写反，导致“靠近时频率降低”的错误结论。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 波程差判加强与连线上区域计数",
+        "prompt": "两相干波源 $S_1$、$S_2$ 同相振动，频率 $f = 5\\,\\mathrm{Hz}$，介质中波速 $v = 10\\,\\mathrm{m/s}$，$d = S_1S_2 = 4.0\\,\\mathrm{m}$，两源振幅相等。求：(1) $\\lambda$；(2) $P$ 点（$PS_1 = 3.0\\,\\mathrm{m}$，$PS_2 = 5.0\\,\\mathrm{m}$）加强还是减弱；(3) $Q$ 点（$QS_1 = 3.0\\,\\mathrm{m}$，$QS_2 = 4.0\\,\\mathrm{m}$）加强还是减弱；(4) $S_1S_2$ 连线上加强点与减弱点的个数。",
+        "steps": [
+        "$\\lambda = \\frac{v}{f} = \\frac{10}{5} = 2.0\\,\\mathrm{m}$。",
+        "$\\Delta x_P = |3.0 - 5.0| = 2.0\\,\\mathrm{m} = \\lambda$，是波长整数倍（$n = 1$），两源同相，故 $P$ 加强。",
+        "$\\Delta x_Q = |3.0 - 4.0| = 1.0\\,\\mathrm{m} = \\frac{\\lambda}{2}$，是半波长的奇数倍（$n = 0$），故 $Q$ 减弱，两源振幅相等时该点位移恒为零。",
+        "连线上取 $x = $ 到 $S_1$ 的距离，$\\Delta x = |(4.0 - x) - x| = |4.0 - 2x| \\in [-4.0,\\ 4.0]$。加强：$|4.0-2x| = 2n \\Rightarrow x = 0,\\ 1.0,\\ 2.0,\\ 3.0,\\ 4.0$，共 $2\\left\\lfloor\\frac{4.0}{2.0}\\right\\rfloor + 1 = 5$ 个（含两端点，端点处 $\\Delta x = \\pm 4.0\\,\\mathrm{m} = \\pm 2\\lambda$）；减弱：$|4.0-2x| = 1.0$ 或 $3.0 \\Rightarrow x = 0.5,\\ 1.5,\\ 2.5,\\ 3.5$，共 $4$ 个，与 $2\\left\\lfloor\\frac{4.0}{2.0}+\\frac{1}{2}\\right\\rfloor = 4$ 一致。"
+      ],
+        "answer": "$\\lambda = 2.0\\,\\mathrm{m}$；$P$ 加强；$Q$ 减弱；连线上加强 5 个、减弱 4 个",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-wave-interference-adapted-01",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 两波源连线上加强点的个数",
+        "level": "L3",
+        "prompt": "在同一均匀介质中有两个同相振动的相干波源 $S_1$、$S_2$，频率均为 $f = 10\\,\\mathrm{Hz}$，该介质中波速 $v = 20\\,\\mathrm{m/s}$，两波源相距 $d = 4.5\\,\\mathrm{m}$。则在 $S_1S_2$ 连线上（含两端）振动加强的点共有",
+        "options": [
+          "$4$ 个",
+          "$5$ 个",
+          "$6$ 个",
+          "$9$ 个"
+        ],
+        "answer": [1],
+        "hint": "先求 $\\lambda = v/f$，再在连线上写 $\\Delta x = |d - 2x|$，加强条件是 $\\Delta x = n\\lambda \\le d$；注意 $\\frac{d}{\\lambda}$ 不是整数时要按 $|n| \\le \\frac{d}{\\lambda}$ 数整数个数。",
+        "steps": [
+          "$\\lambda = \\frac{v}{f} = \\frac{20}{10} = 2.0\\,\\mathrm{m}$，所以 $\\frac{d}{\\lambda} = \\frac{4.5}{2.0} = 2.25$。",
+          "连线上取到 $S_1$ 距离为 $x$ 的点，$\\Delta x = |(d-x) - x| = |4.5 - 2x|$，其取值范围是 $[-4.5,\\ 4.5]\\,\\mathrm{m}$。加强要求 $\\Delta x = n\\lambda = 2.0n$，故 $|n| \\le 2.25$，$n = -2,-1,0,1,2$ 共 5 个，对应 $x = 4.25,\\ 3.25,\\ 2.25,\\ 1.25,\\ 0.25\\,\\mathrm{m}$，全部落在 $[0, 4.5]$ 内。",
+          "用公式核对：$2\\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor + 1 = 2\\times 2 + 1 = 5$ 个。端点处 $\\Delta x = \\pm 4.5\\,\\mathrm{m} = \\pm 2.25\\lambda$，既不是 $n\\lambda$ 也不是半波长的奇数倍，不贡献加强或减弱点。"
+        ],
+        "conclusion": "选 B。选项 A（4 个）其实是减弱点的个数（$\\Delta x = \\pm 1.0,\\ \\pm 3.0\\,\\mathrm{m}$ 共 4 个）；选项 C 是把 $\\frac{d}{\\lambda}$ 误当成 $2.5$ 后算 $2\\times 2.5 + 1 = 6$；选项 D 是加强点与减弱点一起数（$5 + 4 = 9$）。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-refraction",
+    "subject": "physics",
+    "module": "机械振动、机械波与光",
+    "lessonId": "phy-refraction",
+    "title": "光的折射与全反射 · 临界角、玻璃砖侧移与棱镜色散",
+    "chapter": "选择性必修第一册 第4章 · 光的折射与全反射",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}\\quad(\\text{光从空气/真空射入介质})",
+      "n_1\\sin\\theta_1 = n_2\\sin\\theta_2,\\quad n = \\frac{c}{v}",
+      "v = \\frac{c}{n},\\quad \\lambda_{\\text{介质}} = \\frac{\\lambda_0}{n}",
+      "\\sin C = \\frac{1}{n}\\ (\\text{射向真空/空气})",
+      "d_{\\text{侧移}} = \\frac{h\\sin(\\theta_1 - \\theta_2)}{\\cos\\theta_2}",
+      "n = \\frac{\\sin\\theta_1}{\\sin\\theta_2},\\ n\\sin\\beta \\ge 1 \\Rightarrow \\text{发生全反射}"
+    ],
+    "intuition": "光在不同介质里走得快慢不同：真空最快（$c$），介质里慢下来（$v = c/n$）。光从一种介质斜射入另一种介质时频率不变，波长被按 $n$ 的比例压缩或拉长，波面要在界面两侧“接上头”，光的行进方向就必然拐一下——这就是折射，$n$ 越大拐得越厉害（越贴近法线）。反过来，光从介质射向空气是“从慢跑进快步区”，无论怎么拐都有个极限：入射角大到一定程度，折射光要贴着界面（折射角 $90^\\circ$）都做不到了，剩下的能量只能全部反射回去，这就是全反射，$\\sin C = 1/n$。把这个 $n$ 按色光排一排：紫光 $n$ 最大 → 折射偏折最大、传播速度最小、临界角最小，于是三棱镜色散里紫光偏得最狠、也最容易全反射，红光最“钝”。",
+    "boundaries": [
+      "$n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$ 里的 $\\theta_1$、$\\theta_2$ 都是与法线的夹角（不是与界面的夹角），且必须让 $\\theta_1$ 在真空（或空气）中，否则要用 $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$。",
+      "折射率 $n$ 由介质本身和光的频率共同决定：同一介质对不同色光 $n$ 不同（$n_{\\text{紫}} > n_{\\text{红}}$），所以说“折射率”时必须指明对哪种色光。",
+      "全反射的两个条件必须同时满足：光从光密介质射向光疏介质（$n_1 > n_2$）且入射角不小于临界角。光从光疏介质射向光密介质时，无论入射角多大都不会全反射。",
+      "临界角公式 $\\sin C = \\frac{1}{n}$ 只适用于射向真空或空气；若射向折射率为 $n'$ 的介质，则 $\\sin C = \\frac{n'}{n}$；若 $n' \\ge n$ 则不存在临界角。",
+      "光线垂直界面入射（入射角为 $0$）时不发生偏折，平行玻璃砖的侧移为 $0$，此时不能硬套侧移公式；光在介质中传播时频率不变，因 $v = c/n$ 变小，故 $\\lambda_{\\text{介质}} = \\lambda_0/n$。"
+    ],
+    "commonMistakes": [
+      "把入射角、折射角读成与界面的夹角，或把 $n$ 记成 $\\sin\\theta_1/\\sin\\theta_2$ 的倒数。",
+      "误以为光疏介质射向光密介质也能全反射，或只用一个条件（只要入射角大）就判全反射。",
+      "算临界角时用了介质中的波长，或用 $\\sin C = n$ 这种写反的式子。",
+      "以为平行玻璃砖改变光线方向：它只让光线侧移，出射方向与入射方向平行；侧移量随入射角增大而增大，随厚度增大而增大。",
+      "把三棱镜色散顺序记反：紫光 $n$ 大、偏折大、更靠近底边；同时 $v = c/n$ 最小、临界角最小、最容易全反射。"
+    ],
+    "prerequisites": ["phy-wave"],
+    "errorTags": ["phy.waves"],
+    "example": {
+      "prompt": "一块折射率 $n = \\sqrt2$、厚度 $h = 6.0\\,\\mathrm{cm}$ 的平行玻璃砖放在空气中，一束单色光以入射角 $\\theta_1 = 45^\\circ$ 射到上表面。求：(1) 光在玻璃砖内的折射角 $\\theta_2$；(2) 出射光线的方向与侧移量 $d_{\\text{侧移}}$；(3) 光在玻璃砖内的传播速度与波长（设真空中波长 $\\lambda_0 = 600\\,\\mathrm{nm}$）；(4) 若把砖换成 $n' = \\frac{4}{3}$ 的水，比较两者的临界角。",
+      "steps": [
+        "由折射定律 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$：$\\sin\\theta_2 = \\frac{\\sin45^\\circ}{\\sqrt2} = \\frac{\\sqrt2/2}{\\sqrt2} = \\frac12$，故 $\\theta_2 = 30^\\circ$。",
+        "玻璃砖两表面平行：上表面 $\\sin45^\\circ = n\\sin\\theta_2$，下表面 $n\\sin\\theta_2 = \\sin\\theta_3$，比较得 $\\theta_3 = 45^\\circ = \\theta_1$，所以出射光线与入射光线平行（方向不变，只侧移）。侧移 $d_{\\text{侧移}} = \\frac{h\\sin(\\theta_1-\\theta_2)}{\\cos\\theta_2} = \\frac{6.0\\times\\sin15^\\circ}{\\cos30^\\circ} = \\frac{6.0\\times 0.2588}{0.8660} \\approx 1.79\\,\\mathrm{cm}$。",
+        "$v = \\frac{c}{n} = \\frac{3.0\\times10^8}{\\sqrt2} \\approx 2.12\\times10^8\\,\\mathrm{m/s}$；频率不变，故 $\\lambda = \\frac{\\lambda_0}{n} = \\frac{600}{\\sqrt2} \\approx 424\\,\\mathrm{nm} = 4.2\\times10^{-7}\\,\\mathrm{m}$。",
+        "玻璃：$\\sin C = \\frac{1}{\\sqrt2}$ → $C = 45^\\circ$；水：$\\sin C' = \\frac{1}{4/3} = 0.75$ → $C' \\approx 48.6^\\circ$。$n$ 越大临界角越小，玻璃比水更容易发生全反射。"
+      ],
+      "answer": "(1) $30^\\circ$；(2) 出射方向与入射方向平行，侧移约 $1.79\\,\\mathrm{cm}$；(3) $v \\approx 2.12\\times10^8\\,\\mathrm{m/s}$，$\\lambda \\approx 424\\,\\mathrm{nm}$；(4) $C_{\\text{玻璃}} = 45^\\circ < C_{\\text{水}} \\approx 48.6^\\circ$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 折射定律与折射率、全反射与临界角",
+        "body": "光从一种介质斜射入另一种介质时，传播方向发生改变的现象叫折射。折射定律：折射光线、入射光线与法线在同一平面内；折射光线与入射光线分居法线两侧；入射角的正弦与折射角的正弦之比为常量，光从真空（空气）射入某种介质时这个比值就是该介质的折射率 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$。折射率也等于光在真空中的速度与在介质中的速度之比 $n = c/v$，$c = 3.0\\times10^8\\,\\mathrm{m/s}$。光从光密介质射向光疏介质，入射角增大到某一数值时折射光刚好消失、光全部被反射回原介质的现象叫全反射；这个最小的入射角叫临界角 $C$，满足 $\\sin C = \\frac{1}{n}$（射向真空或空气）。",
+        "formulas": [
+          "n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}",
+          "n = \\frac{c}{v}",
+          "\\sin C = \\frac{1}{n}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 折射定律的定量表达式与 $n = c/v$ 的由来",
+        "condition": "平面界面两侧介质的折射率分别为 $n_1$、$n_2$，光从介质 1 斜射入介质 2，入射角 $\\theta_1$、折射角 $\\theta_2$；光在介质中的速度分别为 $v_1 = c/n_1$、$v_2 = c/n_2$。",
+        "conclusion": "折射遵从 $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$（斯涅尔定律）；当介质 1 为真空（空气）时即 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$。同时 $n = \\frac{c}{v}$，$v = \\frac{c}{n}$，光在介质中的波长 $\\lambda_{\\text{介质}} = \\frac{\\lambda_0}{n}$，频率 $f$ 不变。光的频率越高，同一种介质对它的折射率越大（$n_{\\text{紫}} > n_{\\text{红}}$）。",
+        "proof": "用波面（惠更斯）方法推：取两条相邻的入射光线，第一条先到达界面上 $A$ 点，第二条在 $\\Delta t$ 时间后到达界面上 $B$ 点（$AB$ 沿界面）。从 $A$ 出发的子波在介质 2 中以 $v_2$ 前进，$\\Delta t$ 后到达某点；为让折射波面首尾相连，必须满足 $AB\\sin\\theta_1 = v_1\\Delta t$（真空一侧的波程）与 $AB\\sin\\theta_2 = v_2\\Delta t$（介质 2 一侧的波程）。两式相除得 $\\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{v_1}{v_2} = \\frac{c/n_1}{c/n_2} = \\frac{n_2}{n_1}$，即 $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$。取介质 1 为真空（$n_1 = 1$）即得 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{c}{v}$。波长关系：光进入介质时频率 $f$ 不变（每秒通过的波峰个数由光源决定，介质不会增减），于是 $\\lambda_{\\text{介质}} = \\frac{v}{f} = \\frac{c/n}{f} = \\frac{\\lambda_0}{n}$。频率高的色光在介质中被“拖慢”得更多（色散），所以 $n$ 随频率增大而增大。",
+        "formulas": [
+          "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+          "n = \\frac{c}{v},\\quad \\lambda_{\\text{介质}} = \\frac{\\lambda_0}{n}",
+          "\\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{v_1}{v_2}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 临界角 $\\sin C = 1/n$、光路可逆与三棱镜色散顺序",
+        "condition": "光从折射率 $n$ 的介质射向真空（空气）；白光经三棱镜两次折射；任意一条光路都可逆向行进。",
+        "conclusion": "① 临界角满足 $\\sin C = \\frac{1}{n}$，$n$ 越大 $C$ 越小：$n = \\sqrt2 \\Rightarrow C = 45^\\circ$，$n = 1.5 \\Rightarrow C \\approx 41.8^\\circ$，$n = 2 \\Rightarrow C = 30^\\circ$；水 $n = 4/3 \\Rightarrow C \\approx 48.6^\\circ$。只有当入射角 $\\theta \\ge C$ 且从光密射向光疏时才发生全反射，此时折射光完全消失、能量全部回到原介质。② 光路可逆：若光能沿某折线路径从 $A$ 走到 $B$，则从 $B$ 反向入射的光必沿原路径回到 $A$。这是“由出射光反求入射角”的通用工具（出射角等于原入射角）。③ 三棱镜：光经两次折射后向底边偏折，偏折角与 $n$ 同向变化；白光中 $n_{\\text{紫}} > \\cdots > n_{\\text{红}}$，故紫光偏折最大、最靠近底边，红光偏折最小；同一介质中 $v_{\\text{紫}} < v_{\\text{红}}$、$C_{\\text{紫}} < C_{\\text{红}}$，紫光最容易先发生全反射。④ 光从介质射向空气时必须先判“方程有没有解”：正向 $n\\sin\\theta = \\sin\\theta'$ 中若 $n\\sin\\theta > 1$，则 $\\theta'$ 无解，此时发生的是全反射，不能硬写一个折射角出来。",
+        "proof": "① 全反射的临界情形是折射角恰好等于 $90^\\circ$。把折射定律写在“介质 → 空气”方向：$n\\sin C = 1\\cdot\\sin90^\\circ = 1$，得 $\\sin C = \\frac{1}{n}$。由于 $\\sin$ 在 $[0,90^\\circ]$ 上递增，$n$ 越大则 $\\sin C$ 越小、$C$ 越小。若入射角再大，方程 $\\sin\\theta' = n\\sin\\theta > 1$ 无解，说明不存在折射光，能量只能全部反射。② 光路可逆是折射定律的对称性：正向 $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$，把光反向射回时 $\\theta_2$ 变成入射角、$\\theta_1$ 变成折射角，同一个方程依然成立，故路径重合（反射定律同理，入射角等于反射角）。③ 棱镜“向底边偏折”：平行于底边的辅助几何可知两次折射都朝棱镜的厚边（底边）方向偏，偏折量随 $n$ 增大而增大；同介质对不同色光 $n$ 不同（色散）是因为介质中的波速随频率变化，紫光频率高、$v$ 更小、$n = c/v$ 更大，于是偏折最多，$\\sin C = 1/n$ 也最小。④ 直接由 $\\sin\\theta' = n\\sin\\theta$ 判断：若 $n\\sin\\theta > 1$ 则该方程无解，物理上对应的正是全反射。",
+        "formulas": [
+          "\\sin C = \\frac{1}{n},\\quad n\\sin C = n_{外}",
+          "n_{\\text{紫}} > n_{\\text{红}},\\quad v_{\\text{紫}} < v_{\\text{红}},\\quad C_{\\text{紫}} < C_{\\text{红}}",
+          "\\text{光路可逆：正向 } n_1\\sin\\theta_1 = n_2\\sin\\theta_2\\text{ 反向同样成立}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 平行玻璃砖的侧移公式与棱镜全反射的条件",
+        "condition": "厚度为 $h$、折射率为 $n$ 的平行玻璃砖置于空气中，光以入射角 $\\theta_1$ 射入上表面，砖内折射角 $\\theta_2$；或顶角为 $A$、折射率为 $n$ 的三棱镜置于空气中。",
+        "conclusion": "① 平行玻璃砖：出射光与入射光平行（方向不变），只产生侧移 $d_{\\text{侧移}} = \\frac{h\\sin(\\theta_1 - \\theta_2)}{\\cos\\theta_2}$，其中 $\\sin\\theta_2 = \\frac{\\sin\\theta_1}{n}$。垂直入射（$\\theta_1 = 0$）时 $d_{\\text{侧移}} = 0$；$\\theta_1$ 增大或 $h$ 增大时侧移增大；$n$ 越大侧移越大，所以白光经平行玻璃砖后各色光分开但彼此平行（紫光侧移最大）。② 三棱镜：光在侧面第一次折射时不可能全反射（光是从空气进入光密介质）；只有光从棱镜内部射向侧面时（例如光从底面进入，或经另一面反射后）才可能发生全反射，条件是入射角 $\\theta \\ge C = \\arcsin\\frac{1}{n}$。因 $C_{\\text{紫}} < C_{\\text{红}}$，所以随入射角变化时紫光最先全反射。",
+        "proof": "① 方向：上表面 $\\sin\\theta_1 = n\\sin\\theta_2$；下表面（光从介质射向空气）$n\\sin\\theta_2' = \\sin\\theta_3$，且入射下表面时 $\\theta_2' = \\theta_2$（两表面平行、内错角相等），比较两式得 $\\sin\\theta_3 = \\sin\\theta_1$，故 $\\theta_3 = \\theta_1$，出射光与入射光平行。侧移：光在砖内的路程为 $l = \\frac{h}{\\cos\\theta_2}$，出射光线相对原入射方向的偏角为 $\\theta_1 - \\theta_2$，把这个线段投到垂直于原入射方向上得 $d_{\\text{侧移}} = l\\sin(\\theta_1 - \\theta_2) = \\frac{h\\sin(\\theta_1-\\theta_2)}{\\cos\\theta_2}$。② 第一次入射是从光疏（空气）到光密（棱镜），由 $\\sin\\theta_1 = n\\sin\\theta_2$ 对任意 $\\theta_1$ 都有解，绝不会全反射；只有从棱镜内射向侧面时方程变成 $n\\sin\\theta = \\sin\\theta'$，可能无解，才需要判 $\\theta \\ge C$。此时 $\\sin C = 1/n$，$n$ 大者 $C$ 小，故紫光先于红光达到全反射条件。",
+        "formulas": [
+          "d_{\\text{侧移}} = \\frac{h\\sin(\\theta_1 - \\theta_2)}{\\cos\\theta_2}",
+          "\\sin\\theta_2 = \\frac{\\sin\\theta_1}{n}",
+          "\\theta_1 \\to 90^\\circ \\Rightarrow \\theta_2 \\to C,\\quad d_{\\text{侧移}} \\to h"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 平行玻璃砖会让出射光偏折吗",
+        "claim": "光经过平行玻璃砖后，出射光线会朝底边方向偏折，所以方向改变了。",
+        "flaw": "混淆了“平行玻璃砖”与“三棱镜”。平行玻璃砖上下两表面平行且都在空气中，两次折射一进一出、效果抵消，出射光与入射光方向完全相同，改变的只是位置（侧移）。会偏折的是两表面不平行的三棱镜。",
+        "example": "取 $n = \\sqrt2$、$h = 6.0\\,\\mathrm{cm}$、$\\theta_1 = 45^\\circ$：$\\sin\\theta_2 = \\frac{\\sin45^\\circ}{\\sqrt2} = 0.5 \\Rightarrow \\theta_2 = 30^\\circ$；下表面出射角 $\\theta_3 = \\theta_1 = 45^\\circ$，方向没变，侧移 $d = \\frac{6.0\\times\\sin15^\\circ}{\\cos30^\\circ} \\approx 1.79\\,\\mathrm{cm}$。若把砖换成顶角 $60^\\circ$ 的三棱镜，同样 $\\theta_1 = 45^\\circ$ 入射，出射光就明显朝底边偏折了——差别只在于两个表面是否平行。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 入射角足够大就能全反射吗",
+        "claim": "只要入射角取到足够大，光从空气射入水中也能发生全反射。",
+        "flaw": "漏掉了“从光密介质射向光疏介质”这个必要条件。全反射要求光是从光密（$n$ 大）射向光疏（$n$ 小）；光疏射向光密时，方程 $\\sin\\theta_1 = n\\sin\\theta_2$ 中对任意 $\\theta_1$ 都存在 $\\sin\\theta_2 = \\frac{\\sin\\theta_1}{n} \\le \\frac{1}{n} < 1$ 的解，总能有折射光，绝不可能全反射。",
+        "example": "空气（$n_1 = 1$）→ 水（$n_2 = 4/3$）：$\\sin\\theta_2 = \\frac{\\sin\\theta_1}{4/3}$，即使掠入射 $\\theta_1 = 90^\\circ$ 也只有 $\\sin\\theta_2 = 0.75$，折射角约 $48.6^\\circ$，折射光始终存在。反过来水 → 空气：$\\frac{4}{3}\\sin\\theta = \\sin\\theta'$，当 $\\theta \\ge C = \\arcsin0.75 \\approx 48.6^\\circ$ 时方程无解，发生全反射。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 三棱镜色散后红光在下、紫光在上吗",
+        "claim": "白光通过三棱镜后发生色散，从上到下依次是紫、蓝、绿、黄、红，即红光最靠近底边。",
+        "flaw": "把 $n$ 与偏折的关系记反了。同一种介质对紫光的折射率最大（$n_{\\text{紫}} > n_{\\text{红}}$），由 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$，入射角相同时 $n$ 大则折射角小、偏折量大，所以紫光偏折得最厉害、最靠近底边，色散后应是从上到下由红到紫。",
+        "example": "以空气→玻璃（$n_{\\text{红}} \\approx$ 略小于 $n_{\\text{紫}}$）的两次折射为例：入射角相同时，紫光每次折射都更贴近法线，两次累积下来偏折角最大；同时 $v = c/n$ 使紫光在玻璃中速度最小，$\\sin C = 1/n$ 使紫光的临界角最小。三条证据同向：紫光偏折最大、最靠下，红光偏折最小、最靠上。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 折射与全反射题的四步",
+        "steps": [
+          "画图定角：先把界面与法线画出来，标注入射角、折射角（都是与法线的夹角），并确认哪一侧是空气（$n \\approx 1$）。",
+          "用定律代公式：空气→介质用 $n = \\frac{\\sin\\theta_1}{\\sin\\theta_2}$，跨介质用 $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$；要速度、波长用 $v = \\frac{c}{n}$、$\\lambda = \\frac{\\lambda_0}{n}$（频率不变）。",
+          "遇全反射先查两条件：是否从光密射向光疏？入射角是否不小于 $\\sin C = \\frac{1}{n}$（射向空气时）？两句都成立才写“全反射”，此时折射光不存在、不必再算折射角。",
+          "组合器件分界面逐个做：平行玻璃砖用“方向不变 + 侧移 $\\frac{h\\sin(\\theta_1-\\theta_2)}{\\cos\\theta_2}$”；三棱镜用“两次折射 + 向底边偏折 + 光路可逆”；最后用 $n$ 的大小顺序做定性校核（$n$ 大 → 偏折大、速度小、临界角小）。"
+        ],
+        "warning": "三个高频失分点：① 角读成与界面的夹角；② 全反射只用“入射角大”一个条件，把光疏→光密也判成全反射；③ 换算光速与波长时忘了“频率不变”，把 $\\lambda$ 当成随介质改变而 $f$ 也变。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 平行玻璃砖的折射、侧移与全反射比较",
+        "prompt": "折射率 $n = \\sqrt2$、厚度 $h = 6.0\\,\\mathrm{cm}$ 的平行玻璃砖置于空气中，单色光以 $\\theta_1 = 45^\\circ$ 射入上表面。求：(1) 砖内折射角；(2) 出射方向与侧移量；(3) 砖内光速与波长（真空中 $\\lambda_0 = 600\\,\\mathrm{nm}$）；(4) 与 $n' = \\frac{4}{3}$ 的水比较临界角大小。",
+        "steps": [
+          "$\\sin\\theta_2 = \\frac{\\sin45^\\circ}{\\sqrt2} = 0.5$，$\\theta_2 = 30^\\circ$。",
+          "两表面平行，$\\sin\\theta_3 = n\\sin\\theta_2 = \\sin45^\\circ$，$\\theta_3 = 45^\\circ$，出射光与入射光平行；侧移 $= \\frac{6.0\\times\\sin15^\\circ}{\\cos30^\\circ} = \\frac{6.0\\times 0.2588}{0.8660} \\approx 1.79\\,\\mathrm{cm}$。",
+          "$v = \\frac{c}{n} = \\frac{3.0\\times10^8}{\\sqrt2} \\approx 2.12\\times10^8\\,\\mathrm{m/s}$；$\\lambda = \\frac{600}{\\sqrt2} \\approx 424\\,\\mathrm{nm}$（频率不变）。",
+          "玻璃 $\\sin C = \\frac{1}{\\sqrt2} \\Rightarrow C = 45^\\circ$；水 $\\sin C' = 0.75 \\Rightarrow C' \\approx 48.6^\\circ$；$n$ 大则 $C$ 小，玻璃更易全反射。"
+        ],
+        "answer": "$\\theta_2 = 30^\\circ$；出射光与入射光平行、侧移约 $1.79\\,\\mathrm{cm}$；$v \\approx 2.12\\times10^8\\,\\mathrm{m/s}$、$\\lambda \\approx 424\\,\\mathrm{nm}$；$C_{\\text{玻璃}} = 45^\\circ < C_{\\text{水}} \\approx 48.6^\\circ$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-refraction-adapted-01",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 玻璃砖内的折射角与临界角",
+        "level": "L2",
+        "prompt": "一束单色光从空气以入射角 $\\theta_1 = 60^\\circ$ 射到折射率 $n = \\sqrt2$ 的平行玻璃砖上表面，已知 $\\sin60^\\circ \\approx 0.866$。则光在玻璃砖内的折射角与光从该玻璃射向空气时的临界角分别为",
+        "options": [
+          "$30^\\circ$、$45^\\circ$",
+          "$37.8^\\circ$、$45^\\circ$",
+          "$45^\\circ$、$37.8^\\circ$",
+          "$37.8^\\circ$、$60^\\circ$"
+        ],
+        "answer": [1],
+        "hint": "折射角用 $\\sin\\theta_2 = \\frac{\\sin\\theta_1}{n}$，临界角用 $\\sin C = \\frac{1}{n}$——两个式子右边分母都是 $n$，但分子一个是空气侧的 $\\sin\\theta_1$、一个是 $1$。",
+        "steps": [
+          "折射定律：$\\sin\\theta_2 = \\frac{\\sin60^\\circ}{n} = \\frac{0.866}{1.414} \\approx 0.6124$，故 $\\theta_2 = \\arcsin 0.6124 \\approx 37.8^\\circ$。",
+          "临界角：$\\sin C = \\frac{1}{n} = \\frac{1}{\\sqrt2} \\approx 0.7071$，故 $C = 45^\\circ$。",
+          "校核：$\\theta_2 = 37.8^\\circ < C = 45^\\circ$，说明光在砖内射向下表面时（入射角仍是 $37.8^\\circ$，小于临界角）不会全反射，能从下表面射出，与“平行玻璃砖能透光”一致。"
+        ],
+        "conclusion": "选 B。选项 A 的 $30^\\circ$ 是误用入射角 $45^\\circ$（$\\sin\\theta_2 = \\frac{\\sin45^\\circ}{\\sqrt2} = 0.5$）得到的；选项 C 把折射角与临界角的位置对调；选项 D 的 $60^\\circ$ 既不是临界角（$45^\\circ$）也不是任何一步的结果，属把入射角直接抄作临界角。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-light-wave",
+    "subject": "physics",
+    "module": "机械振动、机械波与光",
+    "lessonId": "phy-light-wave",
+    "title": "光的干涉、衍射与偏振 · 双缝测波长、等厚条纹与增透膜",
+    "chapter": "选择性必修第一册 第4章 · 光的干涉、衍射与偏振",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\Delta r = d\\sin\\theta \\approx \\frac{dx}{L}",
+      "\\Delta x = \\frac{L}{d}\\lambda,\\quad \\lambda = \\frac{d\\,\\Delta x}{L}",
+      "x_{\\text{明}} = k\\frac{L\\lambda}{d},\\quad x_{\\text{暗}} = (2k+1)\\frac{L\\lambda}{2d}",
+      "\\Delta s = 2nd + \\frac{\\lambda}{2}\\ (\\text{薄膜上下表面反射的光程差})",
+      "2nd = \\frac{\\lambda}{2} \\Rightarrow d_{\\min} = \\frac{\\lambda}{4n}\\ (\\text{增透膜，}n_{空气} < n_{膜} < n_{玻璃})",
+      "\\theta = \\frac{\\lambda}{a}\\ (\\text{单缝衍射第一暗纹方向})"
+    ],
+    "intuition": "双缝做的事就是“把一束光劈成两束步调完全一致的光”，让它们在屏上打擂台：走到某点的两条路差整数个波长，两束同到波峰，这里就亮；差半个波长的奇数倍，一束到峰一束到谷，这里就暗。因为缝距 $d$ 远小于缝到屏的距离 $L$，几何上就化成一句极简的话：条纹间隔 $\\Delta x = \\frac{L}{d}\\lambda$——波长越长条纹越宽，缝越密（$d$ 越小）条纹越宽，屏越远条纹越宽。薄膜干涉玩的是同一套逻辑，只不过“两束光”来自膜的上下两个表面的反射，它们的光程差主要是膜内往返的 $2nd$；厚度相同的地方光程差相同、颜色相同，所以叫等厚条纹。增透膜就是精心挑一个厚度，让两束反射光正好反相相消，于是反射少了、透射多了——厚度的答案是“膜内波长的四分之一”，即 $d = \\frac{\\lambda}{4n}$。",
+    "boundaries": [
+      "$\\Delta x = \\frac{L}{d}\\lambda$ 的前提是：两缝为同相相干光源、屏与双缝平行、$d \\ll L$（小角近似 $\\sin\\theta \\approx \\tan\\theta$）、且装置在空气（真空）中；若把整个装置浸入折射率 $n$ 的介质，$\\lambda$ 要换成 $\\lambda/n$，条纹间距变为原来的 $1/n$。",
+      "公式里用的一律是真空（空气）中的波长 $\\lambda$；在介质或薄膜内波长是 $\\lambda/n$，不可混用。",
+      "单缝衍射条纹与双缝干涉条纹不同：干涉条纹等间距、亮度几乎相同；衍射条纹中央最宽最亮、两侧迅速变窄变暗。衍射明显条件仍是缝（孔）宽 $a$ 与 $\\lambda$ 相差不多或更小。",
+      "增透膜 $d_{\\min} = \\frac{\\lambda}{4n}$ 的前提是膜材料折射率介于空气与玻璃之间（$n_{空气} < n_{膜} < n_{玻璃}$），这样上下两个表面反射都发生在光密介质表面、都有半波损失、正好相互抵消；薄膜两侧介质相同时（如空气中的肥皂膜），上下表面反射的半波损失情况不同，明暗条件要另外判断，不能死记。",
+      "偏振是横波特有的现象（只有横波才有偏振），它只能说明光是横波，不能证明光是电磁波；自然地，机械横波通过狭缝也会发生偏振。"
+    ],
+    "commonMistakes": [
+      "把 $\\Delta x = \\frac{L}{d}\\lambda$ 记成 $\\frac{L}{\\lambda}d$ 或漏掉比例关系：$d$ 加倍条纹间距减半，$\\lambda$ 变大条纹变宽。",
+      "测波长时把“第 1 条到第 n 条”的间距当成一个条纹间距，忘了除以 $(n-1)$。",
+      "增透膜厚度写成 $\\frac{\\lambda}{4}$（漏除 $n$），或把膜内波长当成 $\\lambda n$。",
+      "把双缝干涉条纹当成“中央最宽、两侧变暗”，那是单缝衍射的特征；反之亦然。",
+      "认为偏振现象能证明光是电磁波，或认为光“只有横波才有干涉、衍射”。"
+    ],
+    "prerequisites": ["phy-wave-interference"],
+    "errorTags": ["phy.waves"],
+    "example": {
+      "prompt": "在双缝干涉实验中，双缝间距 $d = 0.20\\,\\mathrm{mm}$，双缝到屏的距离 $L = 1.00\\,\\mathrm{m}$，用某单色光竖直照射双缝，在屏上测得第 1 条亮纹中心到第 6 条亮纹中心的距离为 $12.5\\,\\mathrm{mm}$。求：(1) 该单色光的波长；(2) 若换用 $\\lambda' = 600\\,\\mathrm{nm}$ 的红橙光，条纹间距变为多少；（3）用 $\\lambda'' = 550\\,\\mathrm{nm}$ 的绿光给玻璃（$n_{\\text{玻璃}} = 1.50$）镀一层 $n_{\\text{膜}} = 1.38$ 的增透膜，膜厚至少多少；(4) 若把原实验装置整体浸入 $n = \\frac{4}{3}$ 的水中，条纹间距如何变化。",
+      "steps": [
+        "第 1 条到第 6 条共 5 个条纹间距：$\\Delta x = \\frac{12.5\\,\\mathrm{mm}}{6-1} = 2.5\\,\\mathrm{mm} = 2.5\\times10^{-3}\\,\\mathrm{m}$。由 $\\Delta x = \\frac{L}{d}\\lambda$ 反解 $\\lambda = \\frac{d\\,\\Delta x}{L} = \\frac{0.20\\times10^{-3}\\times 2.5\\times10^{-3}}{1.00} = 5.0\\times10^{-7}\\,\\mathrm{m} = 500\\,\\mathrm{nm}$（绿光，数量级合理）。",
+        "波长变长，间距与波长成正比：$\\Delta x' = \\frac{L\\lambda'}{d} = \\frac{1.00\\times 600\\times10^{-9}}{0.20\\times10^{-3}} = 3.0\\times10^{-3}\\,\\mathrm{m} = 3.0\\,\\mathrm{mm}$，比原来变宽。",
+        "增透膜：空气 $\\to$ 膜（光密）与膜 $\\to$ 玻璃（玻璃更密于膜）两个反射都有半波损失，相互抵消，故两束反射光的光程差就是膜内往返的 $2nd$；要相消需 $2nd = (2m+1)\\frac{\\lambda''}{2}$，最薄的 $m = 0$ 给 $d_{\\min} = \\frac{\\lambda''}{4n_{\\text{膜}}} = \\frac{550\\times10^{-9}}{4\\times1.38} \\approx 9.96\\times10^{-8}\\,\\mathrm{m} \\approx 100\\,\\mathrm{nm}$。",
+        "浸入水中后介质中的波长变为 $\\lambda/n$，条距变为原来的 $\\frac{1}{n} = \\frac{3}{4}$：$\\Delta x'' = 2.5\\,\\mathrm{mm}\\times\\frac34 = 1.875\\,\\mathrm{mm}$。"
+      ],
+      "answer": "(1) $\\lambda = 5.0\\times10^{-7}\\,\\mathrm{m} = 500\\,\\mathrm{nm}$；(2) $\\Delta x' = 3.0\\,\\mathrm{mm}$；(3) $d_{\\min} \\approx 100\\,\\mathrm{nm}$；(4) 变为 $1.875\\,\\mathrm{mm}$（缩小为原来的 $\\frac34$）"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 光的干涉、衍射与偏振",
+        "body": "两列频率相同、相位差恒定的光（相干光）相遇时相互叠加，出现稳定的明暗相间条纹的现象叫光的干涉。常用两个办法得到相干光：把同一列光分成两束（如双缝、薄膜）。光绕过障碍物或通过小孔后偏离直线传播的现象叫光的衍射，当孔（缝）的宽度跟波长差不多或更小时衍射现象明显。光波电矢量只沿某一方向振动的现象叫偏振，自然光通过偏振片后就变成偏振光；偏振是横波特有的现象，说明光是一种横波。光的干涉、衍射现象说明光具有波动性。",
+        "formulas": [
+          "\\text{明纹：} \\Delta r = k\\lambda\\ (k = 0,1,2,\\cdots)",
+          "\\text{暗纹：} \\Delta r = (2k+1)\\frac{\\lambda}{2}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 双缝干涉条纹间距公式 $\\Delta x = \\frac{L}{d}\\lambda$",
+        "condition": "相干双缝 $S_1$、$S_2$ 的间距 $d$，双缝到屏的垂直距离 $L$，且 $d \\ll L$；装置在空气（真空）中，光的波长 $\\lambda$，屏上某点到屏中心的距离为 $x$。",
+        "conclusion": "该点到两缝的波程差 $\\Delta r \\approx d\\sin\\theta \\approx \\frac{dx}{L}$。明纹（$\\Delta r = k\\lambda$）位置 $x_{\\text{明}} = k\\frac{L\\lambda}{d}$，暗纹（$\\Delta r = (2k+1)\\frac{\\lambda}{2}$）位置 $x_{\\text{暗}} = (2k+1)\\frac{L\\lambda}{2d}$（$k = 0,1,2,\\cdots$）。相邻两条明纹（或暗纹）中心的间距为 $\\Delta x = \\frac{L}{d}\\lambda$，与 $k$ 无关，所以条纹等间距；$\\lambda$ 越大、$L$ 越大、$d$ 越小，条纹越宽。",
+        "proof": "设屏上 $P$ 点到屏中心 $O$ 的距离为 $x$。从 $S_1$ 或 $S_2$ 分别向 $P$ 作光线，因 $d \\ll L$，两条光线近似平行且与轴线夹角都约为 $\\theta$。过 $S_1$ 向 $S_2P$ 作垂线，可把波程差写成 $\\Delta r = S_2P - S_1P \\approx d\\sin\\theta$（这一步用的是两条光线近似平行）。又由几何关系 $\\tan\\theta = \\frac{x}{L}$，而 $\\theta$ 很小（$x \\ll L$），故 $\\sin\\theta \\approx \\tan\\theta = \\frac{x}{L}$，于是 $\\Delta r \\approx \\frac{dx}{L}$。明纹条件 $\\Delta r = k\\lambda$ 给 $x = \\frac{kL\\lambda}{d}$；暗纹条件 $\\Delta r = (2k+1)\\frac{\\lambda}{2}$ 给 $x = \\frac{(2k+1)L\\lambda}{2d}$。相邻明纹间距 $\\Delta x = x_{k+1} - x_k = \\frac{L\\lambda}{d}$，与 $k$ 无关，故条纹等间距。由此还得到测波长的方法：$\\lambda = \\frac{d\\,\\Delta x}{L}$。",
+        "formulas": [
+          "\\Delta r \\approx \\frac{d\\,x}{L}",
+          "x_{\\text{明}} = k\\frac{L\\lambda}{d},\\quad x_{\\text{暗}} = (2k+1)\\frac{L\\lambda}{2d}",
+          "\\Delta x = \\frac{L}{d}\\lambda,\\quad \\lambda = \\frac{d\\,\\Delta x}{L}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 用双缝测波长、白光条纹次序与介质影响",
+        "condition": "双缝间距 $d$、屏距 $L$；测量 $n$ 条亮纹的总距离 $a$；白光（含各种波长）照射；或把装置浸入折射率 $n_0$ 的介质。",
+        "conclusion": "① 测波长：若第 $1$ 条到第 $m$ 条亮纹中心间距为 $a$，则一个条纹间距 $\\Delta x = \\frac{a}{m-1}$（注意是 $m-1$ 个间隔），波长 $\\lambda = \\frac{d\\,\\Delta x}{L} = \\frac{d\\,a}{(m-1)L}$；用测量头时以“$n$ 个条纹宽度除以 $n$”这类表述要仔细数间隔数。② 白光：中央（$k = 0$）各色光都加强，是一条白色亮纹；两侧第一级开始各色光分开，因 $\\Delta x \\propto \\lambda$，波长大的偏得远，故彩色条纹按内紫、外红排列。③ 介质影响：浸入折射率 $n_0$ 的介质后 $\\lambda' = \\frac{\\lambda}{n_0}$，$\\Delta x' = \\frac{L\\lambda}{n_0 d} = \\frac{\\Delta x}{n_0}$，条纹变密。④ 装置任一量变化的定性规律：“$\\Delta x$ 与 $\\lambda$、$L$ 成正比，与 $d$ 成反比”。⑤ 双缝干涉与单缝衍射的区别：干涉条纹等间距、宽窄一致；衍射条纹中央最宽最亮、两侧变窄变暗。",
+        "proof": "① 由 $x_{\\text{明}} = k\\frac{L\\lambda}{d}$，第 $k$ 条与第 $k+m-1$ 条之间的条纹数间隔为 $m-1$，每间隔 $\\Delta x = \\frac{L\\lambda}{d}$，故 $a = (m-1)\\Delta x$，反解即得 $\\lambda = \\frac{da}{(m-1)L}$。② 明纹条件 $\\Delta r = \\frac{dx}{L} = k\\lambda$ 与波长成正比：同一 $k$ 下 $\\lambda$ 大则 $x$ 大，所以红（$\\lambda$ 大）在外、紫在内；$k = 0$ 时 $x = 0$ 与波长无关，所有色光叠成白色。③ 折射定律告诉我们介质中光速 $v = c/n_0$、频率不变，故 $\\lambda' = \\frac{\\lambda}{n_0}$；双缝干涉判据只关心“$\\Delta r$ 是波长的多少倍”，把 $\\lambda$ 换成 $\\lambda'$ 即得 $\\Delta x' = \\frac{L\\lambda'}{d} = \\frac{\\Delta x}{n_0}$。④⑤ 由 $\\Delta x = \\frac{L\\lambda}{d}$ 直接读出正反比关系；单缝衍射的中央极大角宽度为 $2\\frac{\\lambda}{a}$、远大于其他各级（$a\\sin\\theta = k\\lambda$ 中 $k = 1$ 对应第一个暗纹），故中央最宽最亮。",
+        "formulas": [
+          "\\Delta x = \\frac{a}{m-1},\\quad \\lambda = \\frac{d\\,a}{(m-1)L}",
+          "\\Delta x' = \\frac{\\Delta x}{n_0}\\ (\\text{浸入介质})",
+          "a\\sin\\theta = k\\lambda\\ (\\text{单缝衍射暗纹})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 薄膜干涉的等厚条纹与增透膜厚度 $d = \\frac{\\lambda}{4n}$",
+        "condition": "厚度为 $d$、折射率为 $n$ 的平行薄膜，真空（空气）中波长为 $\\lambda$ 的光垂直入射。增透膜情形：$n_{空气} < n_{膜} < n_{玻璃}$。",
+        "conclusion": "① 薄膜干涉的两束相干光来自膜的上、下两个表面的反射。垂直入射时几何光程差为膜内往返的 $2nd$；若上下两个表面的反射都发生在光密介质表面，两次半波损失相互抵消，故光程差 $\\Delta s = 2nd$；若只有一个表面发生半波损失（如空气中的肥皂膜，上表面有、下表面没有），则 $\\Delta s = 2nd + \\frac{\\lambda}{2}$。明暗条件由此判断。② 等厚条纹：光程差只由该处膜的厚度决定，厚度相同的点属于同一级条纹，条纹形状与膜的等厚线一致（楔形膜为平行直条纹，牛顿环为圆环）。竖直照射空气劈尖时，相邻两条明纹（或暗纹）的厚度差为 $\\frac{\\lambda}{2}$。③ 增透膜：选 $2nd = (2m+1)\\frac{\\lambda}{2}$ 使两束反射光相消，反射减弱、透射增强；最薄的厚度 $d_{\\min} = \\frac{\\lambda}{4n}$，即“膜内波长的四分之一”。实用上按人眼最敏感的绿光（$\\lambda \\approx 550\\,\\mathrm{nm}$）取值，$n \\approx 1.38$ 时 $d \\approx 100\\,\\mathrm{nm}$；因此镀增透膜的镜头在白光下呈淡紫色（绿光被增透，反射光中缺少绿色）。④ 薄膜干涉的明暗条纹是“光程差”的问题，与光的强弱分布无关；白光的薄膜干涉会呈彩色（不同波长在同一点满足不同的明暗条件）。",
+        "proof": "① 设膜上表面在空气中，厚度 $d$、折射率 $n$。垂直入射的光在膜内的几何路程为 $2d$（下去再上来），折合光程 $2nd$。反射时是否附加半波损失，取决于光是在“光疏→光密”的界面反射（有，相位跳变 $\\pi$）还是“光密→光疏”的界面反射（无）。膜在玻璃上时：上表面空气→膜（膜的折射率大）有半波损失；下表面膜→玻璃（玻璃的折射率更大）也有半波损失；两次附加的 $\\pi$ 相互抵消，于是 $\\Delta s = 2nd$。② 垂直入射时 $\\Delta s$ 只通过 $d$ 变化，所以 $\\Delta s$ 相同就有相同的明暗 → 等厚条纹。空气劈尖中从厚度 $d$ 到厚度 $d + \\frac{\\lambda}{2}$ 处光程差改变 $2\\cdot\\frac{\\lambda}{2} = \\lambda$，正好差一级，故相邻同级条纹的厚度差为 $\\frac{\\lambda}{2}$。③ 要反射相消，两束反射光的相位差须为 $\\pi$ 的奇数倍，即 $2nd = (2m+1)\\frac{\\lambda}{2}$；取 $m = 0$ 得最薄 $d_{\\min} = \\frac{\\lambda}{4n}$。此时反射光抵消，能量转入透射，于是“增透”。④ 每个波长在同一厚度处满足的明暗条件不同，故白光下呈现彩色条纹。",
+        "formulas": [
+          "\\Delta s = 2nd\\ (\\text{两表面都有半波损失})",
+          "\\Delta s = 2nd + \\frac{\\lambda}{2}\\ (\\text{只有一面有半波损失})",
+          "2nd = (2m+1)\\frac{\\lambda}{2} \\Rightarrow d_{\\min} = \\frac{\\lambda}{4n}",
+          "\\text{劈尖相邻同级条纹的厚度差} = \\frac{\\lambda}{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 增透膜厚度是 $\\frac{\\lambda}{4}$ 吗",
+        "claim": "增透膜的厚度应该等于光波长的四分之一，即 $d = \\frac{\\lambda}{4}$。",
+        "flaw": "漏掉了膜内波长要除以折射率这一步。光在膜中的波长为 $\\frac{\\lambda}{n}$，相位差由膜内光程 $2nd$ 决定，所以最薄的相消厚度是 $\\frac{\\lambda}{4n}$，而 $\\frac{\\lambda}{4}$ 会让膜内光程差变成所需值的 $n$ 倍。",
+        "example": "取 $\\lambda = 550\\,\\mathrm{nm}$、$n = 1.38$：正确厚度 $d = \\frac{550}{4\\times1.38} \\approx 99.6\\,\\mathrm{nm}$，此时膜内往返光程 $2nd = 2\\times1.38\\times99.6 \\approx 275\\,\\mathrm{nm} = \\frac{\\lambda}{2}$，反射光正好相消。若错用 $d = \\frac{\\lambda}{4} = 137.5\\,\\mathrm{nm}$，则 $2nd = 2\\times1.38\\times137.5 \\approx 379.5\\,\\mathrm{nm} \\ne 275\\,\\mathrm{nm}$，反射光不能相消，增透效果大打折扣。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 双缝干涉条纹间距与缝距成正比吗",
+        "claim": "由 $\\Delta x = \\frac{L}{d}\\lambda$ 可知，双缝间距 $d$ 越大，条纹间距 $\\Delta x$ 也越大。",
+        "flaw": "比例关系读反了。$\\Delta x = \\frac{L\\lambda}{d}$ 中 $d$ 在分母上，$\\Delta x$ 与 $d$ 成反比：缝距越大，两条相干光的波程差随位置变化越快，明暗条纹挤得越密。",
+        "example": "取 $L = 1.00\\,\\mathrm{m}$、$\\lambda = 600\\,\\mathrm{nm}$：$d = 0.20\\,\\mathrm{mm}$ 时 $\\Delta x = \\frac{1.00\\times600\\times10^{-9}}{0.20\\times10^{-3}} = 3.0\\,\\mathrm{mm}$；把 $d$ 加倍为 $0.40\\,\\mathrm{mm}$，$\\Delta x = 1.5\\,\\mathrm{mm}$，正好减半。反过来把波长从 $600\\,\\mathrm{nm}$ 换成 $400\\,\\mathrm{nm}$（紫光），$\\Delta x$ 从 $3.0\\,\\mathrm{mm}$ 变为 $2.0\\,\\mathrm{mm}$，也是同比例缩小——只有 $\\lambda$、$L$ 是与 $\\Delta x$ 成正比的。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 偏振现象能证明光是电磁波吗",
+        "claim": "光的偏振现象说明光能发生偏振，因此可以证明光是一种电磁波。",
+        "flaw": "把“横波”与“电磁波”画了等号。偏振只被横波独有，所以偏振现象只能说明光是横波；绳波这类机械横波穿过狭缝同样会偏振。要说明光是电磁波，需要电磁说的其他证据（如光速与电磁波的传播速度一致等），偏振本身做不到。",
+        "example": "用一根绳做横波，让它通过一条狭缝：缝的方向与振动方向一致时波顺利通过，把缝转过 $90^\\circ$ 后波几乎被挡住——这就是机械波的偏振现象。既然“机械横波也能偏振”，那么“能偏振”这件事就不能反过来作为“光是电磁波”的证据；它只区分横波与纵波（声波是纵波，不发生偏振）。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 光的干涉与薄膜题的四步",
+        "steps": [
+          "认器件定公式：双缝（两条缝劈同一束光）用 $\\Delta x = \\frac{L}{d}\\lambda$；单缝（一条缝自己衍射）用 $a\\sin\\theta = k\\lambda$；薄膜（上下两面的反射光）用光程差 $\\Delta s = 2nd$（含半波损失项）。",
+          "双缝题统一三步：写出 $\\lambda = \\frac{d\\,\\Delta x}{L}$；条纹条数与间隔数换算（第 1 条到第 $m$ 条是 $m-1$ 个间隔）；遇到“间距变大/变小”的定性问句，用 $\\Delta x$ 与 $\\lambda$、$L$ 成正比、与 $d$ 成反比直接判。",
+          "薄膜题先判半波损失：两个反射面都发生在光密介质表面（如空气-膜-玻璃且 $n_{膜}<n_{玻璃}$）时两个半波损失抵消，$\\Delta s = 2nd$；若一侧是光疏（如空气中的肥皂膜）只有一面有半波损失，则 $\\Delta s = 2nd + \\frac{\\lambda}{2}$，明暗条件相应调整。",
+          "增透膜问“最少多厚”时写 $2nd = \\frac{\\lambda}{2}$ 得 $d_{\\min} = \\frac{\\lambda}{4n}$；等厚条纹问“相邻同级条纹厚度差”答 $\\frac{\\lambda}{2}$；全部代入前把单位统一成国际单位制（$\\mathrm{m}$），最后用“可见光波长在 $400\\text{–}700\\,\\mathrm{nm}$”校核数量级。"
+        ],
+        "warning": "三个高频失分点：① 增透膜写成 $\\frac{\\lambda}{4}$（漏除 $n$）；② 测波长时把“第 1 到第 6 条”当成 6 个间隔（应是 5 个）；③ 干涉、衍射条纹特征混淆：干涉等间距、衍射中央最宽最亮。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由双缝测波长公式反解波长与增透膜厚度",
+        "prompt": "双缝干涉实验中 $d = 0.20\\,\\mathrm{mm}$，$L = 1.00\\,\\mathrm{m}$，屏上第 1 条到第 6 条亮纹中心相距 $12.5\\,\\mathrm{mm}$。求：(1) 该光的波长；(2) 换用 $\\lambda' = 600\\,\\mathrm{nm}$ 光后的条纹间距；(3) 用 $\\lambda'' = 550\\,\\mathrm{nm}$ 绿光镀增透膜（$n_{膜} = 1.38$，玻璃 $n = 1.50$）时的最小膜厚；(4) 整个装置浸入 $n = \\frac{4}{3}$ 的水中后条纹间距。",
+        "steps": [
+          "间隔数 $= 6 - 1 = 5$，故 $\\Delta x = \\frac{12.5}{5} = 2.5\\,\\mathrm{mm}$；$\\lambda = \\frac{d\\,\\Delta x}{L} = \\frac{0.20\\times10^{-3}\\times2.5\\times10^{-3}}{1.00} = 5.0\\times10^{-7}\\,\\mathrm{m} = 500\\,\\mathrm{nm}$。",
+          "$\\Delta x' = \\frac{L\\lambda'}{d} = \\frac{1.00\\times600\\times10^{-9}}{0.20\\times10^{-3}} = 3.0\\times10^{-3}\\,\\mathrm{m} = 3.0\\,\\mathrm{mm}$（波长变长，条纹变宽）。",
+          "$n_{空气} < n_{膜} < n_{玻璃}$，上下两表面反射的半波损失相互抵消，故相消条件为 $2n_{膜}d = \\frac{\\lambda''}{2}$，$d_{\\min} = \\frac{\\lambda''}{4n_{膜}} = \\frac{550\\times10^{-9}}{4\\times1.38} \\approx 9.96\\times10^{-8}\\,\\mathrm{m} \\approx 100\\,\\mathrm{nm}$。",
+          "介质中波长变为 $\\frac{\\lambda}{n}$，故 $\\Delta x'' = \\frac{\\Delta x}{n} = 2.5\\,\\mathrm{mm}\\times\\frac34 = 1.875\\,\\mathrm{mm}$。"
+        ],
+        "answer": "$\\lambda = 500\\,\\mathrm{nm}$；$\\Delta x' = 3.0\\,\\mathrm{mm}$；$d_{\\min} \\approx 100\\,\\mathrm{nm}$；$\\Delta x'' = 1.875\\,\\mathrm{mm}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-light-wave-adapted-01",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 双缝干涉求相邻亮纹间距",
+        "level": "L2",
+        "prompt": "在双缝干涉实验中，双缝间距 $d = 0.25\\,\\mathrm{mm}$，双缝到光屏的距离 $L = 0.80\\,\\mathrm{m}$，用波长 $\\lambda = 600\\,\\mathrm{nm}$ 的单色光照射双缝。则光屏上相邻两条亮纹中心之间的距离为",
+        "options": [
+          "$0.48\\,\\mathrm{mm}$",
+          "$0.96\\,\\mathrm{mm}$",
+          "$1.92\\,\\mathrm{mm}$",
+          "$3.84\\,\\mathrm{mm}$"
+        ],
+        "answer": [2],
+        "hint": "直接代 $\\Delta x = \\frac{L}{d}\\lambda$，注意把 $d$ 换成 $0.25\\times10^{-3}\\,\\mathrm{m}$、$\\lambda$ 换成 $600\\times10^{-9}\\,\\mathrm{m}$，再换算回 $\\mathrm{mm}$。",
+        "steps": [
+          "换成国际单位：$d = 2.5\\times10^{-4}\\,\\mathrm{m}$，$L = 0.80\\,\\mathrm{m}$，$\\lambda = 6.0\\times10^{-7}\\,\\mathrm{m}$。",
+          "$\\Delta x = \\frac{L\\lambda}{d} = \\frac{0.80\\times6.0\\times10^{-7}}{2.5\\times10^{-4}} = \\frac{4.8\\times10^{-7}}{2.5\\times10^{-4}} = 1.92\\times10^{-3}\\,\\mathrm{m} = 1.92\\,\\mathrm{mm}$。",
+          "校核：条纹间距与 $\\lambda$ 成正比，$600\\,\\mathrm{nm}$ 黄光在常见双缝装置上得到毫米量级的条纹间距，数量级合理；若 $d$ 减半为 $0.125\\,\\mathrm{mm}$，间距应加倍为 $3.84\\,\\mathrm{mm}$，与选项 D 一致，进一步说明 $1.92\\,\\mathrm{mm}$ 是正确值。"
+        ],
+        "conclusion": "选 C。选项 B（$0.96\\,\\mathrm{mm}$）是把“相邻亮纹与相邻暗纹的间距”$\\frac{\\Delta x}{2}$ 当成了相邻亮纹间距；选项 D（$3.84\\,\\mathrm{mm}$）是漏掉因子 2（把 $d$ 当成 $0.125\\,\\mathrm{mm}$、或把 $L$ 误取为 $1.60\\,\\mathrm{m}$）得到的；选项 A（$0.48\\,\\mathrm{mm}$）是把缝距误取为 $1.0\\,\\mathrm{mm}$ 的结果。"
+      }
+    ]
+  }
+]

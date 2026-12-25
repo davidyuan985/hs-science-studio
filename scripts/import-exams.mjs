@@ -13,10 +13,12 @@ import { execFileSync } from 'node:child_process'
 import { resolve } from 'node:path'
 
 const args = process.argv.slice(2)
+const subjectIdx = args.indexOf('--subject')
+const subject = subjectIdx >= 0 ? String(args[subjectIdx + 1] || 'math').toLowerCase() : 'math'
 const sinceIdx = args.indexOf('--since')
-const sinceYear = sinceIdx >= 0 ? Number(args[sinceIdx + 1]) || 2020 : 2020
+const sinceYear = sinceIdx >= 0 ? Number(args[sinceIdx + 1]) || (subject === 'physics' ? 2010 : 2020) : (subject === 'physics' ? 2010 : 2020)
 
-const SOURCES = [
+const MATH_SOURCES = [
   {
     name: 'GAOKAO-Bench Math I',
     url: 'https://raw.githubusercontent.com/OpenLMLab/GAOKAO-Bench/main/Data/Objective_Questions/2010-2022_Math_I_MCQs.json',
@@ -28,6 +30,16 @@ const SOURCES = [
     paperHint: 'Math II',
   },
 ]
+
+const PHYSICS_SOURCES = [
+  {
+    name: 'GAOKAO-Bench Physics',
+    url: 'https://raw.githubusercontent.com/OpenLMLab/GAOKAO-Bench/main/Data/Objective_Questions/2010-2022_Physics_MCQs.json',
+    paperHint: 'Physics',
+  },
+]
+
+const SOURCES = subject === 'physics' ? PHYSICS_SOURCES : MATH_SOURCES
 
 function fixOcr(text) {
   return String(text || '')
@@ -51,6 +63,22 @@ function classifyTopic(text) {
   return 'functions'
 }
 
+function classifyPhysics(text) {
+  const s = String(text)
+  if (/光电|能级|原子核|核反应|半衰期|衰变|裂变|聚变|氢原子|波粒二象|爱因斯坦|α|β|γ|德布罗意|光子/.test(s)) return 'phy-thermo-modern'
+  if (/分子|理想气体|热力学|内能|熵|压强|等温|等压|等容|布朗运动/.test(s)) return 'phy-thermo-modern'
+  if (/感应|磁通|法拉第|楞次|变压器|交流电|交变电流|自感|涡流|电动势.*磁/.test(s)) return 'phy-magnetic'
+  if (/磁场|洛伦兹|安培力|磁感应强度|回旋加速|速度选择|质谱仪/.test(s)) return 'phy-magnetic'
+  if (/电场|电势|电容|电阻|电源|电路|电流表|电压表|伏安|欧姆|电动势|电功/.test(s)) return 'phy-electric'
+  if (/机械波|简谐|振动|单摆|折射|全反射|干涉|衍射|光波|频率.*波|波长/.test(s)) return 'phy-waves'
+  if (/动量|冲量|碰撞|反冲|动能定理|机械能|功率|机车|做功|弹性势能|重力势能/.test(s)) return 'phy-conservation'
+  if (/卫星|万有引力|开普勒|宇宙速度|轨道|圆周|向心力|平抛|抛体|角速度|周期.*转/.test(s)) return 'phy-curvilinear'
+  if (/摩擦|弹力|弹簧|牛顿|平衡|斜面|轻绳|轻杆|超重|失重|加速度.*力|力.*加速度/.test(s)) return 'phy-dynamics'
+  return 'phy-kinematics'
+}
+
+const FIG_RE = /如图|图甲|图乙|图所示|下图|图中/
+
 function parseQuestion(raw) {
   const text = fixOcr(raw)
   const lines = text.split('\n').map(l => l.trim()).filter(Boolean)
@@ -59,14 +87,23 @@ function parseQuestion(raw) {
   const prompt = lines.slice(0, optStart).join(' ').replace(/^\d+[.、．]\s*/, '').trim()
   const opts = []
   const letters = ['A', 'B', 'C', 'D']
-  let current = -1
-  for (const line of lines.slice(optStart)) {
-    const m = line.match(/^([ABCD])[.、．]\s*(.*)$/)
-    if (m) {
-      current = letters.indexOf(m[1])
-      opts[current] = m[2].trim()
-    } else if (current >= 0) {
-      opts[current] = (opts[current] + ' ' + line).trim()
+  const optBlock = lines.slice(optStart).join('\n')
+  if (!/^B[.、．]/m.test(optBlock) && /B[.、．]/.test(optBlock)) {
+    const parts = optBlock.split(/(?=[ABCD][.、．]\s*)/).map(p => p.trim()).filter(Boolean)
+    for (const part of parts) {
+      const m = part.match(/^([ABCD])[.、．]\s*(.*)$/s)
+      if (m) opts[letters.indexOf(m[1])] = m[2].replace(/\s+/g, ' ').trim()
+    }
+  } else {
+    let current = -1
+    for (const line of lines.slice(optStart)) {
+      const m = line.match(/^([ABCD])[.、．]\s*(.*)$/)
+      if (m) {
+        current = letters.indexOf(m[1])
+        opts[current] = m[2].trim()
+      } else if (current >= 0) {
+        opts[current] = (opts[current] + ' ' + line).trim()
+      }
     }
   }
   if (opts.length !== 4 || opts.some(o => !o)) return null
@@ -111,10 +148,18 @@ async function main() {
         stats.skipped++
         continue
       }
-      const topic = classifyTopic(parsed.prompt)
+      if (subject === 'physics' && (FIG_RE.test(parsed.prompt) || parsed.options.some(o => FIG_RE.test(o)))) {
+        stats.skipped++
+        continue
+      }
+      const topic = subject === 'physics'
+        ? classifyPhysics(parsed.prompt + ' ' + parsed.options.join(' '))
+        : classifyTopic(parsed.prompt)
       const region = String(row.category || src.paperHint).replace(/[（）()]/g, '').trim() || src.paperHint
       const analysis = fixOcr(row.analysis || '')
-      const id = `gkb-${src.paperHint.toLowerCase().replace(/\s+/g, '')}-${year}-${row.index}`
+      const id = subject === 'physics'
+        ? `gkb-physics-${year}-${row.index}`
+        : `gkb-${src.paperHint.toLowerCase().replace(/\s+/g, '')}-${year}-${row.index}`
       items.push({
         id,
         year,
@@ -138,7 +183,8 @@ async function main() {
 
   const outDir = resolve('content/exams')
   await mkdir(outDir, { recursive: true })
-  const outFile = resolve(outDir, 'gaokao-bench.json')
+  const outName = subject === 'physics' ? 'gaokao-bench-physics.json' : 'gaokao-bench.json'
+  const outFile = resolve(outDir, outName)
   const payload = {
     source: 'OpenLMLab/GAOKAO-Bench',
     sinceYear,

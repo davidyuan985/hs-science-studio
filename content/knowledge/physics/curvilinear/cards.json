@@ -1,0 +1,980 @@
+[
+  {
+    "id": "physics-phy-curve-cond",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-curve-cond",
+    "title": "曲线运动的条件 · 合力指向凹侧与运动的合成分解",
+    "chapter": "必修第二册 第5章 曲线运动与运动的合成",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\vec{v}\\ \\text{沿轨迹切线方向}",
+      "F_{\\text{合}}\\ \\text{与}\\ \\vec{v}\\ \\text{不共线} \\Rightarrow \\text{轨迹向合力一侧（凹侧）弯曲}",
+      "t_{\\min} = \\frac{d}{v_{\\text{船}}}\\quad(\\text{船头垂直河岸})",
+      "v_{\\text{船}} > v_{\\text{水}}:\\ s_{\\min} = d,\\ \\cos\\theta = \\frac{v_{\\text{水}}}{v_{\\text{船}}}",
+      "v_{\\text{船}} < v_{\\text{水}}:\\ s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}}",
+      "v_A\\cos\\theta_A = v_B\\cos\\theta_B\\quad(\\text{沿绳/杆方向速度分量相等})"
+    ],
+    "intuition": "把合力想成一只一直朝某侧拽你的手：你原本沿切线往前跑，被拽向那一侧，轨迹就只能往那一侧弯——所以合力永远待在轨迹的凹侧。合力里沿速度方向的那一份只管加减速，垂直速度方向的那一份只管拐弯。小船渡河与绳拉物体，都是同一件事：把速度按需要分解，再去比大小。",
+    "boundaries": [
+      "曲线运动的判据是“合力与速度不共线”，不是“合力在变”或“加速度在变”：平抛是匀变速曲线运动，合力恒定。",
+      "“合力指向凹侧”只说明合力在凹侧，并不等于合力垂直于速度；夹角小于 90° 加速，大于 90° 减速，恰好 90° 才只改变方向。",
+      "小船渡河的两个“最短”不可能同时取到：最短时间要求船头垂直河岸，最短位移要求合速度垂直河岸，只有 $v_{\\text{水}} = 0$ 时才一致。",
+      "关联速度“沿绳方向分量相等”只在绳（杆）不可伸长且绷紧时成立；角度取的是速度方向与绳（杆）的夹角，不是与河岸或竖直方向的夹角。",
+      "曲线运动的轨迹弯曲方向始终指向合力一侧，但合力可以不指向圆心、大小也可以变化——只有匀速圆周运动的合力才恒定指向圆心。"
+    ],
+    "commonMistakes": [
+      "把曲线运动一律当成“合力垂直于速度”：只有匀速圆周运动才如此，一般曲线运动合力与速度既不共线也不垂直。",
+      "小船渡河直接写 $t = \\frac{d}{v_{\\text{水}}}$，或者在 $v_{\\text{水}} > v_{\\text{船}}$ 时仍答“最短位移等于河宽 $d$”。",
+      "关联速度用 $v_{\\text{物}} = v_{\\text{车}}$（漏掉投影因子 $\\cos\\theta$），或把 $\\cos\\theta$ 写成 $\\sin\\theta$。",
+      "认为曲线运动的加速度方向一定变化；又或者认为曲线运动一定是变加速运动。"
+    ],
+    "prerequisites": [],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "小船在宽 $d = 60\\ \\mathrm{m}$ 的河中渡河，船在静水中的速度 $v_{\\text{船}} = 5\\ \\mathrm{m/s}$，水流速度 $v_{\\text{水}} = 3\\ \\mathrm{m/s}$。求：(1) 渡河的最短时间及此时的合位移；(2) 渡河的最短位移、此时船头与上游河岸的夹角以及渡河时间。",
+      "steps": [
+        "最短时间：让船头垂直河岸，渡河方向的分速度最大，$t_{\\min} = \\frac{d}{v_{\\text{船}}} = \\frac{60}{5} = 12\\ \\mathrm{s}$，与水速无关。此时沿河漂出 $x = v_{\\text{水}}t_{\\min} = 3\\times12 = 36\\ \\mathrm{m}$，合位移 $s = \\sqrt{60^{2}+36^{2}} = \\sqrt{4896}\\approx70\\ \\mathrm{m}$。",
+        "最短位移：先比大小，$v_{\\text{船}} = 5 > v_{\\text{水}} = 3$，合速度可以与河岸垂直，能垂直到达正对岸，$s_{\\min} = d = 60\\ \\mathrm{m}$。",
+        "此时合速度垂直河岸，$v_{\\text{合}} = \\sqrt{v_{\\text{船}}^{2}-v_{\\text{水}}^{2}} = \\sqrt{25-9} = 4\\ \\mathrm{m/s}$，渡河时间 $t = \\frac{60}{4} = 15\\ \\mathrm{s}$。要抵消水流，船速沿河分量满足 $v_{\\text{船}}\\cos\\theta = v_{\\text{水}}$，得 $\\cos\\theta = \\frac{3}{5}$，船头与上游河岸成 $53^{\\circ}$。"
+      ],
+      "answer": "(1) $t_{\\min} = 12\\ \\mathrm{s}$，合位移约 $70\\ \\mathrm{m}$；(2) $s_{\\min} = 60\\ \\mathrm{m}$，船头与上游河岸成 $53^{\\circ}$，$t = 15\\ \\mathrm{s}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 曲线运动、速度方向与合力方向",
+        "body": "轨迹是曲线的运动叫曲线运动。做曲线运动的物体，速度方向沿轨迹的切线方向，每时每刻都在改变，所以曲线运动一定是变速运动。切线方向决定“往哪走”，合力方向决定“往哪拐”：只要合力与速度不共线，物体就做曲线运动，轨迹向合力所指的那一侧（凹侧）弯曲。曲线运动中，位移、速度、加速度都可以按平行四边形定则分解与合成。",
+        "formulas": [
+          "\\vec{v}\\ \\text{沿轨迹切线方向}",
+          "F_{\\text{合}}\\ \\text{与}\\ \\vec{v}\\ \\text{不共线} \\Rightarrow \\text{曲线运动}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 曲线运动的条件与运动的合成分解",
+        "condition": "物体所受合力为 $F_{\\text{合}}$，速度为 $\\vec{v}$，合力可以恒定也可以变化。",
+        "conclusion": "$F_{\\text{合}}$ 与 $\\vec{v}$ 不共线时物体做曲线运动，轨迹弯向 $F_{\\text{合}}$ 一侧（凹侧）；合力与速度夹角小于 $90^{\\circ}$ 时速率增大，大于 $90^{\\circ}$ 时速率减小，等于 $90^{\\circ}$ 时只改变方向。合运动与分运动满足独立性（各分运动互不影响）、等时性（同时开始、同时结束）与等效性，位移、速度、加速度都用平行四边形定则合成与分解。",
+        "proof": "把合力沿速度方向和垂直速度方向分解：$F_{\\parallel}$ 只改变速度大小，$F_{\\perp}$ 只改变速度方向。$F_{\\perp}\\neq0$ 时速度方向在变，轨迹必然弯曲；速度方向朝哪一侧偏，轨迹就弯向哪一侧，即弯向合力所在的凹侧。至于加速减速：由 $F_{\\parallel} = ma_{\\parallel}$ 与“$a_{\\parallel}$ 与 $v$ 同号则加速、异号则减速”立即得到夹角判据：$F$ 与 $v$ 夹角小于 $90^{\\circ}$ 时 $F_{\\parallel} > 0$（加速）。",
+        "formulas": [
+          "F_{\\perp} \\neq 0 \\Rightarrow \\text{轨迹弯曲，弯向合力一侧}",
+          "\\vec{v} = \\vec{v}_1 + \\vec{v}_2,\\qquad \\vec{s} = \\vec{s}_1 + \\vec{s}_2"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 小船渡河的两个“最短”与临界",
+        "condition": "河宽 $d$，船在静水中的速度 $v_{\\text{船}}$，水流速度 $v_{\\text{水}}$，船头方向可以任意调节。",
+        "conclusion": "最短时间：船头垂直河岸，$t_{\\min} = \\frac{d}{v_{\\text{船}}}$，与水速无关，但会沿河漂出 $x = v_{\\text{水}}t_{\\min}$。最短位移分两种情形：若 $v_{\\text{船}} > v_{\\text{水}}$，可以让合速度垂直河岸，$s_{\\min} = d$，此时 $\\cos\\theta = \\frac{v_{\\text{水}}}{v_{\\text{船}}}$（$\\theta$ 为船头与上游河岸的夹角），$t = \\frac{d}{\\sqrt{v_{\\text{船}}^{2}-v_{\\text{水}}^{2}}}$；若 $v_{\\text{船}} < v_{\\text{水}}$，无法垂直到达正对岸，取 $\\vec{v}_{\\text{船}} \\perp \\vec{v}_{\\text{合}}$ 的临界姿态，此时 $\\sin\\alpha = \\frac{v_{\\text{船}}}{v_{\\text{水}}}$（$\\alpha$ 为合速度与河岸的夹角），$s_{\\min} = \\frac{d}{\\sin\\alpha} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}}$。",
+        "proof": "把船速分解为沿河与垂直河岸两个分量，渡河时间只由垂直河岸的分量决定：$t = \\frac{d}{v_{\\text{船}}\\sin\\beta}$（$\\beta$ 为船头与河岸的夹角），因 $\\sin\\beta\\le1$，故 $\\beta = 90^{\\circ}$ 时 $t$ 最小，$t_{\\min} = \\frac{d}{v_{\\text{船}}}$。位移 $s = \\frac{d}{\\sin\\alpha}$，要 $s$ 最小就要合速度与河岸的夹角 $\\alpha$ 最大。在速度空间里，$\\vec{v}_{\\text{合}} = \\vec{v}_{\\text{水}}+\\vec{v}_{\\text{船}}$ 的终点落在一个以水速矢量末端为圆心、半径为 $v_{\\text{船}}$ 的圆上：当 $v_{\\text{船}} > v_{\\text{水}}$ 时原点在圆内，合速度可以与河岸垂直，$\\alpha = 90^{\\circ}$，$s_{\\min} = d$；当 $v_{\\text{船}} < v_{\\text{水}}$ 时原点在圆外，从原点向圆作切线，切点给出 $\\alpha$ 的最大值，此时 $v_{\\text{船}} \\perp v_{\\text{合}}$（半径垂直于切线），$\\sin\\alpha = \\frac{v_{\\text{船}}}{v_{\\text{水}}}$，$s_{\\min} = \\frac{d}{\\sin\\alpha} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}}$。",
+        "formulas": [
+          "t_{\\min} = \\frac{d}{v_{\\text{船}}}",
+          "v_{\\text{船}} > v_{\\text{水}}:\\ s_{\\min} = d,\\ t = \\frac{d}{\\sqrt{v_{\\text{船}}^{2}-v_{\\text{水}}^{2}}}",
+          "v_{\\text{船}} < v_{\\text{水}}:\\ s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}},\\ \\sin\\alpha = \\frac{v_{\\text{船}}}{v_{\\text{水}}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 关联速度：沿绳（杆）方向分量相等",
+        "condition": "两个物体 A、B 用不可伸长的轻绳（或轻杆）相连，某时刻绳（杆）与 A、B 各自速度方向的夹角分别为 $\\theta_A$、$\\theta_B$。",
+        "conclusion": "绳（杆）长度不变，所以两端沿绳（杆）方向的速度分量大小相等：$v_A\\cos\\theta_A = v_B\\cos\\theta_B$。最常见的情形是汽车通过定滑轮拉绳提升重物：$v_{\\text{物}} = v_{\\text{车}}\\cos\\theta$，$\\theta$ 为车速方向与绳的夹角。汽车匀速而 $\\theta$ 在变时，重物做变速运动（$\\theta$ 减小则重物加速上升）。",
+        "proof": "绳长不变意味着两端之间绳长的变化率为零。把 $v_A$、$v_B$ 各自沿绳（杆）和垂直绳（杆）分解：垂直分量只让绳（杆）绕另一端转动，不改变长度；沿绳分量使绳长伸缩，长度不变要求两端沿绳的伸缩速率大小相等，故 $v_A\\cos\\theta_A = v_B\\cos\\theta_B$。滑轮提重物的例子中重物在绳端、运动方向沿绳，$\\theta_{\\text{物}} = 0$，代入即得 $v_{\\text{车}}\\cos\\theta = v_{\\text{物}}$。",
+        "formulas": [
+          "v_A\\cos\\theta_A = v_B\\cos\\theta_B",
+          "v_{\\text{物}} = v_{\\text{车}}\\cos\\theta"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 最短时间与最短位移不会同时达到",
+        "claim": "小船渡河时，最短时间和最短位移一定在同一种船头姿态下同时达到。",
+        "flaw": "两个“最短”由不同的约束决定：最短时间要求船头垂直河岸（让渡河分速度最大），最短位移要求合速度垂直河岸（只要 $v_{\\text{水}}\\neq0$，船头就必须向上游倾斜）。只有 $v_{\\text{水}} = 0$ 时两者才重合。",
+        "example": "$d = 100\\ \\mathrm{m}$，$v_{\\text{船}} = 4\\ \\mathrm{m/s}$，$v_{\\text{水}} = 3\\ \\mathrm{m/s}$：最短时间 $t_{\\min} = \\frac{100}{4} = 25\\ \\mathrm{s}$，此时沿河漂出 $75\\ \\mathrm{m}$，合位移 $\\sqrt{100^{2}+75^{2}} = 125\\ \\mathrm{m}$；最短位移则为 $s_{\\min} = 100\\ \\mathrm{m}$，此时合速度 $\\sqrt{16-9} = \\sqrt{7}\\approx2.65\\ \\mathrm{m/s}$，$t = \\frac{100}{2.65}\\approx37.8\\ \\mathrm{s} > 25\\ \\mathrm{s}$。两种姿态明显不同。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 汽车匀速不等于重物匀速",
+        "claim": "汽车以恒定速度行驶、通过定滑轮用绳提升重物时，重物也做匀速运动。",
+        "flaw": "关联速度是 $v_{\\text{物}} = v_{\\text{车}}\\cos\\theta$，而 $\\theta$ 随时间变化（汽车靠近滑轮时 $\\theta$ 变小、$\\cos\\theta$ 变大）。即使 $v_{\\text{车}}$ 不变，$v_{\\text{物}}$ 仍在增大，重物做加速运动。错因是把车速直接当成绳的收短速度，漏了沿绳投影。",
+        "example": "$v_{\\text{车}} = 4\\ \\mathrm{m/s}$ 匀速前进：$\\theta = 60^{\\circ}$ 时 $v_{\\text{物}} = 4\\cos60^{\\circ} = 2\\ \\mathrm{m/s}$；$\\theta = 37^{\\circ}$ 时 $v_{\\text{物}} = 4\\cos37^{\\circ} = 3.2\\ \\mathrm{m/s}$。速度从 $2\\ \\mathrm{m/s}$ 变到 $3.2\\ \\mathrm{m/s}$，显然不是匀速。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 曲线运动与运动分解三步",
+        "steps": [
+          "判方向：把合力（或加速度）画出来与速度比较——不共线则做曲线运动，轨迹向合力那一侧弯（凹侧）；夹角小于 $90^{\\circ}$ 加速、大于 $90^{\\circ}$ 减速。",
+          "摆分解：小船渡河分解成“船相对水的运动 + 水的运动”；绳（杆）连接的问题把两端速度沿绳与垂直绳分解，再用平行四边形定则合成。",
+          "对临界：最短时间让船头垂直河岸（$t = \\frac{d}{v_{\\text{船}}}$）；最短位移先比 $v_{\\text{船}}$ 与 $v_{\\text{水}}$——大则 $s_{\\min} = d$，小则 $s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}}$；关联速度列 $v_A\\cos\\theta_A = v_B\\cos\\theta_B$。"
+        ],
+        "warning": "角度最容易取错：$v_{\\text{物}} = v_{\\text{车}}\\cos\\theta$ 里的 $\\theta$ 是车速方向与绳的夹角；小船渡河的 $\\cos\\theta = \\frac{v_{\\text{水}}}{v_{\\text{船}}}$ 里的 $\\theta$ 是船头与上游河岸的夹角；$s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}}$ 里的 $\\alpha$ 是合速度与河岸的夹角。三个角含义完全不同，代错就会算反。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 滑轮拉绳的关联速度",
+        "prompt": "汽车通过定滑轮用不可伸长的轻绳提升重物，汽车在水平地面上以 $v = 4\\ \\mathrm{m/s}$ 匀速行驶。(1) 当绳与车速方向成 $\\theta_1 = 60^{\\circ}$ 时，重物上升的速度多大？(2) 当 $\\theta$ 减小到 $37^{\\circ}$ 时，重物上升的速度多大？重物是否做匀速运动？",
+        "steps": [
+          "把车速 $v$ 沿绳和垂直绳分解，沿绳的分量等于绳的收短速率，也就是重物上升的速度：$v_{\\text{物}} = v\\cos\\theta$。",
+          "(1) $\\theta_1 = 60^{\\circ}$：$v_{\\text{物}} = 4\\times\\cos60^{\\circ} = 4\\times0.5 = 2\\ \\mathrm{m/s}$。",
+          "(2) $\\theta = 37^{\\circ}$：$v_{\\text{物}} = 4\\times\\cos37^{\\circ} = 4\\times0.8 = 3.2\\ \\mathrm{m/s}$。",
+          "汽车靠近滑轮时 $\\theta$ 不断减小、$\\cos\\theta$ 不断增大，所以 $v_{\\text{物}}$ 不断增大，重物做加速上升运动（汽车匀速，重物不匀速）。"
+        ],
+        "answer": "(1) $2\\ \\mathrm{m/s}$；(2) $3.2\\ \\mathrm{m/s}$；重物做加速上升运动，不是匀速运动",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-curve-cond-adapted-boat",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 小船渡河的最短位移临界",
+        "level": "L3",
+        "prompt": "小船在静水中的速度 $v_{\\text{船}} = 4\\ \\mathrm{m/s}$，河水速度 $v_{\\text{水}} = 5\\ \\mathrm{m/s}$，河宽 $d = 60\\ \\mathrm{m}$。小船渡河的最短位移和对应的渡河时间分别是",
+        "options": [
+          "$60\\ \\mathrm{m}$，$15\\ \\mathrm{s}$",
+          "$75\\ \\mathrm{m}$，$25\\ \\mathrm{s}$",
+          "$75\\ \\mathrm{m}$，$12\\ \\mathrm{s}$",
+          "$100\\ \\mathrm{m}$，$25\\ \\mathrm{s}$"
+        ],
+        "answer": [1],
+        "hint": "先比较船速与水速：船速小于水速时不可能垂直到达正对岸，最短位移要大于河宽，此时取船速与合速度垂直的临界姿态。",
+        "steps": [
+          "先比大小：$v_{\\text{船}} = 4\\ \\mathrm{m/s} < v_{\\text{水}} = 5\\ \\mathrm{m/s}$，船速不够大，合速度无法与河岸垂直，最短位移一定大于河宽 $d = 60\\ \\mathrm{m}$。",
+          "临界姿态：取 $\\vec{v}_{\\text{船}} \\perp \\vec{v}_{\\text{合}}$（船头斜指向上游）。此时合速度与河岸夹角 $\\alpha$ 满足 $\\sin\\alpha = \\frac{v_{\\text{船}}}{v_{\\text{水}}} = \\frac{4}{5} = 0.8$，即 $\\alpha = 53^{\\circ}$。",
+          "$s_{\\min} = \\frac{d}{\\sin\\alpha} = \\frac{60}{0.8} = 75\\ \\mathrm{m}$；合速度大小 $v_{\\text{合}} = \\sqrt{v_{\\text{水}}^{2}-v_{\\text{船}}^{2}} = \\sqrt{25-16} = 3\\ \\mathrm{m/s}$，渡河时间 $t = \\frac{s_{\\min}}{v_{\\text{合}}} = \\frac{75}{3} = 25\\ \\mathrm{s}$。",
+          "换路验算：船头与上游河岸成 $37^{\\circ}$，垂直河岸分量 $v_y = 4\\sin37^{\\circ} = 2.4\\ \\mathrm{m/s}$，渡河时间 $t = \\frac{60}{2.4} = 25\\ \\mathrm{s}$，与上面一致；沿河分量 $5 - 4\\cos37^{\\circ} = 5-3.2 = 1.8\\ \\mathrm{m/s}$，沿河位移 $1.8\\times25 = 45\\ \\mathrm{m}$，合位移 $\\sqrt{60^{2}+45^{2}} = 75\\ \\mathrm{m}$ ✓。"
+        ],
+        "conclusion": "选 B。$v_{\\text{船}} < v_{\\text{水}}$ 时最短位移是 $s_{\\min} = \\frac{d\\,v_{\\text{水}}}{v_{\\text{船}}} = \\frac{60\\times5}{4} = 75\\ \\mathrm{m}$，且 $t = \\frac{s_{\\min}}{\\sqrt{v_{\\text{水}}^{2}-v_{\\text{船}}^{2}}} = \\frac{75}{3} = 25\\ \\mathrm{s}$。选项 A 把最短位移错当成河宽（它的 $15\\ \\mathrm{s}$ 其实是最短时间 $\\frac{60}{4}$）；选项 C 的 $12\\ \\mathrm{s}$ 是误用 $\\frac{d}{v_{\\text{水}}} = \\frac{60}{5}$；选项 D 的 $100\\ \\mathrm{m}$ 是把临界角错算成 $37^{\\circ}$（$\\sin37^{\\circ} = 0.6$）后 $\\frac{60}{0.6} = 100$，而正确临界角满足 $\\sin\\alpha = 0.8$。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-projectile",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-projectile",
+    "title": "平抛运动 · 偏转角的两倍关系与斜面落点",
+    "chapter": "必修第二册 第5章 平抛运动",
+    "stage": 1,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "x = v_0 t,\\qquad y = \\frac{1}{2}gt^{2}",
+      "v_x = v_0,\\qquad v_y = gt,\\qquad v = \\sqrt{v_0^{2}+g^{2}t^{2}}",
+      "\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{gt}{v_0}\\quad(\\alpha\\ \\text{为速度偏转角})",
+      "\\tan\\theta = \\frac{y}{x} = \\frac{gt}{2v_0}\\quad(\\theta\\ \\text{为位移偏转角})",
+      "\\tan\\alpha = 2\\tan\\theta",
+      "t = \\sqrt{\\frac{2h}{g}},\\qquad x = v_0\\sqrt{\\frac{2h}{g}}",
+      "\\text{斜面平抛}:\\ \\tan\\theta = \\frac{gt}{2v_0}\\Rightarrow t = \\frac{2v_0\\tan\\theta}{g}"
+    ],
+    "intuition": "平抛就是“水平匀速 + 竖直自由落体”两条独立运动的叠加，时间是它们之间唯一的桥。竖直方向越落越快，所以速度方向总比位移方向“提前”：位移是速度对时间的平均，于是速度偏角的正切恰好是位移偏角正切的两倍。速度反向延长线交在水平位移的中点，正是这个“平均”的几何影子。",
+    "boundaries": [
+      "平抛的前提是初速度水平、只受重力；斜抛要分解初速度，有空气阻力或初速度不水平时这些公式都不适用。",
+      "$\\tan\\alpha = 2\\tan\\theta$ 只在同一时刻的两个角之间成立，也不是 $\\alpha = 2\\theta$（角度本身不成二倍关系）。",
+      "速度反向延长线过的是水平位移的中点 $\\left(\\frac{x}{2}, 0\\right)$，不是竖直位移的中点，也不是整段位移的中点。",
+      "普通平抛的飞行时间只由高度决定 $t = \\sqrt{\\frac{2h}{g}}$；但斜面平抛中落点高度随初速度改变，此时时间由 $\\tan\\theta = \\frac{y}{x}$ 决定的 $t = \\frac{2v_0\\tan\\theta}{g}$ 与 $v_0$ 成正比。",
+      "斜面平抛中落点处速度偏角大于斜面倾角，速度方向平行于斜面的时刻是离斜面最远的时刻（即 $\\frac{t}{2}$），不是落在斜面的时刻。"
+    ],
+    "commonMistakes": [
+      "把 $\\tan\\alpha = 2\\tan\\theta$ 记成 $\\alpha = 2\\theta$。",
+      "斜面平抛直接用 $t = \\sqrt{\\frac{2h}{g}}$ 而不用“位移偏角等于斜面倾角”这个约束。",
+      "求斜面平抛时间后忘了校核落点是否还在斜面上（斜面长度不够时会落在别处）。",
+      "用位移算时间、用速度算位移，两套公式混搭导致量纲都对但结果错。"
+    ],
+    "prerequisites": ["phy-curve-cond"],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "从倾角 $\\theta = 37^{\\circ}$ 的足够长斜面顶端，将一小球以 $v_0 = 4\\ \\mathrm{m/s}$ 沿水平方向抛出，小球落在斜面上。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 飞行时间；(2) 落点到抛出点的距离；(3) 落到斜面时速度方向与水平方向夹角 $\\alpha$ 的正切值。",
+      "steps": [
+        "落点在斜面上 ⇒ 位移偏角等于斜面倾角：$\\tan\\theta = \\frac{y}{x} = \\frac{\\frac{1}{2}gt^{2}}{v_0t} = \\frac{gt}{2v_0}$。代入 $0.75 = \\frac{10t}{2\\times4}$ 得 $t = 0.6\\ \\mathrm{s}$。",
+        "水平位移 $x = v_0t = 4\\times0.6 = 2.4\\ \\mathrm{m}$，竖直位移 $y = \\frac{1}{2}gt^{2} = \\frac{1}{2}\\times10\\times0.36 = 1.8\\ \\mathrm{m}$。自检：$\\frac{y}{x} = \\frac{1.8}{2.4} = 0.75 = \\tan37^{\\circ}$ ✓。落点距离 $s = \\sqrt{x^{2}+y^{2}} = \\sqrt{2.4^{2}+1.8^{2}} = 3.0\\ \\mathrm{m}$（$2.4:1.8:3.0 = 4:3:5$）。",
+        "落地时 $v_y = gt = 6\\ \\mathrm{m/s}$，$v_x = v_0 = 4\\ \\mathrm{m/s}$，$\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{6}{4} = 1.5$。用二级结论校核：$2\\tan\\theta = 2\\times0.75 = 1.5$ ✓，$\\alpha\\approx56.3^{\\circ}$。"
+      ],
+      "answer": "(1) $0.6\\ \\mathrm{s}$；(2) $3.0\\ \\mathrm{m}$；(3) $\\tan\\alpha = 1.5$（$\\alpha\\approx56.3^{\\circ}$）"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 平抛运动的两个分运动",
+        "body": "将物体以水平方向的初速度 $v_0$ 抛出、物体只在重力作用下的运动叫平抛运动。它的两个分运动互不影响：水平方向做速度为 $v_0$ 的匀速直线运动，竖直方向做初速度为零的自由落体运动，合运动的轨迹是一条抛物线。速度偏转角 $\\alpha$ 是合速度与水平方向的夹角，位移偏转角 $\\theta$ 是合位移与水平方向的夹角，两者都由同一时刻的 $t$ 决定。",
+        "formulas": [
+          "x = v_0t,\\qquad y = \\frac{1}{2}gt^{2}",
+          "\\tan\\alpha = \\frac{gt}{v_0},\\qquad \\tan\\theta = \\frac{gt}{2v_0}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 分运动的独立性与轨迹方程",
+        "condition": "初速度水平、大小为 $v_0$，只受重力（$g$ 恒定），以抛出点为原点、$x$ 轴沿初速度方向、$y$ 轴竖直向下。",
+        "conclusion": "任意时刻 $t$：$x = v_0t$，$y = \\frac{1}{2}gt^{2}$，$v_x = v_0$，$v_y = gt$，$v = \\sqrt{v_0^{2}+g^{2}t^{2}}$；消去 $t$ 得轨迹方程 $y = \\frac{g}{2v_0^{2}}x^{2}$，是顶点在抛出点、开口向下的抛物线；水平方向与竖直方向互不影响，而时间 $t$ 是两者共同的量。",
+        "proof": "由牛顿第二定律，水平方向不受力：$a_x = 0$，故 $v_x = v_0$、$x = v_0t$；竖直方向只受重力：$a_y = g$，故 $v_y = gt$、$y = \\frac{1}{2}gt^{2}$。两方向运动各自独立，属于分运动的独立性；同一物体在同一时间完成两个分运动，属于等时性。从 $x = v_0t$ 解出 $t = \\frac{x}{v_0}$ 代入 $y = \\frac{1}{2}gt^{2}$，得 $y = \\frac{gx^{2}}{2v_0^{2}}$，即轨迹为抛物线。",
+        "formulas": [
+          "x = v_0t,\\quad y = \\frac{1}{2}gt^{2},\\quad y = \\frac{g}{2v_0^{2}}x^{2}",
+          "v = \\sqrt{v_0^{2}+g^{2}t^{2}}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 两倍正切关系与速度反向延长线过水平位移中点",
+        "condition": "平抛运动进行到某时刻 $t$，速度偏转角为 $\\alpha$、位移偏转角为 $\\theta$，水平位移为 $x$。",
+        "conclusion": "$\\tan\\alpha = 2\\tan\\theta$；且该时刻速度方向的反向延长线与水平轴交于水平位移的中点 $\\left(\\frac{x}{2}, 0\\right)$。推论：$\\alpha$ 恒大于 $\\theta$，且题给速度方向相当于给出了 $\\frac{y}{x}$ 的一半，能直接反推位移偏角。",
+        "proof": "偏角：$\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{gt}{v_0}$，$\\tan\\theta = \\frac{y}{x} = \\frac{\\frac{1}{2}gt^{2}}{v_0t} = \\frac{gt}{2v_0}$，两式相除即 $\\frac{\\tan\\alpha}{\\tan\\theta} = 2$，得 $\\tan\\alpha = 2\\tan\\theta$。再看反向延长线：速度方向所在直线过 $(x, y)$，斜率 $k = \\tan\\alpha = \\frac{gt}{v_0}$，令 $y' = 0$ 得交点横坐标 $x' = x - \\frac{y}{k} = v_0t - \\frac{\\frac{1}{2}gt^{2}}{gt/v_0} = v_0t - \\frac{v_0t}{2} = \\frac{v_0t}{2} = \\frac{x}{2}$，正是水平位移的中点。",
+        "formulas": [
+          "\\tan\\alpha = 2\\tan\\theta",
+          "\\text{反向延长线过}\\ \\left(\\frac{x}{2}, 0\\right)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 斜面平抛：时间与初速度成正比，偏角不随初速度变",
+        "condition": "从倾角为 $\\theta$ 的足够长斜面顶端以水平初速度 $v_0$ 抛出小球，小球落在斜面上。",
+        "conclusion": "(1) 落点在斜面上 ⇒ 位移偏角等于斜面倾角：$\\tan\\theta = \\frac{gt}{2v_0}$，所以 $t = \\frac{2v_0\\tan\\theta}{g}$，与 $v_0$ 成正比、与 $g$ 成反比。(2) 落到斜面时 $\\tan\\alpha = 2\\tan\\theta$，与 $v_0$ 无关（同一斜面上这个夹角恒定）。(3) 速度方向平行于斜面的时刻是 $t' = \\frac{v_0\\tan\\theta}{g} = \\frac{t}{2}$，此刻离斜面最远，最远距离 $d_{\\max} = \\frac{(v_0\\sin\\theta)^{2}}{2g\\cos\\theta}$。",
+        "proof": "(1) 落点在斜面上，位移偏角即斜面倾角，代入 $\\tan\\theta = \\frac{y}{x} = \\frac{gt}{2v_0}$ 解得 $t = \\frac{2v_0\\tan\\theta}{g}$；再由 $\\tan\\alpha = 2\\tan\\theta$ 得 (2)，式中不含 $v_0$。(3) 改到“沿斜面 $x'$、垂直斜面 $y'$”的正交坐标系：初速度的垂直斜面分量为 $v_0\\sin\\theta$，重力加速度的垂直斜面分量为 $g\\cos\\theta$。垂直斜面方向是匀减速，当该方向速度减为零（即速度方向平行斜面）时离斜面最远，$t' = \\frac{v_0\\sin\\theta}{g\\cos\\theta} = \\frac{v_0\\tan\\theta}{g} = \\frac{t}{2}$；由 $2g\\cos\\theta\\,d_{\\max} = (v_0\\sin\\theta)^{2}$ 得 $d_{\\max} = \\frac{(v_0\\sin\\theta)^{2}}{2g\\cos\\theta}$。",
+        "formulas": [
+          "t = \\frac{2v_0\\tan\\theta}{g},\\qquad \\tan\\alpha = 2\\tan\\theta",
+          "t' = \\frac{t}{2},\\qquad d_{\\max} = \\frac{(v_0\\sin\\theta)^{2}}{2g\\cos\\theta}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 速度偏角不等于位移偏角",
+        "claim": "平抛运动中，某时刻速度方向与水平方向的夹角 $\\alpha$ 等于同一时刻位移方向与水平方向的夹角 $\\theta$。",
+        "flaw": "位移是速度对时间的累积平均值，速度偏角总“跑在前面”。正确关系是 $\\tan\\alpha = 2\\tan\\theta$，连 $\\alpha = 2\\theta$ 也不成立——角度本身不成二倍关系。",
+        "example": "取 $v_0 = 10\\ \\mathrm{m/s}$，$t = 2\\ \\mathrm{s}$，$g = 10\\ \\mathrm{m/s^{2}}$：$v_y = gt = 20\\ \\mathrm{m/s}$，$\\tan\\alpha = \\frac{20}{10} = 2$，$\\alpha\\approx63.4^{\\circ}$；而 $x = 20\\ \\mathrm{m}$，$y = \\frac{1}{2}\\times10\\times2^{2} = 20\\ \\mathrm{m}$，$\\tan\\theta = \\frac{20}{20} = 1$，$\\theta = 45^{\\circ}$。两者明显不等，但 $\\tan\\alpha = 2 = 2\\tan\\theta$ ✓；顺便也说明 $\\alpha\\approx63.4^{\\circ}\\neq2\\times45^{\\circ}$。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 斜面平抛的时间不是只由高度决定",
+        "claim": "从斜面顶端水平抛出的球落到斜面上所用的时间只由下落高度决定，与初速度无关，所以初速度加倍时间不变。",
+        "flaw": "落点高度本身随初速度改变：初速度越大，落点越远、落点越低。真正的约束是“位移偏角 = 斜面倾角”，得 $t = \\frac{2v_0\\tan\\theta}{g}$，与 $v_0$ 成正比；直接用 $t = \\sqrt{\\frac{2h}{g}}$ 是把落点高度当成了已知条件。",
+        "example": "斜面倾角 $37^{\\circ}$（$\\tan37^{\\circ} = 0.75$），$g = 10\\ \\mathrm{m/s^{2}}$：$v_0 = 4\\ \\mathrm{m/s}$ 时 $t = \\frac{2\\times4\\times0.75}{10} = 0.6\\ \\mathrm{s}$，下落 $1.8\\ \\mathrm{m}$；$v_0 = 8\\ \\mathrm{m/s}$ 时 $t = 1.2\\ \\mathrm{s}$，下落 $\\frac{1}{2}\\times10\\times1.2^{2} = 7.2\\ \\mathrm{m}$。时间和高度都随 $v_0$ 变了，说“时间不变”两头都错。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 平抛问题的三步",
+        "steps": [
+          "拆：把运动拆成水平匀速（$x = v_0t$、$v_x = v_0$）和竖直自由落体（$y = \\frac{1}{2}gt^{2}$、$v_y = gt$），时间是两者共同的桥——先求时间，再求其余量。",
+          "找约束：题给高度就用 $t = \\sqrt{\\frac{2h}{g}}$；题给斜面就用位移偏角 $\\tan\\theta = \\frac{y}{x}$；题给速度方向就用速度偏角 $\\tan\\alpha = \\frac{v_y}{v_x}$。",
+          "校验：同一时刻 $\\tan\\alpha = 2\\tan\\theta$、速度反向延长线过水平位移中点、斜面平抛 $t = \\frac{2v_0\\tan\\theta}{g}$——用完三条里的任意一条都能把结果验回去。"
+        ],
+        "warning": "$\\tan\\alpha = 2\\tan\\theta$ 说的是同一时刻的两个角，写成 $\\alpha = 2\\theta$ 就错了；不同时刻的角度也不能拿来比。斜面平抛中“速度平行斜面”发生在 $t/2$（离斜面最远），落在斜面上时 $\\tan\\alpha = 2\\tan\\theta$，速度方向比斜面更陡。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 斜面平抛的时间、位移与落点速度方向",
+        "prompt": "从倾角 $\\theta = 37^{\\circ}$ 的足够长斜面顶端，将小球以 $v_0 = 4\\ \\mathrm{m/s}$ 沿水平方向抛出，小球落在斜面上。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 飞行时间；(2) 落点到抛出点的距离；(3) 落到斜面时速度方向与水平方向夹角的正切值。",
+        "steps": [
+          "落点在斜面上 ⇒ 位移偏角等于斜面倾角：$\\tan37^{\\circ} = \\frac{\\frac{1}{2}gt^{2}}{v_0t} = \\frac{gt}{2v_0}$，即 $0.75 = \\frac{10t}{2\\times4}$，解得 $t = 0.6\\ \\mathrm{s}$。",
+          "$x = v_0t = 4\\times0.6 = 2.4\\ \\mathrm{m}$，$y = \\frac{1}{2}gt^{2} = \\frac{1}{2}\\times10\\times0.6^{2} = 1.8\\ \\mathrm{m}$；$s = \\sqrt{x^{2}+y^{2}} = 3.0\\ \\mathrm{m}$（$4:3:5$ 的直角三角形）。",
+          "落地速度：$v_y = gt = 6\\ \\mathrm{m/s}$，$v_x = 4\\ \\mathrm{m/s}$，$\\tan\\alpha = \\frac{6}{4} = 1.5$；校验 $2\\tan\\theta = 2\\times0.75 = 1.5$ ✓，$\\alpha\\approx56.3^{\\circ}$。"
+        ],
+        "answer": "(1) $0.6\\ \\mathrm{s}$；(2) $3.0\\ \\mathrm{m}$；(3) $\\tan\\alpha = 1.5$（$\\alpha\\approx56.3^{\\circ}$）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-projectile-adapted-slope",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 斜面平抛的落点速度方向",
+        "level": "L3",
+        "prompt": "小球从倾角 $\\theta = 37^{\\circ}$ 的足够长斜面顶端，以 $v_0 = 4\\ \\mathrm{m/s}$ 沿水平方向抛出，落在斜面上。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。则小球落到斜面时的速度方向与水平方向夹角 $\\alpha$ 满足",
+        "options": [
+          "$\\tan\\alpha = 0.75$",
+          "$\\tan\\alpha = 1.5$",
+          "$\\tan\\alpha = 3.0$",
+          "$\\tan\\alpha = 0.375$"
+        ],
+        "answer": [1],
+        "hint": "落点在斜面上，位移偏角就是斜面倾角；先由 $\\tan\\theta = \\frac{gt}{2v_0}$ 求时间，再求速度偏角。",
+        "steps": [
+          "落点在斜面上 ⇒ 位移偏角等于斜面倾角：$\\tan\\theta = \\frac{y}{x} = \\frac{gt}{2v_0} = \\frac{10t}{8} = 0.75$，得 $t = 0.6\\ \\mathrm{s}$。",
+          "$v_y = gt = 10\\times0.6 = 6\\ \\mathrm{m/s}$，$v_x = v_0 = 4\\ \\mathrm{m/s}$，$\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{6}{4} = 1.5$。",
+          "用二级结论验证：$\\tan\\alpha = 2\\tan\\theta = 2\\times0.75 = 1.5$ ✓。这个夹角与初速度大小无关——只要落在同一个斜面上，不管 $v_0$ 多大，$\\tan\\alpha$ 都是 $1.5$。"
+        ],
+        "conclusion": "选 B。$\\tan\\alpha = 2\\tan\\theta = 1.5$。选项 A 的 $0.75$ 是位移偏角（也就是斜面倾角）的正切，把位移偏角当成了速度偏角；选项 D 的 $0.375$ 是 $\\frac{\\tan\\theta}{2}$，把两倍关系记反了；选项 C 的 $3.0$ 相当于 $4\\tan\\theta$，把系数又乘了一次 2。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-circular",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-circular",
+    "title": "圆周运动 · 传动装置、转盘临界与圆锥摆",
+    "chapter": "必修第二册 第6章 圆周运动与向心力",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "v = \\frac{2\\pi r}{T} = \\omega r,\\qquad \\omega = \\frac{2\\pi}{T} = 2\\pi n",
+      "a = \\frac{v^{2}}{r} = \\omega^{2}r = \\frac{4\\pi^{2}}{T^{2}}r",
+      "F_{\\text{向}} = m\\frac{v^{2}}{r} = m\\omega^{2}r",
+      "\\text{皮带不打滑}:\\ v_1 = v_2;\\qquad \\text{同轴}:\\ \\omega_1 = \\omega_2",
+      "\\text{转盘临界}:\\ \\mu mg = m\\omega_{\\max}^{2}r \\Rightarrow \\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}}",
+      "\\text{圆锥摆}:\\ mg\\tan\\theta = m\\omega^{2}L\\sin\\theta \\Rightarrow \\omega = \\sqrt{\\frac{g}{L\\cos\\theta}} = \\sqrt{\\frac{g}{h}}"
+    ],
+    "intuition": "圆周运动不缺速度大小，缺的是“方向一直在变”——必须有一个指向圆心的合力不断把速度方向掰回来，这个力就是向心力，但它不是一个新力，而是合力的径向分量。传动装置里，皮带只保证接触点的“路速”一样（线速度相同），同轴的轮子只保证“转速”一样（角速度相同）；转盘的临界则是一场静摩擦力与向心力的赛跑，质量会被约掉。",
+    "boundaries": [
+      "向心力按效果命名，受力分析时不能把它当成额外画的力；它由重力、弹力、摩擦力等的合力（径向分量）提供。",
+      "$a = \\frac{v^{2}}{r}$ 只是向心加速度的大小；变速圆周运动中合加速度还有切向分量，合力不等于向心力。",
+      "转盘临界 $\\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}}$ 用的是“最大静摩擦力近似等于滑动摩擦力 $\\mu mg$”，只在物体随盘一起转动、无相对滑动时成立。",
+      "圆锥摆的圆心在悬点正下方（不在悬点），半径是 $L\\sin\\theta$ 而不是摆线长 $L$，竖直高度是 $h = L\\cos\\theta$。",
+      "“线速度相同”只指皮带（不打滑）、齿轮啮合、摩擦传动的接触边缘点；“角速度相同”只指同轴一起转动的各点，两者不可互换。"
+    ],
+    "commonMistakes": [
+      "认为匀速圆周运动合力为零、是平衡状态。",
+      "同轴的两个轮子乱用 $v = \\omega r$ 比较线速度，忘了同轴 $\\omega$ 相同、$v$ 与 $r$ 成正比。",
+      "转盘临界里认为质量大的先滑（质量被约掉，实际是半径大的先滑）。",
+      "圆锥摆用 $r = L$，或把向心加速度写成 $g\\sin\\theta$（应为 $g\\tan\\theta$）。"
+    ],
+    "prerequisites": ["phy-curve-cond"],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "长 $L = 0.5\\ \\mathrm{m}$ 的细线一端固定，另一端系质量 $m = 0.4\\ \\mathrm{kg}$ 的小球，小球在水平面内做匀速圆周运动，细线与竖直方向成 $\\theta = 37^{\\circ}$。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求：(1) 细线的拉力；(2) 小球的角速度、线速度和运动周期。",
+      "steps": [
+        "受力：重力 $mg$ 与细线拉力 $F_T$，两者的合力沿水平方向指向圆心。竖直方向没有加速度：$F_T\\cos\\theta = mg$，得 $F_T = \\frac{mg}{\\cos\\theta} = \\frac{0.4\\times10}{0.8} = 5\\ \\mathrm{N}$。",
+        "水平方向的合力就是向心力：$F_T\\sin\\theta = mg\\tan\\theta = 0.4\\times10\\times0.75 = 3\\ \\mathrm{N}$；圆周半径 $r = L\\sin\\theta = 0.5\\times0.6 = 0.3\\ \\mathrm{m}$。",
+        "由 $m\\omega^{2}r = 3$ 得 $\\omega^{2} = \\frac{3}{0.4\\times0.3} = 25$，$\\omega = 5\\ \\mathrm{rad/s}$；$v = \\omega r = 5\\times0.3 = 1.5\\ \\mathrm{m/s}$；周期 $T_{\\text{周}} = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{5} = 0.4\\pi\\ \\mathrm{s}\\approx1.26\\ \\mathrm{s}$。",
+        "用二级结论校核：$h = L\\cos\\theta = 0.5\\times0.8 = 0.4\\ \\mathrm{m}$，$\\omega = \\sqrt{\\frac{g}{h}} = \\sqrt{\\frac{10}{0.4}} = \\sqrt{25} = 5\\ \\mathrm{rad/s}$ ✓。"
+      ],
+      "answer": "(1) $5\\ \\mathrm{N}$；(2) $\\omega = 5\\ \\mathrm{rad/s}$，$v = 1.5\\ \\mathrm{m/s}$，$T_{\\text{周}} = 0.4\\pi\\ \\mathrm{s}\\approx1.26\\ \\mathrm{s}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 线速度、角速度、周期与向心加速度",
+        "body": "物体沿圆周运动，如果在相等时间内通过的弧长相等，就叫匀速圆周运动（“匀速”指速率不变，速度方向时刻在变）。线速度 $v = \\frac{\\Delta s}{\\Delta t}$ 沿切线方向，角速度 $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$ 的单位是 $\\mathrm{rad/s}$，周期 $T$ 是绕一圈的时间，转速 $n$ 表示每秒转过的圈数。向心加速度 $a$ 描述速度方向改变的快慢，方向沿半径指向圆心。",
+        "formulas": [
+          "v = \\frac{2\\pi r}{T} = \\omega r,\\qquad \\omega = \\frac{2\\pi}{T} = 2\\pi n",
+          "a = \\frac{v^{2}}{r} = \\omega^{2}r = \\frac{4\\pi^{2}}{T^{2}}r"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 向心力由合力的径向分量提供",
+        "condition": "质量为 $m$ 的物体做半径 $r$、速率 $v$（或角速度 $\\omega$、周期 $T$）的匀速圆周运动。",
+        "conclusion": "由牛顿第二定律，物体所受合力必须沿半径指向圆心，大小为 $F_{\\text{向}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r$。向心力是按效果命名的力，不是一种新的力：受力分析时只画重力、弹力、摩擦力等真实力，再由它们的径向分量合成出向心力。",
+        "proof": "先求向心加速度：把速率不变的圆周运动看成速度矢量在半径为 $v$ 的“速度圆”上旋转，$\\Delta t$ 内速度方向转过 $\\Delta\\theta$，速度变化量的大小为 $\\Delta v = v\\Delta\\theta$（方向指向圆心），故 $a = \\frac{\\Delta v}{\\Delta t} = v\\frac{\\Delta\\theta}{\\Delta t} = \\omega v = \\frac{v^{2}}{r}$。再由 $v = \\omega r$ 与 $\\omega = \\frac{2\\pi}{T}$ 得三种等价形式 $a = \\frac{v^{2}}{r} = \\omega^{2}r = \\frac{4\\pi^{2}}{T^{2}}r$，乘质量 $m$ 即得 $F_{\\text{向}} = ma$。",
+        "formulas": [
+          "F_{\\text{向}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 传动装置：谁共用线速度、谁共用角速度",
+        "condition": "皮带（不打滑）连接的两轮、齿轮啮合或摩擦传动的两轮；同一根轴上一起转动的若干轮（同轴转动）。",
+        "conclusion": "(1) 皮带不打滑、齿轮啮合、摩擦传动：两轮边缘线速度大小相等，$v_1 = v_2$，于是 $\\omega_1r_1 = \\omega_2r_2$，即 $\\omega\\propto\\frac{1}{r}$，又由 $a = \\omega v$（$v$ 相同）得 $a\\propto\\frac{1}{r}$。(2) 同轴转动：各轮角速度相同，$\\omega_1 = \\omega_2$，于是 $\\frac{v_1}{v_2} = \\frac{r_1}{r_2}$，$\\frac{a_1}{a_2} = \\frac{r_1}{r_2}$，两者都与半径成正比。",
+        "proof": "皮带不打滑意味着皮带上每一点速度相同，与皮带接触的轮缘点的线速度就等于皮带速度，故 $v$ 相同；代入 $v = \\omega r$ 得 $\\omega_1r_1 = \\omega_2r_2$，即 $\\omega$ 与 $r$ 成反比；再多用一条 $a = \\frac{v^{2}}{r}$ 或 $a = \\omega v$，因 $v$ 相同得 $a$ 也与 $r$ 成反比。同轴转动时轮上各点在同一时间内绕同一轴转过相同的角度，$\\omega$ 相同；代入 $v = \\omega r$、$a = \\omega^{2}r$ 得 $v$、$a$ 都正比于 $r$。",
+        "formulas": [
+          "\\text{皮带（不打滑）}:\\ v_1 = v_2,\\ \\frac{\\omega_1}{\\omega_2} = \\frac{r_2}{r_1}",
+          "\\text{同轴}:\\ \\omega_1 = \\omega_2,\\ \\frac{v_1}{v_2} = \\frac{a_1}{a_2} = \\frac{r_1}{r_2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 水平转盘的临界角速度与质量无关",
+        "condition": "质量 $m$ 的物体放在水平转盘上，离转轴距离为 $r$，与盘间动摩擦因数（近似当作最大静摩擦因数）为 $\\mu$，物体随盘一起转动、无相对滑动。",
+        "conclusion": "静摩擦力提供向心力：$f = m\\omega^{2}r \\le \\mu mg$，所以 $\\omega \\le \\sqrt{\\frac{\\mu g}{r}}$，临界角速度 $\\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}}$（对应最大线速度 $v_{\\max} = \\sqrt{\\mu gr}$）。它与质量 $m$ 无关，只由 $\\mu$、$g$、$r$ 决定；一起转动的多个物体中，半径大的先滑动。",
+        "proof": "物体随盘转动、无相对滑动时，向心力只能由盘面给它的静摩擦力提供：$f = m\\omega^{2}r$。临界状态是静摩擦力达到最大静摩擦力 $f_{\\max} \\approx \\mu mg$，于是 $m\\omega_{\\max}^{2}r = \\mu mg$，两边消去 $m$ 得 $\\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}}$；再用 $v = \\omega r$ 得 $v_{\\max} = \\sqrt{\\mu gr}$。由此可见判断“谁先滑”只需比较半径 $r$，与质量无关。",
+        "formulas": [
+          "\\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}},\\qquad v_{\\max} = \\sqrt{\\mu gr}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 圆锥摆：角速度只看竖直高度",
+        "condition": "摆线长 $L$，与竖直方向夹角为 $\\theta$，摆球在水平面内做匀速圆周运动，圆心在悬点正下方，竖直高度 $h = L\\cos\\theta$。",
+        "conclusion": "半径 $r = L\\sin\\theta$；由 $mg\\tan\\theta = m\\omega^{2}r$ 得 $\\omega = \\sqrt{\\frac{g}{L\\cos\\theta}} = \\sqrt{\\frac{g}{h}}$，周期 $T_{\\text{周}} = 2\\pi\\sqrt{\\frac{h}{g}} = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$；线速度 $v = \\omega r = \\sin\\theta\\sqrt{\\frac{gL}{\\cos\\theta}}$；摆线拉力 $F_T = \\frac{mg}{\\cos\\theta}$。规律：摆角越大、竖直高度越小，角速度越大、周期越短，而一切量都与摆球质量无关。",
+        "proof": "摆球只受重力 $mg$ 与拉力 $F_T$。竖直方向无加速度：$F_T\\cos\\theta = mg$，得 $F_T = \\frac{mg}{\\cos\\theta}$。水平方向合力指向圆心，大小为 $F_T\\sin\\theta = mg\\tan\\theta$，它提供向心力：$mg\\tan\\theta = m\\omega^{2}L\\sin\\theta$。两边消去 $m\\sin\\theta$（用 $\\frac{\\tan\\theta}{\\sin\\theta} = \\frac{1}{\\cos\\theta}$）得 $\\omega^{2} = \\frac{g}{L\\cos\\theta} = \\frac{g}{h}$；再由 $T_{\\text{周}} = \\frac{2\\pi}{\\omega}$、$v = \\omega r$ 得其余各式。",
+        "formulas": [
+          "\\omega = \\sqrt{\\frac{g}{L\\cos\\theta}} = \\sqrt{\\frac{g}{h}},\\qquad T_{\\text{周}} = 2\\pi\\sqrt{\\frac{h}{g}}",
+          "r = L\\sin\\theta,\\ \\ h = L\\cos\\theta,\\ \\ F_T = \\frac{mg}{\\cos\\theta}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 匀速圆周运动不是平衡状态",
+        "claim": "做匀速圆周运动的物体速率不变，所以它所受的合力为零。",
+        "flaw": "“匀速”只是速率不变，速度方向一直在改变，速度矢量在变，加速度不为零，合力必须沿半径指向圆心并且大小恒定不为零。速率不变不等于速度不变，更不等于合力为零。",
+        "example": "用长 $0.5\\ \\mathrm{m}$ 的细线系住 $m = 0.2\\ \\mathrm{kg}$ 的小球，在光滑水平面上以 $v = 2\\ \\mathrm{m/s}$ 做匀速圆周运动：$F = m\\frac{v^{2}}{r} = 0.2\\times\\frac{2^{2}}{0.5} = 1.6\\ \\mathrm{N}$，由细线拉力提供，方向时刻指向圆心。合力为 $1.6\\ \\mathrm{N}$，显然不为零。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 转盘上质量大的物体不一定先滑",
+        "claim": "同一个水平转盘上一起转动的两个物体，质量大的所需向心力大，所以质量大的先滑动。",
+        "flaw": "向心力 $m\\omega^{2}r$ 与最大静摩擦力 $\\mu mg$ 都正比于质量 $m$，在临界条件里 $m$ 被约掉：$\\omega_{\\max} = \\sqrt{\\frac{\\mu g}{r}}$ 与质量无关，只取决于半径 $r$ 与 $\\mu$，所以是半径大的先滑。",
+        "example": "同一转盘上 $\\mu = 0.4$，$g = 10\\ \\mathrm{m/s^{2}}$：距轴 $r = 0.2\\ \\mathrm{m}$ 处的物体 $\\omega_{\\max} = \\sqrt{\\frac{4}{0.2}} = \\sqrt{20}\\approx4.5\\ \\mathrm{rad/s}$；$r = 0.4\\ \\mathrm{m}$ 处的物体 $\\omega_{\\max} = \\sqrt{\\frac{4}{0.4}} = \\sqrt{10}\\approx3.2\\ \\mathrm{rad/s}$。后者先滑——哪怕 $r = 0.4\\ \\mathrm{m}$ 处只有 $1\\ \\mathrm{kg}$，也比 $r = 0.2\\ \\mathrm{m}$ 处的 $100\\ \\mathrm{kg}$ 先滑。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 圆周运动问题的四步",
+        "steps": [
+          "定圆心、定半径：先确定物体在哪个平面内做圆周运动、圆心在哪儿；半径一定是圆平面内的长度（圆锥摆是 $L\\sin\\theta$，不是 $L$）。",
+          "受力分析：只画重力、弹力、摩擦力等真实力，绝不把“向心力”当成一个额外画出来的力。",
+          "找来源、列方程：把各力沿半径方向与切线方向分解，径向合力 $= m\\frac{v^{2}}{r} = m\\omega^{2}r$，切向合力 $= ma_{\\text{切}}$（匀速圆周运动时切向合力为零）。",
+          "查临界：转盘看静摩擦是否达到 $\\mu mg$，绳看拉力是否为零，圆锥摆看 $h = L\\cos\\theta$ 是否已知。"
+        ],
+        "warning": "传动装置别用错关系：皮带（不打滑）、齿轮啮合、摩擦传动用“$v$ 相同”，同轴转动用“$\\omega$ 相同”。多数丢分发生在把同轴的两点写成线速度相等，或把皮带连接的两点写成角速度相等。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 圆锥摆的拉力、角速度与周期",
+        "prompt": "长 $L = 0.5\\ \\mathrm{m}$ 的细线一端固定，另一端系质量 $m = 0.4\\ \\mathrm{kg}$ 的小球，小球在水平面内做匀速圆周运动，细线与竖直方向成 $\\theta = 37^{\\circ}$。取 $g = 10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$。求细线拉力、角速度、线速度与周期。",
+        "steps": [
+          "竖直方向无加速度：$F_T\\cos\\theta = mg$，得 $F_T = \\frac{0.4\\times10}{0.8} = 5\\ \\mathrm{N}$。",
+          "水平方向合力提供向心力：$F_T\\sin\\theta = 5\\times0.6 = 3\\ \\mathrm{N}$；半径 $r = L\\sin\\theta = 0.5\\times0.6 = 0.3\\ \\mathrm{m}$。",
+          "由 $F_{\\text{向}} = m\\omega^{2}r$ 得 $\\omega^{2} = \\frac{3}{0.4\\times0.3} = 25$，$\\omega = 5\\ \\mathrm{rad/s}$；$v = \\omega r = 1.5\\ \\mathrm{m/s}$；$T_{\\text{周}} = \\frac{2\\pi}{\\omega} = 0.4\\pi\\ \\mathrm{s}\\approx1.26\\ \\mathrm{s}$。",
+          "用二级结论校验：$h = L\\cos\\theta = 0.4\\ \\mathrm{m}$，$\\omega = \\sqrt{\\frac{g}{h}} = \\sqrt{\\frac{10}{0.4}} = 5\\ \\mathrm{rad/s}$ ✓。"
+        ],
+        "answer": "$F_T = 5\\ \\mathrm{N}$，$\\omega = 5\\ \\mathrm{rad/s}$，$v = 1.5\\ \\mathrm{m/s}$，$T_{\\text{周}} = 0.4\\pi\\ \\mathrm{s}\\approx1.26\\ \\mathrm{s}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-circular-adapted-gear",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 皮带与同轴组合装置的加速度之比",
+        "level": "L3",
+        "prompt": "皮带传动装置中，轮 $O_1$ 半径 $R_1 = 0.2\\ \\mathrm{m}$，轮 $O_2$ 半径 $R_2 = 0.1\\ \\mathrm{m}$，两轮边缘用不打滑的皮带连接；轮 $O_2$ 与轮 $O_3$ 同轴固定、一起转动，$O_3$ 的半径 $R_3 = 0.2\\ \\mathrm{m}$。A、B、C 分别是 $O_1$、$O_2$、$O_3$ 边缘上的点，则 A、B、C 三点的向心加速度大小之比 $a_A:a_B:a_C$ 为",
+        "options": [
+          "$1:1:1$",
+          "$1:2:2$",
+          "$1:2:4$",
+          "$2:1:2$"
+        ],
+        "answer": [2],
+        "hint": "先按“皮带不打滑 → 线速度相同”定 A、B，再按“同轴 → 角速度相同”定 B、C，最后用 $a = \\omega v$ 或 $a = \\omega^{2}r$ 比较。",
+        "steps": [
+          "皮带不打滑 ⇒ 轮缘线速度相等：$v_A = v_B$。由 $v = \\omega r$ 得 $\\omega_A R_1 = \\omega_B R_2$，即 $\\omega_B = \\frac{R_1}{R_2}\\omega_A = \\frac{0.2}{0.1}\\omega_A = 2\\omega_A$。",
+          "同轴转动 ⇒ 角速度相等：$\\omega_C = \\omega_B = 2\\omega_A$；于是 $v_C = \\omega_C R_3 = 2\\omega_A\\times0.2 = 0.4\\omega_A$，而 $v_A = \\omega_A R_1 = 0.2\\omega_A$，故 $v_A:v_B:v_C = 1:1:2$。",
+          "用 $a = \\omega v$：$a_A = \\omega_A v_A$，$a_B = 2\\omega_A v_A$，$a_C = 2\\omega_A\\cdot2v_A = 4\\omega_A v_A$，所以 $a_A:a_B:a_C = 1:2:4$。",
+          "验算（用 $a = \\omega^{2}r$）：取 $\\omega_A = 1\\ \\mathrm{rad/s}$，$a_A = 1^{2}\\times0.2 = 0.2$，$a_B = 2^{2}\\times0.1 = 0.4$，$a_C = 2^{2}\\times0.2 = 0.8$，比值 $0.2:0.4:0.8 = 1:2:4$ ✓。"
+        ],
+        "conclusion": "选 C。组合传动要分两段走：$O_1$、$O_2$ 之间“线速度相同”（$\\omega\\propto\\frac{1}{r}$），$O_2$、$O_3$ 之间“角速度相同”（$a\\propto r$）。选项 B 的 $1:2:2$ 是只用了一段关系、把 $v_C$ 当成等于 $v_B$ 的结果。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-vertical-circle",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-vertical-circle",
+    "title": "竖直面圆周运动 · 绳与杆的最高点临界",
+    "chapter": "必修第二册 第6章 竖直面圆周运动",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "\\text{绳（单侧）最高点}:\\ mg+N = m\\frac{v^{2}}{R},\\ N\\ge0 \\Rightarrow v\\ge\\sqrt{gR}",
+      "\\text{杆/管（双侧）最高点}:\\ mg\\pm N = m\\frac{v^{2}}{R} \\Rightarrow v\\ge0",
+      "\\text{弹力转向临界}:\\ v = \\sqrt{gR}\\ \\text{时}\\ N = 0",
+      "\\text{杆模型}\\ v<\\sqrt{gR}:\\ N = mg - m\\frac{v^{2}}{R}\\ (\\text{方向向上，支持})",
+      "\\text{最低点}:\\ T - mg = m\\frac{v^{2}}{R}",
+      "\\text{绳模型恰好过最高点}:\\ v_{\\text{顶}} = \\sqrt{gR},\\quad T_{\\text{低}} = 6mg"
+    ],
+    "intuition": "最高点是最要命的点：重力自己就指向圆心，它能不能凑够所需的向心力量，决定了要不要绳（杆）再来帮忙。轻绳只能拉，重力“过头”时它托不住，所以必须 $v\\ge\\sqrt{gR}$；轻杆既能拉又能撑，重力“过头”它还能顶回去，所以速度可以一路降到零。$v = \\sqrt{gR}$ 就是弹力方向翻转的分水岭。",
+    "boundaries": [
+      "两种模型的区别在于“约束能不能提供背离圆心的支持力”，不是“有没有杆这个零件”：轻绳、圆轨道内侧、单边外轨都只能推/拉向圆心（单侧）；轻杆、双壁圆管能推能拉（双侧）。",
+      "最高点 $v\\ge\\sqrt{gR}$ 是“能沿圆周通过最高点”的下限；$v = \\sqrt{gR}$ 时绳张力恰为零（临界），$v > \\sqrt{gR}$ 时绳对球有拉力。",
+      "凸形桥顶与绳模型同属单侧约束，但条件是 $v\\le\\sqrt{gR}$（不能飞离桥面），方向与绳模型相反，不能混用。",
+      "杆模型最高点速度没有上限（拉力随 $v$ 增大而增大），但 $v = 0$ 只是理想极限，实际需 $v > 0$。",
+      "“绳模型恰好过最高点 ⇒ 最低点张力 $6mg$”必须配合机械能守恒（后续章节），只用向心力公式推不出来。"
+    ],
+    "commonMistakes": [
+      "把杆模型最高点的最小速度也写成 $\\sqrt{gR}$。",
+      "弹力方向判断错：$v < \\sqrt{gR}$ 时杆对球是向上的支持力，$v > \\sqrt{gR}$ 时是向下的拉力，一律写成拉力就会算出负值又不解释。",
+      "只写 $mg = m\\frac{v^{2}}{R}$ 求最低点速度，忘了最低点是 $T - mg = m\\frac{v^{2}}{R}$。",
+      "认为“恰好通过最高点”意味着最高点速度为零（绳模型是 $\\sqrt{gR}$，杆模型才是 $0$）。"
+    ],
+    "prerequisites": ["phy-circular"],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "长 $L = 0.4\\ \\mathrm{m}$ 的轻杆一端固定在水平轴上，另一端固定质量 $m = 0.5\\ \\mathrm{kg}$ 的小球，小球在竖直面内做圆周运动，取 $g = 10\\ \\mathrm{m/s^{2}}$。求小球经过最高点时杆对小球的作用力：(1) $v = 2\\ \\mathrm{m/s}$；(2) $v = 1\\ \\mathrm{m/s}$；(3) $v = 3\\ \\mathrm{m/s}$。",
+      "steps": [
+        "先求临界速度：$v_0 = \\sqrt{gL} = \\sqrt{10\\times0.4} = 2\\ \\mathrm{m/s}$。杆模型最高点 $v_0$ 对应弹力为零，是弹力转向的分水岭。",
+        "(1) $v = 2\\ \\mathrm{m/s} = v_0$：$mg - N = m\\frac{v^{2}}{L}$ 得 $N = mg - m\\frac{v^{2}}{L} = 0.5\\times10 - 0.5\\times\\frac{4}{0.4} = 5 - 5 = 0$，杆对小球没有作用力。",
+        "(2) $v = 1\\ \\mathrm{m/s} < v_0$：所需向心力 $m\\frac{v^{2}}{L} = 0.5\\times\\frac{1}{0.4} = 1.25\\ \\mathrm{N}$ 小于重力 $mg = 5\\ \\mathrm{N}$，重力过剩，杆向上支持：$N = mg - m\\frac{v^{2}}{L} = 5 - 1.25 = 3.75\\ \\mathrm{N}$，方向竖直向上。",
+        "(3) $v = 3\\ \\mathrm{m/s} > v_0$：所需向心力 $m\\frac{v^{2}}{L} = 0.5\\times\\frac{9}{0.4} = 11.25\\ \\mathrm{N}$ 大于重力，重力不够用，杆向下拉：$N = m\\frac{v^{2}}{L} - mg = 11.25 - 5 = 6.25\\ \\mathrm{N}$，方向竖直向下。"
+      ],
+      "answer": "(1) $0$；(2) $3.75\\ \\mathrm{N}$，方向竖直向上；(3) $6.25\\ \\mathrm{N}$，方向竖直向下"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 竖直面圆周运动的两种约束模型",
+        "body": "物体在竖直面内做圆周运动时，能否通过最高点取决于约束能提供什么方向的力。轻绳、圆轨道内侧、单边外轨属于单侧约束：只能提供指向圆心的拉力或压力，不能把物体“托住”，称为绳（外轨）模型；轻杆、双壁圆管属于双侧约束：既能拉也能支持，称为杆（管）模型。两类模型的最高点临界速度完全不同。",
+        "formulas": [
+          "\\text{绳（外轨）模型}:\\ v_{\\text{顶}} \\ge \\sqrt{gR}",
+          "\\text{杆（管）模型}:\\ v_{\\text{顶}} \\ge 0"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 最高点的向心力方程与两条临界线",
+        "condition": "物体质量 $m$，沿半径 $R$ 的竖直圆轨道运动，最高点速率为 $v$，约束对物体沿半径方向的作用力记为 $N$（指向圆心为正）。",
+        "conclusion": "最高点重力已指向圆心：$mg + N = m\\frac{v^{2}}{R}$。绳（单侧）模型要求 $N\\ge0$，得 $v\\ge\\sqrt{gR}$，最小速度 $v_{\\min} = \\sqrt{gR}$（此时 $N = 0$，重力恰好提供向心力）。杆（双侧）模型 $N$ 可正可负：$v > \\sqrt{gR}$ 时杆向下拉；$v = \\sqrt{gR}$ 时弹力为零；$v < \\sqrt{gR}$ 时杆向上支持，$N = mg - m\\frac{v^{2}}{R}$。最低点则是 $T - mg = m\\frac{v^{2}}{R}$，拉力总大于重力。",
+        "proof": "在最高点沿半径方向列牛顿第二定律（以指向圆心为正）：$mg + N = m\\frac{v^{2}}{R}$，其中 $N$ 为绳/杆/轨道的作用力。绷紧的绳只能拉，所以单侧约束要求 $N\\ge0$；令 $N = 0$ 得 $mg = m\\frac{v^{2}}{R}$ ⇒ $v = \\sqrt{gR}$，再小就需要“向上托”的力，而绳与单侧轨道提供不了，物体将脱离圆周。杆能同时提供两个方向的作用力，$N$ 允许为负，故只要求 $v\\ge0$（理想极限）。最低点重力背离圆心，$T - mg = m\\frac{v^{2}}{R}$。",
+        "formulas": [
+          "mg + N = m\\frac{v^{2}}{R}",
+          "\\text{绳}:\\ v\\ge\\sqrt{gR};\\qquad \\text{杆}:\\ v\\ge0"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 弹力转向临界 v = √(gR) 与绳模型的 6mg",
+        "condition": "杆（管）模型在最高点，或绳模型“恰好通过最高点”的情形。",
+        "conclusion": "(1) 杆（管）模型：$v = \\sqrt{gR}$ 是弹力转向临界——$v > \\sqrt{gR}$ 杆向下拉，$v = \\sqrt{gR}$ 弹力为零，$v < \\sqrt{gR}$ 杆向上支持且 $N = mg - m\\frac{v^{2}}{R}$。(2) 绳模型恰好通过最高点时：$v_{\\text{顶}} = \\sqrt{gR}$，$\\omega = \\sqrt{\\frac{g}{R}}$，最高点向心加速度恰为 $g$、绳张力为零；结合机械能守恒，最低点 $v_{\\text{低}} = \\sqrt{5gR}$，最低点张力 $T = mg + m\\frac{5gR}{R} = 6mg$。",
+        "proof": "(1) 由 $mg + N = m\\frac{v^{2}}{R}$ 解出 $N = m\\left(\\frac{v^{2}}{R} - g\\right)$：当 $v^{2} > gR$ 时 $N > 0$（指向圆心，杆拉）；$v^{2} = gR$ 时 $N = 0$；$v^{2} < gR$ 时 $N < 0$，说明实际作用力背离圆心（杆支持），大小 $mg - m\\frac{v^{2}}{R}$。(2) 恰好过最高点取 $v_{\\text{顶}} = \\sqrt{gR}$。最低点到最高点高度差 $2R$，由机械能守恒 $\\frac{1}{2}mv_{\\text{低}}^{2} = \\frac{1}{2}mv_{\\text{顶}}^{2} + mg\\cdot2R$ 得 $v_{\\text{低}}^{2} = gR + 4gR = 5gR$；代入最低点方程 $T - mg = m\\frac{v_{\\text{低}}^{2}}{R} = 5mg$ 得 $T = 6mg$。",
+        "formulas": [
+          "N = m\\left(\\frac{v^{2}}{R} - g\\right)",
+          "v_{\\text{顶}} = \\sqrt{gR},\\quad v_{\\text{低}} = \\sqrt{5gR},\\quad T_{\\text{低}} = 6mg"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 杆模型的最小速度不是 √(gR)",
+        "claim": "小球固定在轻杆一端、在竖直面内做圆周运动时，通过最高点的最小速度同样是 $\\sqrt{gR}$。",
+        "flaw": "把杆当成了绳。绳只能拉，重力“过头”时托不住；杆是双侧约束，能提供向上的支持力，所以越过最高点的条件只是 $v > 0$（理想极限 $v\\to0$），而不是 $v\\ge\\sqrt{gR}$。",
+        "example": "取 $R = 0.4\\ \\mathrm{m}$，$g = 10\\ \\mathrm{m/s^{2}}$，$m = 1\\ \\mathrm{kg}$：绳模型最小速度 $\\sqrt{gR} = 2\\ \\mathrm{m/s}$；杆模型在 $v = 0.5\\ \\mathrm{m/s}$ 时，$N = mg - m\\frac{v^{2}}{R} = 10 - 1\\times\\frac{0.25}{0.4} = 10 - 0.625 = 9.375\\ \\mathrm{N}$，杆竖直向上支持小球，小球照样通过最高点。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 绳模型不是“速度大于零就能过最高点”",
+        "claim": "轻绳系着小球在竖直面内做圆周运动，只要最高点的速度大于零，小球就能通过最高点。",
+        "flaw": "绳不能推。最高点所需向心力 $m\\frac{v^{2}}{R}$ 若小于重力 $mg$，重力“过量”的部分没有力去平衡，按公式解出的绳张力为负值（不可能），说明绳已松弛，小球脱离圆周做抛体运动。前提必须是先满足 $v\\ge\\sqrt{gR}$。",
+        "example": "取 $R = 0.9\\ \\mathrm{m}$，$g = 10\\ \\mathrm{m/s^{2}}$，$m = 1\\ \\mathrm{kg}$，则要求 $v\\ge\\sqrt{gR} = \\sqrt{9} = 3\\ \\mathrm{m/s}$。若最高点只有 $v = 2\\ \\mathrm{m/s}$，所需向心力 $m\\frac{v^{2}}{R} = \\frac{4}{0.9}\\approx4.4\\ \\mathrm{N}$，而重力 $mg = 10\\ \\mathrm{N}$，按 $T = m\\frac{v^{2}}{R} - mg$ 得 $T\\approx-5.6\\ \\mathrm{N}$，绳子不可能提供拉力，小球已经脱离圆周。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 竖直面圆周运动三步",
+        "steps": [
+          "判模型：只看约束能不能“托”——轻绳、圆轨道内侧、单边外轨是单侧约束，最高点 $v\\ge\\sqrt{gR}$；轻杆、双壁圆管是双侧约束，最高点 $v\\ge0$，其中 $v = \\sqrt{gR}$ 是弹力转向临界。",
+          "定方向再列式：最高点先假设约束向下拉，写 $mg + N = m\\frac{v^{2}}{R}$；若解出 $N<0$，说明实际是向上支持，大小为 $mg - m\\frac{v^{2}}{R}$。最低点一律写 $T - mg = m\\frac{v^{2}}{R}$。",
+          "跨点比较：两点速度用机械能守恒 $v_{\\text{低}}^{2} = v_{\\text{高}}^{2} + 4gR$（或“恰好过最高点 ⇒ 最低点 $T = 6mg$”），再回头检查各点是否满足对应模型的临界条件。"
+        ],
+        "warning": "单侧约束还有方向相反的一类：凸形桥顶、圆轨道外侧，条件是 $v\\le\\sqrt{gR}$（不能飞离桥面），与绳模型最高点的 $v\\ge\\sqrt{gR}$ 恰好反向。看到“单侧”先想清楚约束力是“必须拉向圆心”还是“必须离开圆心”。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 杆模型在最高点的弹力方向判定",
+        "prompt": "长 $L = 0.4\\ \\mathrm{m}$ 的轻杆一端固定，另一端固定质量 $m = 0.5\\ \\mathrm{kg}$ 的小球，小球在竖直面内做圆周运动，$g = 10\\ \\mathrm{m/s^{2}}$。求小球经过最高点时杆对球的作用力：(1) $v = 2\\ \\mathrm{m/s}$；(2) $v = 1\\ \\mathrm{m/s}$；(3) $v = 3\\ \\mathrm{m/s}$。",
+        "steps": [
+          "临界速度 $v_0 = \\sqrt{gL} = \\sqrt{4} = 2\\ \\mathrm{m/s}$：这是弹力为零、方向翻转的分水岭。",
+          "(1) $v = v_0$：$N = mg - m\\frac{v^{2}}{L} = 5 - 0.5\\times\\frac{4}{0.4} = 5 - 5 = 0$，杆对球没有作用力，重力恰好提供向心力。",
+          "(2) $v = 1\\ \\mathrm{m/s} < v_0$：$mg - N = m\\frac{v^{2}}{L}$，$N = 5 - 0.5\\times\\frac{1}{0.4} = 5 - 1.25 = 3.75\\ \\mathrm{N}$，杆对球向上支持。",
+          "(3) $v = 3\\ \\mathrm{m/s} > v_0$：$mg + N = m\\frac{v^{2}}{L}$，$N = 0.5\\times\\frac{9}{0.4} - 5 = 11.25 - 5 = 6.25\\ \\mathrm{N}$，杆对球向下拉。"
+        ],
+        "answer": "(1) $0$；(2) $3.75\\ \\mathrm{N}$ 竖直向上；(3) $6.25\\ \\mathrm{N}$ 竖直向下",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-vertical-circle-adapted-rod",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 杆模型最高点的弹力方向",
+        "level": "L3",
+        "prompt": "质量 $m = 1\\ \\mathrm{kg}$ 的小球固定在长 $L = 0.5\\ \\mathrm{m}$ 的轻杆一端，杆可绕另一端在竖直面内无摩擦转动。当小球以速度 $v = 2\\ \\mathrm{m/s}$ 通过最高点时（取 $g = 10\\ \\mathrm{m/s^{2}}$），杆对小球的作用力",
+        "options": [
+          "大小为 $2\\ \\mathrm{N}$，方向竖直向下",
+          "大小为 $2\\ \\mathrm{N}$，方向竖直向上",
+          "大小为 $0$",
+          "大小为 $18\\ \\mathrm{N}$，方向竖直向上"
+        ],
+        "answer": [1],
+        "hint": "先算出临界速度 $\\sqrt{gL}$，比较 $v$ 决定杆是“拉”还是“托”，再列 $mg \\pm N = m\\frac{v^{2}}{L}$。",
+        "steps": [
+          "临界速度 $v_0 = \\sqrt{gL} = \\sqrt{10\\times0.5} = \\sqrt{5}\\approx2.24\\ \\mathrm{m/s}$。本题 $v = 2\\ \\mathrm{m/s} < v_0$，所需向心力小于重力，杆应向上托住小球。",
+          "设杆对球的支持力为 $N$（方向向上），沿半径方向：$mg - N = m\\frac{v^{2}}{L}$，即 $10 - N = 1\\times\\frac{4}{0.5} = 8$，解得 $N = 2\\ \\mathrm{N} > 0$，方向竖直向上。",
+          "反证校核：若假设杆向下拉，则 $mg + N = m\\frac{v^{2}}{L} = 8 < mg = 10$，得 $N = -2\\ \\mathrm{N}$，负号说明方向假设反了，实际是 $2\\ \\mathrm{N}$ 向上。"
+        ],
+        "conclusion": "选 B。杆模型最高点一定要先比 $v$ 与 $\\sqrt{gL}$ 再定方向：$v<\\sqrt{5}\\ \\mathrm{m/s}$ 时是向上的支持力，$v>\\sqrt{5}\\ \\mathrm{m/s}$ 时是向下的拉力。选项 C 是把 $2\\ \\mathrm{m/s}$ 错当成临界速度 $\\sqrt{gL}$（实际 $\\sqrt{5}\\approx2.24\\ \\mathrm{m/s}$）；选项 D 的 $18\\ \\mathrm{N}$ 是把两分量相加（$m\\frac{v^{2}}{L}+mg = 8+10$）而不是相减，方向也判反了。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-gravitation",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-gravitation",
+    "title": "万有引力定律 · 黄金代换、质量密度与双星",
+    "chapter": "必修第二册 第7章 万有引力定律与开普勒定律",
+    "stage": 2,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "F = G\\frac{m_1m_2}{r^{2}},\\qquad G = 6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^{2}/kg^{2}}",
+      "\\frac{a^{3}}{T^{2}} = k\\quad(\\text{开普勒第三定律，}k\\ \\text{只与中心天体有关})",
+      "G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r",
+      "\\text{黄金代换}:\\ GM = gR^{2}",
+      "M = \\frac{4\\pi^{2}r^{3}}{GT^{2}},\\qquad \\rho = \\frac{3\\pi r^{3}}{GT^{2}R^{3}}",
+      "\\text{双星}:\\ m_1r_1 = m_2r_2,\\qquad T = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}"
+    ],
+    "intuition": "把“天上”的运动一律翻译成“万有引力当向心力”这一个方程，所有公式都能推出来。黄金代换只是把地面附近的万有引力等同于重力（$GM = gR^{2}$），让你在既不知道 $G$ 也不知道 $M$ 时也能算。双星的关键是看两处：引力用的是两星间距 $L$，向心半径却各自不同（$r_1+r_2 = L$），但两星的角速度、周期一定相同。",
+    "boundaries": [
+      "黄金代换 $GM = gR^{2}$ 忽略了天体自转；$g$ 必须是该天体表面（或与所用半径配套的同一高度）的重力加速度，$R$ 必须是该天体半径，二者必须配套。",
+      "万有引力定律只适用于质点；均匀球体可等效为质量集中在球心的质点，$r$ 取球心距，$r$ 趋于 $0$ 时公式失效。",
+      "开普勒第三定律 $\\frac{a^{3}}{T^{2}} = k$ 中的 $k$ 只与中心天体质量有关（$k = \\frac{GM}{4\\pi^{2}}$），绕不同中心天体的 $k$ 不同，不能跨系统乱用。",
+      "求中心天体密度时用的是中心天体半径 $R$，不是卫星轨道半径 $r$；只有近地卫星（$r\\approx R$）才化成 $\\rho = \\frac{3\\pi}{GT^{2}}$。",
+      "双星中两星所受引力大小相同（用间距 $L$ 算），但向心半径不同，不能对两星都套同一个 $r$，也不能把引力距离写成 $r_1$ 或 $r_2$。"
+    ],
+    "commonMistakes": [
+      "把 $r$ 当成离地高度 $h$（应为 $r = R+h$）。",
+      "用黄金代换时 $g$ 用了高空的数值却配 $R$（应配 $R+h$）。",
+      "双星题把引力距离写成 $r_1$（应为 $L$），或写成 $G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}L$（漏掉 $r_1$）。",
+      "求密度时把轨道半径 $r$ 当成天体半径 $R$，或忘了乘 $\\frac{4}{3}\\pi$。"
+    ],
+    "prerequisites": ["phy-circular"],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "某双星系统由两颗恒星组成，质量分别为 $m_1 = 3m$、$m_2 = m$，两星中心间距为 $L$，它们绕连线上的某点 $O$ 做匀速圆周运动。求：(1) 两星到 $O$ 的距离 $r_1$、$r_2$；(2) 两星的线速度大小之比；(3) 系统的运动周期 $T$。",
+      "steps": [
+        "两星角速度相同，各自向心力都来自彼此的引力（大小均为 $G\\frac{m_1m_2}{L^{2}}$）：$m_1\\omega^{2}r_1 = m_2\\omega^{2}r_2$，得 $m_1r_1 = m_2r_2$，即 $3m\\,r_1 = m\\,r_2$，$r_2 = 3r_1$；又 $r_1+r_2 = L$，解得 $r_1 = \\frac{L}{4}$，$r_2 = \\frac{3L}{4}$。",
+        "线速度 $v = \\omega r$，$\\omega$ 相同，故 $v_1:v_2 = r_1:r_2 = 1:3$。",
+        "对 $m_1$ 列方程：$G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}r_1$，即 $G\\frac{3m^{2}}{L^{2}} = 3m\\omega^{2}\\cdot\\frac{L}{4}$，得 $\\omega^{2} = \\frac{4Gm}{L^{3}}$。验算：$\\frac{G(m_1+m_2)}{L^{3}} = \\frac{G(3m+m)}{L^{3}} = \\frac{4Gm}{L^{3}}$ ✓。",
+        "$T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{L^{3}}{4Gm}} = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$，只由总质量与间距决定。"
+      ],
+      "answer": "(1) $r_1 = \\frac{L}{4}$，$r_2 = \\frac{3L}{4}$；(2) $v_1:v_2 = 1:3$；(3) $T = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 开普勒三定律与万有引力定律",
+        "body": "开普勒第一定律：所有行星绕太阳运动的轨道都是椭圆，太阳位于椭圆的一个焦点上。第二定律：对任意一个行星，它与太阳的连线在相等时间内扫过相等的面积。第三定律：所有行星轨道半长轴的三次方与公转周期二次方之比都相等，$\\frac{a^{3}}{T^{2}} = k$，$k$ 只与中心天体有关。牛顿把行星运动与地面落体统一为万有引力定律：任意两个质点之间都存在相互吸引的力 $F = G\\frac{m_1m_2}{r^{2}}$，$G = 6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^{2}/kg^{2}}$，由卡文迪许用扭秤首次测出。",
+        "formulas": [
+          "\\frac{a^{3}}{T^{2}} = k",
+          "F = G\\frac{m_1m_2}{r^{2}}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 万有引力提供向心力",
+        "condition": "质量为 $m$ 的天体（卫星或行星）绕质量为 $M$ 的中心天体做半径 $r$ 的匀速圆周运动，$r$ 为两者球心距。",
+        "conclusion": "$G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r$，由此得 $v = \\sqrt{\\frac{GM}{r}}$，$\\omega = \\sqrt{\\frac{GM}{r^{3}}}$，$T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}$，$a = \\frac{GM}{r^{2}}$；同一中心天体下 $v\\propto r^{-\\frac{1}{2}}$、$T\\propto r^{\\frac{3}{2}}$。地面附近忽略自转时有 $mg = G\\frac{Mm}{R^{2}}$，即 $GM = gR^{2}$。",
+        "proof": "以太阳系为例：由开普勒第三定律 $\\frac{r^{3}}{T^{2}} = k$ 与向心加速度 $a = \\frac{4\\pi^{2}r}{T^{2}}$ 得 $a = \\frac{4\\pi^{2}k}{r^{2}}$，与 $r^{2}$ 成反比，说明行星受的力与 $r^{2}$ 成反比；要使不同质量的行星都满足同一引力规律，力还应与受力天体自身质量成正比，于是 $F = G\\frac{Mm}{r^{2}}$。把它作为向心力代入 $m\\omega^{2}r$ 得 $G\\frac{M}{r^{2}} = \\omega^{2}r$ ⇒ $\\omega^{2} = \\frac{GM}{r^{3}}$；再用 $v = \\omega r$、$\\omega = \\frac{2\\pi}{T}$、$a = \\omega^{2}r$ 即得其余三式。",
+        "formulas": [
+          "G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r",
+          "v = \\sqrt{\\frac{GM}{r}},\\quad T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 黄金代换 GM = gR²",
+        "condition": "忽略天体自转，天体半径为 $R$，表面重力加速度为 $g$，引力常量为 $G$。",
+        "conclusion": "$GM = gR^{2}$。它把“中心天体质量 $M$ 未知”的问题转化成用 $g$ 与 $R$ 表示 $GM$ 的问题：凡出现 $GM$ 的地方都可以整体替换成 $gR^{2}$。求高空 $h$ 处的重力加速度时：$g_h = \\frac{GM}{(R+h)^{2}} = g\\left(\\frac{R}{R+h}\\right)^{2}$。",
+        "proof": "把质量为 $m$ 的物体放在天体表面，忽略天体自转（随自转所需的向心力相对重力可忽略），它受到的万有引力近似等于重力：$G\\frac{Mm}{R^{2}} = mg$。两边消去 $m$ 得 $GM = gR^{2}$。使用时必须配套：$g$ 是该天体表面的重力加速度、$R$ 是该天体半径；若换成高度 $h$ 处的 $g_h$，就要配 $(R+h)^{2}$ 而不是 $R^{2}$。",
+        "formulas": [
+          "GM = gR^{2}",
+          "g_h = \\frac{GM}{(R+h)^{2}} = g\\left(\\frac{R}{R+h}\\right)^{2}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 中心天体质量与密度的计算",
+        "condition": "已知绕中心天体做匀速圆周运动的卫星的轨道半径 $r$ 与公转周期 $T$；中心天体半径为 $R$。",
+        "conclusion": "$M = \\frac{4\\pi^{2}r^{3}}{GT^{2}}$；密度 $\\rho = \\frac{M}{\\frac{4}{3}\\pi R^{3}} = \\frac{3\\pi r^{3}}{GT^{2}R^{3}}$。若卫星紧贴天体表面（$r\\approx R$，近地卫星），则 $\\rho = \\frac{3\\pi}{GT^{2}}$——只用周期就能求出密度。注意 $r$ 是轨道半径、$R$ 是天体半径，两者不能混用。",
+        "proof": "由 $G\\frac{Mm}{r^{2}} = m\\frac{4\\pi^{2}}{T^{2}}r$ 得 $GM = \\frac{4\\pi^{2}r^{3}}{T^{2}}$，两边除以 $G$ 即得 $M$。天体体积 $V = \\frac{4}{3}\\pi R^{3}$，代入 $\\rho = \\frac{M}{V}$：$\\rho = \\frac{4\\pi^{2}r^{3}/(GT^{2})}{\\frac{4}{3}\\pi R^{3}} = \\frac{3\\pi r^{3}}{GT^{2}R^{3}}$；令 $r = R$ 即得 $\\rho = \\frac{3\\pi}{GT^{2}}$。",
+        "formulas": [
+          "M = \\frac{4\\pi^{2}r^{3}}{GT^{2}}",
+          "\\rho = \\frac{3\\pi r^{3}}{GT^{2}R^{3}},\\qquad \\rho_{\\text{近地}} = \\frac{3\\pi}{GT^{2}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 双星模型：半径与质量反比、周期由总质量定",
+        "condition": "两颗恒星质量 $m_1$、$m_2$，中心间距 $L$，只在彼此引力作用下绕连线上的某点 $O$ 做匀速圆周运动（$O$ 为共同圆心）。",
+        "conclusion": "(1) 两星角速度、周期相同；(2) 引力用间距 $L$ 计算，向心半径分别为 $r_1$、$r_2$ 且 $r_1+r_2 = L$；(3) $m_1r_1 = m_2r_2$，半径与质量成反比（质量大的离 $O$ 近）；(4) $T = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$，只由总质量 $m_1+m_2$ 与间距 $L$ 决定；$v_1:v_2 = a_1:a_2 = r_1:r_2$。",
+        "proof": "两星所受引力大小均为 $G\\frac{m_1m_2}{L^{2}}$、方向沿连线指向对方，因此必绕连线上的同一点 $O$ 以相同角速度 $\\omega$ 转动。分别列式：$G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}r_1$，$G\\frac{m_1m_2}{L^{2}} = m_2\\omega^{2}r_2$。两式相除得 $m_1r_1 = m_2r_2$（半径与质量反比）。再把两式分别除以 $m_1$、$m_2$ 得 $G\\frac{m_2}{L^{2}} = \\omega^{2}r_1$ 与 $G\\frac{m_1}{L^{2}} = \\omega^{2}r_2$，相加并用 $r_1+r_2 = L$：$G\\frac{m_1+m_2}{L^{2}} = \\omega^{2}L$，即 $\\omega = \\sqrt{\\frac{G(m_1+m_2)}{L^{3}}}$，$T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$。",
+        "formulas": [
+          "m_1r_1 = m_2r_2,\\qquad r_1+r_2 = L",
+          "T = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · r 趋于零时万有引力并不趋于无穷大",
+        "claim": "由 $F = G\\frac{m_1m_2}{r^{2}}$ 可知，两个物体距离趋近于零时，它们之间的万有引力趋于无穷大。",
+        "flaw": "万有引力定律只对质点成立（均匀球体等效为质量集中在球心的质点，$r$ 取球心距）。真实物体有大小，靠得再近也有一个最小球心距，$r$ 不能趋于零；一旦把距离压到物体尺寸以内，就必须按物体内部各部分的分布重新求和，公式形式不再适用。",
+        "example": "两个半径 $0.1\\ \\mathrm{m}$ 的均匀铅球紧靠在一起，球心距 $r = 0.2\\ \\mathrm{m}$ 而不是 0。取每个质量 $100\\ \\mathrm{kg}$：$F = 6.67\\times10^{-11}\\times\\frac{100\\times100}{0.2^{2}} = 6.67\\times10^{-11}\\times\\frac{10^{4}}{0.04}\\approx1.7\\times10^{-5}\\ \\mathrm{N}$，是个很小的有限值。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 开普勒第三定律的 k 不是宇宙通用常数",
+        "claim": "所有行星、卫星的轨道半长轴三次方与周期平方之比 $\\frac{a^{3}}{T^{2}} = k$ 都相同。",
+        "flaw": "$k = \\frac{GM}{4\\pi^{2}}$ 只与中心天体质量 $M$ 有关：绕太阳的行星、绕地球的卫星、绕月球的探测器，它们的 $k$ 各不相同（与中心天体质量成正比）。只有“同一个中心天体”名下的各轨道才能共用同一个 $k$。",
+        "example": "绕太阳的 $k_{\\text{日}} = \\frac{GM_{\\text{日}}}{4\\pi^{2}}$，绕地球的 $k_{\\text{地}} = \\frac{GM_{\\text{地}}}{4\\pi^{2}}$，两者之比 $\\frac{k_{\\text{日}}}{k_{\\text{地}}} = \\frac{M_{\\text{日}}}{M_{\\text{地}}}\\approx3.3\\times10^{5}$。所以月球（绕地球）的 $\\frac{a^{3}}{T^{2}}$ 只有地球（绕太阳）的约 $3\\times10^{-6}$ 倍，小了五个多数量级。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 万有引力问题的四步",
+        "steps": [
+          "认中心天体：谁在提供引力？$M$ 是谁、$m$ 是谁；轨道半径 $r$ 是两者球心距（$r = R+h$，别把高度当半径）。",
+          "列主方程：$G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r$，题给 $T$ 就用含 $T$ 的形式，题给 $v$ 就用含 $v$ 的形式。",
+          "代换：$GM$ 未知时用黄金代换 $GM = gR^{2}$（注意 $g$、$R$ 配套）；求密度用 $\\rho = \\frac{M}{\\frac{4}{3}\\pi R^{3}}$，分母是中心天体的半径。",
+          "双星单独处理：引力距离用 $L$，向心半径用 $r_1$、$r_2$ 且 $r_1+r_2 = L$，两星周期相同，$m_1r_1 = m_2r_2$。"
+        ],
+        "warning": "把 $r$ 与 $R$ 分清：$r$ 是卫星轨道半径，$R$ 是中心天体半径，两者只差一个高度 $h$，但在公式里互换会让答案差出很多倍。双星题最常见的错是把引力距离写成 $r_1$，或者直接把 $G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}L$（把 $r_1$ 换成 $L$）。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 双星的半径、速度与周期",
+        "prompt": "某双星系统由两颗恒星组成，质量分别为 $m_1 = 3m$、$m_2 = m$，两星中心间距为 $L$，它们绕连线上的某点 $O$ 做匀速圆周运动。求：(1) 两星到 $O$ 的距离 $r_1$、$r_2$；(2) 两星线速度大小之比；(3) 系统的运动周期 $T$。",
+        "steps": [
+          "两星角速度相同，向心力都等于彼此的引力：$m_1\\omega^{2}r_1 = m_2\\omega^{2}r_2$ ⇒ $3m\\,r_1 = m\\,r_2$ ⇒ $r_2 = 3r_1$；配合 $r_1+r_2 = L$ 得 $r_1 = \\frac{L}{4}$，$r_2 = \\frac{3L}{4}$。",
+          "$v = \\omega r$ 且 $\\omega$ 相同 ⇒ $v_1:v_2 = r_1:r_2 = 1:3$。",
+          "对 $m_1$：$G\\frac{m_1m_2}{L^{2}} = m_1\\omega^{2}r_1$ ⇒ $G\\frac{3m^{2}}{L^{2}} = 3m\\omega^{2}\\frac{L}{4}$ ⇒ $\\omega^{2} = \\frac{4Gm}{L^{3}}$。校验：$\\frac{G(m_1+m_2)}{L^{3}} = \\frac{4Gm}{L^{3}}$ ✓。",
+          "$T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{L^{3}}{4Gm}} = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$。"
+        ],
+        "answer": "(1) $r_1 = \\frac{L}{4}$，$r_2 = \\frac{3L}{4}$；(2) $v_1:v_2 = 1:3$；(3) $T = 2\\pi\\sqrt{\\frac{L^{3}}{G(m_1+m_2)}}$",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 用黄金代换算中心天体质量与密度",
+        "prompt": "已知地球半径 $R = 6.4\\times10^{6}\\ \\mathrm{m}$，地球表面重力加速度 $g = 10\\ \\mathrm{m/s^{2}}$，引力常量 $G = 6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^{2}/kg^{2}}$。忽略地球自转，求地球的质量 $M$ 和平均密度 $\\rho$（结果保留两位有效数字）。",
+        "steps": [
+          "地表物体：$mg = G\\frac{Mm}{R^{2}}$，得黄金代换 $GM = gR^{2} = 10\\times(6.4\\times10^{6})^{2} = 4.096\\times10^{14}\\ \\mathrm{m^{3}/s^{2}}$。",
+          "$M = \\frac{gR^{2}}{G} = \\frac{4.096\\times10^{14}}{6.67\\times10^{-11}} \\approx 6.1\\times10^{24}\\ \\mathrm{kg}$。",
+          "地球体积 $V = \\frac{4}{3}\\pi R^{3} = \\frac{4}{3}\\times3.14\\times(6.4\\times10^{6})^{3} \\approx 1.1\\times10^{21}\\ \\mathrm{m^{3}}$。",
+          "$\\rho = \\frac{M}{V} = \\frac{6.1\\times10^{24}}{1.1\\times10^{21}} \\approx 5.6\\times10^{3}\\ \\mathrm{kg/m^{3}}$。"
+        ],
+        "answer": "$M\\approx6.1\\times10^{24}\\ \\mathrm{kg}$，$\\rho\\approx5.6\\times10^{3}\\ \\mathrm{kg/m^{3}}$",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-gravitation-adapted-binary",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 双星系统的半径与加速度之比",
+        "level": "L3",
+        "prompt": "某双星系统由质量分别为 $m_1 = 2m$、$m_2 = m$ 的两颗恒星组成，两星中心相距 $L$，它们绕连线上的某点做匀速圆周运动。下列说法正确的是",
+        "options": [
+          "恒星 $m_1$ 的轨道半径为 $\\frac{L}{3}$",
+          "两星的线速度大小相等",
+          "两星的向心加速度大小之比 $a_1:a_2 = 2:1$",
+          "两星做圆周运动的周期不相等"
+        ],
+        "answer": [0],
+        "hint": "双星只认两个式子：$m_1r_1 = m_2r_2$ 与 $r_1+r_2 = L$；两星角速度（周期）必然相同。",
+        "steps": [
+          "两星角速度相同、彼此引力大小相等，故 $m_1\\omega^{2}r_1 = m_2\\omega^{2}r_2$ ⇒ $2m\\,r_1 = m\\,r_2$ ⇒ $r_2 = 2r_1$；再配合 $r_1+r_2 = L$ 得 $r_1 = \\frac{L}{3}$、$r_2 = \\frac{2L}{3}$，A 正确。",
+          "$v = \\omega r$，$\\omega$ 相同 ⇒ $v_1:v_2 = r_1:r_2 = 1:2$，两星线速度不相等，B 错。",
+          "$a = \\omega^{2}r$，$\\omega$ 相同 ⇒ $a_1:a_2 = r_1:r_2 = 1:2$，C 错。",
+          "两星由彼此的引力联系、始终在一条直线上，绕同一点转动，角速度与周期必然相同，D 错。"
+        ],
+        "conclusion": "选 A。双星题的胜负手就两句话：半径与质量成反比（$m_1r_1 = m_2r_2$）、两半径之和等于间距（$r_1+r_2 = L$），角速度与周期必然相同。质量大的星离圆心近，速度小、向心加速度也小。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-satellite",
+    "subject": "physics",
+    "module": "曲线运动与万有引力",
+    "lessonId": "phy-satellite",
+    "title": "人造卫星与变轨 · 高轨低速大周期",
+    "chapter": "必修第二册 第7章 人造卫星与变轨",
+    "stage": 3,
+    "levels": ["L1", "L2", "L3"],
+    "formulas": [
+      "v = \\sqrt{\\frac{GM}{r}},\\quad \\omega = \\sqrt{\\frac{GM}{r^{3}}},\\quad T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}},\\quad a = \\frac{GM}{r^{2}}",
+      "\\text{高轨低速大周期}:\\ v\\propto r^{-\\frac{1}{2}},\\quad \\omega\\propto r^{-\\frac{3}{2}},\\quad T\\propto r^{\\frac{3}{2}}",
+      "v_1 = \\sqrt{gR} = \\sqrt{\\frac{GM}{R}} \\approx 7.9\\ \\mathrm{km/s}",
+      "v_2 \\approx 11.2\\ \\mathrm{km/s},\\qquad v_3 \\approx 16.7\\ \\mathrm{km/s}",
+      "\\text{近地卫星}:\\ T\\approx84\\ \\mathrm{min};\\quad \\text{同步卫星}:\\ T = 24\\ \\mathrm{h},\\ h\\approx3.6\\times10^{4}\\ \\mathrm{km}",
+      "\\text{变轨}:\\ \\text{加速}\\Rightarrow\\text{离心升轨},\\qquad \\text{减速}\\Rightarrow\\text{向心降轨}"
+    ],
+    "intuition": "卫星的轨道是被引力“管着”的：想待在更远的轨道，就得跑得慢一点、绕一大圈，这就是高轨低速大周期。变轨不是“加速就能飞远”这么简单——在同一点加速只是把圆轨道变成椭圆（做离心运动），等它在新圆轨道上稳定下来，速度反而比原来小。所以变轨要分两层看：同一点比较看离心向心，不同半径比较看高轨低速。",
+    "boundaries": [
+      "“高轨低速大周期”里只有 $T$ 与 $r$ 同向，$v$、$\\omega$、$a$ 都随 $r$ 增大而减小；这组结论只在同一个中心天体的圆轨道之间比较才成立。",
+      "第一宇宙速度 $7.9\\ \\mathrm{km/s}$ 既是“最小发射速度”又是“最大环绕速度”；$\\sqrt{gR}$ 用 $g = 9.8\\ \\mathrm{m/s^{2}}$ 得 $7.9\\ \\mathrm{km/s}$，若按题设 $g = 10\\ \\mathrm{m/s^{2}}$ 算得 $8.0\\ \\mathrm{km/s}$（近似值）。",
+      "变轨比较速度必须分清两种情形：同一点上点火（加速则新轨道速度大）与不同半径的稳定圆轨道（高轨低速），两者结论相反。",
+      "同步卫星有三个“一定”：周期 $24\\ \\mathrm{h}$、轨道平面与赤道平面重合（只能定位于赤道正上方）、离地高度约 $3.6\\times10^{4}\\ \\mathrm{km}$，不可能定点在北京上空。",
+      "发射速度与环绕速度不同：进入轨道后的环绕速度小于发射速度（发射过程要克服引力做功），只有近地卫星两者近似相等。"
+    ],
+    "commonMistakes": [
+      "用 $v = \\omega r$ 判断“轨道越高速度越大”（那是同轴传动的 $r$ 关系，不同轨道卫星的 $\\omega$ 并不相同）。",
+      "把“加速升轨”理解成“到更高轨道后速度也更大”。",
+      "用 $\\sqrt{gR}$ 算第一宇宙速度时 $g$ 取 $10$ 却写 $7.9\\ \\mathrm{km/s}$（$g = 10$ 得 $8.0\\ \\mathrm{km/s}$，$7.9$ 对应 $g = 9.8$）。",
+      "把第二宇宙速度 $11.2\\ \\mathrm{km/s}$ 当成脱离太阳系的速度（脱离太阳系是第三宇宙速度 $16.7\\ \\mathrm{km/s}$），或把 $7.9\\ \\mathrm{km/s}$ 当成“只能达到的速度”。"
+    ],
+    "prerequisites": ["phy-circular", "phy-gravitation"],
+    "errorTags": ["phy.curvilinear"],
+    "example": {
+      "prompt": "已知地球半径 $R = 6.4\\times10^{6}\\ \\mathrm{m}$，取 $g = 10\\ \\mathrm{m/s^{2}}$（忽略自转）。(1) 求第一宇宙速度；(2) 求近地卫星的运行周期；(3) 某卫星在距地面高 $h = 3R$ 的圆轨道上运行，求它的线速度与周期。",
+      "steps": [
+        "(1) 近地卫星 $r\\approx R$，重力提供向心力：$mg = m\\frac{v_1^{2}}{R}$ ⇒ $v_1 = \\sqrt{gR} = \\sqrt{10\\times6.4\\times10^{6}} = \\sqrt{6.4\\times10^{7}} = 8.0\\times10^{3}\\ \\mathrm{m/s} = 8.0\\ \\mathrm{km/s}$（取 $g = 9.8\\ \\mathrm{m/s^{2}}$ 时为 $7.9\\ \\mathrm{km/s}$）。",
+        "(2) $T_0 = \\frac{2\\pi R}{v_1} = \\frac{2\\times3.14\\times6.4\\times10^{6}}{8.0\\times10^{3}} \\approx 5.0\\times10^{3}\\ \\mathrm{s}\\approx84\\ \\mathrm{min}$。",
+        "(3) $r = R+h = 4R = 2.56\\times10^{7}\\ \\mathrm{m}$。由 $v = \\sqrt{\\frac{GM}{r}}$ 与 $GM = gR^{2}$：$v = \\sqrt{\\frac{gR^{2}}{4R}} = \\sqrt{\\frac{gR}{4}} = \\frac{8.0}{2} = 4.0\\ \\mathrm{km/s}$。",
+        "周期用比例最快：$T\\propto r^{\\frac{3}{2}}$，半径变为 4 倍 ⇒ $T = 4^{\\frac{3}{2}}T_0 = 8\\times84\\ \\mathrm{min} = 672\\ \\mathrm{min}\\approx4.0\\times10^{4}\\ \\mathrm{s}\\approx11.2\\ \\mathrm{h}$。也可直接算 $T = 2\\pi\\sqrt{\\frac{(4R)^{3}}{gR^{2}}} = 2\\pi\\sqrt{\\frac{64R}{g}} = 2\\times3.14\\times\\sqrt{4.096\\times10^{7}} = 2\\times3.14\\times6400\\approx4.0\\times10^{4}\\ \\mathrm{s}$ ✓。"
+      ],
+      "answer": "(1) $8.0\\ \\mathrm{km/s}$（$g = 9.8\\ \\mathrm{m/s^{2}}$ 时约 $7.9\\ \\mathrm{km/s}$）；(2) 约 $5.0\\times10^{3}\\ \\mathrm{s}$（约 $84\\ \\mathrm{min}$）；(3) $v = 4.0\\ \\mathrm{km/s}$，$T\\approx4.0\\times10^{4}\\ \\mathrm{s}$（约 $11.2\\ \\mathrm{h}$）"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 人造卫星与三种宇宙速度",
+        "body": "把物体水平抛出的速度足够大时，它就不再落回地面，而成为绕地球做匀速圆周运动的卫星（其轨道平面必过地心）。由 $mg = m\\frac{v^{2}}{R}$ 得 $v = \\sqrt{gR}$，这就是第一宇宙速度，约 $7.9\\ \\mathrm{km/s}$：它既是发射卫星所需的最小发射速度，又是近地卫星的环绕速度（也是所有卫星中最大的环绕速度）。第二宇宙速度约 $11.2\\ \\mathrm{km/s}$，是脱离地球引力束缚所需的最小发射速度；第三宇宙速度约 $16.7\\ \\mathrm{km/s}$，是脱离太阳引力束缚所需的最小发射速度。同步卫星的周期与地球自转周期相同（24 h），轨道必须在赤道平面内、离地高度约 $3.6\\times10^{4}\\ \\mathrm{km}$，相对地面静止。",
+        "formulas": [
+          "v_1 = \\sqrt{gR} = \\sqrt{\\frac{GM}{R}} \\approx 7.9\\ \\mathrm{km/s}",
+          "v_2 \\approx 11.2\\ \\mathrm{km/s},\\quad v_3 \\approx 16.7\\ \\mathrm{km/s}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 高轨低速大周期",
+        "condition": "同一个中心天体（质量 $M$）周围的若干圆轨道，轨道半径 $r$ 各不相同。",
+        "conclusion": "由 $G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r} = m\\omega^{2}r = m\\frac{4\\pi^{2}}{T^{2}}r$ 得 $v = \\sqrt{\\frac{GM}{r}}$、$\\omega = \\sqrt{\\frac{GM}{r^{3}}}$、$T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}$、$a = \\frac{GM}{r^{2}}$。轨道半径越大，$v$、$\\omega$、$a$ 越小，$T$ 越大，口诀“高轨低速大周期”。",
+        "proof": "四式全部由 $G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r}$ 配合 $v = \\omega r$、$\\omega = \\frac{2\\pi}{T}$、$a = \\frac{v^{2}}{r}$ 解出，变量只有 $r$：$v\\propto r^{-\\frac{1}{2}}$、$\\omega\\propto r^{-\\frac{3}{2}}$、$a\\propto r^{-2}$ 都是 $r$ 的负幂，随 $r$ 增大而减小；$T\\propto r^{\\frac{3}{2}}$ 是正幂，随 $r$ 增大而增大。要点是：圆轨道半径一旦选定，速度、周期等都被引力“定死”，不存在“同一轨道上速度更大”的卫星。",
+        "formulas": [
+          "v = \\sqrt{\\frac{GM}{r}},\\quad \\omega = \\sqrt{\\frac{GM}{r^{3}}},\\quad T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}",
+          "v\\propto r^{-\\frac{1}{2}},\\quad T\\propto r^{\\frac{3}{2}}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 近地卫星与同步卫星的对比",
+        "condition": "地球半径 $R = 6.4\\times10^{6}\\ \\mathrm{m}$，地球自转周期 24 h，地面重力加速度 $g\\approx9.8\\ \\mathrm{m/s^{2}}$。",
+        "conclusion": "近地卫星：$r\\approx R$，$v = \\sqrt{gR}\\approx7.9\\ \\mathrm{km/s}$，$T = 2\\pi\\sqrt{\\frac{R}{g}}\\approx84\\ \\mathrm{min}$，是所有卫星中速度最大、周期最短的。同步卫星：$T = 24\\ \\mathrm{h}$，由 $r = \\sqrt[3]{\\frac{GMT^{2}}{4\\pi^{2}}}$ 算得轨道半径 $r\\approx4.2\\times10^{7}\\ \\mathrm{m}$（约 $6.6R$），即离地高度 $h = r-R\\approx3.6\\times10^{4}\\ \\mathrm{km}$（约 $5.6R$），$v\\approx3.1\\ \\mathrm{km/s}$；轨道平面必须与赤道平面重合，只能定位于赤道正上方，相对地面静止。",
+        "proof": "近地卫星：$r = R$，$G\\frac{M}{R^{2}} = g$ ⇒ $v = \\sqrt{gR}$，$T = \\frac{2\\pi R}{v} = 2\\pi\\sqrt{\\frac{R}{g}}$。同步卫星：把 $T = 86400\\ \\mathrm{s}$ 代入 $r^{3} = \\frac{GMT^{2}}{4\\pi^{2}} = \\frac{gR^{2}T^{2}}{4\\pi^{2}}$，用 $gR^{2} = 9.8\\times(6.4\\times10^{6})^{2}\\approx4.0\\times10^{14}\\ \\mathrm{m^{3}/s^{2}}$ 算得 $r^{3}\\approx7.6\\times10^{22}\\ \\mathrm{m^{3}}$，开立方得 $r\\approx4.2\\times10^{7}\\ \\mathrm{m}$，故 $h = r - R\\approx3.6\\times10^{7}\\ \\mathrm{m} = 3.6\\times10^{4}\\ \\mathrm{km}$；$v = \\sqrt{\\frac{GM}{r}} = \\sqrt{\\frac{4.0\\times10^{14}}{4.2\\times10^{7}}}\\approx3.1\\times10^{3}\\ \\mathrm{m/s}$。",
+        "formulas": [
+          "\\text{近地}:\\ v = \\sqrt{gR}\\approx7.9\\ \\mathrm{km/s},\\ T\\approx84\\ \\mathrm{min}",
+          "\\text{同步}:\\ T = 24\\ \\mathrm{h},\\ r\\approx4.2\\times10^{7}\\ \\mathrm{m},\\ h\\approx3.6\\times10^{4}\\ \\mathrm{km}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 变轨：加速离心升轨、减速向心降轨",
+        "condition": "卫星原来在半径为 $r$ 的圆轨道上运行，在某点 $P$ 短时间点火（位置几乎不变、速度瞬间改变）。",
+        "conclusion": "(1) 在 $P$ 点加速：所需向心力 $m\\frac{v^{2}}{r}$ 大于引力提供的向心力，卫星做离心运动，进入更远的椭圆或更高圆轨道；减速则做向心运动，进入更近的轨道。(2) 同一点比较：加速后（新轨道上）速度大。(3) 不同半径的稳定圆轨道比较：$v = \\sqrt{\\frac{GM}{r}}$，高轨速度小。(4) 机械能：升轨要发动机做正功，轨道越高机械能越大；升轨后动能减小、势能增加更多。",
+        "proof": "判断离心还是向心，只需比较“需要的”与“提供的”：需要的向心力为 $m\\frac{v^{2}}{r}$，提供的引力为 $G\\frac{Mm}{r^{2}}$。$v$ 增大使前者大于后者，引力拉不住，卫星向外飞（离心）；$v$ 减小则引力富余，卫星被拉向内侧（向心）。而稳定后的圆轨道上 $G\\frac{Mm}{r'^{2}} = m\\frac{v'^{2}}{r'}$ ⇒ $v' = \\sqrt{\\frac{GM}{r'}}$，$r'$ 越大 $v'$ 越小——所以升轨过程中虽然要加速，但在更高轨道稳定后的速度比原轨道小。升轨时卫星远离地心，引力做负功、势能增加，发动机做正功，总机械能增大。",
+        "formulas": [
+          "\\text{加速}:\\ m\\frac{v^{2}}{r} > G\\frac{Mm}{r^{2}} \\Rightarrow \\text{离心升轨}",
+          "\\text{减速}:\\ m\\frac{v^{2}}{r} < G\\frac{Mm}{r^{2}} \\Rightarrow \\text{向心降轨}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “轨道越高速度越大”是传动关系，不是卫星规律",
+        "claim": "由 $v = \\omega r$ 可知，卫星的轨道半径越大，线速度就越大。",
+        "flaw": "$v = \\omega r$ 描述的是同一个物体（同一 $\\omega$）各点的关系，同轴转动的轮子才用它。不同轨道的卫星角速度并不相同（$\\omega = \\sqrt{\\frac{GM}{r^{3}}}$，半径越大角速度反而越小），必须用 $v = \\sqrt{\\frac{GM}{r}}$，结论正好相反：高轨低速。",
+        "example": "近地卫星 $r_1 = R$，$v_1\\approx7.9\\ \\mathrm{km/s}$；半径 $r_2 = 4R$ 的卫星，$v_2 = \\frac{v_1}{\\sqrt{4}} = \\frac{7.9}{2}\\approx4.0\\ \\mathrm{km/s}$。若按 $v = \\omega r$ 比会误判成“4 倍”，方向完全错了。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 加速升轨后速度反而更小，也追不上同轨卫星",
+        "claim": "卫星在同一圆轨道上落后于前方卫星时，只要点火加速就能追上。",
+        "flaw": "在原轨道上加速会让卫星做离心运动、爬到更高的轨道。高轨的速度更小（$v\\propto r^{-\\frac{1}{2}}$）、绕一圈更慢，只会离目标更远——在轨道力学里“加速追赶”行不通。",
+        "example": "某圆轨道上 $v = 7.7\\ \\mathrm{km/s}$。若点火加速到 $8.0\\ \\mathrm{km/s}$，向心力需求超过引力，卫星立即做离心运动，进入远地点更高的椭圆轨道；在远地点若再点火圆化，进入的是更高圆轨道，稳定速度必小于 $7.7\\ \\mathrm{km/s}$（高轨低速）、周期也更长。可见无论怎么加速，它都只会离前方目标更远。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 同步卫星只能“悬”在赤道正上方",
+        "claim": "只要周期是 24 h，同步卫星就可以定点在北京的正上方。",
+        "flaw": "卫星做圆周运动的向心力由万有引力提供，引力指向地心，所以圆周运动的圆心必然在地心，轨道平面必须过地心；要相对地面静止（与地球自转同步），轨道平面还必须与赤道平面平行。两个条件合起来只能是赤道平面，因此同步卫星只能定位于赤道正上方。",
+        "example": "北京约在北纬 $40^{\\circ}$。若卫星要悬在北京上空，它所需向心力的方向应指向北京所在纬度圈的中心轴，而万有引力指向地心，两者方向不共线，无法维持该圆周运动——所以北京上空不可能有同步卫星。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 卫星与变轨问题的三步",
+        "steps": [
+          "先定半径：$r = R+h$（看清题给的是“离地高度”还是“轨道半径”）；同一中心天体的圆轨道之间直接用比例 $v\\propto r^{-\\frac{1}{2}}$、$\\omega\\propto r^{-\\frac{3}{2}}$、$T\\propto r^{\\frac{3}{2}}$、$a\\propto r^{-2}$。",
+          "变轨分两层：同一点点火 → 加速则新（椭圆）轨道速度大、做离心运动；不同半径稳定后 → 高轨低速大周期、机械能大。",
+          "宇宙速度定范围：$v_1 = 7.9\\ \\mathrm{km/s}$ 是最小发射速度也是最大环绕速度；$11.2\\ \\mathrm{km/s}$ 脱离地球；$16.7\\ \\mathrm{km/s}$ 脱离太阳系。用 $\\sqrt{gR}$ 计算时看清题给的 $g$：$g = 9.8$ 得 $7.9\\ \\mathrm{km/s}$，$g = 10$ 得 $8.0\\ \\mathrm{km/s}$。"
+        ],
+        "warning": "不要用 $v = \\omega r$ 比较不同轨道的卫星（各轨道 $\\omega$ 不同）；也不要以为“加速后速度一直变大”——升到高轨稳定后速度反而变小。另外，同步卫星不在任意经度上方，只在赤道正上方。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 变轨前后四个速度怎么排",
+        "prompt": "卫星原在半径为 $r$ 的圆轨道 Ⅰ 上运行，在 $P$ 点短暂点火后沿椭圆轨道 Ⅱ 运动，其远地点 $Q$ 到地心的距离为 $2r$；到达 $Q$ 点再次点火，进入半径为 $2r$ 的圆轨道 Ⅲ。记卫星在轨道 Ⅰ 上经过 $P$ 的速度为 $v_{1}$，在轨道 Ⅱ 上经过 $P$、$Q$ 的速度分别为 $v_{P2}$、$v_{Q2}$，在轨道 Ⅲ 上的稳定运行速度为 $v_{3}$，请比较这四个速度的大小，并说明两次点火分别是加速还是减速。",
+        "steps": [
+          "$P$ 点：在圆轨道 Ⅰ 上 $v_1 = \\sqrt{\\frac{GM}{r}}$。从圆轨道 Ⅰ 进入椭圆 Ⅱ 是离心运动，必须在 $P$ 点加速，所以 $v_{P2} > v_1$。",
+          "轨道 Ⅲ 半径 $2r$，稳定速度 $v_3 = \\sqrt{\\frac{GM}{2r}} = \\frac{v_1}{\\sqrt{2}}\\approx0.71v_1 < v_1$（高轨低速）。$Q$ 点是椭圆 Ⅱ 的远地点，同时也是圆轨道 Ⅲ 上的一点，所以 $v_{Q2}$ 与 $v_3$ 是同一位置、不同轨道的两个速度。",
+          "椭圆 Ⅱ 在远地点 $Q$ 的速度小于该处半径为 $2r$ 的圆轨道速度（否则会继续向外飞、不会折返），所以 $v_{Q2} < v_3$，从 Ⅱ 到 Ⅲ 必须在 $Q$ 点加速。",
+          "综合：$v_{P2} > v_1 > v_3 > v_{Q2}$；两次点火都是加速，升到更高轨道后速度反而比原轨道小，机械能增大。"
+        ],
+        "answer": "$v_{P2} > v_1 > v_3 > v_{Q2}$；两次点火均为加速，升轨后速度更小、机械能更大",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-satellite-adapted-orbit",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 变轨到两倍半径轨道的比例关系",
+        "level": "L3",
+        "prompt": "某人造卫星先在半径为 $r$ 的圆轨道上运行，经变轨后在半径为 $2r$ 的圆轨道上稳定运行。已知中心天体质量为 $M$，引力常量为 $G$。下列说法正确的是",
+        "options": [
+          "卫星在半径 $2r$ 轨道上的线速度是半径 $r$ 轨道上的 $\\sqrt{2}$ 倍",
+          "卫星在半径 $2r$ 轨道上的周期是半径 $r$ 轨道上的 $2\\sqrt{2}$ 倍",
+          "卫星在半径 $2r$ 轨道上的向心加速度是半径 $r$ 轨道上的 $2$ 倍",
+          "卫星在半径 $2r$ 轨道上的角速度是半径 $r$ 轨道上的 $\\frac{1}{2}$ 倍"
+        ],
+        "answer": [1],
+        "hint": "把四个量都写成 $r$ 的幂次：$v\\propto r^{-\\frac{1}{2}}$、$\\omega\\propto r^{-\\frac{3}{2}}$、$T\\propto r^{\\frac{3}{2}}$、$a\\propto r^{-2}$，再把 $r$ 换成 $2r$。",
+        "steps": [
+          "线速度：由 $G\\frac{Mm}{r^{2}} = m\\frac{v^{2}}{r}$ 得 $v = \\sqrt{\\frac{GM}{r}}$，$\\frac{v_2}{v_1} = \\sqrt{\\frac{r}{2r}} = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$，是变小而不是变大的 $\\sqrt{2}$ 倍，A 错。",
+          "周期：由 $G\\frac{Mm}{r^{2}} = m\\frac{4\\pi^{2}}{T^{2}}r$ 得 $T = 2\\pi\\sqrt{\\frac{r^{3}}{GM}}$，$\\frac{T_2}{T_1} = \\left(\\frac{2r}{r}\\right)^{\\frac{3}{2}} = 2^{\\frac{3}{2}} = 2\\sqrt{2}$，B 对。",
+          "向心加速度：$a = \\frac{GM}{r^{2}}$，$\\frac{a_2}{a_1} = \\frac{1}{4}$，C 错。",
+          "角速度：$\\omega = \\sqrt{\\frac{GM}{r^{3}}}$，$\\frac{\\omega_2}{\\omega_1} = 2^{-\\frac{3}{2}} = \\frac{1}{2\\sqrt{2}} = \\frac{\\sqrt{2}}{4}\\approx0.35$，不是 $\\frac{1}{2}$，D 错。"
+        ],
+        "conclusion": "选 B。变轨到 2 倍半径的高轨道后：速度变为 $\\frac{\\sqrt{2}}{2}$ 倍、周期变为 $2\\sqrt{2}$ 倍、向心加速度变为 $\\frac{1}{4}$、角速度变为 $\\frac{\\sqrt{2}}{4}$ 倍——全部按 $r$ 的幂次缩放，符合“高轨低速大周期”。选项 D 的 $\\frac{1}{2}$ 是只按 $\\frac{1}{r}$ 缩放（漏了 $\\frac{1}{\\sqrt{r}}$）。"
+      }
+    ]
+  }
+]

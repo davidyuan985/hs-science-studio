@@ -8,6 +8,14 @@ import solidGeoCards from '../../content/knowledge/math/solid-geo/cards.json'
 import probStatCards from '../../content/knowledge/math/prob-stat/cards.json'
 import vectorComplexCards from '../../content/knowledge/math/vector-complex/cards.json'
 import topicCards from '../../content/knowledge/math/topics/cards.json'
+import phyKinematicsCards from '../../content/knowledge/physics/kinematics/cards.json'
+import phyDynamicsCards from '../../content/knowledge/physics/dynamics/cards.json'
+import phyCurvilinearCards from '../../content/knowledge/physics/curvilinear/cards.json'
+import phyConservationCards from '../../content/knowledge/physics/conservation/cards.json'
+import phyWavesCards from '../../content/knowledge/physics/waves/cards.json'
+import phyElectricCards from '../../content/knowledge/physics/electric/cards.json'
+import phyMagneticCards from '../../content/knowledge/physics/magnetic/cards.json'
+import phyThermoModernCards from '../../content/knowledge/physics/thermo-modern/cards.json'
 import type { KnowledgeCard, SubjectId } from './schema'
 
 export const knowledgeCards: KnowledgeCard[] = [
@@ -21,6 +29,14 @@ export const knowledgeCards: KnowledgeCard[] = [
   ...(probStatCards as unknown as KnowledgeCard[]),
   ...(vectorComplexCards as unknown as KnowledgeCard[]),
   ...(topicCards as unknown as KnowledgeCard[]),
+  ...(phyKinematicsCards as unknown as KnowledgeCard[]),
+  ...(phyDynamicsCards as unknown as KnowledgeCard[]),
+  ...(phyCurvilinearCards as unknown as KnowledgeCard[]),
+  ...(phyConservationCards as unknown as KnowledgeCard[]),
+  ...(phyWavesCards as unknown as KnowledgeCard[]),
+  ...(phyElectricCards as unknown as KnowledgeCard[]),
+  ...(phyMagneticCards as unknown as KnowledgeCard[]),
+  ...(phyThermoModernCards as unknown as KnowledgeCard[]),
 ]
 
 const byLesson = new Map<string, KnowledgeCard>()

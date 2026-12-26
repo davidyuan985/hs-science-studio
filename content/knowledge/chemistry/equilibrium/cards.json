@@ -820,5 +820,183 @@
         "conclusion": "选 A。答题时务必先区分“放热绝对值 $|\\Delta H|$”与“带负号的 $\\Delta H$ 数值”。"
       }
     ]
+  },
+  {
+    "id": "chemistry-chem-mechanism-kp",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-mechanism-kp",
+    "title": "多步反应机理能垒图、决速步、速率常数与 Kp · 催化剂、选择性与分压三段式",
+    "chapter": "选必一 第2章拓展 · 反应机理能垒图、速率常数与 Kp 深度计算",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "v_{\\text{正}}=k_{\\text{正}}\\,c^{m}(\\mathrm{A})\\,c^{n}(\\mathrm{B})\\quad(\\text{基元反应：}m,\\ n\\text{ 取该步计量数})",
+      "\\text{平衡时 }v_{\\text{正}}=v_{\\text{逆}}\\ \\Rightarrow\\ K=\\dfrac{k_{\\text{正}}}{k_{\\text{逆}}}\\quad(\\text{对一步完成的基元可逆反应成立})",
+      "\\Delta H=E_{\\text{终态}}-E_{\\text{始态}}=E_a(\\text{正})-E_a(\\text{逆})",
+      "E_a(\\text{某步})=E(\\text{该步过渡态})-E(\\text{该步起点}),\\qquad \\text{决速步}=\\max E_a(\\text{正})",
+      "p_B=x_BP_{\\text{总}}=\\dfrac{n_B}{n_{\\text{总(气)}}}P_{\\text{总}},\\qquad K_p=\\dfrac{p_{\\mathrm{NH_3}}^{2}}{p_{\\mathrm{N_2}}\\,p_{\\mathrm{H_2}}^{3}}",
+      "K_p=K_c(RT)^{\\Delta n(\\text{gas})},\\qquad \\Delta n(\\text{gas})=2-(1+3)=-2\\ \\ (\\text{对}\\ \\mathrm{N_2+3H_2\\rightleftharpoons 2NH_3})",
+      "\\text{选择性}=\\dfrac{\\text{生成目标产物所消耗的原料}}{\\text{原料的总转化量}}\\times100\\%,\\qquad \\text{产率}=\\text{转化率}\\times\\text{选择性}"
+    ],
+    "intuition": "把多步反应想成一条翻山路线：分子从反应物这个起点山谷出发，要翻过几道山梁才能到达生成物那个终点山谷。每道山梁的顶点是过渡态，只在瞬间存在；两道山梁之间的低洼处是中间体，可以停留一会儿。整个车队前进的快慢由最难翻的那道梁决定，这一步就是决速步。起点山谷与终点山谷的高度差才是总反应的 $\\Delta H$，中间翻了几道梁、每道梁多高，都与它无关。催化剂相当于在最高那道梁上凿了一条隧道，正、逆两个方向都省下同样的高度，于是速率变大，起止能级照旧，$\\Delta H$、$K$ 与平衡转化率都不变。再往前一步：把各气体的物质的量换算成分压 $p_B=x_BP_{\\text{总}}$，用三段式就能把 $K_p$ 算出来；固体与纯液体既不进分压表，也不进 $n_{\\text{总(气)}}$。",
+    "boundaries": [
+      "能垒图上“峰顶 = 过渡态、谷底 = 中间体”的读法有前提：纵轴必须是体系能量（或焓），横轴是反应历程；若纵轴画的是浓度、物质的量或转化率，峰谷的含义完全不同。",
+      "决速步比较的是本步能垒与该步起点的高度差：第一步用 $E(\\text{过渡态})-E(\\text{反应物})$，后续各步用 $E(\\text{过渡态})-E(\\text{该步起点，即某中间体})$，不能把每个峰都拿去与最初的反应物能级相减。",
+      "总反应 $\\Delta H$ 只由始态与终态能级之差决定，与中间能垒的数目和高低无关；催化剂只改变路径、压低决速步能垒，绝不改变 $\\Delta H$、平衡常数与平衡转化率。",
+      "$v=k_{\\text{正}}c^{m}(\\mathrm{A})c^{n}(\\mathrm{B})$ 中的指数 $m,n$ 只在基元反应里等于计量数；对非基元反应，速率方程必须由实验数据或“快速平衡＋慢步”的机理推出，不能照抄总方程式的系数。",
+      "$K_p$ 表达式中只出现气体物质，固体与纯液体既不计入分压、也不计入 $n_{\\text{总(气)}}$；$p_B=x_BP_{\\text{总}}$ 里的 $P_{\\text{总}}$ 必须是平衡时的总压，恒容容器要改用 $p_B=\\dfrac{n_BRT}{V}$。",
+      "升温使 $k_{\\text{正}}$、$k_{\\text{逆}}$ 都增大，增大倍数由各自的活化能决定：$E_a$ 越大对温度越敏感。$\\Delta H<0$ 时 $E_a(\\text{逆})>E_a(\\text{正})$，故 $k_{\\text{逆}}$ 增大倍数大于 $k_{\\text{正}}$，$K=k_{\\text{正}}/k_{\\text{逆}}$ 减小，平衡逆向移动。"
+    ],
+    "commonMistakes": [
+      "把能垒最高那一步的高度当成总反应 $\\Delta H$，或者以为中间多几道能垒，放出的热量就会累加起来。",
+      "认为加入催化剂能降低 $\\Delta H$、使平衡正向移动、提高原料的平衡转化率（它只缩短达到平衡所需的时间）。",
+      "把过渡态与中间体混淆：把峰顶的过渡态写进化学方程式，或把谷底的中间体当成过渡态；也常忘了中间体可以出现在机理步骤中、却不出现在总反应式里。",
+      "对非基元反应照抄计量数写速率方程，例如以为 $\\mathrm{2NO+2H_2}$ 的速率方程就是 $v=kc^{2}(\\mathrm{NO})c^{2}(\\mathrm{H_2})$。",
+      "算 $K_p$ 时漏掉 $P_{\\text{总}}$ 的幂次（$\\Delta n(\\text{gas})=-2$ 时结果必须带 $P^{-2}$ 因子），或把固体、纯液体也算进 $n_{\\text{总(气)}}$ 与分压。",
+      "把选择性算成“目标产物物质的量除以原料投料量”，与产率混为一谈；或者把转化率、选择性、产率三个量当成同一个东西。"
+    ],
+    "prerequisites": [
+      "chem-reaction-rate",
+      "chem-balance-law"
+    ],
+    "errorTags": [
+      "chem.equilibrium"
+    ],
+    "example": {
+      "prompt": "恒温恒压下，向密闭容器中按 $n(\\mathrm{N_2}):n(\\mathrm{H_2})=1:3$ 投入 $\\mathrm{N_2}$ 与 $\\mathrm{H_2}$（即 $1\\ \\mathrm{mol}\\ \\mathrm{N_2}$ 与 $3\\ \\mathrm{mol}\\ \\mathrm{H_2}$），体系总压恒为 $P$。达平衡时测得 $\\mathrm{N_2}$ 的转化率为 $50\\%$。写出三段式并求该温度下 $\\mathrm{N_2(g)+3H_2(g)\\rightleftharpoons 2NH_3(g)}$ 的 $K_p$（用 $P$ 表示，给出精确分数）。",
+      "steps": [
+        "三段式（单位：mol）——起始：$\\mathrm{N_2}=1$、$\\mathrm{H_2}=3$、$\\mathrm{NH_3}=0$；转化：$\\mathrm{N_2}=1\\times50\\%=0.5$、$\\mathrm{H_2}=0.5\\times3=1.5$、$\\mathrm{NH_3}=0.5\\times2=1$；平衡：$\\mathrm{N_2}=0.5$、$\\mathrm{H_2}=1.5$、$\\mathrm{NH_3}=1$。",
+        "平衡时气体总物质的量 $n_{\\text{总(气)}}=0.5+1.5+1=3\\ \\mathrm{mol}$。用气体物质的量变化自查：$\\Delta n(\\text{gas})=2-(1+3)=-2$，消耗量的减少值为 $|\\Delta n(\\text{gas})|\\times\\xi=2\\times0.5=1\\ \\mathrm{mol}$，$4-1=3$，与三段式吻合。",
+        "各组分摩尔分数与分压：$x(\\mathrm{N_2})=\\dfrac{0.5}{3}=\\dfrac{1}{6}$，$x(\\mathrm{H_2})=\\dfrac{1.5}{3}=\\dfrac{1}{2}$，$x(\\mathrm{NH_3})=\\dfrac{1}{3}$；由 $p_B=x_BP$ 得 $p(\\mathrm{N_2})=\\dfrac{P}{6}$、$p(\\mathrm{H_2})=\\dfrac{P}{2}$、$p(\\mathrm{NH_3})=\\dfrac{P}{3}$。",
+        "代入 $K_p$：$K_p=\\dfrac{p(\\mathrm{NH_3})^{2}}{p(\\mathrm{N_2})\\cdot p(\\mathrm{H_2})^{3}}=\\dfrac{(P/3)^{2}}{(P/6)\\cdot(P/2)^{3}}=\\dfrac{P^{2}/9}{P^{4}/48}=\\dfrac{48}{9P^{2}}=\\dfrac{16}{3P^{2}}$。",
+        "量纲自查：分子中压强的总幂次为 $2$，分母为 $1+3=4$，净幂次 $-2$，与 $\\dfrac{16}{3P^{2}}$ 一致；$P$ 以 Pa 计时 $K_p=\\dfrac{16}{3P^{2}}\\ \\mathrm{Pa^{-2}}$。"
+      ],
+      "answer": "$K_p=\\dfrac{16}{3P^{2}}$（$P$ 以 Pa 计时，单位为 $\\mathrm{Pa^{-2}}$）。这一数值由该温度、总压 $P$ 与 $\\mathrm{N_2}$ 转化率 $50\\%$ 这组平衡数据决定，与按比例放大或缩小投料量无关。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 反应历程、基元反应、过渡态、中间体与决速步",
+        "body": "一个总反应往往分成若干步完成，这些步骤的集合叫反应历程（反应机理）。每一步都能直接写成方程式的简单反应叫基元反应，它的速率方程可直接由该步方程式的计量数写出；总反应若由多步构成，则称为非基元反应。在纵轴为体系能量、横轴为反应历程的图上，每一步要翻过的最高点对应过渡态（活化络合物），它只在瞬间存在、无法分离，也不能写进化学方程式；相邻两个过渡态之间的局部低点对应中间体，它是谷底状态，可以出现在机理步骤中，却不会出现在总反应式里。多步反应中，正反应活化能（能垒）最大、进行得最慢的一步决定了整个反应的快慢，称为决速步。催化剂是参与反应又能被再生、从而改变反应历程并降低活化能的物质，它对 $\\Delta H$ 与平衡位置没有影响。",
+        "formulas": [
+          "\\text{过渡态}=E\\text{ 曲线上的峰顶},\\qquad \\text{中间体}=E\\text{ 曲线上的谷底（局部最低点）}",
+          "E_a(\\text{正})=E(\\text{该步过渡态})-E(\\text{该步起点}),\\qquad E_a(\\text{逆})=E(\\text{该步过渡态})-E(\\text{该步终点})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "原理 · 能垒图三读：决速步、总 $\\Delta H$ 与催化剂的作用",
+        "condition": "已知某多步反应的能量—反应历程图，纵轴为体系能量，各步峰、谷的能级都已标出。",
+        "conclusion": "① 峰顶是过渡态，谷底是中间体；② 某步的活化能等于该步峰顶能级减去该步起点能级，决速步是这一差值最大的一步；③ 总反应 $\\Delta H=E_{\\text{终态}}-E_{\\text{始态}}$，只看首尾两个能级，与中间能垒的数目、高低无关；④ 催化剂通过参与循环改变反应历程，降低决速步能垒（正、逆活化能降低同样的数值），$\\Delta H$、$K$ 与平衡转化率都不变。",
+        "proof": "体系只有越过某步的峰顶，才能从该步起点走到该步终点，所以该步的活化能就是峰顶与该步起点的高度差；能垒越大，能翻过去的分子越少，该步越慢，于是能垒最大的一步（最慢步）成为决速步，总反应速率由它决定。记反应物能级为 $E_{\\text{始}}$、生成物能级为 $E_{\\text{终}}$，焓是状态函数，故 $\\Delta H=E_{\\text{终}}-E_{\\text{始}}$，与走哪条路径、翻几道梁无关，也与峰的绝对高度无关。催化剂先与反应物结合成新的中间体、再在后续步骤中脱出，加了催化剂以后的始态与终态同未加时完全一致，起点、终点能级都不动，$\\Delta H$ 不变；它把决速步的峰顶压低，正、逆两个方向的活化能减少相同的数值，故 $k_{\\text{正}}$、$k_{\\text{逆}}$ 同倍数增大，$K=k_{\\text{正}}/k_{\\text{逆}}$ 不变，平衡不移动。",
+        "formulas": [
+          "\\Delta H=E_{\\text{终态}}-E_{\\text{始态}},\\qquad \\text{与中间能垒的数目、高低无关}",
+          "\\text{催化剂：}E_a(\\text{正})\\downarrow,\\ E_a(\\text{逆})\\downarrow\\ \\text{同等数值}\\ \\Rightarrow\\ \\Delta H\\text{ 与 }K\\text{ 不变}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 由机理推速率方程、$K=k_{\\text{正}}/k_{\\text{逆}}$ 与升温对 $k$ 的倍数效应",
+        "condition": "反应由若干基元步骤构成，其中某步为快速平衡步、紧随其后的慢步为决速步；或者整个可逆反应本身就是一步完成的基元反应。",
+        "conclusion": "基元步的速率方程 $v=kc^{m}(\\mathrm{A})c^{n}(\\mathrm{B})$ 中，指数取该步方程式的计量数；若决速步消耗的是前一步快速平衡产生的中间体，就用平衡关系把中间体的浓度消去，得到只含总反应物的速率方程。对一步完成的基元可逆反应，平衡时 $v_{\\text{正}}=v_{\\text{逆}}$ 给出 $K=\\dfrac{k_{\\text{正}}}{k_{\\text{逆}}}$。升温时 $k_{\\text{正}}$、$k_{\\text{逆}}$ 同时增大，$E_a$ 大者增大倍数更大：$\\Delta H<0$ 时 $E_a(\\text{逆})>E_a(\\text{正})$，$k_{\\text{逆}}$ 增大倍数大于 $k_{\\text{正}}$，$K$ 减小、平衡逆向移动；$\\Delta H>0$ 时结论相反。",
+        "proof": "以 $\\mathrm{2NO+2H_2=N_2+2H_2O}$ 为例：① $2\\mathrm{NO}\\rightleftharpoons \\mathrm{N_2O_2}$ 快速平衡（速率常数 $k_1$、$k_{-1}$），② $\\mathrm{N_2O_2+H_2\\to N_2O+H_2O}$ 慢，③ $\\mathrm{N_2O+H_2\\to N_2+H_2O}$ 快。慢步的速率式为 $v=k_2c(\\mathrm{N_2O_2})c(\\mathrm{H_2})$，而快速平衡给出 $c(\\mathrm{N_2O_2})=K_1c^{2}(\\mathrm{NO})$，代入得 $v=k_2K_1c^{2}(\\mathrm{NO})c(\\mathrm{H_2})=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})$，其中指数 2 与 1 来自机理，与总方程式的系数无关。温度对速率常数的影响写作 $k=A\\mathrm{e}^{-E_a/(RT)}$，两边取对数再对温度求导得 $\\dfrac{\\mathrm{d}\\ln k}{\\mathrm{d}T}=\\dfrac{E_a}{RT^{2}}$，$E_a$ 越大，$k$ 对升温越敏感。放热反应满足 $\\Delta H=E_a(\\text{正})-E_a(\\text{逆})<0$，即 $E_a(\\text{逆})>E_a(\\text{正})$，升温时 $k_{\\text{逆}}$ 的增大倍数大于 $k_{\\text{正}}$，$K=k_{\\text{正}}/k_{\\text{逆}}$ 变小，平衡逆向移动，与勒夏特列原理给出的方向一致。",
+        "formulas": [
+          "v=k_2c(\\mathrm{N_2O_2})c(\\mathrm{H_2}),\\qquad c(\\mathrm{N_2O_2})=K_1c^{2}(\\mathrm{NO})",
+          "\\Rightarrow\\ v=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})\\qquad(\\text{决速步为第②步})",
+          "K=\\dfrac{k_{\\text{正}}}{k_{\\text{逆}}},\\qquad k=A\\mathrm{e}^{-E_a/(RT)},\\qquad \\dfrac{\\mathrm{d}\\ln k}{\\mathrm{d}T}=\\dfrac{E_a}{RT^{2}}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 分压平衡常数 $K_p$ 的三段式与 $K_p=K_c(RT)^{\\Delta n(\\text{gas})}$",
+        "condition": "恒温恒压（或恒温恒容）下气体反应达到平衡，体系中还可能有固体或纯液体参加。",
+        "conclusion": "三段式按“起始—转化—平衡”列出各气体的物质的量（转化量用转化率或同一个未知量表示，与计量数成比例），算出平衡时的 $n_{\\text{总(气)}}$，再由 $p_B=\\dfrac{n_B}{n_{\\text{总(气)}}}P_{\\text{总}}$ 求得各组分分压，代入 $K_p$ 表达式；表达式里只写气体，固体与纯液体一律不写。恒压条件下 $P_{\\text{总}}$ 保留为字母 $P$，恒容条件改用 $p_B=\\dfrac{n_BRT}{V}$。分压平衡常数与浓度平衡常数之间的换算为 $K_p=K_c(RT)^{\\Delta n(\\text{gas})}$，其中 $\\Delta n(\\text{gas})$ 只数气体计量数之差。",
+        "proof": "三段式成立的理由是元素守恒与化学计量关系：若某物质起始为 $a$、转化量为 $y$，则其平衡量为 $a-y$，其余各物质的转化量按计量数依次为 $\\dfrac{\\nu_i}{\\nu_0}y$。对 $\\mathrm{N_2(g)+3H_2(g)\\rightleftharpoons 2NH_3(g)}$，恒压下投料 $1\\ \\mathrm{mol}\\ \\mathrm{N_2}$ 与 $3\\ \\mathrm{mol}\\ \\mathrm{H_2}$、总压为 $P$、$\\alpha(\\mathrm{N_2})=50\\%$，平衡时三者依次为 $0.5$、$1.5$、$1\\ \\mathrm{mol}$，$n_{\\text{总(气)}}=3\\ \\mathrm{mol}$，分压依次为 $\\dfrac{P}{6}$、$\\dfrac{P}{2}$、$\\dfrac{P}{3}$，于是 $K_p=\\dfrac{(P/3)^{2}}{(P/6)(P/2)^{3}}=\\dfrac{16}{3P^{2}}$。量纲复核：分子中压强总幂次为 2、分母为 4，净幂次 $-2$，正好等于 $\\Delta n(\\text{gas})=2-(1+3)=-2$；这也说明 $K_p$ 的单位随 $\\Delta n(\\text{gas})$ 变化，$\\Delta n(\\text{gas})=0$ 时 $K_p$ 没有单位。把 $p_B=c_BRT$ 逐项代入，分子、分母中 $(RT)$ 的幂次相减后剩下的正是 $\\Delta n(\\text{gas})$ 次方，即得 $K_p=K_c(RT)^{\\Delta n(\\text{gas})}$。固体与纯液体的“浓度”视为常数并已并入平衡常数，它们既不产生分压，也不参与 $n_{\\text{总(气)}}$，故凡有固体参加或生成的 $K_p$ 表达式中都不出现该固体。",
+        "formulas": [
+          "p_B=\\dfrac{n_B}{n_{\\text{总(气)}}}P_{\\text{总}}\\ (\\text{恒压}),\\qquad p_B=\\dfrac{n_BRT}{V}\\ (\\text{恒容})",
+          "K_p=\\dfrac{\\left(p_{\\mathrm{NH_3}}\\right)^{2}}{p_{\\mathrm{N_2}}\\cdot\\left(p_{\\mathrm{H_2}}\\right)^{3}}=\\dfrac{16}{3P^{2}}\\quad(\\alpha(\\mathrm{N_2})=50\\%,\\ n(\\mathrm{N_2}):n(\\mathrm{H_2})=1:3)",
+          "K_p=K_c(RT)^{\\Delta n(\\text{gas})}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 把最高能垒当 $\\Delta H$、把催化剂当“提产率”",
+        "claim": "某多步反应的能量图中最高峰比反应物能级高 $200\\ \\mathrm{kJ\\cdot mol^{-1}}$，故该反应 $\\Delta H=+200\\ \\mathrm{kJ\\cdot mol^{-1}}$；加入催化剂把能垒降下来以后，$\\Delta H$ 随之变小，平衡转化率提高。",
+        "flaw": "两处都错。$\\Delta H$ 是始态与终态的能级差，峰的高度只反映决速步的活化能；催化剂只压低决速步的峰，正、逆活化能降低同样的数值，始态、终态能级都不动，故 $\\Delta H$、$K$ 与平衡转化率全都不变，改变的是达到平衡所需的时间。",
+        "example": "若该图终点能级比起点低 $58\\ \\mathrm{kJ\\cdot mol^{-1}}$，则 $\\Delta H=-58\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热），与 $200\\ \\mathrm{kJ\\cdot mol^{-1}}$ 的峰没有关系。加催化剂后 $E_a(\\text{正})$ 由 $200$ 降到 $120$，$E_a(\\text{逆})$ 同步由 $258$ 降到 $178$，两者之差仍是 $-58\\ \\mathrm{kJ\\cdot mol^{-1}}$。合成氨用铁触媒只是更快到达平衡，氨的含量仍由温度、压强与投料比决定。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 把固体算进 $n_{\\text{总}}$，$K_p$ 凭空缩水",
+        "claim": "恒压 $P$ 下 $\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}$ 达平衡时 $n(\\mathrm{CO_2})=1\\ \\mathrm{mol}$、$n(\\mathrm{CaO})=1\\ \\mathrm{mol}$，故气体总物质的量按 $3\\ \\mathrm{mol}$ 计，$p(\\mathrm{CO_2})=\\dfrac{1}{3}P$，$K_p=\\dfrac{P/3\\times P/3}{P/3}=\\dfrac{P}{3}$。",
+        "flaw": "错在两处：① $\\mathrm{CaCO_3}$ 与 $\\mathrm{CaO}$ 都是固体，没有分压，也不计入 $n_{\\text{总(气)}}$，气体只有 $\\mathrm{CO_2}$ 一种，故 $x(\\mathrm{CO_2})=1$、$p(\\mathrm{CO_2})=P$；② $K_p$ 的表达式里固体的项一律不写，本题就是 $K_p=p(\\mathrm{CO_2})=P$。",
+        "example": "同一反应若在恒容容器中进行，气体仍只有 $\\mathrm{CO_2}$ 一种，它的分压由 $p=\\dfrac{nRT}{V}$ 给出，$K_p=p(\\mathrm{CO_2})$ 只随温度变化，与固体用量无关——这正是“固体不影响平衡”的定量表达。再看合成氨：若忘了 $\\Delta n(\\text{gas})=-2$，把 $K_p$ 漏写分母 $P^{2}$ 或错写成无单位数值，量纲上就与 $\\mathrm{Pa^{-2}}$ 对不上。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 能垒图与 $K_p$ 计算五步",
+        "steps": [
+          "标出图上的峰与谷：峰顶写过渡态、谷底写中间体，并给每一步编号，数清共有几步、几个中间体。",
+          "逐步算活化能：每一步都用“该步峰顶能级 − 该步起点能级”，比较后取最大者为决速步；切忌把各峰都与最初的反应物能级相减。",
+          "求总 $\\Delta H$：只取终点能级减起点能级，符号为负表示放热；同时用 $\\Delta H=E_a(\\text{正})-E_a(\\text{逆})$ 对第一步自查。",
+          "写速率方程：先写决速步的速率式，遇到中间体就用前面的快速平衡关系（$c(\\text{中间体})=Kc^{m}(\\text{反应物})$）代换，最后只留总反应物。",
+          "算 $K_p$：先做三段式并核对 $\\Delta n(\\text{gas})$，把固体、纯液体从分压表和 $n_{\\text{总(气)}}$ 中划掉，再用 $p_B=x_BP_{\\text{总}}$ 代入，最后检查结果的单位（$\\mathrm{Pa^{\\Delta n(\\text{gas})}}$）。"
+        ],
+        "warning": "三个高频坑：① 决速步按“峰最高”而不是“峰与自身起点之差最大”来判；② 把 $P_{\\text{总}}$ 的幂次漏掉，$\\Delta n(\\text{gas})\\neq0$ 时必须带 $P$ 的因子；③ 把固体、纯液体写进 $K_p$ 或 $n_{\\text{总(气)}}$。若题目给的是浓度平衡常数 $K_c$ 而要求 $K_p$，别忘了 $K_p=K_c(RT)^{\\Delta n(\\text{gas})}$，且 $R$ 与体积、压强单位要配套。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 由能垒图判断决速步、写速率方程并求选择性",
+        "prompt": "某温度下 $\\mathrm{A(g)+B(g)}$ 有两条平行的竞争通道。主通道 Ⅰ 分两步：① $\\mathrm{A+B\\to AB}$，其过渡态能级比反应物高 $80\\ \\mathrm{kJ\\cdot mol^{-1}}$；② $\\mathrm{AB\\to P}$，其过渡态能级比中间体 $\\mathrm{AB}$ 高 $35\\ \\mathrm{kJ\\cdot mol^{-1}}$。已知中间体 $\\mathrm{AB}$ 的能级比反应物低 $20\\ \\mathrm{kJ\\cdot mol^{-1}}$，目标产物 $\\mathrm{P}$ 的能级比反应物低 $70\\ \\mathrm{kJ\\cdot mol^{-1}}$。副通道 Ⅱ 一步完成，过渡态能级比反应物高 $110\\ \\mathrm{kJ\\cdot mol^{-1}}$，产物为 $\\mathrm{Q}$。反应共消耗 $\\mathrm{A}$ $2.0\\ \\mathrm{mol}$，其中生成 $\\mathrm{P}$ 消耗 $\\mathrm{A}$ $1.7\\ \\mathrm{mol}$。求：(1) 通道 Ⅰ 的决速步、该步活化能与总 $\\Delta H$；(2) 通道 Ⅱ 的活化能，并判断哪条通道占优；(3) 产物 $\\mathrm{P}$ 的选择性。",
+        "steps": [
+          "第①步活化能 $E_{a1}=80\\ \\mathrm{kJ\\cdot mol^{-1}}$（峰顶减反应物能级）；第②步活化能 $E_{a2}=35\\ \\mathrm{kJ\\cdot mol^{-1}}$（峰顶减中间体 $\\mathrm{AB}$ 的能级，不能拿该峰去减反应物能级）；比较得 $80>35$，故决速步为第①步，其速率方程（基元步）为 $v=k\\,c(\\mathrm{A})c(\\mathrm{B})$。",
+          "总 $\\Delta H$ 只看首尾：$\\Delta H=E(\\mathrm{P})-E(\\text{反应物})=-70\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）。分步复核：第①步 $\\Delta H_1=-20\\ \\mathrm{kJ\\cdot mol^{-1}}$，第②步 $\\Delta H_2=-70-(-20)=-50\\ \\mathrm{kJ\\cdot mol^{-1}}$，两步之和 $-20+(-50)=-70\\ \\mathrm{kJ\\cdot mol^{-1}}$，与只看首尾的结果一致。再用 $\\Delta H=E_a(\\text{正})-E_a(\\text{逆})$ 自查第②步：该步过渡态能级为 $-20+35=+15\\ \\mathrm{kJ\\cdot mol^{-1}}$，逆活化能 $E_a(\\text{逆})=15-(-70)=85\\ \\mathrm{kJ\\cdot mol^{-1}}$，故 $35-85=-50\\ \\mathrm{kJ\\cdot mol^{-1}}$，与上面一致。",
+          "通道 Ⅱ 一步完成，过渡态能级比反应物高 $110\\ \\mathrm{kJ\\cdot mol^{-1}}$，故 $E_a(\\text{Ⅱ})=110\\ \\mathrm{kJ\\cdot mol^{-1}}$；它明显大于通道 Ⅰ 决速步的 $80\\ \\mathrm{kJ\\cdot mol^{-1}}$，能翻过 $110$ 这座山的分子远少于能翻过 $80$ 的，因此主通道 Ⅰ 占优，$\\mathrm{P}$ 是主要产物、$\\mathrm{Q}$ 是副产物。",
+          "选择性 $=\\dfrac{\\text{生成目标产物所消耗的原料}}{\\text{原料的总转化量}}\\times100\\%=\\dfrac{1.7\\ \\mathrm{mol}}{2.0\\ \\mathrm{mol}}\\times100\\%=85\\%$；相应地生成 $\\mathrm{Q}$ 消耗 $\\mathrm{A}$ $0.3\\ \\mathrm{mol}$、占 $15\\%$，两者相加正好 $100\\%$，自查通过。若已知 $\\mathrm{A}$ 的转化率，产率还能写成转化率与选择性之积。"
+        ],
+        "answer": "(1) 决速步为通道 Ⅰ 的第①步，$E_a=80\\ \\mathrm{kJ\\cdot mol^{-1}}$，$v=kc(\\mathrm{A})c(\\mathrm{B})$，通道 Ⅰ 的总 $\\Delta H=-70\\ \\mathrm{kJ\\cdot mol^{-1}}$（放热）；(2) $E_a(\\text{Ⅱ})=110\\ \\mathrm{kJ\\cdot mol^{-1}}>80\\ \\mathrm{kJ\\cdot mol^{-1}}$，故主通道 Ⅰ 占优、$\\mathrm{P}$ 为主要产物；(3) $\\mathrm{P}$ 的选择性为 $85\\%$。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-mechanism-kp-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 由反应机理判断决速步与速率方程",
+        "level": "L3",
+        "prompt": "反应 $\\mathrm{2NO(g)+2H_2(g)=N_2(g)+2H_2O(g)}$ 的机理为：① $\\mathrm{2NO\\rightleftharpoons N_2O_2}$（快速平衡）；② $\\mathrm{N_2O_2+H_2\\to N_2O+H_2O}$（慢）；③ $\\mathrm{N_2O+H_2\\to N_2+H_2O}$（快）。下列关于该反应的说法正确的是",
+        "options": [
+          "决速步是②，$v=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})$",
+          "决速步是②，$v=kc^{2}(\\mathrm{NO})c^{2}(\\mathrm{H_2})$",
+          "决速步是③，$v=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})$",
+          "决速步是①，$v=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})$"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "先在三个基元步里找出最慢的一步，它就是决速步；再把慢步速率式中的中间体 $\\mathrm{N_2O_2}$ 用快速平衡关系换成 $\\mathrm{NO}$。",
+        "steps": [
+          "决速步是全过程中最慢的一步，即第②步；第①步是快速平衡，第③步是快反应，都不控制总速率，故把决速步判成①或③的选项（C、D）先排除。",
+          "慢步的速率式为 $v=k_2c(\\mathrm{N_2O_2})\\cdot c(\\mathrm{H_2})$，但 $\\mathrm{N_2O_2}$ 是中间体，不能出现在最终的速率方程里，必须消去。",
+          "由第①步快速平衡得 $c(\\mathrm{N_2O_2})=K_1c^{2}(\\mathrm{NO})$，其中 $K_1=\\dfrac{k_1}{k_{-1}}$；代入得 $v=k_2K_1c^{2}(\\mathrm{NO})c(\\mathrm{H_2})=kc^{2}(\\mathrm{NO})c(\\mathrm{H_2})$，A 对。",
+          "B 把 $\\mathrm{H_2}$ 的指数写成 2，等于照抄总方程式的系数，错；D 的速率方程虽写对，但决速步判断错，也错。"
+        ],
+        "conclusion": "选 A。决速步即最慢步即正反应活化能最大的基元步；非基元反应的速率方程要由机理（快速平衡加慢步）推出，不能照抄总反应的计量数。"
+      }
+    ]
   }
 ]

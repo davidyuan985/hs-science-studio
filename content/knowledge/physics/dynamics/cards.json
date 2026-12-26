@@ -7,7 +7,11 @@
     "title": "重力、弹力与摩擦力 · 三种力的判据与突变",
     "chapter": "必修第一册 第3章 相互作用——力 · 重力、弹力与摩擦力",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "G = mg \\quad (g = 10\\ \\mathrm{m/s^2},\\ \\text{方向竖直向下})",
       "F = kx \\quad (\\text{胡克定律，}x\\text{ 为形变量})",
@@ -28,7 +32,9 @@
       "剪断绳后仍以为绳上留有余力，把绳和弹簧当成一个脾气。"
     ],
     "prerequisites": [],
-    "errorTags": ["phy.dynamics"],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "质量 $m = 2\\ \\mathrm{kg}$ 的木块放在水平地面上，木块与地面间的最大静摩擦力为 $10\\ \\mathrm{N}$，动摩擦因数为 $0.4$，取 $g = 10\\ \\mathrm{m/s^2}$。(1) 用 $F_1 = 6\\ \\mathrm{N}$ 的水平拉力拉木块，木块保持不动，求木块受到的摩擦力；(2) 改用 $F_2 = 12\\ \\mathrm{N}$ 的水平拉力，求木块受到的摩擦力和加速度。",
       "steps": [
@@ -134,7 +140,9 @@
           "$10\\ \\mathrm{N}$、$8\\ \\mathrm{N}$",
           "$8\\ \\mathrm{N}$、$8\\ \\mathrm{N}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先比较拉力与最大静摩擦力的大小，判断是静摩擦还是滑动摩擦；只有滑动摩擦才用 $\\mu N$。",
         "steps": [
           "第一次：$F_1 = 6\\ \\mathrm{N} < f_{\\max} = 10\\ \\mathrm{N}$，木块静止，受静摩擦力，由平衡得 $f_1 = F_1 = 6\\ \\mathrm{N}$。",
@@ -153,7 +161,11 @@
     "title": "力的合成与分解 · 平行四边形定则与正交分解",
     "chapter": "必修第一册 第3章 相互作用——力 · 力的合成与分解",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\theta}",
       "|F_1 - F_2| \\le F_{\\text{合}} \\le F_1 + F_2",
@@ -173,8 +185,12 @@
       "斜面上把 $mg\\sin\\theta$ 与 $mg\\cos\\theta$ 记反。",
       "受力分析重复计算：既画出合力，又画上它的两个分力。"
     ],
-    "prerequisites": ["phy-forces"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-forces"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "质量 $m = 2\\ \\mathrm{kg}$ 的物体静止在倾角 $\\theta = 37^\\circ$ 的斜面上，取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ = 0.6$，$\\cos37^\\circ = 0.8$。把重力沿斜面方向与垂直斜面方向正交分解，求两个分量的大小。",
       "steps": [
@@ -278,7 +294,9 @@
           "合力最大值为 $14\\ \\mathrm{N}$，此时两力夹角为 $90^\\circ$",
           "无论夹角如何变化，合力都不可能小于 $8\\ \\mathrm{N}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先写范围 $|F_1 - F_2| \\le F \\le F_1 + F_2$，再想清楚两个端点分别对应同向还是反向。",
         "steps": [
           "范围：$|8 - 6| \\le F \\le 8 + 6$，即 $2\\ \\mathrm{N} \\le F \\le 14\\ \\mathrm{N}$。",
@@ -298,7 +316,11 @@
     "title": "共点力平衡 · 矢量三角形与动态平衡三法",
     "chapter": "必修第一册 第3章 相互作用——力 · 共点力平衡",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\sum \\vec{F} = 0",
       "\\sum F_x = 0,\\quad \\sum F_y = 0",
@@ -318,8 +340,13 @@
       "拉密定理的角取错：用力的方向夹角代替“对边角”。",
       "多个物体时对整体乱用平衡条件，忘了绳的拉力对整体是内力、对外力要重新数。"
     ],
-    "prerequisites": ["phy-forces", "phy-force-compose"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-forces",
+      "phy-force-compose"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "质量 $m = 1\\ \\mathrm{kg}$ 的小球用轻绳 $AO$ 悬挂于天花板的 $A$ 点，$AO$ 与竖直方向的夹角 $\\theta = 37^\\circ$；另用轻绳 $BO$ 拉住结点 $O$，使 $O$ 点的位置保持不变。取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ = 0.6$，$\\cos37^\\circ = 0.8$。(1) 当 $BO$ 沿水平方向时，求 $AO$、$BO$ 的拉力；(2) 保持 $O$ 不动，让 $BO$ 绕 $O$ 缓慢转动，求 $BO$ 拉力的最小值及此时 $AO$ 的拉力。",
       "steps": [
@@ -427,7 +454,9 @@
           "$6\\ \\mathrm{N}$，$8\\ \\mathrm{N}$",
           "$6\\ \\mathrm{N}$，$10\\ \\mathrm{N}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "三力平衡、$mg$ 与 $AO$ 的方向都固定，用矢量三角形：定点到固定直线的垂线段最短，即 $BO \\perp AO$。",
         "steps": [
           "对结点 $O$ 受力：$mg = 10\\ \\mathrm{N}$ 竖直向下、$T_A$ 沿 $AO$（与竖直成 $37^\\circ$）、$T_B$ 沿 $BO$。三力合力为零。",
@@ -448,7 +477,11 @@
     "title": "牛顿三定律 · 惯性、作用反作用与瞬时加速度",
     "chapter": "必修第一册 第4章 运动和力的关系 · 牛顿三定律",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\vec{F}_{\\text{合}} = m\\vec{a}",
       "\\vec{F}_{AB} = -\\vec{F}_{BA}",
@@ -468,8 +501,12 @@
       "用 $F = ma$ 时直接拿某个力（如重力、拉力）当合力，忘了先求合力。",
       "弹簧模型里剪断瞬间也把弹簧弹力当成 $0$；反过来又以为绳的拉力剪断后仍保留。"
     ],
-    "prerequisites": ["phy-forces"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-forces"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "质量 $m = 4\\ \\mathrm{kg}$ 的物体在水平面上受到大小 $F = 20\\ \\mathrm{N}$、与水平方向成 $37^\\circ$ 斜向上的拉力，物体与地面间的动摩擦因数 $\\mu = 0.2$，取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ = 0.6$，$\\cos37^\\circ = 0.8$。求物体的加速度。",
       "steps": [
@@ -574,7 +611,9 @@
           "$a_A = 30\\ \\mathrm{m/s^2}$，$a_B = 10\\ \\mathrm{m/s^2}$",
           "$a_A = 20\\ \\mathrm{m/s^2}$，$a_B = 10\\ \\mathrm{m/s^2}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "剪断瞬间绳的拉力立刻变为零，弹簧的弹力仍等于剪断前的值。先由 $B$ 静止求出弹簧弹力。",
         "steps": [
           "剪断前系统静止，对 $B$：重力 $m_B g = 20\\ \\mathrm{N}$ 向下与弹簧拉力平衡，故弹簧拉力 $F = 20\\ \\mathrm{N}$（弹簧被拉伸，对 $B$ 向上、对 $A$ 向下）。",
@@ -594,7 +633,11 @@
     "title": "连接体与整体隔离法 · 内力按质量比例分配",
     "chapter": "必修第一册 第4章 运动和力的关系 · 连接体与整体隔离法",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "a = \\frac{F}{m_1 + m_2}\\quad(\\text{整体法，光滑或同 }\\mu)",
       "F_{\\text{内}} = \\frac{m_2}{m_1 + m_2}F",
@@ -614,8 +657,12 @@
       "认为内力总是外力的一半。",
       "斜面上的连接体直接照搬水平面结论，不检查摩擦项是否按同一比例分配。"
     ],
-    "prerequisites": ["phy-newton-laws"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-newton-laws"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "光滑水平面上有 $m_1 = 2\\ \\mathrm{kg}$、$m_2 = 3\\ \\mathrm{kg}$ 两个紧靠在一起的物体，水平向右的推力 $F = 10\\ \\mathrm{N}$ 作用在 $m_1$ 上，两者一起运动。求：(1) 共同的加速度；(2) $m_2$ 受到 $m_1$ 的推力；(3) 若改为同样的推力作用在 $m_2$ 上向左推，$m_1$ 受到的推力是多少。",
       "steps": [
@@ -720,7 +767,9 @@
           "$12\\ \\mathrm{N}$",
           "$20\\ \\mathrm{N}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先用整体法求加速度（别忘了整体的摩擦力），再隔离 $m_2$ 列方程：$N - \\mu m_2 g = m_2 a$。",
         "steps": [
           "整体：总质量 $M = 5\\ \\mathrm{kg}$，总摩擦力 $\\mu M g = 0.2 \\times 5 \\times 10 = 10\\ \\mathrm{N}$，合力 $20 - 10 = 10\\ \\mathrm{N}$，$a = \\frac{10}{5} = 2\\ \\mathrm{m/s^2}$。",
@@ -740,7 +789,11 @@
     "title": "超重与失重 · 只看加速度不看速度",
     "chapter": "必修第一册 第4章 运动和力的关系 · 超重与失重",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "N - mg = m a_y\\quad(\\text{竖直方向，向上为正})",
       "N = m(g + a)\\quad(\\text{超重：}a\\text{ 向上})",
@@ -760,8 +813,12 @@
       "把 $g + a$ 与 $g - a$ 用反，或把减速运动的加速度方向判错。",
       "在完全失重的航天器里还用 $p = \\rho g h$ 去算液体的压强。"
     ],
-    "prerequisites": ["phy-newton-laws"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-newton-laws"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "质量 $m = 60\\ \\mathrm{kg}$ 的人站在电梯内的体重计上，取 $g = 10\\ \\mathrm{m/s^2}$。求以下三种情形下体重计的读数：(1) 电梯以 $a_1 = 2\\ \\mathrm{m/s^2}$ 匀加速上升；(2) 电梯以 $a_2 = 2\\ \\mathrm{m/s^2}$ 匀减速上升；(3) 电梯悬索断裂，电梯自由下落。",
       "steps": [
@@ -866,7 +923,9 @@
           "$480\\ \\mathrm{N}$，超重",
           "$480\\ \\mathrm{N}$，失重"
         ],
-        "answer": [3],
+        "answer": [
+          3
+        ],
         "hint": "先判断加速度方向：上升但减速，说明加速度竖直向下；再由 $N = m(g - a)$ 求读数。",
         "steps": [
           "电梯上升而速度减小，速度向上、加速度竖直向下，$a_y = -2\\ \\mathrm{m/s^2}$。",
@@ -886,7 +945,11 @@
     "title": "传送带与板块模型 · 共速临界与相对位移划痕",
     "chapter": "必修第一册 第4章 运动和力的关系 · 传送带与板块模型",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "a_{\\text{滑}} = \\mu g,\\quad a_{\\text{板}} = \\frac{\\mu m g}{M}",
       "t_{\\text{共速}} = \\frac{M v_0}{\\mu g(M + m)},\\quad v_{\\text{共}} = \\frac{m}{M + m}v_0",
@@ -906,8 +969,13 @@
       "把相对位移写成两个位移的和（或直接把划痕当滑块的位移）。",
       "斜面传送带上不比较 $\\mu$ 与 $\\tan\\theta$ 就下结论。"
     ],
-    "prerequisites": ["phy-newton-laws", "phy-connected"],
-    "errorTags": ["phy.dynamics"],
+    "prerequisites": [
+      "phy-newton-laws",
+      "phy-connected"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
     "example": {
       "prompt": "长木板 $M = 2\\ \\mathrm{kg}$ 静止在光滑水平面上，质量 $m = 1\\ \\mathrm{kg}$ 的滑块以 $v_0 = 3\\ \\mathrm{m/s}$ 的初速度从左端滑上木板，滑块与木板间的动摩擦因数 $\\mu = 0.2$，取 $g = 10\\ \\mathrm{m/s^2}$。求：(1) 两者各自的加速度；(2) 从滑上到共速的时间和共同速度；(3) 滑块在木板上滑行的相对位移（划痕长度）。",
       "steps": [
@@ -1016,7 +1084,9 @@
           "$1.5\\ \\mathrm{m/s}$，$1.5\\ \\mathrm{m}$",
           "$1\\ \\mathrm{m/s}$，$0.5\\ \\mathrm{m}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先分别求两个加速度，再由 $v_0 - a_1 t = a_2 t$ 求共速；相对位移用位移之差（或用 $\\Delta s = \\frac{v_{\\text{相}}^2}{2a_{\\text{相}}}$）。",
         "steps": [
           "滑块受滑动摩擦力 $f = \\mu m g = 0.2 \\times 1 \\times 10 = 2\\ \\mathrm{N}$ 向左，$a_1 = \\frac{2}{1} = 2\\ \\mathrm{m/s^2}$；木板受反作用摩擦力 $2\\ \\mathrm{N}$ 向右（地面光滑），$a_2 = \\frac{2}{2} = 1\\ \\mathrm{m/s^2}$。",
@@ -1026,6 +1096,217 @@
           "能量核对：$Q = f\\Delta s = 2 \\times 1.5 = 3\\ \\mathrm{J}$，而系统动能减少 $\\frac12 \\times 1 \\times 9 - \\frac12 \\times 3 \\times 1 = 4.5 - 1.5 = 3\\ \\mathrm{J}$，吻合。"
         ],
         "conclusion": "选 A。共同速度也可由 $v = \\frac{m}{M + m}v_0 = \\frac{1}{3} \\times 3 = 1\\ \\mathrm{m/s}$ 直接得到；划痕是位移之差 $1.5\\ \\mathrm{m}$，若误写为和 $2.5\\ \\mathrm{m}$ 或把滑块位移 $2\\ \\mathrm{m}$ 当划痕，都会选错。"
+      }
+    ]
+  },
+  {
+    "id": "physics-phy-statics-advanced",
+    "subject": "physics",
+    "module": "相互作用与牛顿运动定律",
+    "lessonId": "phy-statics-advanced",
+    "title": "受力分析进阶 · 活结死结、定杆活杆、摩擦角自锁与动态平衡辅助圆",
+    "chapter": "必修第一册 第3–4章 · 受力分析进阶专题",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\tan\\varphi = \\mu = \\frac{f_{\\max}}{N}\\quad(\\varphi\\ \\text{为摩擦角，全反力偏离法线的最大角度})",
+      "N = mg + F\\cos\\alpha\\quad(\\alpha\\ \\text{为斜向下推力与竖直方向的夹角})",
+      "\\mu(mg + F\\cos\\alpha) \\ge F\\sin\\alpha\\quad(\\text{推不动的条件})",
+      "\\tan\\alpha \\le \\mu = \\tan\\varphi\\quad(\\text{自锁条件：推力再大也推不动})",
+      "F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}\\quad(\\alpha > \\varphi\\ \\text{时推动所需的最小推力})",
+      "\\theta \\le \\varphi\\quad(\\text{物块在倾角 }\\theta\\text{ 的斜面上不滑落的临界条件})",
+      "T_1 = T_2\\quad(\\text{活结：同一根绳跨过光滑滑轮，两段张力大小相等})",
+      "F_{\\max} = \\frac{G}{\\sin\\gamma}\\quad(\\text{辅助圆：恒力 }G\\text{ 为弦、两变力夹角恒为 }\\gamma\\text{ 时变力的最大值})"
+    ],
+    "intuition": "进阶受力分析考的其实是“约束给什么、不给什么”：铰链只限制平动、不限制转动，于是轻杆成了二力杆，弹力只能沿杆；两端一插进墙里（定杆），约束力与约束力偶都有了，弹力方向就必须由平衡方程反求。结点也是一样：一根绳跨过光滑滑轮是活结，绳上张力处处相等；绳打了结就是死结，两侧可以是两个不同的张力。摩擦角则把 $N$ 与 $f$ 合成一根“全反力”，它偏离法线最多只能到 $\\varphi = \\arctan\\mu$；斜着往地面压的推力若与竖直方向夹角太小，压出的摩擦力涨得比水平分力还快，力越大反而越推不动，这就是自锁。动态平衡里若有一个力大小方向都不变、力三角形内角 $\\gamma$ 也不变，三角形法就退化成“顶点沿定圆跑”，直径给出极值。",
+    "boundaries": [
+      "活结的结论“两段绳张力相等”只在同一根绳跨过光滑（无摩擦）轻滑轮或光滑轻环时成立；结点换成打结（死结）或滑轮有摩擦时，$T_1 = T_2$ 立即失效。",
+      "活杆弹力沿杆的前提是两端为铰链的轻杆（二力杆，只有两端受力）；重杆、或杆中有悬挂物、受侧压力的情形下，弹力方向仍可能沿杆以外的方向，须列平衡方程求。",
+      "定杆（一端固定在墙里）可提供任意方向的弹力以及约束力偶，求其方向必须用 $\\sum\\vec{F} = 0$ 与转动平衡，不能预设沿杆。",
+      "摩擦角自锁的角度基准必须交代清楚：斜向下推力与竖直方向的夹角 $\\alpha$ 满足 $\\tan\\alpha \\le \\mu$ 时自锁；若改用推力与水平方向的夹角 $\\beta$，同一结论要写成 $\\beta \\ge 90^{\\circ} - \\varphi$，基准一换结论跟着变。",
+      "自锁说的是“推力方向固定在自锁区内，则不论力多大都推不动”；当 $\\alpha > \\varphi$ 时可以推动，但并不等于任意小的力都能推，门槛值须由 $F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}$ 求出。",
+      "辅助圆法的适用前提是“三个力共点平衡 + 其中一个力大小方向都恒定 + 另外两个力的方向夹角恒定”；若恒力方向会变，或两力夹角本身在变，必须回到解析法或其他图解法。"
+    ],
+    "commonMistakes": [
+      "看到铰链就写“弹力沿杆”，却不检查该杆是否轻杆、是否只有两端受力。",
+      "把活结当死结，给两段绳各设一个未知张力；或把死结当活结，直接令 $T_1 = T_2$。",
+      "用 $\\tan\\alpha \\le \\mu$ 判自锁时把 $\\alpha$ 误当成推力与水平方向的夹角，结论正负极反。",
+      "列支持力时漏掉推力的竖直分量，写成 $N = mg$，把最小推力算成 $\\frac{\\mu mg}{\\sin\\alpha}$，结果偏小。",
+      "辅助圆中把极值位置记反：把“某变力最大”误当成两变力垂直的情形（它对应三角形为直角、该变力恰为直径）。",
+      "斜面上自锁条件写成 $\\theta \\le \\arctan\\mu$ 时把 $\\theta$ 取成坡角，却又把 $\\mu$ 用成合力与水平面的夹角 $\\arctan\\mu$，混用两个角的基准。"
+    ],
+    "prerequisites": [
+      "phy-equilibrium",
+      "phy-connected"
+    ],
+    "errorTags": [
+      "phy.dynamics"
+    ],
+    "example": {
+      "prompt": "质量 $m = 4\\ \\mathrm{kg}$ 的物块放在水平地面上，与地面的动摩擦因数 $\\mu = 0.5$（认为最大静摩擦力等于滑动摩擦力），取 $g = 10\\ \\mathrm{m/s^{2}}$。现用斜向下的推力 $F$ 推物块，$F$ 的作用线与竖直方向成 $\\alpha$ 角。求：(1) 该接触面的摩擦角 $\\varphi$ 与物块的自锁条件；(2) 当 $\\alpha = 20^{\\circ}$ 时能否推动，并说明理由；(3) 当 $\\alpha = 53^{\\circ}$（$\\sin53^{\\circ} = 0.8$，$\\cos53^{\\circ} = 0.6$）时，至少需要多大的推力才能推动。",
+      "steps": [
+        "摩擦角：由 $\\tan\\varphi = \\mu$ 得 $\\tan\\varphi = 0.5$，$\\varphi = \\arctan0.5 \\approx 26.6^{\\circ}$，即全反力与法线的最大夹角为 $26.6^{\\circ}$。",
+        "列式：推力斜向下、与竖直成 $\\alpha$，其水平分量为 $F\\sin\\alpha$、竖直向下分量为 $F\\cos\\alpha$，故 $N = mg + F\\cos\\alpha$，最大静摩擦 $f_{\\max} = \\mu(mg + F\\cos\\alpha)$。推动条件为 $F\\sin\\alpha > \\mu(mg + F\\cos\\alpha)$，整理得 $F(\\sin\\alpha - \\mu\\cos\\alpha) > \\mu mg$。",
+        "自锁条件：当括号 $\\sin\\alpha - \\mu\\cos\\alpha \\le 0$，即 $\\tan\\alpha \\le \\mu = \\tan\\varphi$，也就是 $\\alpha \\le \\varphi \\approx 26.6^{\\circ}$ 时，无论 $F$ 多大左侧都不为正，物块推不动——推力压得越狠，$N$ 与 $f_{\\max}$ 同步增大且增长更快。",
+        "第 (2) 问：$\\alpha = 20^{\\circ}$ 时 $\\tan20^{\\circ} \\approx 0.364 < 0.5 = \\mu$，落在自锁区内，推力再大也推不动。",
+        "第 (3) 问：$\\alpha = 53^{\\circ}$ 时 $\\tan53^{\\circ} \\approx 1.33 > 0.5$，已离开自锁区，临界时 $F(0.8 - 0.5\\times0.6) = 0.5\\times4\\times10$，即 $0.5F = 20$，得 $F_{\\min} = 40\\ \\mathrm{N}$。检验：$N = 40 + 40\\times0.6 = 64\\ \\mathrm{N}$，$f_{\\max} = 0.5\\times64 = 32\\ \\mathrm{N}$，水平分力 $40\\times0.8 = 32\\ \\mathrm{N}$，恰好临界。"
+      ],
+      "answer": "(1) $\\varphi \\approx 26.6^{\\circ}$，自锁条件 $\\alpha \\le \\varphi$（等价于 $\\tan\\alpha \\le \\mu$）；(2) $\\alpha = 20^{\\circ}$ 在自锁区内，推不动；(3) $F_{\\min} = 40\\ \\mathrm{N}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 活结与死结、活杆与定杆、全反力与摩擦角",
+        "body": "活结：绳子跨过光滑轻滑轮或穿过光滑轻环形成的结点，绳子可以自由滑动，结点两侧属于同一根绳，张力大小相等，两侧绳张力的合力必沿两绳夹角的角平分线。死结：绳被打成一个结（或两根绳系在同一点），结点两侧为两段独立的绳，张力可以不等，必须由结点的平衡方程分别求出。活杆：一端通过铰链（或光滑转轴）与墙连接、可绕该点自由转动的轻杆，只受两端受力时是二力杆，弹力必沿杆方向。定杆：一端被固定插入墙内、不能自由转动的杆，墙端约束既提供弹力也提供约束力偶，弹力方向不一定沿杆，须由平衡方程反求。全反力：支持力 $N$ 与摩擦力 $f$ 的矢量和，其方向偏离法线的角度有上限，这个最大角叫摩擦角 $\\varphi$，满足 $\\tan\\varphi = \\mu = \\frac{f_{\\max}}{N}$。",
+        "formulas": [
+          "\\tan\\varphi = \\mu = \\frac{f_{\\max}}{N}",
+          "\\vec{F}_{\\text{全}} = \\vec{N} + \\vec{f},\\qquad \\alpha_{\\max} = \\varphi"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定律 · 摩擦角与自锁条件",
+        "condition": "质量为 $m$ 的物块静止在水平地面上，与地面间的摩擦因数为 $\\mu$（最大静摩擦等于滑动摩擦），用与竖直方向成 $\\alpha$ 角的斜向下推力 $F$ 推它。",
+        "conclusion": "对任意推力 $F$，支持力 $N = mg + F\\cos\\alpha$，最大静摩擦 $f_{\\max} = \\mu(mg + F\\cos\\alpha)$，水平推力分量为 $F\\sin\\alpha$。推不动的条件是 $\\mu(mg + F\\cos\\alpha) \\ge F\\sin\\alpha$；当 $\\tan\\alpha \\le \\mu$（即 $\\alpha \\le \\varphi$）时该不等式对一切 $F$ 都成立，称为自锁，此时推力无论多大都推不动。当 $\\alpha > \\varphi$ 时推力足够大即可推动，临界最小值为 $F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}$。",
+        "proof": "推动的条件是 $F\\sin\\alpha > \\mu(mg + F\\cos\\alpha)$，把含 $F$ 的项归并：$F(\\sin\\alpha - \\mu\\cos\\alpha) > \\mu mg$。右端 $\\mu mg > 0$ 是常数，所以左端括号若不为正，不等式永无解：$\\sin\\alpha - \\mu\\cos\\alpha \\le 0 \\iff \\tan\\alpha \\le \\mu$，这就是自锁。它的物理含义是：$F$ 增大时水平分量与摩擦力都增大，但 $f_{\\max} = \\mu mg + \\mu F\\cos\\alpha$ 中随 $F$ 增长的那部分系数是 $\\mu\\cos\\alpha$，只要 $\\mu\\cos\\alpha \\ge \\sin\\alpha$，摩擦力的增量就盖过推力的增量，推得越狠反而越推不动。用全反力看更直观：全反力与法线的夹角最多为 $\\varphi = \\arctan\\mu$，而推力与法线的夹角为 $\\alpha$；若 $\\alpha \\le \\varphi$，推力的作用线永远落在全反力的“摩擦锥”之内，摩擦力总能凑出一个与推力等大反向的合约束力与之平衡。当 $\\alpha > \\varphi$ 时把括号移到右端即得 $F > \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}$，临界即 $F_{\\min}$。",
+        "formulas": [
+          "\\mu(mg + F\\cos\\alpha) \\ge F\\sin\\alpha",
+          "\\tan\\alpha \\le \\mu = \\tan\\varphi\\ \\Rightarrow\\ \\text{自锁}",
+          "F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 自锁的三种常用形态与角度基准",
+        "condition": "判断自锁时已明确力的方向与法线（或与水平面、与斜面）的夹角基准。",
+        "conclusion": "(1) 水平面 + 斜向下推力（与竖直方向成 $\\alpha$）：自锁条件 $\\tan\\alpha \\le \\mu$；可推动时 $F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha}$。(2) 物块放在倾角为 $\\theta$ 的斜面上：只要 $\\tan\\theta \\le \\mu$（即 $\\theta \\le \\varphi$）物块就不会自行下滑，与物块质量无关。(3) 斜向上拉（与水平面成 $\\beta$ 角）：$N = mg - F\\sin\\beta$，拉力越大支持力越小，不存在自锁，但要注意“拉得太大反而离地”，$F\\cos\\beta \\ge \\mu(mg - F\\sin\\beta)$ 且需 $F\\sin\\beta \\le mg$。",
+        "proof": "三种情况都是沿接触面列方程 $F_{\\parallel} \\ge \\mu N$，只是 $N$ 的表达式不同：斜向下推时 $N = mg + F\\cos\\alpha$（$F$ 增大使 $N$ 增大，才出现自锁）；斜面情形沿斜面与垂直斜面分解得 $mg\\sin\\theta \\ge \\mu mg\\cos\\theta$，约掉 $mg$ 即得 $\\tan\\theta \\ge \\mu$ 才开始滑动，故不滑条件为 $\\theta \\le \\varphi$；斜向上拉时 $N = mg - F\\sin\\beta$ 随 $F$ 减小，摩擦上限同步减小，出现“越拉越容易动”的相反趋势，故不会自锁。关键差别在于力的法向分量是把物体压紧还是提起：压紧则自锁可能，提起则自锁不可能。",
+        "formulas": [
+          "\\tan\\alpha \\le \\mu\\ (\\text{斜向下推自锁})",
+          "\\theta \\le \\varphi = \\arctan\\mu\\ (\\text{斜面上不滑})",
+          "F\\cos\\beta \\ge \\mu(mg - F\\sin\\beta)\\ (\\text{斜向上拉，无自锁})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "theorem",
+        "title": "定律 · 活结两侧张力相等与合力平分夹角",
+        "condition": "一根轻绳跨过光滑轻滑轮（或穿过光滑轻环），两端分别悬挂重物（或固定在两侧支点上），结点质量不计。",
+        "conclusion": "活结两侧绳的张力大小相等 $T_1 = T_2 = T$，两段绳张力的合力必沿两绳夹角的角平分线（若两绳互相垂直，则合力与每段绳成 $45^{\\circ}$）。死结两侧是两段独立的绳，$T_1$ 与 $T_2$ 一般不等，必须用结点平衡方程 $\\sum F_x = 0$、$\\sum F_y = 0$ 联立求解。",
+        "proof": "活结的关键是“同一根绳可以自由滑动”：若两侧张力不等，绳就会朝张力大的一侧滑动，直到两侧张力相等为止（这正是轻滑轮的物理前提：绳与轮之间无摩擦、结点质量为零）。于是两侧张力构成一对大小相等、夹角为 $\\theta$ 的力，其合力大小为 $2T\\cos\\frac{\\theta}{2}$，方向由对称性必落在角平分线上。死结处相反：绳被固定，两侧互不连通，张力由各段绳另一端的悬挂情况与结点平衡共同决定。典型对比：一个钩码悬挂在跨过两个等高滑轮的绳中点（活结）时，两段张力相等且合力竖直接住钩码；若把钩码挂在两个绳段系死的结点上（死结），则两侧张力可以不同，具体数值要按结点受力分解算出。",
+        "formulas": [
+          "T_1 = T_2 = T",
+          "F_{\\text{合}} = 2T\\cos\\frac{\\theta}{2}\\quad(\\text{方向沿角平分线})"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 活杆与定杆的弹力方向判据",
+        "condition": "杆的一端与墙或支座相连，另一端受力；区别两种约束：用铰链连接（可绕连接点自由转动）还是直接插入固定（不能转动）。",
+        "conclusion": "活杆（铰链端，杆重不计、且中部不受力）：杆是二力杆，弹力必沿杆方向，与杆的几何方向一致，只能受拉或受压。定杆（插入墙内固定）：墙端既提供弹力也提供约束力偶，弹力方向不一定沿杆，必须由平衡方程（含转动平衡）反求其大小和方向。判断口诀：能自由转动的杆只能沿杆给力，不能转动的杆可以给任意方向的力。",
+        "proof": "若杆端为铰链，杆可绕该点转动，墙端不能提供约束力偶，只提供过铰链的约束力；再加上杆的中部不受力、两端受力，若这两个力不共线，就会对铰链产生净力矩使杆转动，与静止矛盾，因此两端力必沿杆方向、大小相等方向相反，杆成二力杆。若杆插入墙内（定杆），墙与杆之间的作用既有分布压力、静摩擦，又有约束力偶，约束条件更“宽松”，因此不能预设方向，只能设出两个未知分量 $F_x$、$F_y$（必要时加力偶矩），再由 $\\sum F_x = 0$、$\\sum F_y = 0$、$\\sum M = 0$ 求出。",
+        "formulas": [
+          "\\text{活杆：}\\vec{N}\\parallel\\text{杆}\\ (\\text{二力杆})",
+          "\\text{定杆：}\\vec{N}(N_x,N_y)\\ \\text{由}\\ \\sum\\vec{F}=0,\\ \\sum M=0\\ \\text{反求}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 动态平衡辅助圆法",
+        "condition": "物体受三个共点力平衡，其中一个力 $G$ 的大小与方向都恒定，另外两个力的方向会变但彼此夹角 $\\gamma$ 保持恒定（例：缓慢改变某个可转动的绳或板的方向）。",
+        "conclusion": "把三个力首尾相接画成闭合三角形：恒定力 $G$ 是一条定弦，另两个力是顶点 $P$ 到弦两端的两条边，$\\angle APB = \\gamma$ 恒定。由“同弦所对圆周角相等”，顶点 $P$ 在一个定圆上运动，该圆的直径对应某个变力的最大值，$F_{\\max} = \\frac{G}{\\sin\\gamma}$；当三角形出现直角（某一边为直径）时取到这一极值。若只有一个力方向可变、另一个力方向不变，则退化为图解法：变力与不变量垂直时取最小值。",
+        "proof": "闭合三角形中三力矢量和为零，$G$ 的大小方向不变，故可作为定弦 $AB$；力三角形中两变力对应的内角固定为 $\\gamma$，即 $\\angle APB = \\gamma$ 恒定（若两变力矢量本身夹角为 $\\beta$，则 $\\gamma = 180^{\\circ}-\\beta$，须 $\\gamma\\le 90^{\\circ}$ 才可达直径）。对定弦 $AB$ 张定角的点集是一段圆弧（同弦所对圆周角相等的逆命题），所以 $P$ 落在过 $A$、$B$ 的定圆上（取与 $\\gamma$ 对应的那一支弧）。圆上一点到弦端点的距离在该端点与圆心连线过 $P$（即这条边为直径）时最大：由正弦定理 $\\frac{AP}{\\sin\\angle B} = \\frac{AB}{\\sin\\angle P}$，即 $AP = \\frac{G\\sin\\angle B}{\\sin\\gamma}$，当 $\\angle B = 90^{\\circ}$ 时 $AP$ 取最大值 $\\frac{G}{\\sin\\gamma}$，此时 $AP$ 正是外接圆直径。数值例子：$G = 20\\ \\mathrm{N}$、$\\gamma = 60^{\\circ}$ 时变力最大值为 $\\frac{20}{0.866} \\approx 23.1\\ \\mathrm{N}$，此时另一变力为 $20\\times\\frac{\\sin30^{\\circ}}{\\sin60^{\\circ}} \\approx 11.5\\ \\mathrm{N}$。",
+        "formulas": [
+          "F_{\\max} = \\frac{G}{\\sin\\gamma}",
+          "\\frac{AP}{\\sin\\angle B} = \\frac{AB}{\\sin\\angle P} = 2R"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 推力越大越容易推动",
+        "claim": "斜向下推地面上的物块，只要推力足够大，就一定能推动。",
+        "flaw": "摩擦力会随正压力增大：$f_{\\max} = \\mu(mg + F\\cos\\alpha)$。推动条件整理为 $F(\\sin\\alpha - \\mu\\cos\\alpha) > \\mu mg$，若 $\\tan\\alpha \\le \\mu$，括号不为正，不等式对一切 $F$ 都无解——推力越大，压出的摩擦上限涨得比水平分力更快，越推越推不动。",
+        "example": "物块质量 $m = 1\\ \\mathrm{kg}$，$\\mu = 0.8$（$\\varphi = \\arctan0.8 \\approx 38.7^{\\circ}$），推力与竖直方向成 $\\alpha = 30^{\\circ}$，则 $\\tan30^{\\circ} \\approx 0.577 < 0.8$，已自锁。取 $F = 1000\\ \\mathrm{N}$ 硬推：$N = 10 + 1000\\times0.866 \\approx 876\\ \\mathrm{N}$，$f_{\\max} = 0.8\\times876 \\approx 701\\ \\mathrm{N}$，而水平推力分量只有 $1000\\times0.5 = 500\\ \\mathrm{N} < 701\\ \\mathrm{N}$，物块仍然纹丝不动。反过来把推力改成与竖直成 $45^{\\circ}$（$\\tan45^{\\circ} = 1 > 0.8$），$F_{\\min} = \\frac{0.8\\times10}{0.7071 - 0.8\\times0.7071} \\approx 56.6\\ \\mathrm{N}$ 就能推动——可见起决定作用的是推力的方向，推力的大小反而次要。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 杆的弹力一定沿杆",
+        "claim": "只要题目给的是“杆”，它的弹力就一定沿着杆的方向。",
+        "flaw": "沿杆的结论只属于两端铰接的轻杆（二力杆）。一端插在墙里的定杆受约束力与约束力偶，弹力方向完全不受几何方向限制，必须由平衡方程求出；把沿杆当作普遍结论，竖直方向就无法平衡。",
+        "example": "一根轻质硬杆水平放置，左端插入墙壁固定（定杆），右端悬挂 $G = 20\\ \\mathrm{N}$ 的重物，杆长 $L = 0.60\\ \\mathrm{m}$。若硬说弹力沿杆（沿水平方向），则竖直方向没有任何力平衡 $20\\ \\mathrm{N}$ 的重力，矛盾。正确结果：墙端必须提供竖直向上的 $20\\ \\mathrm{N}$ 弹力（垂直于杆），同时提供一个力偶矩 $M = GL = 20\\times0.60 = 12\\ \\mathrm{N\\cdot m}$ 来平衡重力对墙端的力矩。若换成铰链（活杆）连接，同样的水平杆挂重物根本无法静止，因为铰链杆只能沿水平方向给力，没有竖直分量。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 死结两侧张力相等",
+        "claim": "两段绳在一点相连，两个张力一定相等。",
+        "flaw": "张力相等只在同一根绳跨过光滑滑轮（活结）时成立。死结两侧是两段互不连通的绳，各自张力由另一端悬挂的物体决定，完全可以不等；硬令 $T_1 = T_2$ 会让结点平衡方程无解，或算出与题意矛盾的数值。",
+        "example": "结点 $O$ 上用死结系住三段绳：左侧绳 1 与竖直方向成 $60^{\\circ}$，右侧绳 2 水平，下方悬挂 $G = 30\\ \\mathrm{N}$ 的重物。结点平衡：竖直方向 $T_1\\cos60^{\\circ} = G$ 得 $T_1 = 60\\ \\mathrm{N}$；水平方向 $T_2 = T_1\\sin60^{\\circ} \\approx 52\\ \\mathrm{N}$。两张力 $60\\ \\mathrm{N}$ 与 $52\\ \\mathrm{N}$ 显然不等，“两边张力必相等”直接与结果冲突。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 进阶受力分析的检查顺序",
+        "steps": [
+          "先辨结点与杆的“身份”：绳跨光滑滑轮或穿过光滑环算活结（两段张力相等、合力沿角平分线）；绳打结算死结（各段张力独立求解）。铰链连接可自由转动的轻杆算活杆（弹力沿杆）；插入墙内固定的算定杆（设 $N_x$、$N_y$，用平衡方程反求）。",
+          "再定摩擦角与角度基准：写出 $\\tan\\varphi = \\mu$，明确题目给的角度是从法线量、从水平面量还是从斜面量，再写出对应的自锁判据（斜向下推力与竖直成 $\\alpha$ 时 $\\tan\\alpha \\le \\mu$；斜面坡角 $\\theta \\le \\varphi$）。",
+          "列自锁或最小推力方程时不要漏 $N$ 里的力分量：斜向下推 $N = mg + F\\cos\\alpha$；斜向上拉 $N = mg - F\\sin\\beta$；再由 $F_{\\parallel} \\ge \\mu N$ 求解，注意 $\\alpha > \\varphi$ 才有门槛值 $F_{\\min}$。",
+          "动态平衡先判断能否用辅助圆：三力共点、一力大小方向恒定、另两力夹角恒定，则画定圆，用“直径为极值”读最大变力 $F_{\\max} = \\frac{G}{\\sin\\gamma}$；条件不满足就退回解析法或图解法（垂直时最小）。",
+          "多体系统先用整体法求外加约束力（地面支持力、整体摩擦力），再用隔离法求内部相互作用；出现“恰好相对滑动”“恰好不滑”时，把静摩擦取到临界值 $f = \\mu N$，并核对是否发生静摩擦方向的突变。"
+        ],
+        "warning": "最常见的失分点是角度基准：$\\tan\\alpha \\le \\mu$ 里的 $\\alpha$ 必须量到法线（竖直方向），若题目给的是与水平面的夹角 $\\beta$，条件要改成 $\\beta \\ge 90^{\\circ} - \\varphi$。其次是杆的弹力方向，凡插墙固定的杆就不要写“沿杆”，一律设分量用平衡方程求解。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 摩擦角自锁与最小推力",
+        "prompt": "质量 $m = 2\\ \\mathrm{kg}$ 的物块静止在水平地面上，与地面间动摩擦因数 $\\mu = 0.5$（最大静摩擦等于滑动摩擦），$g = 10\\ \\mathrm{m/s^{2}}$。现以斜向下的推力 $F$ 推它，推力作用线与竖直方向成 $\\alpha$ 角。(1) 求摩擦角 $\\varphi$，并写出该情形下的自锁条件；(2) 若 $\\alpha = 20^{\\circ}$，判定能否推动；(3) 若 $\\alpha = 37^{\\circ}$（$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$），求推动物块所需的最小推力。",
+        "steps": [
+          "摩擦角：$\\tan\\varphi = \\mu = 0.5$，$\\varphi = \\arctan0.5 \\approx 26.6^{\\circ}$；由推不动的条件 $\\mu(mg + F\\cos\\alpha) \\ge F\\sin\\alpha$ 整理成 $F(\\sin\\alpha - \\mu\\cos\\alpha) \\le \\mu mg$，当 $\\tan\\alpha \\le \\mu$（即 $\\alpha \\le \\varphi$）时对一切 $F$ 成立，故自锁条件为 $\\alpha \\le \\varphi \\approx 26.6^{\\circ}$。",
+          "$\\alpha = 20^{\\circ}$：$\\tan20^{\\circ} \\approx 0.364 < 0.5$，落在自锁区内；此时 $F\\cos20^{\\circ}$ 压紧地面使 $N$ 增大、$f_{\\max} = \\mu N$ 同步增大且增量大于水平分力 $F\\sin20^{\\circ}$ 的增量，因此推力再大也推不动。",
+          "$\\alpha = 37^{\\circ}$：$\\tan37^{\\circ} = \\frac{0.6}{0.8} = 0.75 > 0.5$，已离开自锁区，可以推动。临界时 $f = \\mu N$，即 $F\\sin37^{\\circ} = \\mu(mg + F\\cos37^{\\circ})$，代入 $0.6F = 0.5(20 + 0.8F) = 10 + 0.4F$，得 $0.2F = 10$，$F_{\\min} = 50\\ \\mathrm{N}$。",
+          "检验：$F = 50\\ \\mathrm{N}$ 时 $N = 20 + 50\\times0.8 = 60\\ \\mathrm{N}$，$f_{\\max} = 0.5\\times60 = 30\\ \\mathrm{N}$，水平分力 $50\\times0.6 = 30\\ \\mathrm{N}$，恰好处于临界；再略增大推力即可推动。"
+        ],
+        "answer": "(1) $\\varphi \\approx 26.6^{\\circ}$，自锁条件 $\\tan\\alpha \\le \\mu$（$\\alpha \\le \\varphi$）；(2) $\\alpha = 20^{\\circ}$ 自锁，推不动；(3) $F_{\\min} = 50\\ \\mathrm{N}$",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "physics-phy-statics-advanced-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 摩擦角自锁与斜向下推力的门槛值",
+        "level": "L3",
+        "prompt": "质量 $m = 2\\ \\mathrm{kg}$ 的物块静止在水平地面上，物块与地面间的动摩擦因数 $\\mu = 0.5$，取 $g = 10\\ \\mathrm{m/s^{2}}$，认为最大静摩擦力等于滑动摩擦力。现用与竖直方向成 $37^{\\circ}$ 角的斜向下推力 $F$ 推物块（$\\sin37^{\\circ} = 0.6$，$\\cos37^{\\circ} = 0.8$），把物块推动所需的最小推力为",
+        "options": [
+          "$16.7\\ \\mathrm{N}$",
+          "$20.0\\ \\mathrm{N}$",
+          "$33.3\\ \\mathrm{N}$",
+          "$50.0\\ \\mathrm{N}$"
+        ],
+        "answer": [
+          3
+        ],
+        "hint": "斜向下推时支持力被推力压大：$N = mg + F\\cos\\alpha$，$\\alpha$ 是与竖直方向的夹角；临界条件为 $F\\sin\\alpha = \\mu(mg + F\\cos\\alpha)$，先检查该角度是否已离开自锁区（$\\tan\\alpha > \\mu$）。",
+        "steps": [
+          "判断是否自锁：$\\tan37^{\\circ} = \\frac{0.6}{0.8} = 0.75 > \\mu = 0.5$，不在自锁区内，推力足够大时可以推动，存在门槛值。",
+          "列临界方程：支持力 $N = mg + F\\cos37^{\\circ} = 20 + 0.8F$，最大静摩擦 $0.5N$，水平分力 $F\\sin37^{\\circ} = 0.6F$，临界时 $0.6F = 0.5(20 + 0.8F) = 10 + 0.4F$。",
+          "求解：$0.2F = 10$，得 $F_{\\min} = 50\\ \\mathrm{N}$；此时 $N = 60\\ \\mathrm{N}$、$f_{\\max} = 30\\ \\mathrm{N}$、水平分力 $0.6\\times50 = 30\\ \\mathrm{N}$，恰好临界。",
+          "干扰项核对：$16.7\\ \\mathrm{N}$ 是漏掉支持力增大、直接用 $\\frac{\\mu mg}{\\sin37^{\\circ}}$ 的结果；$20.0\\ \\mathrm{N}$ 把 $37^{\\circ}$ 误当与水平方向的夹角（$F\\cos37^{\\circ} = \\mu(mg + F\\sin37^{\\circ})$ 得 $20\\ \\mathrm{N}$）；$33.3\\ \\mathrm{N}$ 把支持力中的推力分量写成了 $F\\sin37^{\\circ}$（$0.6F - 0.3F = 10$ 得 $33.3\\ \\mathrm{N}$）。"
+        ],
+        "conclusion": "选 D。斜向下推力既提供水平分力 $F\\sin\\alpha$，又把物块压向地面使 $N = mg + F\\cos\\alpha$ 增大，因此临界方程为 $F\\sin\\alpha = \\mu(mg + F\\cos\\alpha)$，解得 $F_{\\min} = \\frac{\\mu mg}{\\sin\\alpha - \\mu\\cos\\alpha} = \\frac{10}{0.6 - 0.4} = 50\\ \\mathrm{N}$。注意 $\\alpha$ 与竖直方向夹角须满足 $\\tan\\alpha > \\mu$ 才有解，否则自锁。"
       }
     ]
   }

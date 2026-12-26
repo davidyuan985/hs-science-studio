@@ -497,6 +497,17 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   markovProb: ['prob.model'],
   newDefProbe: ['func.core', 'seq.method'],
   solidSection: ['solid.spatial'],
+  'phy-lc-emwave': ['phy.magnetic'],
+  'phy-statics-advanced': ['phy.dynamics'],
+  'phy-vel-match-cycloid': ['phy.magnetic'],
+  'phy-dynamic-circle': ['phy.magnetic'],
+  'phy-com-collision': ['phy.conservation'],
+  'phy-ac-advanced': ['phy.magnetic'],
+  'chem-organic-naming-spec': ['chem.organic'],
+  'chem-organic-info-rxn': ['chem.organic'],
+  'chem-bipolar-membrane': ['chem.electrochem'],
+  'chem-crystal-coord': ['chem.inorganic'],
+  'chem-mechanism-kp': ['chem.equilibrium'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

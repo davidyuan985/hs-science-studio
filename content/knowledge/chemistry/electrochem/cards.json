@@ -7,7 +7,11 @@
     "title": "原电池与电极反应书写 · 正负极判断、盐桥作用与燃料电池配平",
     "chapter": "选择性必修第一册 第4章 化学反应与电能 · 原电池与化学电源",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{负极（氧化、电子流出）}:\\ \\mathrm{Zn}-2e^-\\rightarrow\\mathrm{Zn^{2+}}",
       "\\text{正极（还原、电子流入）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
@@ -34,7 +38,9 @@
       "把盐桥电路中的两个半电池写成一个总反应时，忘了检查两极得失电子数是否相等（电子守恒）。"
     ],
     "prerequisites": [],
-    "errorTags": ["chem.electrochem"],
+    "errorTags": [
+      "chem.electrochem"
+    ],
     "example": {
       "prompt": "以 KOH 溶液为电解质、石墨为电极的甲烷燃料电池，通入 $\\mathrm{CH_4}$ 的一极为负极。求：(1) 正、负极电极方程式与总反应方程式；(2) 外电路电子流向与溶液中 $\\mathrm{K^+}$、$\\mathrm{OH^-}$ 的迁移方向；(3) 标准状况下消耗 $2.24\\ \\mathrm{L}\\ \\mathrm{CH_4}$ 时转移电子多少摩尔？",
       "steps": [
@@ -163,7 +169,9 @@
           "以稀硫酸为电解质的铜锌原电池工作时，外电路电子由铜片经导线流向锌片，负极反应为 $\\mathrm{Cu}-2e^-\\rightarrow\\mathrm{Cu^{2+}}$",
           "以酸性溶液为电解质的氢氧燃料电池工作时，通入 $\\mathrm{O_2}$ 的电极发生氧化反应作负极，电极式为 $\\mathrm{O_2}+4\\mathrm{H^+}+4e^-\\rightarrow 2\\mathrm{H_2O}$"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "逐项核对四件事：盐桥中离子的迁移方向（“阳正阴负”）、碱性介质下产物形态与配平、电子流出的一极是负极、燃料电池中燃料极与氧化剂极的身份。",
         "steps": [
           "A：盐桥中阳离子迁入的是正极区（那里 $\\mathrm{Cu^{2+}}$ 被还原、正电荷亏空），阴离子才迁入负极区，A 错。",
@@ -183,7 +191,11 @@
     "title": "电解池与离子放电顺序 · 阴阳极判定、活性电极、氯碱工业与电镀精炼",
     "chapter": "选择性必修第一册 第4章 化学反应与电能 · 电解池及其应用",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{阴极（还原，接电源负极）}:\\ \\mathrm{Cu^{2+}}+2e^-\\rightarrow\\mathrm{Cu}",
       "\\text{阳极（氧化，接电源正极，惰性电极）}:\\ 2\\mathrm{Cl^-}-2e^-\\rightarrow\\mathrm{Cl_2}\\uparrow",
@@ -209,8 +221,12 @@
       "计算转移电子数时不看物质对应关系：$1\\ \\mathrm{mol}\\ \\mathrm{O_2}$ 对应 $4\\ \\mathrm{mol}\\ e^-$、$1\\ \\mathrm{mol}\\ \\mathrm{H_2}$ 对应 $2\\ \\mathrm{mol}\\ e^-$，一律按 $1:1$ 算。",
       "忽视溶液体积变化：阳极区生成的 $\\mathrm{H^+}$ 或阴极区生成的 $\\mathrm{OH^-}$ 必须按体积换算成浓度。"
     ],
-    "prerequisites": ["chem-galvanic-cell"],
-    "errorTags": ["chem.electrochem"],
+    "prerequisites": [
+      "chem-galvanic-cell"
+    ],
+    "errorTags": [
+      "chem.electrochem"
+    ],
     "example": {
       "prompt": "用石墨电极电解 $200\\ \\mathrm{mL}\\ 0.5\\ \\mathrm{mol/L}$ 的 $\\mathrm{CuSO_4}$ 溶液，当阴极析出 $3.2\\ \\mathrm{g}$ 铜时停止通电（溶液体积变化忽略不计）。求：(1) 阳极产物及其标准状况体积；(2) 通电后溶液中的 $c(\\mathrm{H^+})$；(3) 使溶液复原需加入什么物质、多少摩尔？",
       "steps": [
@@ -348,7 +364,9 @@
           "在铁件上镀锌时，铁件作阴极、锌片作阳极，电镀液可用 $\\mathrm{ZnCl_2}$ 溶液",
           "电解精炼铜时，粗铜作阴极、纯铜作阳极，电解质溶液中 $c(\\mathrm{Cu^{2+}})$ 保持不变"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先分清“接负极的是阴极（还原）”，再按放电顺序落笔：氯碱工业阴极放 $\\mathrm{H_2}$；电镀的镀层金属作阳极；精炼时粗铜作阳极、且阳极减重与阴极增重不等。",
         "steps": [
           "A：与电源负极相连的电极是阴极，发生还原反应，A 错。",
@@ -368,7 +386,11 @@
     "title": "金属腐蚀与防护 · 析氢/吸氧腐蚀、两种电化学保护法与二次电池充电反转",
     "chapter": "选择性必修第一册 第4章 化学反应与电能 · 金属的腐蚀与防护 / 化学电源（二次电池）",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{析氢腐蚀（水膜酸性较强）}:\\ \\mathrm{Fe}-2e^-\\rightarrow\\mathrm{Fe^{2+}};\\quad 2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{H_2}\\uparrow",
       "\\text{吸氧腐蚀（中性或弱酸性）}:\\ 2\\mathrm{Fe}+\\mathrm{O_2}+2\\mathrm{H_2O}\\rightarrow2\\mathrm{Fe(OH)_2};\\quad \\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}",
@@ -396,8 +418,13 @@
       "离子交换膜方向写反：充电时把 $\\mathrm{Li^+}$ 写成移向放电时的正极（其实是移向阴极，即放电时的负极）。",
       "误认为“放电时负极质量一定减小”：铅蓄电池放电时负极 $\\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4}$，质量反而增大。"
     ],
-    "prerequisites": ["chem-galvanic-cell", "chem-electrolysis"],
-    "errorTags": ["chem.electrochem"],
+    "prerequisites": [
+      "chem-galvanic-cell",
+      "chem-electrolysis"
+    ],
+    "errorTags": [
+      "chem.electrochem"
+    ],
     "example": {
       "prompt": "(1) 钢铁在潮湿的中性空气中主要发生哪种腐蚀？写出该腐蚀的正极电极方程式，以及 $\\mathrm{Fe(OH)_2}$ 被氧化为铁锈的化学方程式。(2) 海水中航行的钢桩常焊上锌块保护，指出锌块与钢桩各为什么极、写出锌块上的电极方程式并说明方法名称；若改用外加电流法，钢桩应接电源的哪一极？(3) 某锂离子电池放电时 $\\mathrm{Li^+}$ 由石墨电极脱出、移向 $\\mathrm{LiFePO_4}$ 电极。充电时 $\\mathrm{Li^+}$ 向哪一极迁移？该极接电源的哪一极？",
       "steps": [
@@ -454,11 +481,11 @@
         "condition": "二次电池（铅蓄电池、锂离子电池、氢氧燃料电池逆过程等）：放电时为原电池，充电时为电解池；膜电极电池中用质子交换膜或阳离子交换膜隔开两极。",
         "conclusion": "口诀三句：① “放电原电池、充电电解池”——充电时极性、产物、方向全部反转，反应是非自发过程。② “放电负极变充电阴极，放电正极变充电阳极”——原放电负极接电源负极（作阴极），原放电正极接电源正极（作阳极）。③ “阳离子永远移向被还原的一极”——放电时阳离子移向正极，充电时阳离子移向阴极。由此推得膜方向：阳离子交换膜（质子交换膜）在放电时让阳离子由负极区移向正极区、充电时由正极区迁回负极区；阴离子交换膜同理反向。铅蓄电池：负极 $\\mathrm{Pb}-2e^-+\\mathrm{SO_4^{2-}}\\rightarrow\\mathrm{PbSO_4}$，正极 $\\mathrm{PbO_2}+2e^-+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}\\rightarrow\\mathrm{PbSO_4}+2\\mathrm{H_2O}$；充电时阴极（接负极）$\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$，阳极（接正极）$\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$。",
         "proof": "为什么阳离子一定移向“被还原的一极”？因为还原就是得电子，电极表层因电子流入而呈负电性，把溶液中的阳离子吸引过去；氧化就是失电子，电极表层呈正电性，把阴离子吸引过去。放电时正极发生还原，故阳离子向正极；充电时阴极发生还原，故阳离子向阴极。铅蓄电池可以逐项核验：放电负极 $\\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4}$ 为氧化（失 $2e^-$），放电正极 $\\mathrm{PbO_2}\\rightarrow\\mathrm{PbSO_4}$ 为还原（得 $2e^-$，Pb 由 $+4$ 降到 $+2$）；充电时把两式倒写——$\\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}}$ 是得电子（还原），发生在阴极并接电源负极，恰好是放电时的负极；$\\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}$ 是失电子（氧化），发生在阳极并接电源正极，恰好是放电时的正极。锂离子电池的“摇椅”过程同此：放电时 $\\mathrm{Li^+}$ 由石墨脱出、经电解质穿过隔膜移向 $\\mathrm{LiFePO_4}$（正极，正极被还原）；充电时 $\\mathrm{Li^+}$ 由 $\\mathrm{LiFePO_4}$（此时作阳极）脱出、穿过隔膜回到石墨（阴极，接电源负极）。方向全部取决于“哪一极在被还原”，故记忆一句话即可推全部方向，不必分别硬背四种情形的四张表。",
-          "formulas": [
-            "\\text{放电}:\\ \\text{负极（氧化）}\\ \\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4};\\ \\text{正极（还原）}\\ \\mathrm{PbO_2}\\rightarrow\\mathrm{PbSO_4}",
-            "\\text{充电}:\\ \\text{阴极}\\ \\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}};\\ \\text{阳极}\\ \\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}",
-            "\\text{口诀}:\\ \\text{放电阳离子}\\rightarrow\\text{正极},\\quad \\text{充电阳离子}\\rightarrow\\text{阴极（接电源负极）}"
-          ],
+        "formulas": [
+          "\\text{放电}:\\ \\text{负极（氧化）}\\ \\mathrm{Pb}\\rightarrow\\mathrm{PbSO_4};\\ \\text{正极（还原）}\\ \\mathrm{PbO_2}\\rightarrow\\mathrm{PbSO_4}",
+          "\\text{充电}:\\ \\text{阴极}\\ \\mathrm{PbSO_4}+2e^-\\rightarrow\\mathrm{Pb}+\\mathrm{SO_4^{2-}};\\ \\text{阳极}\\ \\mathrm{PbSO_4}+2\\mathrm{H_2O}-2e^-\\rightarrow\\mathrm{PbO_2}+\\mathrm{SO_4^{2-}}+4\\mathrm{H^+}",
+          "\\text{口诀}:\\ \\text{放电阳离子}\\rightarrow\\text{正极},\\quad \\text{充电阳离子}\\rightarrow\\text{阴极（接电源负极）}"
+        ],
         "level": "L3"
       },
       {
@@ -536,7 +563,9 @@
           "二次电池充电时，放电时的正极应与电源的负极相连",
           "外加电流阴极保护法中，被保护的金属应接直流电源的正极"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "四项分别对应：水膜酸性与腐蚀类型、牺牲阳极法中原电池的极性、充电时电极名称的反转、“被保护金属永远是阴极”。",
         "steps": [
           "A：中性水膜中 $c(\\mathrm{H^+})$ 极小，$\\mathrm{O_2}$ 优先得电子，发生吸氧腐蚀，正极应为 $\\mathrm{O_2}+2\\mathrm{H_2O}+4e^-\\rightarrow4\\mathrm{OH^-}$，A 错。",
@@ -545,6 +574,196 @@
           "D：外加电流法靠电解池原理，被保护金属必须作阴极、接直流电源负极；接正极会作阳极被加速腐蚀，D 错。"
         ],
         "conclusion": "选 B。腐蚀类型看水膜酸性，牺牲阳极法靠原电池（加入块作负极），外加电流法靠电解池（被保护金属接电源负极）；二次电池充电时“负极变阴极、正极变阳极”，方向全反。"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-chem-bipolar-membrane",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-bipolar-membrane",
+    "title": "双极膜（BPM）水解离与多室离子膜电解 · 迁移方向、局部 pH 与物料守恒",
+    "chapter": "选必一 第4章拓展 · 高考电化学膜装置专题",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\text{阳膜（CEM，骨架带负电）只过阳离子}:\\ \\mathrm{Na^+},\\ \\mathrm{K^+},\\ \\mathrm{H^+}\\ \\text{可过},\\ \\mathrm{Cl^-},\\ \\mathrm{SO_4^{2-}}\\ \\text{不过}",
+      "\\text{阴膜（AEM，骨架带正电）只过阴离子}:\\ \\mathrm{Cl^-},\\ \\mathrm{SO_4^{2-}},\\ \\mathrm{OH^-}\\ \\text{可过},\\ \\mathrm{Na^+},\\ \\mathrm{H^+}\\ \\text{不过}",
+      "\\text{质子交换膜（PEM）只允许}:\\ \\mathrm{H^+}\\ (\\text{水合质子})\\ \\text{通过，兼作固体电解质}",
+      "\\text{双极膜（BPM）复合结构}:\\ \\text{阴膜层}|\\text{催化解离层}|\\text{阳膜层};\\quad \\text{阳膜层朝阴极},\\ \\text{阴膜层朝阳极}",
+      "\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}\\quad(\\text{界面催化层在外加电场作用下促解离})",
+      "\\text{迁移铁律}:\\ \\mathrm{H^+}\\ \\text{穿阳膜层}\\to\\text{酸室（阴极侧）},\\qquad \\mathrm{OH^-}\\ \\text{穿阴膜层}\\to\\text{碱室（阳极侧）}",
+      "\\text{电子守恒计量}:\\ n(e^-):n(\\mathrm{H_2O}\\ \\text{解离}):n(\\mathrm{H^+}):n(\\mathrm{OH^-})=1:1:1:1",
+      "\\text{三室制酸碱}:\\ 1\\ \\mathrm{mol}\\ e^-\\Rightarrow 1\\ \\mathrm{mol}\\ \\mathrm{NaOH}+1\\ \\mathrm{mol}\\ \\mathrm{HCl};\\quad 18+58.5=76.5=40+36.5",
+      "Q=n(e^-)\\cdot F,\\qquad F=96485\\ \\mathrm{C\\cdot mol^{-1}}"
+    ],
+    "intuition": "离子交换膜说白了就是“只放一种电荷过去的门卫”：阳膜只放阳离子、阴膜只放阴离子、质子膜只放 $\\mathrm{H^+}$。双极膜是这道门卫的升级版——它把一层阴膜、一层催化解离层、一层阳膜压成一个整体，当“水电离发生器”用。给它加上电场，界面催化层就被逼着把 $\\mathrm{H_2O}$ 拆成 $\\mathrm{H^+}$ 和 $\\mathrm{OH^-}$：$\\mathrm{H^+}$ 只能顺着阳膜层往阴极方向走，于是它去阴极侧的酸室；$\\mathrm{OH^-}$ 只能顺着阴膜层往阳极方向走，于是它去阳极侧的碱室。所以记一句“阳膜层朝阴极、阴膜层朝阳极”，方向就再也不会记反。定量上更省事：界面出来的 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 永远成对等量，因此每转移 $1\\ \\mathrm{mol}$ 电子就解离 $1\\ \\mathrm{mol}$ 水、送出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$；酸室、碱室、盐室的变化量全由这个 $1:1:1:1$ 推出来，最后用“电荷守恒 + 质量守恒”两头对账即可。",
+    "boundaries": [
+      "四种膜的分工不能混：阳膜只放阳离子、阴膜只放阴离子、质子交换膜只放 $\\mathrm{H^+}$、双极膜在电场下解离水。写“阳离子穿过阴膜”“$\\mathrm{OH^-}$ 穿过阳膜层”一律算错。",
+      "双极膜产物的走向由膜层朝向决定：阳膜层必须朝阴极、阴膜层必须朝阳极。装反（阳膜层朝阳极）后，界面迎来的是酸室中的 $\\mathrm{H^+}$ 与碱室中的 $\\mathrm{OH^-}$，二者在催化层复合放热，电流照走却得不到酸碱产品。",
+      "双极膜水解离要靠外加电源提供能量，$\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}$ 发生在膜内界面催化层，属于膜内过程。它既不能当成“自己会解离、省掉电源”，也不能写成电极反应。",
+      "计量只认电子守恒：每转移 $1\\ \\mathrm{mol}\\ e^-$ 解离 $1\\ \\mathrm{mol}$ 水、各给出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $\\mathrm{OH^-}$。不能按酸的浓度或溶液体积直接倒推产物量，也不能只对某一室列电荷而不核对全装置。",
+      "电极室必须与产物室分开：阴极上 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$ 会产碱、阳极析氧会产生 $\\mathrm{H^+}$，一旦电极室与酸碱产物室共用，迁来的 $\\mathrm{H^+}$ 或 $\\mathrm{OH^-}$ 会被当场中和，产品就白做了。",
+      "“只允许某种离子通过”是理想化模型：真实膜存在泄漏与共离子迁移，高中计算一律按理想选择性膜处理，并忽略水的跨膜渗透与各室体积变化。"
+    ],
+    "commonMistakes": [
+      "把双极膜的取向记反，写成“双极膜产生的 $\\mathrm{H^+}$ 穿过阳膜层向阳极迁移”，方向一错，整条物料守恒链全错。",
+      "把 $\\mathrm{OH^-}$ 写成“穿过阳膜层进入碱室”——$\\mathrm{OH^-}$ 带负电，只能过阴膜层。",
+      "把 $\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}$ 当作电极反应写到阴极或阳极上，忽略了它是双极膜界面自身的解离过程。",
+      "数量关系写错：把“每 $1\\ \\mathrm{mol}\\ e^-$ 解离 $1\\ \\mathrm{mol}$ 水”写成“每 $2\\ \\mathrm{mol}\\ e^-$ 解离 $1\\ \\mathrm{mol}$ 水”，或把 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 的物质的量写成 $2:1$。",
+      "算溶液质量变化只减逸出气体、忘了把迁入离子算进去；正确做法是逐室列“迁入 + 生成 − 迁出 − 逸出”四笔账。",
+      "把双极膜当普通阳膜使用，忽略阴膜层一侧必须有碱室接收 $\\mathrm{OH^-}$，否则 $\\mathrm{OH^-}$ 在界面堆积、装置无法稳定工作。",
+      "写酸室、碱室产物时忘记配套的酸根与金属阳离子来源，只写“酸室得 $\\mathrm{H^+}$、碱室得 $\\mathrm{OH^-}$”，电荷不守恒。"
+    ],
+    "prerequisites": [
+      "chem-electrolysis"
+    ],
+    "errorTags": [
+      "chem.electrochem"
+    ],
+    "example": {
+      "prompt": "某多室双极膜电解装置由 NaCl 溶液制取盐酸和烧碱，从阳极到阴极的一个重复单元依次为“酸室 | 阴膜 | 盐室（NaCl 溶液）| 阳膜 | 碱室 | 双极膜”，双极膜右侧紧接下一个单元的酸室，电极室与产物室彼此分开。求：(1) 双极膜的阴膜层与阳膜层分别朝向哪一极；(2) 写出 $\\mathrm{H^+}$、$\\mathrm{OH^-}$、$\\mathrm{Na^+}$、$\\mathrm{Cl^-}$ 各自的迁移方向与进入的室；(3) 电路中转移 $2\\ \\mathrm{mol}\\ e^-$ 时，生成 $\\mathrm{NaOH}$、$\\mathrm{HCl}$ 各多少摩尔，盐室减少 $\\mathrm{NaCl}$ 多少摩尔，被解离的水多少摩尔；(4) 用质量守恒核对 (3) 的结果。",
+      "steps": [
+        "定电极与电场：左端电极接电源正极作阳极、右端作阴极，溶液内电场由阳极指向阴极，故阳离子（含 $\\mathrm{H^+}$）朝阴极即向右迁移，阴离子（含 $\\mathrm{OH^-}$）朝阳极即向左迁移。",
+        "定双极膜取向：解离出的 $\\mathrm{H^+}$ 只能沿阳膜层走，而它必须进入酸室，故阳膜层朝阴极（本单元右侧）；解离出的 $\\mathrm{OH^-}$ 只能沿阴膜层走，而它必须进入碱室，故阴膜层朝阳极（本单元左侧）。",
+        "逐室核对迁移：$\\mathrm{H^+}$ 由阳膜层向右进入相邻酸室；$\\mathrm{OH^-}$ 由阴膜层向左进入本单元碱室；$\\mathrm{Na^+}$ 从盐室经阳膜向右进入碱室；$\\mathrm{Cl^-}$ 从盐室经阴膜向左进入酸室。",
+        "按电子守恒计量：每 $1\\ \\mathrm{mol}\\ e^-$ 双极膜解离 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，送出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$（进酸室）与 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$（进碱室）；碱室每得 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 恰有 $1\\ \\mathrm{mol}\\ \\mathrm{Na^+}$ 迁入，故生成 $1\\ \\mathrm{mol}\\ \\mathrm{NaOH}$。",
+        "同理酸室每得 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{Cl^-}$，生成 $1\\ \\mathrm{mol}\\ \\mathrm{HCl}$；盐室净迁出 $1\\ \\mathrm{mol}\\ \\mathrm{Na^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{Cl^-}$，即减少 $1\\ \\mathrm{mol}\\ \\mathrm{NaCl}$。",
+        "放大到 $2\\ \\mathrm{mol}\\ e^-$：$\\mathrm{NaOH}$ $2\\ \\mathrm{mol}$、$\\mathrm{HCl}$ $2\\ \\mathrm{mol}$、盐室减少 $\\mathrm{NaCl}$ $2\\ \\mathrm{mol}$、解离 $\\mathrm{H_2O}$ $2\\ \\mathrm{mol}$。",
+        "质量核对：投入 $2\\times18+2\\times58.5=153.0\\ \\mathrm{g}$（水与 NaCl），产出 $2\\times40+2\\times36.5=153.0\\ \\mathrm{g}$（NaOH 与 HCl），两侧相等，计量自洽。"
+      ],
+      "answer": "(1) 阳膜层朝阴极（右）、阴膜层朝阳极（左）；(2) $\\mathrm{H^+}$ 经阳膜层向右进酸室，$\\mathrm{OH^-}$ 经阴膜层向左进碱室，$\\mathrm{Na^+}$ 从盐室经阳膜向右进碱室，$\\mathrm{Cl^-}$ 从盐室经阴膜向左进酸室；(3) $\\mathrm{NaOH}$ $2\\ \\mathrm{mol}$、$\\mathrm{HCl}$ $2\\ \\mathrm{mol}$、盐室减少 $\\mathrm{NaCl}$ $2\\ \\mathrm{mol}$、解离水 $2\\ \\mathrm{mol}$；(4) $2\\times18+2\\times58.5=153.0\\ \\mathrm{g}$ 与 $2\\times40+2\\times36.5=153.0\\ \\mathrm{g}$ 相等，质量守恒成立。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 四类离子交换膜与双极膜的复合结构",
+        "body": "离子交换膜是带有固定电荷基团的选择透过性高分子薄膜，按可通过的离子电荷分为四类：① 阳离子交换膜（阳膜，CEM）——骨架带负电（如磺酸基），只允许阳离子 $\\mathrm{Na^+}$、$\\mathrm{K^+}$、$\\mathrm{H^+}$、$\\mathrm{Mg^{2+}}$ 等通过；② 阴离子交换膜（阴膜，AEM）——骨架带正电（如季铵基），只允许阴离子 $\\mathrm{Cl^-}$、$\\mathrm{SO_4^{2-}}$、$\\mathrm{OH^-}$ 等通过；③ 质子交换膜（PEM，如全氟磺酸膜）——只允许 $\\mathrm{H^+}$（以水合质子形式）通过，兼作固体电解质，并阻隔两侧气体，常用于氢氧燃料电池；④ 双极膜（bipolar membrane，BPM）——由阴膜层、催化解离层（含金属氧化物或弱酸弱碱基团）与阳膜层三层复合而成的整体膜。双极膜的核心行为发生在膜内界面：外加电场下，催化层使 $\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}$ 的解离显著增强，产生的 $\\mathrm{H^+}$ 沿阳膜层向外迁出、$\\mathrm{OH^-}$ 沿阴膜层向外迁出，相当于在膜的位置上“就地制酸制碱”。判据记成一句：阳膜只过阳离子、阴膜只过阴离子、质子膜只过 $\\mathrm{H^+}$、双极膜界面产酸又产碱。",
+        "formulas": [
+          "\\text{阳膜}:\\ \\text{只过阳离子};\\qquad \\text{阴膜}:\\ \\text{只过阴离子};\\qquad \\text{质子膜}:\\ \\text{只过}\\ \\mathrm{H^+}",
+          "\\text{BPM}:\\ \\text{阴膜层}|\\text{催化解离层}|\\text{阳膜层},\\qquad \\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}\\ (\\text{界面})"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 双极膜取向铁律与定向迁移铁律",
+        "condition": "装置为外加电源驱动的多室电解池（过程非自发）；双极膜按理想选择性膜处理，界面只发生 $\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}$ 解离；膜的两侧分别接酸室与碱室。",
+        "conclusion": "① 取向铁律：双极膜的阳膜层必须朝阴极（朝接电源负极的一侧），阴膜层必须朝阳极。② 迁移铁律：解离出的 $\\mathrm{H^+}$ 永远穿过阳膜层向阴极方向迁入酸室，$\\mathrm{OH^-}$ 永远穿过阴膜层向阳极方向迁入碱室。③ 计量铁律（电子守恒）：每转移 $1\\ \\mathrm{mol}\\ e^-$，双极膜解离 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，向酸室送出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$、向碱室送出 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$，即 $n(e^-):n(\\mathrm{H_2O}):n(\\mathrm{H^+}):n(\\mathrm{OH^-})=1:1:1:1$。④ 局部 pH：酸室 $c(\\mathrm{H^+})$ 升高、pH 减小；碱室 $c(\\mathrm{OH^-})$ 升高、pH 增大；阴极区因 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$ 呈碱性，阳极区因 $4\\mathrm{OH^-}-4e^-\\rightarrow\\mathrm{O_2}+2\\mathrm{H_2O}$（或 $2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}+4\\mathrm{H^+}$）呈酸性。",
+        "proof": "① 电场方向：电解池阳极接电源正极、阴极接电源负极，溶液内电场由阳极指向阴极，故阳离子（$\\mathrm{H^+}$、$\\mathrm{Na^+}$）朝阴极迁移，阴离子（$\\mathrm{OH^-}$、$\\mathrm{Cl^-}$）朝阳极迁移。② 膜层朝向的由来：解离只发生在界面的催化层，$\\mathrm{H^+}$ 出界面后走不动阴膜层（同号电荷排斥），只能沿阳膜层向阴极侧离开；$\\mathrm{OH^-}$ 只能沿阴膜层向阳极侧离开。因此阳膜层必须位于“$\\mathrm{H^+}$ 想去的那一侧”，也就是朝向阴极。若取向相反（阳膜层朝阳极），界面两侧迎来的分别是酸室中的 $\\mathrm{H^+}$（穿过朝向阳极的阳膜层）与碱室中的 $\\mathrm{OH^-}$（穿过朝阴极的阴膜层），二者在催化层相遇复合为水并放热，膜退化成一层普通的隔离膜，没有净水解离、也没有酸碱产出。③ 计量铁律的由来：跨过双极膜的电流由 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 的定向移动共同携带，而到达界面的 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 由水的解离按 $1:1$ 供给，因此每通过 $1\\ \\mathrm{mol}\\ e^-$ 的电量，必有 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$ 解离、分别给出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$。④ 反推验算：三室制酸碱装置中，$1\\ \\mathrm{mol}\\ e^-$ 对应 $1\\ \\mathrm{mol}\\ \\mathrm{NaOH}$（$40\\ \\mathrm{g}$）与 $1\\ \\mathrm{mol}\\ \\mathrm{HCl}$（$36.5\\ \\mathrm{g}$），合计 $76.5\\ \\mathrm{g}$；投入的是 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$（$18\\ \\mathrm{g}$）与 $1\\ \\mathrm{mol}\\ \\mathrm{NaCl}$（$58.5\\ \\mathrm{g}$），同样 $76.5\\ \\mathrm{g}$，两端相等，说明计量自洽。",
+        "formulas": [
+          "\\text{阳膜层}\\to\\text{阴极侧},\\quad \\text{阴膜层}\\to\\text{阳极侧};\\qquad \\mathrm{H^+}\\to\\text{阴极方向（酸室）},\\quad \\mathrm{OH^-}\\to\\text{阳极方向（碱室）}",
+          "1\\ \\mathrm{mol}\\ e^-\\ \\Longleftrightarrow\\ 1\\ \\mathrm{mol}\\ \\mathrm{H_2O}\\ \\text{解离}\\ \\Longleftrightarrow\\ 1\\ \\mathrm{mol}\\ \\mathrm{H^+}+1\\ \\mathrm{mol}\\ \\mathrm{OH^-}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 多室装置的物料守恒与溶液质量变化",
+        "condition": "理想选择性膜、只考虑一价离子（$\\mathrm{Na^+}$、$\\mathrm{Cl^-}$）的三室制酸碱装置，电极室与产物室分开，设外电路转移 $n(e^-)=x\\ \\mathrm{mol}$。",
+        "conclusion": "① 双极膜解离水 $x\\ \\mathrm{mol}$；② 酸室净增 $\\mathrm{H^+}$ $x\\ \\mathrm{mol}$，同时从盐室经阴膜迁入 $\\mathrm{Cl^-}$ $x\\ \\mathrm{mol}$，生成酸 $x\\ \\mathrm{mol}$；③ 碱室净增 $\\mathrm{OH^-}$ $x\\ \\mathrm{mol}$，同时从盐室经阳膜迁入 $\\mathrm{Na^+}$ $x\\ \\mathrm{mol}$，生成碱 $x\\ \\mathrm{mol}$；④ 盐室净迁出 $\\mathrm{Na^+}$ 与 $\\mathrm{Cl^-}$ 各 $x\\ \\mathrm{mol}$，即脱除盐 $x\\ \\mathrm{mol}$，盐室浓度下降；⑤ 质量核算用四笔账：$\\Delta m(\\text{某室})=$ 迁入离子 $+$ 生成物 $-$ 迁出离子 $-$ 逸出气体，全装置总质量守恒。典型结果：$1\\ \\mathrm{mol}\\ e^-$ 使盐室减少 $58.5\\ \\mathrm{g}$ $\\mathrm{NaCl}$，酸室与碱室各增 $36.5\\ \\mathrm{g}$ 与 $40\\ \\mathrm{g}$，而总投入 $18+58.5=76.5\\ \\mathrm{g}$ 恰等于总产出 $36.5+40=76.5\\ \\mathrm{g}$。",
+        "proof": "取 $x=1\\ \\mathrm{mol}\\ e^-$ 全程对账。双极膜解离 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，送出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 进酸室、$1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 进碱室。为维持各室电中性，酸室还必须凭空多出一份负电荷，唯一来源是盐室经阴膜迁入的 $\\mathrm{Cl^-}$ $1\\ \\mathrm{mol}$；碱室则必须补一份正电荷，来源是盐室经阳膜迁入的 $\\mathrm{Na^+}$ $1\\ \\mathrm{mol}$。于是酸室成 $1\\ \\mathrm{mol}\\ \\mathrm{HCl}$、碱室成 $1\\ \\mathrm{mol}\\ \\mathrm{NaOH}$、盐室净少 $1\\ \\mathrm{mol}\\ \\mathrm{NaCl}$，总量核对：投入 $\\mathrm{H_2O}\\ 18\\ \\mathrm{g}+\\mathrm{NaCl}\\ 58.5\\ \\mathrm{g}=76.5\\ \\mathrm{g}$，产出 $\\mathrm{NaOH}\\ 40\\ \\mathrm{g}+\\mathrm{HCl}\\ 36.5\\ \\mathrm{g}=76.5\\ \\mathrm{g}$，两头相等。再看电极室：阴极 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$，$1\\ \\mathrm{mol}\\ e^-$ 放出 $0.5\\ \\mathrm{mol}\\ \\mathrm{H_2}$（$1\\ \\mathrm{g}$）并使阴极液增 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$；阳极 $4\\mathrm{OH^-}-4e^-\\rightarrow\\mathrm{O_2}+2\\mathrm{H_2O}$，$1\\ \\mathrm{mol}\\ e^-$ 放出 $0.25\\ \\mathrm{mol}\\ \\mathrm{O_2}$（$8\\ \\mathrm{g}$）。这正是电极室必须与产物室隔开的原因：阴极产生的 $\\mathrm{OH^-}$ 会把迁来的 $\\mathrm{H^+}$ 中和，阳极产生的 $\\mathrm{H^+}$ 会把 $\\mathrm{OH^-}$ 中和，酸碱产品就白白抵消了。若换成一价酸根以外的离子（如 $\\mathrm{SO_4^{2-}}$），则 $1\\ \\mathrm{mol}\\ e^-$ 只对应 $0.5\\ \\mathrm{mol}\\ \\mathrm{H_2SO_4}$，电荷与物质的量换算必须按离子所带电荷数除以价数。",
+        "formulas": [
+          "n(e^-)=x\\ \\mathrm{mol}\\Rightarrow n(\\mathrm{NaOH})=x,\\ n(\\mathrm{HCl})=x,\\ n(\\mathrm{NaCl}_{\\text{脱除}})=x,\\ n(\\mathrm{H_2O}_{\\text{解离}})=x",
+          "\\Delta m(\\text{室})=\\text{迁入离子}+\\text{生成物}-\\text{迁出离子}-\\text{逸出气体}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 局部 pH 判断与 $\\mathrm{CO_2}$ 电还原装置中的双极膜定位",
+        "condition": "两室或三室膜电解装置；装置含双极膜，且各室与相应电极或膜相邻；以水溶液为电解质，忽略 $\\mathrm{OH^-}$ 与 $\\mathrm{HCO_3^-}$ 的副反应复杂形态（按题意取主产物）。",
+        "conclusion": "① 局部 pH 的通用判法：某室若只与双极膜的阴膜层相邻，则是碱室，$c(\\mathrm{OH^-})$ 升高、pH 增大；只与双极膜的阳膜层相邻，则是酸室，$c(\\mathrm{H^+})$ 升高、pH 减小。② 电极区的 pH：阴极上 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$，阴极区趋于碱性；阳极上水氧化生成 $\\mathrm{H^+}$，阳极区趋于酸性。③ $\\mathrm{CO_2}$ 电还原装置：阴极室通入 $\\mathrm{CO_2}$ 还原制 $\\mathrm{HCOOH}$，需 $\\mathrm{CO_2}+2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{HCOOH}$ 的酸性环境，故双极膜把阳膜层朝阴极放置，向阴极室补 $\\mathrm{H^+}$；同时阴膜层朝阳极，把 $\\mathrm{OH^-}$ 送入阳极室，中和阳极析氧产生的 $\\mathrm{H^+}$，两室 pH 都得以稳定。",
+        "proof": "以两室 $\\mathrm{CO_2}$ 电还原装置为例做电荷与物料双对账。设转移 $2\\ \\mathrm{mol}\\ e^-$：双极膜解离 $2\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，向阴极室送出 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$、向阳极室送出 $2\\ \\mathrm{mol}\\ \\mathrm{OH^-}$。阴极反应 $\\mathrm{CO_2}+2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{HCOOH}$ 恰好消耗 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$，与迁入量严格相等，阴极室电荷与物料同时守恒——这说明双极膜补入的 $\\mathrm{H^+}$ 既是反应物又是电荷平衡的“搬运工”，产品以 $\\mathrm{HCOOH}$ 形式稳定存在。阳极反应 $2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}+4\\mathrm{H^+}$，$2\\ \\mathrm{mol}\\ e^-$ 产生 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$，正好被阴膜层送来（向阳极方向迁移）的 $2\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 中和为水，阳极室 pH 基本不变，也不会持续酸化。若把双极膜装反或改用普通离子膜，阴极室中消耗 $\\mathrm{H^+}$ 又得不到补充，会因 $2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$ 而不断碱化，主产物转为 $\\mathrm{HCOO^-}$ 甚至加剧析氢竞争，选择性下降；阳极室则持续积累 $\\mathrm{H^+}$，长期运行会腐蚀电极材料。由此可得通用结论：凡是要在某室“造酸”，就让双极膜的阳膜层朝该室所在的阴极方向；要“造碱”，就让阴膜层朝该室所在的阳极方向。",
+        "formulas": [
+          "\\text{阴极室}:\\ \\mathrm{CO_2}+2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{HCOOH},\\qquad \\text{阳极室}:\\ 2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}+4\\mathrm{H^+}",
+          "2\\ \\mathrm{mol}\\ e^-:\\ 2\\ \\mathrm{mol}\\ \\mathrm{H^+}\\to\\text{阴极室},\\quad 2\\ \\mathrm{mol}\\ \\mathrm{OH^-}\\to\\text{阳极室}\\ (\\text{恰好中和})"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · “双极膜正接反接都能解离水”与“双极膜只是两片膜叠在一起”",
+        "claim": "双极膜就是阳膜和阴膜的叠层，无论哪一面朝向阳极、哪一面朝向阴极，只要通上电，界面就会解离水并同时输出 $\\mathrm{H^+}$ 和 $\\mathrm{OH^-}$，所以画装置图时双极膜的朝向可以随便标。",
+        "flaw": "把复合结构当成了无方向的对称结构。解离只发生在固定的界面催化层，出界面的 $\\mathrm{H^+}$ 只能沿阳膜层走、$\\mathrm{OH^-}$ 只能沿阴膜层走，因此膜层朝向必须与电场方向、与酸碱室的方位一一对应；朝向反了，界面迎来的就是两侧溶液中已有的 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$，它们相遇只是复合放热。",
+        "example": "① 反接（阳膜层朝阳极、阴膜层朝阴极）：酸室中的 $\\mathrm{H^+}$ 顺着电场穿过朝向阳极的阳膜层进入界面，碱室中的 $\\mathrm{OH^-}$ 穿过朝阴极的阴膜层进入界面，二者在催化层复合为水并放热，电流仍照常通过，但既没有净水解离，也没有酸碱产出，膜还会局部升温。② 把双极膜当普通阳膜用：若阴膜层一侧没有碱室接收 $\\mathrm{OH^-}$，界面处 $\\mathrm{OH^-}$ 不断堆积，膜内电场畸变、迁移受阻，装置很快失效——这说明双极膜两侧必须分别配酸室与碱室。③ 对照正接（阳膜层朝阴极）：$\\mathrm{H^+}$ 顺电场方向进入酸室、$\\mathrm{OH^-}$ 逆电场方向进入碱室，每 $1\\ \\mathrm{mol}\\ e^-$ 稳定产出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$，这才是装置能长期产出酸碱的唯一接法。",
+        "level": "L3"
+      },
+      {
+        "kind": "rule",
+        "title": "操作法则 · 多室膜电解装置解题六步法",
+        "steps": [
+          "定电极与电场：接电源正极的一侧为阳极（氧化、产酸），接电源负极的一侧为阴极（还原、产碱）；先在心里画一条由阳极指向阴极的电场方向。",
+          "定膜型：按题干逐个标注这是阳膜、阴膜、质子交换膜还是双极膜；只要出现双极膜，立刻写下“阳膜层朝阴极、阴膜层朝阳极”。",
+          "定走向：阳离子（含双极膜产出的 $\\mathrm{H^+}$）一律画向阴极方向，阴离子（含 $\\mathrm{OH^-}$）一律画向阳极方向；每个箭头都必须“穿得过”与自己电荷匹配的膜，穿不过去就说明前面标注有误。",
+          "定产物室：看每个室两侧贴的是什么膜——“阳膜与阴膜夹着、中间离子被抽空”的是脱盐室；“贴着双极膜阳膜层”的是酸室；“贴着双极膜阴膜层”的是碱室。",
+          "定量：设 $n(e^-)=x\\ \\mathrm{mol}$，按 $n(e^-):n(\\mathrm{H_2O}):n(\\mathrm{H^+}):n(\\mathrm{OH^-})=1:1:1:1$ 展开，再按各室的迁入、迁出离子列物质的量与质量方程；多价离子记得除以价数。",
+          "三重对账：一查电荷守恒（各室迁入与迁出的正负电荷净量之和为 0），二查质量守恒（投入物质 = 产物 + 逸出气体），三查局部 pH 结论与电极反应是否自洽。"
+        ],
+        "warning": "两个高频坑：① 双极膜内解离的水写在膜上，不写在电极上，别把 $\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}$ 充当电极反应；② 膜的电荷选择性只认电荷、不认元素——“$\\mathrm{H^+}$ 走阳膜、$\\mathrm{OH^-}$ 走阴膜”，与溶液里原本含有什么阳离子无关。另请牢记：$\\mathrm{H^+}$ 向阴极、$\\mathrm{OH^-}$ 向阳极。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 三室双极膜制酸碱：取向、迁移与物料守恒",
+        "prompt": "某多室双极膜电解装置由 NaCl 溶液制取盐酸和烧碱，从阳极到阴极的一个重复单元依次为“酸室 | 阴膜 | 盐室（NaCl 溶液）| 阳膜 | 碱室 | 双极膜”，双极膜右侧紧接下一个单元的酸室，电极室与产物室分开。求：(1) 双极膜的阴膜层与阳膜层分别朝向哪一极；(2) 写出 $\\mathrm{H^+}$、$\\mathrm{OH^-}$、$\\mathrm{Na^+}$、$\\mathrm{Cl^-}$ 的迁移方向与进入的室；(3) 转移 $2\\ \\mathrm{mol}\\ e^-$ 时，生成 $\\mathrm{NaOH}$、$\\mathrm{HCl}$ 各多少摩尔，盐室减少 $\\mathrm{NaCl}$ 多少摩尔，解离的水多少摩尔；(4) 用质量守恒核对 (3) 的结果。",
+        "steps": [
+          "电场由阳极指向阴极，故阳离子朝阴极（向右）迁移、阴离子朝阳极（向左）迁移。",
+          "解离出的 $\\mathrm{H^+}$ 只能沿阳膜层走，且要进入酸室，故阳膜层朝阴极；解离出的 $\\mathrm{OH^-}$ 只能沿阴膜层走，且要进入碱室，故阴膜层朝阳极。",
+          "逐室核对：$\\mathrm{H^+}$ 经阳膜层向右进入右邻酸室；$\\mathrm{OH^-}$ 经阴膜层向左进入本单元碱室；$\\mathrm{Na^+}$ 由盐室经阳膜向右进碱室；$\\mathrm{Cl^-}$ 由盐室经阴膜向左进酸室。",
+          "每 $1\\ \\mathrm{mol}\\ e^-$ 解离 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，送出 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$；酸室得 $1\\ \\mathrm{mol}\\ \\mathrm{H^+}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{Cl^-}$ 成 $1\\ \\mathrm{mol}\\ \\mathrm{HCl}$，碱室得 $1\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 与 $1\\ \\mathrm{mol}\\ \\mathrm{Na^+}$ 成 $1\\ \\mathrm{mol}\\ \\mathrm{NaOH}$，盐室净失 $1\\ \\mathrm{mol}\\ \\mathrm{NaCl}$。",
+          "$2\\ \\mathrm{mol}\\ e^-$ 相应为 $\\mathrm{NaOH}$ $2\\ \\mathrm{mol}$、$\\mathrm{HCl}$ $2\\ \\mathrm{mol}$、$\\mathrm{NaCl}$ 减少 $2\\ \\mathrm{mol}$、解离水 $2\\ \\mathrm{mol}$。",
+          "质量核对：$2\\times18+2\\times58.5=153.0\\ \\mathrm{g}$ 与 $2\\times40+2\\times36.5=153.0\\ \\mathrm{g}$ 相等，前后自洽。"
+        ],
+        "answer": "阳膜层朝阴极、阴膜层朝阳极；$\\mathrm{H^+}$ 进酸室、$\\mathrm{OH^-}$ 进碱室、$\\mathrm{Na^+}$ 经阳膜进碱室、$\\mathrm{Cl^-}$ 经阴膜进酸室；$2\\ \\mathrm{mol}\\ e^-$ 生成 $2\\ \\mathrm{mol}\\ \\mathrm{NaOH}$ 与 $2\\ \\mathrm{mol}\\ \\mathrm{HCl}$，盐室减少 $2\\ \\mathrm{mol}\\ \\mathrm{NaCl}$，解离 $2\\ \\mathrm{mol}\\ \\mathrm{H_2O}$；$153.0\\ \\mathrm{g}=153.0\\ \\mathrm{g}$，质量守恒成立。",
+        "level": "L3"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · $\\mathrm{CO_2}$ 电还原两室装置的双极膜朝向与局部 pH",
+        "prompt": "某 $\\mathrm{CO_2}$ 电还原装置用一张双极膜把阴、阳两室隔开：阴极室通入 $\\mathrm{CO_2}$，在阴极上还原为 $\\mathrm{HCOOH}$；阳极室中石墨电极上析出 $\\mathrm{O_2}$。(1) 双极膜应如何朝向放置？(2) 转移 $2\\ \\mathrm{mol}\\ e^-$ 时，进入阴极室与阳极室的离子各多少摩尔？(3) 说明两室 pH 的变化趋势，并解释若不使用双极膜会有什么后果。",
+        "steps": [
+          "阴极室要生成 $\\mathrm{HCOOH}$，需按 $\\mathrm{CO_2}+2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{HCOOH}$ 消耗 $\\mathrm{H^+}$，因此阴极室必须能从双极膜得到 $\\mathrm{H^+}$。",
+          "$\\mathrm{H^+}$ 只能沿阳膜层向阴极方向迁出，故双极膜的阳膜层朝阴极室、阴膜层朝阳极室。",
+          "转移 $2\\ \\mathrm{mol}\\ e^-$ 时双极膜解离 $2\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，向阴极室送出 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$，同时向阳极室送出 $2\\ \\mathrm{mol}\\ \\mathrm{OH^-}$。",
+          "核对阴极：$\\mathrm{CO_2}+2\\mathrm{H^+}+2e^-\\rightarrow\\mathrm{HCOOH}$ 恰好用掉 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$，与迁入量相等，阴极室既不酸化也不碱化，产品稳定为 $\\mathrm{HCOOH}$。",
+          "核对阳极：$2\\mathrm{H_2O}-4e^-\\rightarrow\\mathrm{O_2}+4\\mathrm{H^+}$，$2\\ \\mathrm{mol}\\ e^-$ 产生 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$，被迁入的 $2\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 恰好中和为水，阳极室 pH 基本不变。",
+          "若不使用双极膜：阴极室消耗 $\\mathrm{H^+}$ 而得不到补充，$2\\mathrm{H_2O}+2e^-\\rightarrow\\mathrm{H_2}+2\\mathrm{OH^-}$ 使阴极室持续碱化，产物转为 $\\mathrm{HCOO^-}$、析氢副反应加剧；阳极室则不断积累 $\\mathrm{H^+}$ 而酸化。"
+        ],
+        "answer": "(1) 阳膜层朝阴极室、阴膜层朝阳极室；(2) 进入阴极室 $\\mathrm{H^+}$ $2\\ \\mathrm{mol}$，进入阳极室 $\\mathrm{OH^-}$ $2\\ \\mathrm{mol}$；(3) 阴极室与阳极室的 pH 都基本维持不变（阴极消耗的 $\\mathrm{H^+}$ 由双极膜等量补充，阳极产生的 $\\mathrm{H^+}$ 被 $\\mathrm{OH^-}$ 等量中和）；不用双极膜则阴极室碱化、主产物转为 $\\mathrm{HCOO^-}$ 并加剧析氢，阳极室持续酸化。",
+        "level": "L2"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "chemistry-chem-bipolar-membrane-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 双极膜取向、离子迁移方向与电子守恒计量综合判断",
+        "level": "L3",
+        "prompt": "用双极膜与阳离子交换膜、阴离子交换膜组成多室电解槽，电解 NaCl 溶液制取盐酸和烧碱。下列说法正确的是",
+        "options": [
+          "双极膜中阳膜层朝阳极放置，解离出的 $\\mathrm{H^+}$ 穿过阳膜层迁入阳极一侧的酸室中",
+          "双极膜中阳膜层朝阴极放置，解离出的 $\\mathrm{H^+}$ 迁入阴极一侧的酸室，$\\mathrm{OH^-}$ 迁入阳极一侧的碱室",
+          "电路中每转移 $1\\ \\mathrm{mol}\\ e^-$，双极膜就解离 $2\\ \\mathrm{mol}\\ \\mathrm{H_2O}$ 并送出 $2\\ \\mathrm{mol}\\ \\mathrm{H^+}$",
+          "盐室中的 $\\mathrm{Na^+}$ 经阴膜迁入碱室，$\\mathrm{Cl^-}$ 经阳膜迁入酸室，使盐室中的 NaCl 不断被脱除"
+        ],
+        "answer": [
+          1
+        ],
+        "hint": "逐项核对三件事：双极膜的阳膜层朝哪一极、$\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 各自向哪一极迁移、每摩尔电子对应解离多少摩尔水；最后再看阳膜与阴膜分别放行哪种电荷的离子。",
+        "steps": [
+          "A：阳膜层只允许阳离子通过，若它朝阳极，界面迎来的会是酸室中的 $\\mathrm{H^+}$ 与碱室中的 $\\mathrm{OH^-}$ 在催化层复合，且 $\\mathrm{H^+}$ 受电场推向阴极、无法沿阳膜层进入阳极侧酸室，A 错。",
+          "B：溶液内电场由阳极指向阴极，$\\mathrm{H^+}$ 顺电场向阴极迁移、$\\mathrm{OH^-}$ 逆电场向阳极迁移；双极膜中 $\\mathrm{H^+}$ 只能沿阳膜层、$\\mathrm{OH^-}$ 只能沿阴膜层，故阳膜层朝阴极、阴膜层朝阳极，解离出的 $\\mathrm{H^+}$ 进阴极侧酸室、$\\mathrm{OH^-}$ 进阳极侧碱室，B 对。",
+          "C：跨膜电流由 $\\mathrm{H^+}$ 与 $\\mathrm{OH^-}$ 按 $1:1$ 携带，故每 $1\\ \\mathrm{mol}\\ e^-$ 只解离 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$、各送出 $1\\ \\mathrm{mol}$ 离子，写成 $2\\ \\mathrm{mol}$ 是漏看了电荷与物质的量的对应关系，C 错。",
+          "D：$\\mathrm{Na^+}$ 带正电只能经阳膜迁移，$\\mathrm{Cl^-}$ 带负电只能经阴膜迁移，该选项把两种膜的通过性对调了，D 错。"
+        ],
+        "conclusion": "选 B。双极膜记三句话：阳膜层朝阴极、$\\mathrm{H^+}$ 向阴极进酸室、$\\mathrm{OH^-}$ 向阳极进碱室；计量永远是 $n(e^-):n(\\mathrm{H_2O}):n(\\mathrm{H^+}):n(\\mathrm{OH^-})=1:1:1:1$。"
       }
     ]
   }

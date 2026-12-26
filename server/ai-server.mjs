@@ -28,6 +28,11 @@ const HOST = process.env.AI_SERVER_HOST || '127.0.0.1'
 const API_KEY = process.env.DEEPSEEK_API_KEY || process.env.OPENAI_API_KEY || ''
 const BASE_URL = (process.env.DEEPSEEK_BASE_URL || process.env.OPENAI_BASE_URL || 'https://api.deepseek.com').replace(/\/+$/, '')
 const MODEL = process.env.DEEPSEEK_MODEL || process.env.OPENAI_MODEL || 'deepseek-flash'
+const FALLBACK_MODELS = (process.env.DEEPSEEK_FALLBACK_MODELS || process.env.OPENAI_FALLBACK_MODELS || '')
+  .split(',')
+  .map(s => s.trim())
+  .filter(Boolean)
+const MODEL_CHAIN = [MODEL, ...new Set(FALLBACK_MODELS.filter(m => m !== MODEL))]
 const MAX_BODY_BYTES = 64 * 1024
 const CONTEXT_BYTE_BUDGET = 12288
 
@@ -228,9 +233,9 @@ function buildSystemPrompt(context) {
 
 let activeRequests = 0
 
-async function callUpstream(messages, jsonOutput = false) {
+async function callUpstreamOnce(modelName, messages, jsonOutput = false) {
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), 35000)
+  const timer = setTimeout(() => controller.abort(), 45000)
   try {
     const res = await fetch(`${BASE_URL}/v1/chat/completions`, {
       method: 'POST',
@@ -239,7 +244,7 @@ async function callUpstream(messages, jsonOutput = false) {
         Authorization: `Bearer ${API_KEY}`,
       },
       body: JSON.stringify({
-        model: MODEL,
+        model: modelName,
         messages,
         temperature: jsonOutput ? 0.3 : 0.45,
         ...(jsonOutput ? { response_format: { type: 'json_object' } } : {}),
@@ -254,10 +259,28 @@ async function callUpstream(messages, jsonOutput = false) {
     return {
       content: data.choices?.[0]?.message?.content || '',
       usage: data.usage || {},
+      model: modelName,
     }
   } finally {
     clearTimeout(timer)
   }
+}
+
+async function callUpstream(messages, jsonOutput = false) {
+  let lastErr = null
+  for (let i = 0; i < MODEL_CHAIN.length; i++) {
+    const modelName = MODEL_CHAIN[i]
+    try {
+      return await callUpstreamOnce(modelName, messages, jsonOutput)
+    } catch (err) {
+      lastErr = err
+      const msg = err instanceof Error ? err.message : String(err)
+      if (i < MODEL_CHAIN.length - 1) {
+        console.warn(`[ai-server] model ${modelName} failed (${msg.slice(0, 120)}), falling back to ${MODEL_CHAIN[i + 1]}`)
+      }
+    }
+  }
+  throw lastErr || new Error('所有上游模型均不可用')
 }
 
 function sendJson(res, status, payload) {
@@ -308,6 +331,7 @@ const server = http.createServer(async (req, res) => {
     sendJson(res, 200, {
       configured: isConfigured(),
       model: isConfigured() ? MODEL : null,
+      fallbackCount: isConfigured() ? Math.max(0, MODEL_CHAIN.length - 1) : 0,
       knowledgeCards: knowledgeCards.length,
       subjects: subjects.length ? subjects : ['math'],
     })
@@ -354,6 +378,7 @@ const server = http.createServer(async (req, res) => {
           answer: out.content,
           sources,
           usage: out.usage,
+          model: out.model,
         })
       } else {
         const kind = payload.kind
@@ -380,7 +405,7 @@ const server = http.createServer(async (req, res) => {
         const out = await callUpstream(messages, true)
         const clean = out.content.trim().replace(/^```(?:json)?\s*|\s*```$/g, '')
         const data = JSON.parse(clean)
-        sendJson(res, 200, { kind, data, sources })
+        sendJson(res, 200, { kind, data, sources, model: out.model })
       }
     } catch (err) {
       sendJson(res, 502, { error: err instanceof Error ? err.message : 'AI 服务调用失败' })

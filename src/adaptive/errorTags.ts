@@ -508,6 +508,13 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'chem-bipolar-membrane': ['chem.electrochem'],
   'chem-crystal-coord': ['chem.inorganic'],
   'chem-mechanism-kp': ['chem.equilibrium'],
+  'bio-dna-evidence': ['bio.genetics'],
+  'bio-plant-env-reg': ['bio.regulation'],
+  'bio-protein-eng': ['bio.biotech'],
+  'bio-c4-cam-photoresp': ['bio.cell'],
+  'bio-fusion-pcr-crispr': ['bio.biotech'],
+  'bio-genetic-ext-signal': ['bio.genetics'],
+  'bio-ecology-calc': ['bio.ecology'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

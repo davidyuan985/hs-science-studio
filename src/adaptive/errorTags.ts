@@ -488,6 +488,15 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'phy-forced-resonance': ['phy.waves'],
   'phy-multimeter-sensor': ['phy.electric'],
   'phy-maxwell-vapor': ['phy.thermoModern'],
+  powerZero: ['func.core'],
+  trigDef: ['trig.transform'],
+  mathInduction: ['seq.method'],
+  derivFindPoint: ['deriv.analysis'],
+  conicHomog: ['conic.invariant', 'conic.setup'],
+  algOffset: ['deriv.analysis'],
+  markovProb: ['prob.model'],
+  newDefProbe: ['func.core', 'seq.method'],
+  solidSection: ['solid.spatial'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

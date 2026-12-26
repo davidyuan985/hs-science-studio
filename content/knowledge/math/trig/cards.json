@@ -7,11 +7,15 @@
     "title": "三角函数图像与变换 · $\\varphi/\\omega$ 这个平移量",
     "chapter": "必修一 5.4、5.6 · 三角函数图像与变换",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "y=A\\sin(\\omega x+\\varphi):\\ T=\\frac{2\\pi}{|\\omega|},\\ A=\\frac{y_{\\max}-y_{\\min}}{2},\\ b=\\frac{y_{\\max}+y_{\\min}}{2}",
       "y=\\sin x \\xrightarrow{\\text{左移}\\ \\varphi\\ (\\varphi>0)} y=\\sin(x+\\varphi) \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin(\\omega x+\\varphi)",
-      "y=\\sin x \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\\u007f\\frac{\\varphi}{\\omega}} y=\\sin\\!\\left(\\omega x+\\varphi\\right)",
+      "y=\\sin x \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\\\frac{\\varphi}{\\omega}} y=\\sin\\!\\left(\\omega x+\\varphi\\right)",
       "对称轴: x=\\frac{k\\pi}{\\omega}+\\frac{\\frac{\\pi}{2}-\\varphi}{\\omega};\\quad \\text{对称中心}: \\left(\\frac{k\\pi}{\\omega}-\\frac{\\varphi}{\\omega},\\ b\\right)\\ (k\\in\\mathbb{Z})",
       "y=\\cos x:\\ \\text{轴 } x=k\\pi,\\ \\text{中心}\\ \\left(k\\pi+\\frac{\\pi}{2},0\\right);\\quad y=\\tan x:\\ \\text{中心}\\ \\left(\\frac{k\\pi}{2},0\\right)"
     ],
@@ -30,8 +34,12 @@
       "求最值时把 $x$ 的范围直接套到 $\\omega x+\\varphi$ 上却忘了乘 $\\omega$ 再算区间：$x\\in[a,b]\\Rightarrow \\omega x+\\varphi\\in[\\omega a+\\varphi,\\ \\omega b+\\varphi]$，漏掉这一步会得到相反的单调性。",
       "把两个图像上的点代入求 $\\omega$ 时，只用一个点就定死 $\\omega$，忘了相邻最值点间距是 $\\frac{T}{2}$ 这个约束。"
     ],
-    "prerequisites": ["trig"],
-    "errorTags": ["trig.transform"],
+    "prerequisites": [
+      "trig"
+    ],
+    "errorTags": [
+      "trig.transform"
+    ],
     "example": {
       "prompt": "已知函数 $f(x)=\\sin(2x+\\varphi)$（$|\\varphi|<\\frac{\\pi}{2}$）的图像关于直线 $x=\\frac{\\pi}{6}$ 对称，求 $\\varphi$。",
       "steps": [
@@ -128,7 +136,9 @@
           "$x=-\\frac{\\pi}{6}$",
           "$x=\\frac{\\pi}{3}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先平移后伸缩：平移量是 $\\frac{\\pi}{3}$（不除 $\\omega$）；缩横坐标是把 $x$ 换成 $2x$，$\\varphi$ 原封不动保留。",
         "steps": [
           "先平移：$y=\\sin\\left(x+\\frac{\\pi}{3}\\right)$；再缩横坐标：$x\\mapsto 2x$，得 $f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$。",
@@ -148,7 +158,11 @@
     "title": "二倍角与辅助角 · 把平方降下去，把两个名字变成一个",
     "chapter": "必修一 5.5 · 三角恒等变换",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha;\\quad \\cos 2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha=2\\cos^2\\alpha-1=1-2\\sin^2\\alpha",
       "\\tan 2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}",
@@ -172,8 +186,12 @@
       "齐次式通分时把 $1$ 忘记代成 $\\sin^2\\alpha+\\cos^2\\alpha$，得到 $\\frac{\\sin\\alpha\\cos\\alpha}{1}$ 却直接除以 $\\cos^2\\alpha$。",
       "求 $\\sin x\\cos x$ 的最大值时忘了先写成 $\\frac{1}{2}\\sin 2x$，直接说“最大 $1$”（实际最大 $\\frac{1}{2}$）。"
     ],
-    "prerequisites": ["trig"],
-    "errorTags": ["trig.transform"],
+    "prerequisites": [
+      "trig"
+    ],
+    "errorTags": [
+      "trig.transform"
+    ],
     "example": {
       "prompt": "已知 $\\tan\\alpha=2$，求 $\\frac{\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}$ 与 $\\cos 2\\alpha$ 的值。",
       "steps": [
@@ -277,7 +295,9 @@
           "$\\frac{11}{10}$",
           "$\\frac{13}{10}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "分子分母都是二次齐次式，同除以 $\\cos^2\\theta$ 化成 $\\tan\\theta$ 的式子；也可以先降幂成 $\\sin2\\theta$ 与 $\\cos2\\theta$ 再代 $\\tan\\theta$。",
         "steps": [
           "分子分母同除 $\\cos^2\\theta$（$\\tan\\theta=3$ 说明 $\\cos\\theta\\neq 0$）：原式 $=\\frac{\\tan^2\\theta+2\\tan\\theta}{\\tan^2\\theta+1}$。",
@@ -297,7 +317,11 @@
     "title": "两角和差与诱导公式 · 配角与正切变形的四条路",
     "chapter": "必修一 5.3、5.5 · 诱导公式与三角恒等变换",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\cos(\\alpha\\mp\\beta)=\\cos\\alpha\\cos\\beta\\pm\\sin\\alpha\\sin\\beta",
       "\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta",
@@ -321,8 +345,12 @@
       "由 $\\sin(\\alpha+\\beta)=\\frac{1}{2}$ 直接取 $\\alpha+\\beta=\\frac{\\pi}{6}$，忽略 $\\alpha+\\beta$ 的范围给出多个可能。",
       "在 $\\triangle ABC$ 里用 $A+B=\\pi-C$ 时符号错：$\\sin(A+B)=\\sin C$，但 $\\cos(A+B)=-\\cos C$。"
     ],
-    "prerequisites": ["trig"],
-    "errorTags": ["trig.transform"],
+    "prerequisites": [
+      "trig"
+    ],
+    "errorTags": [
+      "trig.transform"
+    ],
     "example": {
       "prompt": "已知 $\\cos(\\alpha+\\beta)=\\frac{1}{3}$，$\\tan\\alpha\\tan\\beta=2$，求 $\\cos(\\alpha-\\beta)$。",
       "steps": [
@@ -428,7 +456,9 @@
           "$\\frac{1}{5}$",
           "$\\frac{5}{7}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "配角：$\\alpha=(\\alpha+\\beta)-\\beta$，直接用正切差角公式，不需要碰正弦余弦。",
         "steps": [
           "配角：$\\alpha=(\\alpha+\\beta)-\\beta$，所以 $\\tan\\alpha=\\tan\\left[(\\alpha+\\beta)-\\beta\\right]=\\frac{\\tan(\\alpha+\\beta)-\\tan\\beta}{1+\\tan(\\alpha+\\beta)\\tan\\beta}$。",
@@ -448,7 +478,11 @@
     "title": "正弦定理与余弦定理 · 边角互化的边界在哪",
     "chapter": "必修二 6.4.3 · 正弦定理、余弦定理与解三角形",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\frac{a}{\\sin A}=\\frac{b}{\\sin B}=\\frac{c}{\\sin C}=2R",
       "a^2=b^2+c^2-2bc\\cos A\\ \\Longleftrightarrow\\ \\cos A=\\frac{b^2+c^2-a^2}{2bc}",
@@ -472,8 +506,12 @@
       "在锐角三角形条件下只写 $0<A<\\frac{\\pi}{2}$ 就收工，忘了还有 $B<\\frac{\\pi}{2}$、$C<\\frac{\\pi}{2}$。",
       "边化角时把 $2R$ 也一并约掉：$a=bc$ 对应 $\\sin A=2R\\sin B\\sin C$，直接写 $\\sin A=\\sin B\\sin C$ 是错的。"
     ],
-    "prerequisites": ["hinge"],
-    "errorTags": ["trig.transform"],
+    "prerequisites": [
+      "hinge"
+    ],
+    "errorTags": [
+      "trig.transform"
+    ],
     "example": {
       "prompt": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $a=3$，$b=2$，$C=\\frac{\\pi}{3}$，求 $c$ 与 $\\cos A$。",
       "steps": [
@@ -587,7 +625,9 @@
           "$\\frac{\\pi}{2}$",
           "$\\frac{2\\pi}{3}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "左边正是射影定理里的 $c$，先把它换成 $c$，再看 $\\cos C$ 等于多少。",
         "steps": [
           "射影定理：$c=a\\cos B+b\\cos A$，所以条件左边就是 $c$，等式变成 $c=2c\\cos C$。",
@@ -607,7 +647,11 @@
     "title": "解三角形的面积与最值 · 不等式取在什么条件下",
     "chapter": "必修二 6.4.3 · 面积公式与最值问题",
     "stage": 3,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "S=\\frac{1}{2}ab\\sin C=\\frac{1}{2}bc\\sin A=\\frac{1}{2}ca\\sin B",
       "S=\\frac{abc}{4R}=\\frac{1}{2}(a+b+c)r",
@@ -632,8 +676,12 @@
       "求 $\\sin A$ 时把 $\\cos A$ 代成负数却取了 $\\sin A=-\\sqrt{1-\\cos^2A}$。",
       "算周长最值时忘了 $a+b+c$ 与给定条件（如 $c=2$）的绑定，把三边都放开做导致范围过宽。"
     ],
-    "prerequisites": ["cosine"],
-    "errorTags": ["trig.transform"],
+    "prerequisites": [
+      "cosine"
+    ],
+    "errorTags": [
+      "trig.transform"
+    ],
     "example": {
       "prompt": "在 $\\triangle ABC$ 中，$a=2$，且 $b^2+c^2=8$。求 $\\triangle ABC$ 面积的最大值。",
       "steps": [
@@ -740,7 +788,9 @@
           "$2\\sqrt{3}$",
           "$\\frac{\\sqrt{3}}{2}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "先由余弦定理把 $\\cos A$ 用 $bc$ 表示，再把 $S=\\frac{1}{2}bc\\sin A$ 全部写成 $bc$ 的式子，最后用 $b^2+c^2\\ge 2bc$。",
         "steps": [
           "余弦定理：$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{8-4}{2bc}=\\frac{2}{bc}$，所以 $bc\\cos A=2$。",
@@ -749,6 +799,188 @@
           "代入：$S\\le\\frac{1}{2}\\sqrt{16-4}=\\frac{\\sqrt{12}}{2}=\\sqrt{3}$。等号在 $b=c=2$ 时取到，此时三边都是 $2$，为等边三角形，$A=\\frac{\\pi}{3}$，$S=\\frac{\\sqrt{3}}{4}\\cdot 2^2=\\sqrt{3}$，核对一致。"
         ],
         "conclusion": "选 A。若把基本不等式方向写成 $b^2+c^2\\le 2bc$ 会得到 $bc\\ge 4$ 的假下界；若漏掉 $\\sin A=\\sqrt{1-\\cos^2A}$ 中的“平方式”而直接写 $S=\\frac{1}{2}bc\\cdot 1$，则会误选 $2$。"
+      }
+    ]
+  },
+  {
+    "id": "math-trig-trigDef",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "trigDef",
+    "title": "任意角、弧度制与同角三角函数关系 · 单位圆定义、扇形公式与齐次求值",
+    "chapter": "必修第一册 第5章 5.1–5.2 · 任意角、弧度制与三角函数概念",
+    "stage": 1,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "\\{\\beta\\mid\\beta=\\alpha+2k\\pi,\\ k\\in\\mathbb{Z}\\}",
+      "180^\\circ=\\pi\\ \\text{rad},\\qquad 1\\ \\text{rad}=\\left(\\frac{180}{\\pi}\\right)^\\circ\\approx57.30^\\circ",
+      "l=|\\alpha|r,\\qquad S=\\frac12lr=\\frac12|\\alpha|r^2",
+      "\\sin\\alpha=\\frac{y}{r},\\quad \\cos\\alpha=\\frac{x}{r},\\quad \\tan\\alpha=\\frac{y}{x}\\ (x\\ne0)",
+      "\\sin^2\\alpha+\\cos^2\\alpha=1,\\qquad \\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}\\ (\\cos\\alpha\\ne0)"
+    ],
+    "intuition": "把角想成指针转过的量：再转一整圈回到原处，所以终边相同的角相差 $2k\\pi$。把半径当尺子，弧长除以半径就是角的大小，这就是弧度制，$1$ 弧度约等于 $57^\\circ18'$。单位圆是三角函数的原相机：把角的终边与单位圆的交点取出来，横坐标是余弦、纵坐标是正弦，交点落在哪个象限，符号就跟着定。同角关系只有两条主干：平方和等于 $1$、正切等于正弦与余弦之比；绝大多数求值题都靠“把弦换成切”或“把 $1$ 换成平方和”完成齐次化。",
+    "boundaries": [
+      "终边相同的角要写成 $2k\\pi$（弧度制）或 $k\\cdot360^\\circ$（角度制），$k\\in\\mathbb{Z}$ 不能漏，也不能把 $\\mathbb{Z}$ 写成 $\\mathbb{N}$。",
+      "扇形公式 $l=|\\alpha|r$、$S=\\frac12lr=\\frac12|\\alpha|r^2$ 中的 $\\alpha$ 必须是弧度数；把 $60$ 直接当 $\\alpha$ 代入会得到荒谬的结果，必须先化成 $\\frac{\\pi}{3}$。",
+      "平方关系 $\\sin^2\\alpha+\\cos^2\\alpha=1$ 只给出绝对值的平方，具体符号要靠终边所在象限决定；只知 $\\sin\\alpha=\\frac35$ 就写 $\\cos\\alpha=\\frac45$，会漏掉 $\\alpha$ 在第二象限时 $\\cos\\alpha=-\\frac45$ 的情形。",
+      "商数关系 $\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$ 要求 $\\cos\\alpha\\ne0$，即 $\\alpha\\ne\\frac{\\pi}{2}+k\\pi\\ (k\\in\\mathbb{Z})$；做弦切互化前先确认分母不为零。",
+      "齐次化只对分子分母次数相同的分式直接有效；次数不等时要用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 把低次项升次补成齐次，否则化不出只含 $\\tan\\alpha$ 的式子。"
+    ],
+    "commonMistakes": [
+      "终边相同的角漏掉 $k\\in\\mathbb{Z}$，或把 $\\frac{\\alpha}{2}$ 的象限直接照搬 $\\alpha$ 的象限（$\\alpha$ 为第一象限角时，$\\frac{\\alpha}{2}$ 在第一或第三象限）。",
+      "扇形弧长与面积公式张冠李戴：把 $S$ 写成 $\\frac12lr^2$ 或 $\\frac12|\\alpha|r$，与 $l=|\\alpha|r$ 混用。",
+      "由 $\\sin\\alpha\\cos\\alpha$ 的符号推 $\\sin\\alpha\\pm\\cos\\alpha$ 时，开方随意取正，或取完之后没有用象限条件筛选。",
+      "齐次求值时分母可能为零却未加说明：由 $\\tan\\alpha=2$ 已知 $\\cos\\alpha\\ne0$，同除 $\\cos\\alpha$ 之前应点明这一点。",
+      "把“$\\alpha$ 是第二象限角”与“$\\alpha$ 是钝角”混为一谈：象限角只约束终边位置，$\\alpha$ 可以是 $\\frac{5\\pi}{4}+2\\pi$ 这类绝对值很大的角。"
+    ],
+    "prerequisites": [],
+    "errorTags": [
+      "trig.transform"
+    ],
+    "example": {
+      "prompt": "一个扇形的周长为 $C=20$，求其面积的最大值，并求面积最大时圆心角的弧度数。",
+      "steps": [
+        "设半径为 $r>0$、弧长为 $l$，则 $C=l+2r=20$，故 $l=20-2r$；由 $l>0$ 得 $0<r<10$。",
+        "面积 $S=\\frac12lr=\\frac12(20-2r)r=10r-r^2=-(r-5)^2+25$，在 $0<r<10$ 上，当 $r=5$ 时取最大值 $25$。",
+        "此时 $l=20-2\\times5=10$，圆心角 $\\alpha=\\frac{l}{r}=\\frac{10}{5}=2$（弧度）。",
+        "检验：$r=5$、$l=10$ 时周长 $10+2\\times5=20$、面积 $\\frac12\\times10\\times5=25$；$\\alpha=2\\ \\text{rad}\\approx114.6^\\circ$ 落在 $(0,2\\pi)$ 内，是合法圆心角。"
+      ],
+      "answer": "面积最大值为 $25$，此时 $r=5$、$l=10$，圆心角 $\\alpha=2\\ \\text{rad}$（约 $114.6^\\circ$）。"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 任意角、象限角与弧度制",
+        "body": "角可以看成一条射线绕端点旋转而成：按逆时针方向旋转为正角，顺时针方向为负角，不旋转为零角。与角 $\\alpha$ 终边相同的角的集合是 $\\{\\beta\\mid\\beta=\\alpha+2k\\pi,\\ k\\in\\mathbb{Z}\\}$；把角放在直角坐标系中、顶点与原点重合、始边与 $x$ 轴非负半轴重合，终边落在第几象限，就说它是第几象限角，终边落在坐标轴上时称为轴线角。长度等于半径的弧所对的圆心角叫 $1$ 弧度的角，$180^\\circ=\\pi\\ \\text{rad}$，由此 $1\\ \\text{rad}=\\left(\\frac{180}{\\pi}\\right)^\\circ\\approx57.30^\\circ$；半径为 $r$、圆心角为 $\\alpha$（弧度）的扇形，弧长 $l=|\\alpha|r$，面积 $S=\\frac12lr=\\frac12|\\alpha|r^2$。",
+        "formulas": [
+          "\\{\\beta\\mid\\beta=\\alpha+2k\\pi,\\ k\\in\\mathbb{Z}\\}",
+          "l=|\\alpha|r,\\qquad S=\\frac12lr=\\frac12|\\alpha|r^2"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "definition",
+        "title": "定义 · 单位圆定义与终边上任一点的三角函数定义",
+        "body": "在单位圆（半径为 $1$、圆心在原点）中，设角 $\\alpha$ 的终边与单位圆交于点 $P(x,y)$，则规定 $\\sin\\alpha=y$、$\\cos\\alpha=x$、$\\tan\\alpha=\\frac{y}{x}$（当 $x\\ne0$）。更一般地，在角 $\\alpha$ 的终边上任取一点 $P(x,y)$（不与原点重合），记 $r=\\sqrt{x^2+y^2}>0$，则 $\\sin\\alpha=\\frac{y}{r}$、$\\cos\\alpha=\\frac{x}{r}$、$\\tan\\alpha=\\frac{y}{x}$；这一定义与点的选取无关，因为相似三角形保证比值只取决于终边位置。各象限符号按“一全正、二正弦、三正切、四余弦”记忆：第一象限三函数值全为正，第二象限只有正弦为正，第三象限只有正切为正，第四象限只有余弦为正。",
+        "formulas": [
+          "\\sin\\alpha=\\frac{y}{r},\\qquad \\cos\\alpha=\\frac{x}{r},\\qquad \\tan\\alpha=\\frac{y}{x}",
+          "r=\\sqrt{x^2+y^2}>0"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 同角三角函数的基本关系",
+        "condition": "角 $\\alpha$ 的终边不在坐标轴上，或分别附加条件 $\\cos\\alpha\\ne0$、$\\sin\\alpha\\ne0$。",
+        "conclusion": "（1）平方关系：$\\sin^2\\alpha+\\cos^2\\alpha=1$，对任意角 $\\alpha$ 都成立。（2）商数关系：$\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$，要求 $\\cos\\alpha\\ne0$，即 $\\alpha\\ne\\frac{\\pi}{2}+k\\pi\\ (k\\in\\mathbb{Z})$。（3）推论：$1+\\tan^2\\alpha=\\frac{1}{\\cos^2\\alpha}$，以及在 $\\sin\\alpha\\cos\\alpha\\ne0$ 时 $\\tan\\alpha\\cdot\\frac{\\cos\\alpha}{\\sin\\alpha}=1$。（4）这三条关系把同一个角的正弦、余弦、正切值连成一张网：只要已知其中一个值，再配合终边所在象限确定符号，就能求出同一个角其余各函数值。",
+        "proof": "取角 $\\alpha$ 终边上任一点 $P(x,y)$，$r=\\sqrt{x^2+y^2}>0$，由定义 $\\sin\\alpha=\\frac{y}{r}$、$\\cos\\alpha=\\frac{x}{r}$、$\\tan\\alpha=\\frac{y}{x}$。于是 $\\sin^2\\alpha+\\cos^2\\alpha=\\frac{y^2}{r^2}+\\frac{x^2}{r^2}=\\frac{x^2+y^2}{r^2}=\\frac{r^2}{r^2}=1$；又 $\\frac{\\sin\\alpha}{\\cos\\alpha}=\\frac{y/r}{x/r}=\\frac{y}{x}=\\tan\\alpha$，这一步需要 $x\\ne0$，也就是终边不落在 $y$ 轴上。推论由前两条相除得到：$1+\\tan^2\\alpha=1+\\frac{\\sin^2\\alpha}{\\cos^2\\alpha}=\\frac{\\cos^2\\alpha+\\sin^2\\alpha}{\\cos^2\\alpha}=\\frac{1}{\\cos^2\\alpha}$。由于定义式只依赖终边位置，这些恒等式对所有使各式有意义的角都成立。",
+        "formulas": [
+          "\\sin^2\\alpha+\\cos^2\\alpha=1",
+          "\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}\\ (\\cos\\alpha\\ne0)",
+          "1+\\tan^2\\alpha=\\frac{1}{\\cos^2\\alpha}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 弦切互化的齐次求值与“知一求二”",
+        "condition": "已知 $\\tan\\alpha=m$ 求关于 $\\sin\\alpha,\\cos\\alpha$ 的分式的值；或已知 $\\sin\\alpha\\pm\\cos\\alpha$ 与 $\\sin\\alpha\\cos\\alpha$ 中的一个，求另外两个。",
+        "conclusion": "（1）一次齐次分式：$\\frac{a\\sin\\alpha+b\\cos\\alpha}{c\\sin\\alpha+d\\cos\\alpha}=\\frac{a\\tan\\alpha+b}{c\\tan\\alpha+d}$，做法是分子分母同除 $\\cos\\alpha$（需先说明 $\\cos\\alpha\\ne0$，通常由已知 $\\tan\\alpha$ 保证）。（2）二次齐次分式：分子分母同除 $\\cos^2\\alpha$，每一项都化成 $\\tan\\alpha$ 的幂；若式子里有常数项，先用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 把常数升次，如 $\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha=\\frac{\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}=\\frac{\\tan^2\\alpha+2\\tan\\alpha}{\\tan^2\\alpha+1}$。（3）知一求二：由 $(\\sin\\alpha+\\cos\\alpha)^2=1+2\\sin\\alpha\\cos\\alpha$ 与 $(\\sin\\alpha-\\cos\\alpha)^2=1-2\\sin\\alpha\\cos\\alpha$，若已知 $s=\\sin\\alpha+\\cos\\alpha$，则 $\\sin\\alpha\\cos\\alpha=\\frac{s^2-1}{2}$；若已知 $s=\\sin\\alpha-\\cos\\alpha$，则 $\\sin\\alpha\\cos\\alpha=\\frac{1-s^2}{2}$。反过来，已知 $p=\\sin\\alpha\\cos\\alpha$ 时 $\\sin\\alpha+\\cos\\alpha=\\pm\\sqrt{1+2p}$、$\\sin\\alpha-\\cos\\alpha=\\pm\\sqrt{1-2p}$，开方后的符号必须由角所在象限确定。",
+        "proof": "（1）分子分母同除 $\\cos\\alpha$ 时，$\\frac{a\\sin\\alpha+b\\cos\\alpha}{\\cos\\alpha}=a\\tan\\alpha+b$，同理分母化为 $c\\tan\\alpha+d$，所以整个分式的值只由 $\\tan\\alpha$ 决定。（2）$\\sin\\alpha,\\cos\\alpha$ 的次数之和为 $2$ 时，分子分母同除 $\\cos^2\\alpha$，每一项 $\\frac{\\sin^i\\alpha\\cos^{2-i}\\alpha}{\\cos^2\\alpha}=\\tan^i\\alpha$，故化为 $\\tan\\alpha$ 的二次分式；当式子含常数项（如 $a\\sin^2\\alpha+b$）时，把常数 $1$ 替换为 $\\sin^2\\alpha+\\cos^2\\alpha$ 即可化为二次齐次式；若为分母为 $1$ 的二次齐次整式，则除以 $\\sin^2\\alpha+\\cos^2\\alpha=1$，再同除 $\\cos^2\\alpha$。（3）把 $(\\sin\\alpha\\pm\\cos\\alpha)^2$ 展开得 $\\sin^2\\alpha\\pm2\\sin\\alpha\\cos\\alpha+\\cos^2\\alpha=1\\pm2\\sin\\alpha\\cos\\alpha$，这就是连接 $\\sin\\alpha\\pm\\cos\\alpha$ 与 $\\sin\\alpha\\cos\\alpha$ 的桥梁；由于平方运算丢失了符号信息，开方后必须另找依据：用终边所在象限判 $\\sin\\alpha$ 与 $\\cos\\alpha$ 的正负，再定 $\\sin\\alpha\\pm\\cos\\alpha$ 的正负。",
+        "formulas": [
+          "\\frac{a\\sin\\alpha+b\\cos\\alpha}{c\\sin\\alpha+d\\cos\\alpha}=\\frac{a\\tan\\alpha+b}{c\\tan\\alpha+d}",
+          "\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha=\\frac{\\tan^2\\alpha+2\\tan\\alpha}{\\tan^2\\alpha+1}",
+          "(\\sin\\alpha\\pm\\cos\\alpha)^2=1\\pm2\\sin\\alpha\\cos\\alpha"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 扇形周长定值时的面积最值与半角象限判别",
+        "condition": "扇形周长 $C$（或弧长与半径满足的线性约束）固定求面积最大值；或需要由 $\\alpha$ 的象限判断 $\\frac{\\alpha}{2}$ 的象限。",
+        "conclusion": "（1）扇形最值：设弧长 $l$、半径 $r$，周长 $C=l+2r$ 固定，则 $l=C-2r$，可行范围 $0<r<\\frac{C}{2}$；面积 $S=\\frac12lr=\\frac12(C-2r)r=-r^2+\\frac{C}{2}r=-\\left(r-\\frac{C}{4}\\right)^2+\\frac{C^2}{16}$，故当 $r=\\frac{C}{4}$、$l=\\frac{C}{2}$ 时面积最大，$S_{\\max}=\\frac{C^2}{16}$，此时圆心角 $\\alpha=\\frac{l}{r}=2\\ \\text{rad}$（约 $114.6^\\circ$）。（2）半角象限：写清楚 $\\alpha$ 的不等式再两边除以 $2$，如第一象限时 $2k\\pi<\\alpha<2k\\pi+\\frac{\\pi}{2}$，于是 $k\\pi<\\frac{\\alpha}{2}<k\\pi+\\frac{\\pi}{4}$，对 $k$ 取 $0,1,2,3$ 逐一代入，得 $\\frac{\\alpha}{2}$ 在第一或第三象限；同理 $\\alpha$ 在第二象限时 $\\frac{\\alpha}{2}$ 在第一或第三象限，$\\alpha$ 在第三象限时 $\\frac{\\alpha}{2}$ 在第二或第四象限，$\\alpha$ 在第四象限时 $\\frac{\\alpha}{2}$ 在第二或第四象限。",
+        "proof": "（1）由 $C=l+2r$ 解出 $l=C-2r$ 并代入 $S=\\frac12lr$，得到关于 $r$ 的二次函数，其对称轴为 $r=\\frac{C}{4}$，落在可行区间 $0<r<\\frac{C}{2}$ 内，故在 $r=\\frac{C}{4}$ 处取最大值 $\\frac{C^2}{16}$；此时 $l=C-2\\cdot\\frac{C}{4}=\\frac{C}{2}$，$\\alpha=\\frac{l}{r}=2\\in(0,2\\pi)$，弧度约束自动满足。（2）象限角的定义是对终边位置的范围描述，写成不等式后同除 $2$ 只是不等式的基本性质；由于 $k$ 可以取任意整数，$k$ 的奇偶会把结果分到两组，所以逐一取 $k=0,1,2,3$ 即可穷尽所有可能象限。",
+        "formulas": [
+          "C=l+2r=l+|\\alpha|r+2r",
+          "S=-\\left(r-\\frac{C}{4}\\right)^2+\\frac{C^2}{16},\\qquad \\alpha=2\\ \\text{rad}",
+          "k\\pi<\\frac{\\alpha}{2}<k\\pi+\\frac{\\pi}{4}"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 忽略象限导致开方取错符号",
+        "claim": "已知 $\\sin\\alpha=\\frac35$，则 $\\cos\\alpha=\\frac45$，$\\tan\\alpha=\\frac34$。",
+        "flaw": "只用平方关系算出 $\\cos^2\\alpha=1-\\frac{9}{25}=\\frac{16}{25}$，开方时直接取正号，没有用象限条件定号；$\\sin\\alpha=\\frac35>0$ 只说明 $\\alpha$ 是第一或第二象限角（也可能终边落在 $y$ 轴非负半轴上，但那时 $\\sin\\alpha=1$，与已知矛盾，故排除），所以 $\\cos\\alpha$ 有两个可能值。",
+        "example": "若 $\\alpha$ 在第一象限，则 $\\cos\\alpha=\\frac45$、$\\tan\\alpha=\\frac34$；若 $\\alpha$ 在第二象限，则 $\\cos\\alpha=-\\frac45$、$\\tan\\alpha=-\\frac34$。题目一旦补充“$\\alpha$ 是第二象限角”，答案唯一：$\\cos\\alpha=-\\frac45$，$\\tan\\alpha=-\\frac34$。",
+        "level": "L2"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 扇形公式里混用角度制",
+        "claim": "半径为 $2$、圆心角为 $60^\\circ$ 的扇形，面积 $S=\\frac12\\times60\\times2^2=120$。",
+        "flaw": "扇形公式 $S=\\frac12|\\alpha|r^2$ 中的 $\\alpha$ 是弧度数；$60^\\circ$ 要先化成 $\\frac{\\pi}{3}$ 弧度，把 $60$ 直接代入得到的是没有意义的数。",
+        "example": "正确计算：$\\alpha=\\frac{\\pi}{3}$，弧长 $l=|\\alpha|r=\\frac{2\\pi}{3}$，面积 $S=\\frac12lr=\\frac12\\cdot\\frac{2\\pi}{3}\\cdot2=\\frac{2\\pi}{3}\\approx2.09$。用角度制公式 $S=\\frac{n\\pi r^2}{360}$ 代入 $n=60$、$r=2$，同样得 $\\frac{2\\pi}{3}$，两种算法互相验证。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题流程 · 同角三角函数求值的五步走",
+        "steps": [
+          "统一单位与角的表示：角度与弧度不混用；要写终边相同的角，务必带上 $k\\in\\mathbb{Z}$。",
+          "定位置定符号：判断终边落在哪个象限（或坐标轴上），写出 $\\sin\\alpha$、$\\cos\\alpha$、$\\tan\\alpha$ 的正负，这是后面所有开方取号的唯一依据。",
+          "选主关系：同一个角的求值，用 $\\sin^2\\alpha+\\cos^2\\alpha=1$ 与 $\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$ 两条主干；已知正切求弦，就用商数关系设 $\\sin\\alpha=t\\cos\\alpha$ 代入平方关系；已知弦求切，直接用平方关系定出另一个弦，再作商。",
+          "齐次化降维：待求式若是关于 $\\sin\\alpha,\\cos\\alpha$ 的齐次分式，分子分母同除 $\\cos\\alpha$ 的最高次幂，化成只含 $\\tan\\alpha$ 的式子；出现常数项时先用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 升次。",
+          "知一求二并回代：遇到 $\\sin\\alpha\\pm\\cos\\alpha$ 与 $\\sin\\alpha\\cos\\alpha$ 互相转化的，用平方式 $(\\sin\\alpha\\pm\\cos\\alpha)^2=1\\pm2\\sin\\alpha\\cos\\alpha$ 作桥，符号由象限定，最后把求出的值代回原条件检验。"
+        ],
+        "warning": "分子分母同除 $\\cos\\alpha$ 之前必须有 $\\cos\\alpha\\ne0$ 的依据（例如已知 $\\tan\\alpha$ 存在）；开方取号前必须先定象限定符号，否则会多出一组不满足原条件的解。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 齐次求值与平方关系的配合使用",
+        "prompt": "已知 $\\tan\\alpha=2$，求：（1）$\\frac{\\sin\\alpha+2\\cos\\alpha}{3\\sin\\alpha-\\cos\\alpha}$；（2）$\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha$。",
+        "steps": [
+          "由 $\\tan\\alpha=2$ 存在可知 $\\cos\\alpha\\ne0$，故可以同除 $\\cos\\alpha$，这一步的依据要写在前面。",
+          "（1）分子分母同除 $\\cos\\alpha$：原式 $=\\frac{\\tan\\alpha+2}{3\\tan\\alpha-1}=\\frac{2+2}{3\\times2-1}=\\frac{4}{5}$。",
+          "（2）式子含 $2$ 次项，先用 $1=\\sin^2\\alpha+\\cos^2\\alpha$ 写成齐次分式：$\\frac{\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}$。",
+          "分子分母同除 $\\cos^2\\alpha$：得 $\\frac{\\tan^2\\alpha+2\\tan\\alpha}{\\tan^2\\alpha+1}=\\frac{4+4}{4+1}=\\frac{8}{5}$。",
+          "回代验算（2）：取 $\\tan\\alpha=2$ 的一组值 $\\sin\\alpha=\\frac{2}{\\sqrt5}$、$\\cos\\alpha=\\frac{1}{\\sqrt5}$，则 $\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha=\\frac45+2\\cdot\\frac25=\\frac85$，与齐次化结果一致。"
+        ],
+        "answer": "（1）$\\frac{4}{5}$；（2）$\\frac{8}{5}$。",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-trig-trigDef-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 平方关系与象限定号的联合求值",
+        "level": "L3",
+        "prompt": "已知 $\\sin\\alpha+\\cos\\alpha=\\frac{1}{5}$，且 $\\alpha\\in(0,\\ \\pi)$，则 $\\tan\\alpha=$",
+        "options": [
+          "$-\\dfrac{4}{3}$",
+          "$-\\dfrac{3}{4}$",
+          "$\\dfrac{4}{3}$",
+          "$\\dfrac{3}{4}$"
+        ],
+        "answer": [
+          0
+        ],
+        "hint": "把已知式两边平方，先求出 $\\sin\\alpha\\cos\\alpha$ 并判断它的符号，再由 $\\alpha\\in(0,\\pi)$ 定出 $\\cos\\alpha$ 的符号，最后用 $(\\sin\\alpha-\\cos\\alpha)^2=1-2\\sin\\alpha\\cos\\alpha$ 求出 $\\sin\\alpha-\\cos\\alpha$。",
+        "steps": [
+          "平方：$\\left(\\sin\\alpha+\\cos\\alpha\\right)^2=1+2\\sin\\alpha\\cos\\alpha=\\frac{1}{25}$，故 $\\sin\\alpha\\cos\\alpha=\\frac{1/25-1}{2}=-\\frac{12}{25}<0$，说明 $\\sin\\alpha$ 与 $\\cos\\alpha$ 异号。",
+          "由 $\\alpha\\in(0,\\pi)$ 知 $\\sin\\alpha>0$，于是 $\\cos\\alpha<0$，从而 $\\sin\\alpha-\\cos\\alpha>0$。",
+          "又 $(\\sin\\alpha-\\cos\\alpha)^2=1-2\\sin\\alpha\\cos\\alpha=1+\\frac{24}{25}=\\frac{49}{25}$，结合上一步的符号取 $\\sin\\alpha-\\cos\\alpha=\\frac{7}{5}$。",
+          "与已知式联立：$\\sin\\alpha=\\frac{1/5+7/5}{2}=\\frac{4}{5}$，$\\cos\\alpha=\\frac{1/5-7/5}{2}=-\\frac{3}{5}$，故 $\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}=-\\frac{4}{3}$。"
+        ],
+        "conclusion": "选 A。若漏掉符号判断、误取 $\\sin\\alpha-\\cos\\alpha=-\\frac75$，会算出 $\\sin\\alpha=-\\frac35<0$，与 $\\alpha\\in(0,\\pi)$ 矛盾，最终错选 $\\frac34$ 或 $-\\frac34$；这类“知一求二”的题，符号完全由象限决定，验算时可以回代 $\\sin\\alpha+\\cos\\alpha=\\frac45-\\frac35=\\frac15$ 与 $\\sin^2\\alpha+\\cos^2\\alpha=1$ 双重检查。"
       }
     ]
   }

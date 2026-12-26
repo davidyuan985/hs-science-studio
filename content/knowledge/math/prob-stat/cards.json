@@ -7,7 +7,11 @@
     "title": "统计图表与数字特征 · 直方图里的中位数与合并方差",
     "chapter": "必修第二册 9.2 用样本估计总体 · 统计图表与数字特征",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\text{频率分布直方图：小矩形面积}=\\text{频率}=\\text{高}\\times\\text{组距}",
       "\\text{第 }p\\text{ 百分位数：}i=n\\times p\\%\\ \\text{（非整数向上取整；整数取第 }i\\text{、}i+1\\text{ 项平均）}",
@@ -30,7 +34,9 @@
       "用组中值估计分组数据的平均数时忘了加权（各组频率不同），直接把各组的组中值简单平均。"
     ],
     "prerequisites": [],
-    "errorTags": ["prob.model"],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "某校用分层抽样调查睡眠时间：高一年级 10 人，平均 7.0 小时，方差 0.8；高二年级 20 人，平均 7.6 小时，方差 1.4。求这 30 人的平均睡眠时间与方差。",
       "steps": [
@@ -153,8 +159,15 @@
         "label": "自编精选 · 分层抽样合并方差与组间项",
         "level": "L3",
         "prompt": "某校体检按年级分层抽样，高一 20 人平均 80 分、方差 4；高二 30 人平均 90 分、方差 9。则这 50 人的方差为",
-        "options": ["$7$", "$31$", "$25$", "$13$"],
-        "answer": [1],
+        "options": [
+          "$7$",
+          "$31$",
+          "$25$",
+          "$13$"
+        ],
+        "answer": [
+          1
+        ],
         "hint": "先算总平均，再把总方差拆成组内与组间两块相加。",
         "steps": [
           "总平均：$\\bar x=\\frac{20\\times80+30\\times90}{50}=\\frac{1600+2700}{50}=86$。",
@@ -174,7 +187,11 @@
     "title": "古典概型与对立事件 · 从正难则反算起",
     "chapter": "必修第二册 10.1 随机事件与概率 · 古典概型与对立事件",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "P(A)=\\frac{\\text{事件 }A\\text{ 包含的样本点数}}{\\text{样本点总数}}=\\frac{k}{n}",
       "P(\\bar A)=1-P(A)",
@@ -197,7 +214,9 @@
       "把“结果种类数”当样本点总数，写出两枚硬币三种结果、各占 $\\frac13$ 的错答案。"
     ],
     "prerequisites": [],
-    "errorTags": ["prob.model"],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "袋中有 3 个红球、2 个白球（除颜色外完全相同），从中一次性随机摸出 2 个球，求摸出的 2 个球中至少有一个红球的概率。",
       "steps": [
@@ -333,7 +352,9 @@
           "相互独立但不互斥",
           "既不互斥也不相互独立"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先用加法公式求出 $P(AB)$，再拿它分别与 $0$、$P(A)P(B)$ 比较。",
         "steps": [
           "由 $P(A\\cup B)=P(A)+P(B)-P(AB)$ 得 $P(AB)=\\frac12+\\frac13-\\frac23=\\frac16$。",
@@ -352,7 +373,11 @@
     "title": "排列组合与二项式定理 · 捆绑、插空、隔板与系数最大",
     "chapter": "选择性必修第三册 6.2 排列与组合 · 6.3 二项式定理",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "A_n^m=\\frac{n!}{(n-m)!}=n(n-1)\\cdots(n-m+1)",
       "C_n^m=\\frac{A_n^m}{m!}=\\frac{n!}{m!(n-m)!},\\qquad C_n^m=C_n^{n-m}",
@@ -377,7 +402,9 @@
       "通项里 $a,b$ 的指数写反，或因 $k$ 的起点搞错而把第 $n$ 项算成第 $n+1$ 项。"
     ],
     "prerequisites": [],
-    "errorTags": ["prob.model"],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "5 人排成一排，其中甲、乙必须相邻，丙与丁不相邻。求不同排法的种数。",
       "steps": [
@@ -509,8 +536,15 @@
         "label": "自编精选 · 二项展开式中系数最大的项",
         "level": "L3",
         "prompt": "$\\left(x+\\dfrac{2}{x}\\right)^{6}$ 的展开式中，系数最大的项的系数为",
-        "options": ["$160$", "$192$", "$240$", "$64$"],
-        "answer": [2],
+        "options": [
+          "$160$",
+          "$192$",
+          "$240$",
+          "$64$"
+        ],
+        "answer": [
+          2
+        ],
         "hint": "写出通项 $T_{k+1}=C_6^k2^kx^{6-2k}$，再对系数列 $C_6^k2^k$ 用相邻比值或逐个比较。",
         "steps": [
           "通项：$T_{k+1}=C_6^kx^{6-k}\\left(\\frac2x\\right)^k=C_6^k2^kx^{6-2k}$，系数为 $a_k=C_6^k2^k$。",
@@ -530,7 +564,11 @@
     "title": "分布列与期望方差 · 二项分布与超几何分布的取舍",
     "chapter": "选择性必修第三册 7.3—7.4 离散型随机变量的分布列、期望与方差",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "P(X=x_i)=p_i,\\qquad p_i\\ge0,\\qquad \\sum_{i}p_i=1",
       "E(X)=\\sum_{i}x_ip_i,\\qquad D(X)=\\sum_{i}(x_i-E(X))^2p_i=E(X^2)-\\left[E(X)\\right]^2",
@@ -554,8 +592,13 @@
       "求 $E(2X-1)$ 时漏掉常数项，只写 $2E(X)$。",
       "把期望的线性性用到乘积上，无条件写 $E(XY)=E(X)E(Y)$。"
     ],
-    "prerequisites": ["classicProb", "counting"],
-    "errorTags": ["prob.model"],
+    "prerequisites": [
+      "classicProb",
+      "counting"
+    ],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "袋中有 3 个红球、2 个白球，从中不放回地随机摸出 3 个球，摸到红球的个数记为 $X$。求 $X$ 的分布列、$E(X)$ 与 $D(X)$。",
       "steps": [
@@ -661,8 +704,15 @@
         "label": "自编精选 · 超几何分布的方差与有限总体修正",
         "level": "L3",
         "prompt": "某盒中有 5 件产品，其中 2 件是次品。从中不放回随机抽取 3 件，抽到的次品件数记为 $X$，则 $D(X)=$",
-        "options": ["$0.36$", "$0.72$", "$0.6$", "$1.2$"],
-        "answer": [0],
+        "options": [
+          "$0.36$",
+          "$0.72$",
+          "$0.6$",
+          "$1.2$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先判断是超几何还是二项分布，再算 $E(X)$、$E(X^2)$，或用超几何方差公式校验。",
         "steps": [
           "不放回抽取，$X$ 服从超几何分布 $H(5,2,3)$。",
@@ -682,7 +732,11 @@
     "title": "正态分布与 3σ 原则 · 对称轴两侧的概率怎么劈",
     "chapter": "选择性必修第三册 7.5 正态分布",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}},\\qquad x\\in\\mathbb{R}",
       "X\\sim N(\\mu,\\sigma^2):\\qquad E(X)=\\mu,\\quad D(X)=\\sigma^2",
@@ -706,8 +760,12 @@
       "把 $P(X=a)=0$ 解读成“$X$ 取不到 $a$”。",
       "把 $3\\sigma$ 原则的整块概率直接当单侧尾部用（忘了减 $0.5$ 或没除以 2）。"
     ],
-    "prerequisites": ["expectVal"],
-    "errorTags": ["prob.model"],
+    "prerequisites": [
+      "expectVal"
+    ],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "某次考试成绩 $X\\sim N(100,10^2)$。已知 $P(\\mu-\\sigma<X<\\mu+\\sigma)\\approx0.6827$，$P(\\mu-2\\sigma<X<\\mu+2\\sigma)\\approx0.9545$，求 $P(90<X<120)$。",
       "steps": [
@@ -814,8 +872,15 @@
         "label": "自编精选 · 3σ 原则下的双侧尾部估计",
         "level": "L3",
         "prompt": "某校 2000 名学生的一次考试成绩 $X\\sim N(90,10^2)$。已知 $P(\\mu-2\\sigma<X<\\mu+2\\sigma)\\approx0.9545$，则成绩在 $(70,110)$ 之外的学生人数约为",
-        "options": ["$91$", "$45$", "$182$", "$1909$"],
-        "answer": [0],
+        "options": [
+          "$91$",
+          "$45$",
+          "$182$",
+          "$1909$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先确认 $(70,110)$ 是 $\\mu$ 加减几个 $\\sigma$，再用 $1-0.9545$ 得外侧概率。",
         "steps": [
           "$\\mu=90$，$\\sigma=10$，故 $(70,110)=(\\mu-2\\sigma,\\mu+2\\sigma)$，其概率约为 $0.9545$。",
@@ -834,7 +899,11 @@
     "title": "独立性检验与回归分析 · χ² 与必过样本中心点的直线",
     "chapter": "选择性必修第三册 8.2 一元线性回归 · 8.3 列联表与独立性检验",
     "stage": 2,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)},\\qquad n=a+b+c+d",
       "\\alpha=0.05\\to x_\\alpha=3.841;\\quad \\alpha=0.01\\to 6.635;\\quad \\alpha=0.001\\to 10.828",
@@ -859,8 +928,12 @@
       "$\\hat b$ 用错公式：写成 $\\frac{\\sum x_iy_i}{\\sum x_i^2}$，漏掉中心化所需的 $-n\\bar x\\bar y$ 与 $-n\\bar x^2$。",
       "由 $\\chi^2$ 值大就断言“有因果关系”，或把 $\\alpha$ 说成“判断错误的概率正好是 $\\alpha$”。"
     ],
-    "prerequisites": ["dataTable"],
-    "errorTags": ["prob.model"],
+    "prerequisites": [
+      "dataTable"
+    ],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "为研究“是否吸烟”与“是否患某病”是否有关，随机调查 100 人：吸烟的 40 人中有 25 人患病、15 人未患病；不吸烟的 60 人中有 15 人患病、45 人未患病。求 $\\chi^2$，并依据 $\\alpha=0.001$（$x_{0.001}=10.828$）作出判断。",
       "steps": [
@@ -972,7 +1045,9 @@
           "$\\chi^2=2$，认为两者有关",
           "$\\chi^2=2$，没有充分证据认为两者有关"
         ],
-        "answer": [1],
+        "answer": [
+          1
+        ],
         "hint": "先按四个格子定出 $a,b,c,d$ 与 $n$，注意 $n$ 是总样本量 100，不是某一行合计；最后把 $\\chi^2$ 与本题给定的临界值比较。",
         "steps": [
           "定四格：$a=30$（熬夜且喜欢），$b=20$（熬夜且不喜欢），$c=20$（不熬夜且喜欢），$d=30$（不熬夜且不喜欢），$n=100$。",
@@ -992,7 +1067,11 @@
     "title": "条件概率与全概率公式 · 树状图上的正向与逆向",
     "chapter": "选择性必修第三册 7.1—7.2 条件概率、全概率公式与贝叶斯公式",
     "stage": 4,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "P(B|A)=\\frac{P(AB)}{P(A)}\\qquad (P(A)>0)",
       "P(AB)=P(A)P(B|A)=P(B)P(A|B)",
@@ -1015,8 +1094,13 @@
       "“已知第一次没中，求第二次命中”时当成独立事件，忘记条件已更新总体。",
       "“不放回抽取”当成独立直接乘 $P(A)P(B)$，不用全概率。"
     ],
-    "prerequisites": ["classicProb", "expectVal"],
-    "errorTags": ["prob.model"],
+    "prerequisites": [
+      "classicProb",
+      "expectVal"
+    ],
+    "errorTags": [
+      "prob.model"
+    ],
     "example": {
       "prompt": "某工厂有甲、乙两条生产线，甲生产 60% 的产品、乙生产 40%。甲线次品率 2%，乙线次品率 5%。随机取一件产品：（1）求抽到次品的概率；（2）若抽到的是次品，求它来自甲线的概率。",
       "steps": [
@@ -1124,8 +1208,15 @@
         "label": "自编精选 · 摸球问题的贝叶斯逆概率",
         "level": "L3",
         "prompt": "有两个外观相同的袋子：甲袋装 3 个红球、2 个白球，乙袋装 1 个红球、3 个白球。随机选一个袋子，再从中随机摸出一个球，结果摸到红球，则这个球来自甲袋的概率为",
-        "options": ["$\\frac{12}{17}$", "$\\frac{5}{17}$", "$\\frac{3}{5}$", "$\\frac{17}{40}$"],
-        "answer": [0],
+        "options": [
+          "$\\frac{12}{17}$",
+          "$\\frac{5}{17}$",
+          "$\\frac{3}{5}$",
+          "$\\frac{17}{40}$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先算两条路径的概率（选甲且摸红、选乙且摸红），再用贝叶斯：所求路径除以所有路径之和。",
         "steps": [
           "先验与条件概率：$P(\\text{甲})=P(\\text{乙})=\\frac12$，$P(\\text{红}|\\text{甲})=\\frac35$，$P(\\text{红}|\\text{乙})=\\frac14$。",
@@ -1134,6 +1225,205 @@
           "贝叶斯：$P(\\text{甲}|\\text{红})=\\frac{\\frac{3}{10}}{\\frac{17}{40}}=\\frac{3}{10}\\cdot\\frac{40}{17}=\\frac{12}{17}$。"
         ],
         "conclusion": "选 A。误选 C 的 $\\frac35$ 是把“来自甲袋时摸到红的概率”$P(\\text{红}|\\text{甲})$ 当成了所求的 $P(\\text{甲}|\\text{红})$——条件方向反了；误选 D 的 $\\frac{17}{40}$ 只算到全概率，忘了做逆向；误选 B 的 $\\frac{5}{17}$ 则是把两条路径的张冠李戴（那是 $P(\\text{乙}|\\text{红})$）。"
+      }
+    ]
+  },
+  {
+    "id": "math-prob-markovProb",
+    "subject": "math",
+    "module": "概率与统计",
+    "lessonId": "markovProb",
+    "title": "概率递推与马尔可夫链 · 全概率建式、状态转移、稳态分布与期望递推",
+    "chapter": "选择性必修第三册 第7章 · 概率递推与马尔可夫链专题",
+    "stage": 3,
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
+    "formulas": [
+      "P_n(i)=\\sum_{j}p_{ji}\\,P_{n-1}(j)",
+      "P_n=aP_{n-1}+b\\ \\Rightarrow\\ P_n-\\lambda=a\\left(P_{n-1}-\\lambda\\right),\\qquad \\lambda=\\frac{b}{1-a}\\ (a\\neq1)",
+      "P_n=\\lambda+a^{\\,n}\\left(P_0-\\lambda\\right)",
+      "\\pi=\\pi P,\\qquad \\sum_{j}\\pi_j=1,\\qquad \\pi_j=\\lim_{n\\to\\infty}P_n(j)",
+      "P_n=\\frac{1}{m}\\left[1+(m-1)\\left(-\\frac{1}{m-1}\\right)^{n}\\right]",
+      "E_k=1+\\sum_{j}p_{kj}E_j,\\qquad E_{\\text{吸收态}}=0"
+    ],
+    "intuition": "这类题在考场上其实只有一条流水线：下一步的状态由这一步的状态决定时，就用全概率公式把“第 $n$ 步”的概率拆成“第 $n-1$ 步各种来路 × 一步转移概率”之和，于是得到一条关于 $P_n$ 的一阶线性递推。递推的解法是固定动作——把常数项吸收进一个平移量 $\\lambda$，剩下的部分自己就是等比数列。更省事的看法是：这个 $\\lambda$ 恰好就是稳态概率，令 $P_n=P_{n-1}=\\lambda$ 一解就出来，所以“求通项”与“求极限”本质上是同一个式子的两种问法。传球模型是这条流水线最好的试金石：$P_0=1$、$P_1=0$、$P_2=\\frac{1}{m-1}$ 三个数代进通项，系数对不对立刻现形。期望递推同理，只要把“到停止的步数”拆成“已经走掉的这一步，加上从新状态重新计的步数”。",
+    "boundaries": [
+      "状态要选成互斥且完备的一组：“在甲手中”与“不在甲手中”正好完备；状态有三个以上时写成 $P_n(i)$ 的向量形式，别把几个互斥事件塞进同一个字母。",
+      "全概率建式的前提是“第 $n-1$ 步必须在别的状态”：传球模型里被乘的是 $1-P_{n-1}$，乘的系数是 $\\frac{1}{m-1}$，写成 $\\frac{P_{n-1}}{m-1}$ 必错。",
+      "平移量 $\\lambda=\\frac{b}{1-a}$ 只在 $a\\neq1$ 时可用；若 $a=1$，递推退化成等差数列 $P_n=P_0+nb$，没有等比可构造。",
+      "通项必须被三个数同时验住：$P_0=1$、$P_1=0$、$P_2=\\frac{1}{m-1}$。$m$ 人传球的正确通项是 $P_n=\\frac{1}{m}\\left[1+(m-1)\\left(-\\frac{1}{m-1}\\right)^{n}\\right]$，首项系数 $\\frac1m$ 与因子 $(m-1)$ 一定成对出现。",
+      "稳态分布的依据是 $\\pi=\\pi P$ 与 $\\sum_j\\pi_j=1$；令 $P_n=P_{n-1}=\\pi$ 只是省事的写法，$|a|<1$ 时由 $a^n\\to0$ 可知极限就是 $\\lambda=\\frac{b}{1-a}$。",
+      "期望递推 $E_k=1+\\sum_jp_{kj}E_j$ 只对非吸收态列，吸收态取 $E=0$；方程个数要等于非吸收态个数，否则解不出唯一解。"
+    ],
+    "commonMistakes": [
+      "把传球通项写成 $P_n=\\frac{1}{m-1}\\left[1-\\left(-\\frac{1}{m-1}\\right)^{n-1}\\right]$：它只对得上 $P_1=0$ 这一项，代 $n=2$ 得 $\\frac{m}{(m-1)^2}$，与手算的 $\\frac{1}{m-1}$ 不符。",
+      "漏掉“第 $n-1$ 步不在甲手中”，把递推写成 $P_n=\\frac{P_{n-1}}{m-1}$，代 $n=1$ 得 $P_1=\\frac{1}{m-1}\\neq0$，一眼就矛盾。",
+      "解 $P_n=aP_{n-1}+b$ 时只设不动点、忘了初始项，得出 $P_n=\\lambda$ 恒成立，把有限步的概率与极限混为一谈。",
+      "期望递推漏掉“已经迈出的这一步”的 $1$，解出 $E_k=0$ 这种荒唐结果。",
+      "把 $m$ 人传球的稳态概率答成 $\\frac{1}{m-1}$（应为 $\\frac1m$）：时间足够长后球均匀落在每个人手里。"
+    ],
+    "prerequisites": [
+      "conditional",
+      "ratio"
+    ],
+    "errorTags": [
+      "prob.model"
+    ],
+    "example": {
+      "prompt": "甲、乙、丙、丁四人传球，甲从第 0 步开始持球，每次持球者等可能地传给其余三人中的一人。求传 3 次后球回到甲手中的概率。",
+      "steps": [
+        "建递推：设 $P_n$ 为传 $n$ 次后球在甲手中的概率。球回到甲，必是第 $n-1$ 次球不在甲手中、且那次持球者恰好传给甲，由全概率公式 $P_n=\\frac{1-P_{n-1}}{3}$，即 $P_n=-\\frac13P_{n-1}+\\frac13$。",
+        "求平移量：$a=-\\frac13$、$b=\\frac13$，故 $\\lambda=\\frac{b}{1-a}=\\frac{\\frac13}{1+\\frac13}=\\frac14$，于是 $P_n-\\frac14=\\left(-\\frac13\\right)^{n}\\left(P_0-\\frac14\\right)=\\frac34\\left(-\\frac13\\right)^{n}$。",
+        "代入 $n=3$：$P_3=\\frac14+\\frac34\\left(-\\frac1{27}\\right)=\\frac14-\\frac1{36}=\\frac{9-1}{36}=\\frac29$。",
+        "验算三项：$n=0$ 时 $\\frac14+\\frac34=1$ ✓；$n=1$ 时 $\\frac14-\\frac14=0$ ✓；$n=2$ 时 $\\frac14+\\frac{3}{4}\\cdot\\frac19=\\frac13$ ✓，与“两步回甲只有甲→某人→甲、概率 $1\\times\\frac13=\\frac13$”的手算完全一致。"
+      ],
+      "answer": "$P_3=\\frac{2}{9}$"
+    },
+    "sections": [
+      {
+        "kind": "definition",
+        "title": "定义 · 状态、一步转移概率与转移矩阵",
+        "body": "把一个随机过程每一步所处的情形称为状态，第 $n$ 步处于状态 $i$ 的概率记作 $P_n(i)$。若第 $n$ 步的状态只由第 $n-1$ 步的状态决定、与更早的历史无关，这种性质叫马尔可夫性。把“从状态 $j$ 一步走到状态 $i$ 的概率”记作 $p_{ji}$，排成矩阵 $P=(p_{ji})$ 就是转移矩阵，每行元素之和为 1。所有概率递推题的内核都是同一句话：第 $n$ 步落在状态 $i$，必然是从第 $n-1$ 步的某个状态 $j$ 一步走过来的，把这些互斥来路的概率用全概率公式相加即可。",
+        "formulas": [
+          "P_n(i)=\\sum_{j}p_{ji}P_{n-1}(j)",
+          "p_{ji}\\ge0,\\qquad \\sum_{i}p_{ji}=1\\ \\text{（每一行和为 1）}"
+        ],
+        "level": "L1"
+      },
+      {
+        "kind": "theorem",
+        "title": "定理 · 全概率建式与一阶线性递推的等比构造",
+        "condition": "设某状态在第 $n$ 步的概率为 $P_n$，由全概率公式已化成 $P_n=aP_{n-1}+b$，其中 $a\\neq1$、$b$ 为常数，且 $P_0$ 已知。",
+        "conclusion": "令 $\\lambda=\\frac{b}{1-a}$，则 $P_n-\\lambda=a\\left(P_{n-1}-\\lambda\\right)$，故 $\\{P_n-\\lambda\\}$ 是公比为 $a$、首项为 $P_0-\\lambda$ 的等比数列，通项 $P_n=\\lambda+a^{\\,n}\\left(P_0-\\lambda\\right)$。当 $|a|<1$ 时 $a^n\\to0$，于是 $P_n\\to\\lambda=\\frac{b}{1-a}$，这个极限就是稳态概率。",
+        "proof": "待定系数法：设 $P_n-\\lambda=a\\left(P_{n-1}-\\lambda\\right)$，展开得 $P_n=aP_{n-1}+\\lambda(1-a)$，与 $P_n=aP_{n-1}+b$ 逐项对比，得 $\\lambda(1-a)=b$，即 $\\lambda=\\frac{b}{1-a}$（这里用到 $a\\neq1$）。于是数列 $\\{P_n-\\lambda\\}$ 的每一项都等于前一项乘同一个常数 $a$，按等比数列定义，它的通项是 $a^{\\,n}\\left(P_0-\\lambda\\right)$，两边加回 $\\lambda$ 即得结论。极限部分：$|a|<1$ 时 $a^{\\,n}\\to0$，故 $P_n\\to\\lambda$，而 $\\pi=\\lambda$ 恰好满足方程 $\\pi=a\\pi+b$，这正是稳态方程。",
+        "formulas": [
+          "P_n=aP_{n-1}+b,\\qquad \\lambda=\\frac{b}{1-a}",
+          "P_n-\\lambda=a^{\\,n}\\left(P_0-\\lambda\\right)",
+          "\\lim_{n\\to\\infty}P_n=\\frac{b}{1-a}\\quad (|a|<1)"
+        ],
+        "level": "L2"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · $m$ 人传球回到甲手中的概率通项与首项验算",
+        "condition": "$m\\ge2$ 人相互传球，每次持球者等可能地传给其余 $m-1$ 人中的一人；甲从第 0 步开始持球，$P_n$ 表示传了 $n$ 次后球在甲手中的概率。",
+        "conclusion": "$P_n=\\frac{1}{m}\\left[1+(m-1)\\left(-\\frac{1}{m-1}\\right)^{n}\\right]$，且 $\\lim_{n\\to\\infty}P_n=\\frac1m$；三人特例 $m=3$ 时化为 $P_n=\\frac13+\\frac23\\left(-\\frac12\\right)^{n}$。三项验算：$P_0=\\frac1m\\left[1+(m-1)\\right]=1$，$P_1=\\frac1m\\left[1-1\\right]=0$，$P_2=\\frac1m\\left[1+\\frac{1}{m-1}\\right]=\\frac{1}{m-1}$。",
+        "proof": "第 $n$ 次传球后球在甲手里，说明第 $n-1$ 次球不在甲手里（概率 $1-P_{n-1}$），且那位持球者恰好传给甲（概率 $\\frac{1}{m-1}$），故 $P_n=\\frac{1-P_{n-1}}{m-1}=-\\frac{1}{m-1}P_{n-1}+\\frac{1}{m-1}$。此时 $a=-\\frac{1}{m-1}$、$b=\\frac{1}{m-1}$，所以 $\\lambda=\\frac{b}{1-a}=\\frac{\\frac{1}{m-1}}{1+\\frac{1}{m-1}}=\\frac{1}{m}$，于是 $P_n-\\frac1m=\\left(-\\frac{1}{m-1}\\right)^{n}\\left(1-\\frac1m\\right)=\\frac{m-1}{m}\\left(-\\frac{1}{m-1}\\right)^{n}$，两边加 $\\frac1m$ 并提公因式即得 $P_n=\\frac1m\\left[1+(m-1)\\left(-\\frac{1}{m-1}\\right)^{n}\\right]$。极限由 $\\left|\\frac{1}{m-1}\\right|\\le1$ 且 $m\\ge3$ 时严格小于 1 得到（$m=2$ 时两人互传，$P_n$ 在 $1,0$ 交替，无极限）。",
+        "formulas": [
+          "P_n=\\frac{1}{m}\\left[1+(m-1)\\left(-\\frac{1}{m-1}\\right)^{n}\\right]",
+          "P_0=1,\\qquad P_1=0,\\qquad P_2=\\frac{1}{m-1}",
+          "\\lim_{n\\to\\infty}P_n=\\frac{1}{m}\\quad (m\\ge3)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 稳态分布：解 $\\pi=\\pi P$ 与直接令 $P_n=P_{n-1}=\\pi$",
+        "condition": "状态有限，转移矩阵 $P$ 的每行为概率分布；若极限 $\\pi_j=\\lim_{n\\to\\infty}P_n(j)$ 存在，则 $\\pi$ 满足 $\\pi=\\pi P$ 且 $\\sum_j\\pi_j=1$。",
+        "conclusion": "两状态情形：$A\\to B$ 的概率为 $p$、$B\\to A$ 的概率为 $q$（$p,q>0$），则 $\\pi_A=\\frac{q}{p+q}$、$\\pi_B=\\frac{p}{p+q}$，与初始状态无关。实战写法：把稳态直接代入递推式，令 $P_n=P_{n-1}=\\pi$ 解一个一元一次方程即可，省去求通项。例：$p=0.2$、$q=0.5$ 时 $\\pi_A=\\frac{0.5}{0.7}=\\frac57$、$\\pi_B=\\frac27$。",
+        "proof": "全概率：$\\pi_A=(1-p)\\pi_A+q\\pi_B$，整理得 $p\\pi_A=q\\pi_B$，再由 $\\pi_A+\\pi_B=1$ 解得 $\\pi_A=\\frac{q}{p+q}$、$\\pi_B=\\frac{p}{p+q}$。校验 $p=0.2$、$q=0.5$：$\\frac57\\times0.8+\\frac27\\times0.5=\\frac47+\\frac17=\\frac57$ ✓。这说明稳态只由转移概率决定：谁更容易被传回来，谁的稳态概率就大。",
+        "formulas": [
+          "\\pi=\\pi P,\\qquad \\sum_j\\pi_j=1",
+          "\\pi_A=\\frac{q}{p+q},\\qquad \\pi_B=\\frac{p}{p+q}"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "corollary",
+        "title": "二级结论 · 吸收态期望步数递推 $E_k=1+\\sum_j p_{kj}E_j$",
+        "condition": "从状态 $k$ 出发，每步以概率 $p_{kj}$ 转到状态 $j$，到达吸收态（本题中的起点 $0$ 与终点 $N$）即停止；$E_k$ 表示从 $k$ 出发直到停止所走步数的期望。",
+        "conclusion": "非吸收态满足 $E_k=1+\\sum_j p_{kj}E_j$，吸收态取 $E=0$。两端吸收、每步等可能左右移动的一维对称情形：$E_k=1+\\frac12E_{k-1}+\\frac12E_{k+1}$，$E_0=E_N=0$，解为 $E_k=k(N-k)$，特别地 $E_k$ 的最大值在 $k=\\frac{N}{2}$ 处。",
+        "proof": "把“从现在到停止的步数”拆成“已经迈出的这 1 步”加上“从新状态重新计的剩余步数”，再对第一步的落点用全概率公式求和并取期望，即得 $E_k=1+\\sum_jp_{kj}E_j$。验证 $E_k=k(N-k)$：右边 $=1+\\frac12\\left[(k-1)(N-k+1)+(k+1)(N-k-1)\\right]$，其中 $(k-1)(N-k+1)=kN-k^2+2k-N-1$、$(k+1)(N-k-1)=kN-k^2-2k+N-1$，两项相加为 $2kN-2k^2-2$，取一半再加 $1$ 得 $kN-k^2=k(N-k)$ ✓，且 $E_0=E_N=0$ 满足边界。",
+        "formulas": [
+          "E_k=1+\\sum_j p_{kj}E_j,\\qquad E_{\\text{吸收}}=0",
+          "E_k=1+\\frac12E_{k-1}+\\frac12E_{k+1}\\ \\Rightarrow\\ E_k=k(N-k)"
+        ],
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 传球通项系数写错，代 $n=2$ 立刻现形",
+        "claim": "把 $m$ 人传球的通项写成 $P_n=\\frac{1}{m-1}\\left[1-\\left(-\\frac{1}{m-1}\\right)^{n-1}\\right]$，理由是“首项取 $\\frac{1}{m-1}$ 才凑得上 $P_1=0$”。",
+        "flaw": "只凑上了 $P_1=0$ 一个特例。真正的通项必须同时满足 $P_0=1$、$P_1=0$、$P_2=\\frac{1}{m-1}$ 三个条件，少验一个就会把错式子当成答案。",
+        "example": "取 $m=3$。正确公式给 $P_2=\\frac13+\\frac23\\cdot\\frac14=\\frac12$；错误公式给 $P_2=\\frac12\\left[1-\\left(-\\frac12\\right)\\right]=\\frac34$。而按题意“甲持球、每次等可能传给另两人”，两步后球回甲只有甲→乙→甲与甲→丙→甲两条路径，概率 $\\frac12\\cdot\\frac12+\\frac12\\cdot\\frac12=\\frac12$，错误公式的 $\\frac34$ 与之矛盾。",
+        "level": "L3"
+      },
+      {
+        "kind": "counterexample",
+        "title": "反例辨析 · 期望递推漏掉“已经迈出的这一步”",
+        "claim": "求吸收步数期望时写下 $E_k=\\frac12E_{k-1}+\\frac12E_{k+1}$，配合 $E_0=E_N=0$ 解出 $E_k=0$，于是断言“从这个状态出发不需要再走”。",
+        "flaw": "漏了常数项 $1$。丢掉它之后方程组退化成齐次关系，剩下的平凡解没有任何意义，也与“至少要再走若干步才能碰到端点”的直觉冲突。",
+        "example": "数轴上从 1 出发，每次等可能向左或向右走一步，到 0 或 3 停止。正确递推为 $E_1=1+\\frac12E_2$、$E_2=1+\\frac12E_1$（利用 $E_0=E_3=0$），联立解得 $E_1=E_2=2$；用结论 $E_k=k(N-k)$ 复核，$k=1$、$N=3$ 时 $E_1=1\\times2=2$ ✓，而漏掉 $1$ 的写法只能给出 $E_1=E_2=0$。",
+        "level": "L2"
+      },
+      {
+        "kind": "rule",
+        "title": "解题法则 · 概率递推四步走",
+        "steps": [
+          "第一步 定状态：写清第 $n$ 步之后有哪些互斥且完备的状态，只保留与问题相关的那些；两状态（在甲手中 / 不在甲手中）是最常见的选择。",
+          "第二步 写全概率：站在第 $n$ 步的目标状态上算全概率，把第 $n-1$ 步每种来路的概率乘上一步转移概率再求和，得到 $P_n$ 与 $P_{n-1}$ 的关系式。",
+          "第三步 解递推：化成标准形 $P_n=aP_{n-1}+b$，算出 $\\lambda=\\frac{b}{1-a}$，构造等比数列并写出通项 $P_n=\\lambda+a^{\\,n}\\left(P_0-\\lambda\\right)$。",
+          "第四步 回头验算：把 $n=0,1,2$ 代回通项，与手算两步的结果比对；再令 $n\\to\\infty$ 看极限是否等于 $\\frac{b}{1-a}$、在题意上是否讲得通。"
+        ],
+        "warning": "两个高频丢分点：一是漏掉“第 $n-1$ 步必须在别的状态”，把 $P_n$ 写成 $\\frac{P_{n-1}}{m-1}$；二是系数凑对了却忘验 $P_0$ 与 $P_2$。凡是递推题，代 $n=0,1,2$ 是本小利大的自检动作。",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 四人传球三步回到甲手中的概率",
+        "prompt": "甲、乙、丙、丁四人传球，甲先持球，每次持球者等可能地传给其余三人中的一人。求传 3 次后球回到甲手中的概率。",
+        "steps": [
+          "设 $P_n$ 为传 $n$ 次后球在甲手中的概率。由全概率公式 $P_n=\\frac{1-P_{n-1}}{3}$，$P_0=1$。",
+          "求平移量：$a=-\\frac13$、$b=\\frac13$，得 $\\lambda=\\frac{\\frac13}{1+\\frac13}=\\frac14$，故 $P_n-\\frac14=\\frac34\\left(-\\frac13\\right)^{n}$。",
+          "代入 $n=3$：$P_3=\\frac14+\\frac34\\left(-\\frac1{27}\\right)=\\frac14-\\frac1{36}=\\frac29$。",
+          "验算：$P_0=1$、$P_1=0$、$P_2=\\frac{1-0}{3}=\\frac13$，与通项给出的 $\\frac14+\\frac{3}{4}\\cdot\\frac19=\\frac13$ 一致 ✓。"
+        ],
+        "answer": "$P_3=\\frac{2}{9}$",
+        "level": "L2"
+      },
+      {
+        "kind": "example",
+        "title": "典型例题 · 吸收态期望步数的递推解法",
+        "prompt": "数轴上质点从 2 出发，每次等可能地向左或向右移动 1 个单位，一旦到达 0 或 4 就停止。求移动次数的期望 $E_2$。",
+        "steps": [
+          "定边界：已停在端点，$E_0=E_4=0$。",
+          "列递推：$E_k=1+\\frac12E_{k-1}+\\frac12E_{k+1}$，即 $E_1=1+\\frac12E_2$、$E_2=1+\\frac12E_1+\\frac12E_3$、$E_3=1+\\frac12E_2$。",
+          "由对称性 $E_1=E_3$，于是 $E_2=1+E_1$ 且 $E_1=1+\\frac12E_2$，代入得 $E_1=1+\\frac12(1+E_1)$，解得 $E_1=3$，从而 $E_2=4$、$E_3=3$。",
+          "复核：用结论 $E_k=k(N-k)$（$N=4$）得 $E_2=2\\times2=4$ ✓，与“起点越靠中点、走得越久”的直觉一致。"
+        ],
+        "answer": "$E_2=4$（次）",
+        "level": "L3"
+      }
+    ],
+    "examItems": [
+      {
+        "id": "math-prob-markovProb-adapted-self",
+        "year": 2025,
+        "region": "自编精选",
+        "sourceType": "adapted",
+        "label": "自编精选 · 四人传球三步回到甲手中的概率",
+        "level": "L3",
+        "prompt": "甲、乙、丙、丁四人相互传球，甲先持球，每次持球者等可能地传给其余三人之一。则传 3 次后球回到甲手中的概率为",
+        "options": [
+          "$\\frac{1}{9}$",
+          "$\\frac{5}{27}$",
+          "$\\frac{2}{9}$",
+          "$\\frac{1}{3}$"
+        ],
+        "answer": [
+          2
+        ],
+        "hint": "设 $P_n$ 为传 $n$ 次后球在甲手中的概率，先写出 $P_n$ 与 $P_{n-1}$ 的递推式，再用 $\\lambda=\\frac{b}{1-a}$ 构造等比数列。",
+        "steps": [
+          "全概率建式：$P_n=\\frac{1-P_{n-1}}{3}=-\\frac13P_{n-1}+\\frac13$，$P_0=1$。",
+          "求平移量：$a=-\\frac13$、$b=\\frac13$，得 $\\lambda=\\frac{\\frac13}{1+\\frac13}=\\frac14$。",
+          "写通项：$P_n-\\frac14=\\left(-\\frac13\\right)^{n}\\left(1-\\frac14\\right)$，即 $P_n=\\frac14+\\frac34\\left(-\\frac13\\right)^{n}$。",
+          "代入 $n=3$ 得 $P_3=\\frac14+\\frac34\\left(-\\frac1{27}\\right)=\\frac14-\\frac1{36}=\\frac29$；再验 $P_1=\\frac14-\\frac14=0$、$P_2=\\frac14+\\frac1{12}=\\frac13$，与手算一致。"
+        ],
+        "conclusion": "选 C。选项 D 的 $\\frac13$ 是 $P_2$（只传两次）的值，$\\frac19$ 是把它再平方一次的典型误算；按递推式，传第三次时要再乘一次“不在甲手中”的折扣。"
       }
     ]
   }

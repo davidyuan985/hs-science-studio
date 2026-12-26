@@ -235,6 +235,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "植物细胞质壁分离与 KNO₃ 自动复原模拟器",
+        "caption": "切换蔗糖与 KNO₃ 溶液并拖动浓度、浸泡时间滑块，观察液泡缩放、质壁分离以及主动吸收溶质后的自动复原过程。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 质壁分离与复原的条件与原理",
         "condition": "材料是成熟的（有大液泡的）植物细胞，原生质层完整且具选择透过性；初始时细胞液浓度低于外界溶液浓度。",
@@ -338,7 +344,11 @@
         ],
         "conclusion": "选 B。判断运输方式只需两条判据（是否需要转运蛋白、是否耗能），但“是否需要 Carrier”不能单独当主动运输的证据。"
       }
-    ]
+    ],
+    "labMode": "bio-micro-chroma",
+    "labPreset": {
+      "subMode": "plasmolysis"
+    }
   },
   {
     "id": "biology-bio-respiration",
@@ -577,6 +587,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "绿叶色素纸层析分离与缺损条件对比台",
+        "caption": "切换正常、漏加 CaCO₃、漏加 SiO₂、滤液细线浸没、衰老黄叶五种条件，直观比对 4 条色素带的宽窄与清晰度。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 光反应与暗反应互为条件（物质流与能量流的方向）",
         "condition": "正常进行光合作用的叶肉细胞，光照与 $\\mathrm{CO_2}$ 供应暂时稳定。",
@@ -683,7 +699,11 @@
         ],
         "conclusion": "选 B。光合作用综合题务必先区分净光合与总光合（加回呼吸速率），再用“进水口/出水口”判 $\\mathrm{C_3}/\\mathrm{C_5}$ 瞬时变化，用等式 总光合 $=$ 呼吸 推补偿点移动方向。"
       }
-    ]
+    ],
+    "labMode": "bio-micro-chroma",
+    "labPreset": {
+      "subMode": "chromatography"
+    }
   },
   {
     "id": "biology-bio-c4-cam-photoresp",

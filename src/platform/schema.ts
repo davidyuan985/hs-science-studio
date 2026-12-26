@@ -110,6 +110,12 @@ export type LabMode =
   | 'phy-lorentz'
   | 'chem-equilibrium'
   | 'bio-punnett'
+  | 'phy-mechanics-lab'
+  | 'phy-circuit-lab'
+  | 'chem-titration-prep'
+  | 'chem-apparatus-tg'
+  | 'bio-micro-chroma'
+  | 'bio-electrophoresis'
 
 export type KnowledgeCard = {
   id: string

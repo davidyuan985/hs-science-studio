@@ -6,6 +6,12 @@ import { simulateProjectile } from '../../src/labs/physics/projectileEngine.ts'
 import { simulateLorentz } from '../../src/labs/physics/lorentzEngine.ts'
 import { EQ_REACTIONS, simulateEquilibrium } from '../../src/labs/chemistry/equilibriumEngine.ts'
 import { buildDihybridCross, buildXLinkedCross } from '../../src/labs/biology/geneticsEngine.ts'
+import { simulateHooke, simulateNewton2, simulatePendulum } from '../../src/labs/physics/mechanicsLabEngine.ts'
+import { simulateEmfR, simulateVIMethod } from '../../src/labs/physics/circuitLabEngine.ts'
+import { simulateTitration, simulateVolumetric, solveTitrationPH } from '../../src/labs/chemistry/titrationPrepEngine.ts'
+import { diagnoseApparatus, simulateTgCurve } from '../../src/labs/chemistry/apparatusTgEngine.ts'
+import { simulateChromatography, simulateMicroscope, simulatePlasmolysis } from '../../src/labs/biology/microChromaEngine.ts'
+import { bpToMigration, buildPedigreeGel, buildRestrictionGel } from '../../src/labs/biology/electrophoresisEngine.ts'
 
 test('derivEngine: e^x - ax zero counts across a<0, a=0, 0<a<e, a=e, a>e', () => {
   assert.equal(countZeros('exp-ax', -1), 1)
@@ -83,4 +89,121 @@ test('geneticsEngine: dihybrid 9:3:3:1, epistasis 9:3:4 / 9:7, X-linked mother a
   assert.equal(x.sonAffectedRate, 1)
   assert.equal(x.counts['携带女儿'], 2)
   assert.equal(x.counts['患病儿子'], 2)
+})
+
+test('mechanicsLabEngine: m<<M error grows, Hooke dx=mg/k, pendulum slope eliminates radius bias', () => {
+  const nSmall = simulateNewton2({ M: 1.0, m: 0.05, frictionOffset: 'balanced' })
+  const nLarge = simulateNewton2({ M: 1.0, m: 0.4, frictionOffset: 'balanced' })
+  assert.ok(nLarge.relErrorPct > nSmall.relErrorPct)
+  assert.ok(Math.abs(nSmall.aIdeal - (0.05 * 9.8) / 1.0) < 1e-6)
+  assert.ok(nSmall.aActual < nSmall.aIdeal)
+
+  const hk = simulateHooke({ k: 49, l0: 12, m: 0.5 })
+  assert.ok(Math.abs(hk.F - 4.9) < 1e-6)
+  assert.ok(Math.abs(hk.dxCm - 10) < 1e-6)
+  assert.ok(Math.abs(hk.totalLenCm - 22) < 1e-6)
+
+  const pend = simulatePendulum({ lCm: 80, dCm: 2.0, forgotRadius: true })
+  assert.ok(pend.gByFormula < 9.8)
+  assert.ok(Math.abs(pend.gBySlope - 9.8) < 1e-6)
+  assert.ok(Math.abs(pend.xInterceptCm - (-1.0)) < 1e-6)
+})
+
+test('circuitLabEngine: V-I critical resistance and E-r inner/outer systematic bias', () => {
+  const big = simulateVIMethod({ Rx: 1000, RA: 1, RV: 5000 })
+  assert.ok(Math.abs(big.rCrit - Math.sqrt(5000)) < 1e-6)
+  assert.equal(big.recommended, 'inner')
+  assert.ok(big.rInner > 1000 && big.rOuter < 1000)
+
+  const small = simulateVIMethod({ Rx: 10, RA: 1, RV: 5000 })
+  assert.equal(small.recommended, 'outer')
+
+  const outer = simulateEmfR({ E: 3.0, r: 2.0, RA: 1.0, RV: 50, mode: 'outer' })
+  assert.equal(outer.eBias, 'low')
+  assert.equal(outer.rBias, 'low')
+  assert.ok(outer.eMeas < 3.0 && outer.rMeas < 2.0)
+
+  const inner = simulateEmfR({ E: 3.0, r: 2.0, RA: 1.0, RV: 50, mode: 'inner' })
+  assert.equal(inner.eBias, 'accurate')
+  assert.equal(inner.rBias, 'high')
+  assert.ok(Math.abs(inner.eMeas - 3.0) < 1e-6 && inner.rMeas > 2.0)
+})
+
+test('titrationPrepEngine: equivalence pH, indicator choice, volumetric sight errors', () => {
+  const ss = simulateTitration('strong-strong', 20)
+  assert.ok(Math.abs(ss.eqPH - 7.0) < 0.05)
+  assert.equal(ss.indicator, 'either')
+
+  const wa = simulateTitration('weak-acid', 20)
+  assert.ok(wa.eqPH > 8.0)
+  assert.equal(wa.indicator, 'phenolphthalein')
+
+  const wb = simulateTitration('weak-base', 20)
+  assert.ok(wb.eqPH < 6.0)
+  assert.equal(wb.indicator, 'methyl-orange')
+
+  assert.ok(solveTitrationPH('strong-strong', 0) < 1.2)
+  assert.ok(solveTitrationPH('strong-strong', 40) > 12.0)
+
+  const down = simulateVolumetric({ V0Ml: 250, c0: 0.5, op: 'look-down' })
+  assert.equal(down.bias, 'high')
+  assert.ok(down.cActual > 0.5)
+
+  const up = simulateVolumetric({ V0Ml: 250, c0: 0.5, op: 'look-up' })
+  assert.equal(up.bias, 'low')
+  assert.ok(up.cActual < 0.5)
+})
+
+test('apparatusTgEngine: CaC2O4·H2O and CuSO4·5H2O residual ratios and chain faults', () => {
+  const ca1 = simulateTgCurve('cac2o4-h2o', 250)
+  const ca2 = simulateTgCurve('cac2o4-h2o', 550)
+  const ca3 = simulateTgCurve('cac2o4-h2o', 850)
+  assert.ok(Math.abs(ca1.residualPct - 87.7) < 0.2)
+  assert.ok(Math.abs(ca2.residualPct - 68.5) < 0.2)
+  assert.ok(Math.abs(ca3.residualPct - 38.4) < 0.2)
+
+  const cu = simulateTgCurve('cuso4-5h2o', 120)
+  assert.ok(Math.abs(cu.residualPct - 85.6) < 0.2)
+  const cuFinal = simulateTgCurve('cuso4-5h2o', 800)
+  assert.ok(Math.abs(cuFinal.residualPct - 32.0) < 0.2)
+
+  const bad = diagnoseApparatus('fecl3', { purifyBeforeDry: false, endDryingTube: false, antiSuckBack: false })
+  assert.equal(bad.isValid, false)
+  assert.ok(bad.issues.length >= 3)
+
+  const ok = diagnoseApparatus('fecl3', { purifyBeforeDry: true, endDryingTube: true, antiSuckBack: true })
+  assert.equal(ok.isValid, true)
+  assert.equal(ok.issues.length, 0)
+})
+
+test('microChromaEngine: 400x cell counts, CaCO3 deficiency, KNO3 auto-recovery', () => {
+  const m100 = simulateMicroscope({ eyepiece: 10, objective: 10 })
+  const m400 = simulateMicroscope({ eyepiece: 10, objective: 40 })
+  assert.equal(m400.lineCount, Math.round(m100.lineCount / 4))
+  assert.equal(m400.areaCount, Math.round(m100.areaCount / 16))
+
+  const noCa = simulateChromatography('no-caco3')
+  const chlA = noCa.bands.find(b => b.id === 'chlA')
+  const chlB = noCa.bands.find(b => b.id === 'chlB')
+  assert.ok(chlA && chlA.opacity <= 0.4 && chlA.width <= 0.4)
+  assert.ok(chlB && chlB.opacity <= 0.4 && chlB.width <= 0.4)
+
+  const early = simulatePlasmolysis({ solution: 'kno3', conc: 0.3, tMin: 3 })
+  const late = simulatePlasmolysis({ solution: 'kno3', conc: 0.3, tMin: 15 })
+  assert.equal(late.recovered, true)
+  assert.ok(late.vacuoleRatio >= 0.82 && early.vacuoleRatio < late.vacuoleRatio)
+})
+
+test('electrophoresisEngine: HindIII orientation bands and semi-log migration order', () => {
+  const gel = buildRestrictionGel(true)
+  assert.deepEqual(gel.forwardBands, [4000, 1000])
+  assert.deepEqual(gel.reverseBands, [3400, 1600])
+  assert.deepEqual(gel.ecoRIBands, [4000, 1000])
+  assert.ok(bpToMigration(1000) > bpToMigration(4000))
+  assert.ok(bpToMigration(500) > bpToMigration(1000))
+
+  const ar = buildPedigreeGel('ar')
+  assert.equal(ar.normalBp, 1200)
+  assert.deepEqual(ar.mutantFragmentsBp, [700, 500])
+  assert.ok(ar.lanes.length >= 4)
 })

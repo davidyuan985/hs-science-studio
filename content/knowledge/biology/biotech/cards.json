@@ -1002,6 +1002,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "紫外荧光凝胶电泳：HindIII 正反接方向鉴定",
+        "caption": "对照 Marker 与空载体、目的基因泳道，点击或悬停荧光条带查看 bp；切换反接泳道核对 1000/4000 bp 与 1600/3400 bp。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "原理 · 重叠延伸 PCR 与 CRISPR 造成的 DSB 及其两条修复路径",
         "condition": "需要拼接的两段 DNA 序列已知，中间一对引物的 5' 端能设计出 15~25 bp 互为反向互补的同源尾巴；Taq DNA 聚合酶只能从引物的 3'-OH 端沿 5'→3' 方向延伸；CRISPR 系统使用与靶序列互补的 sgRNA 与 Cas9 核酸酶，靶序列旁需有 PAM。",
@@ -1109,6 +1115,10 @@
         ],
         "conclusion": "选 B。三条硬结论：同源尾巴在 5' 端；识别靠碱基互补配对、切割靠 Cas9，NHEJ 易错用于敲除而 HDR 需模板用于精准编辑；DNA 带负电向正极迁移、小片段跑得远。"
       }
-    ]
+    ],
+    "labMode": "bio-electrophoresis",
+    "labPreset": {
+      "subMode": "restriction"
+    }
   }
 ]

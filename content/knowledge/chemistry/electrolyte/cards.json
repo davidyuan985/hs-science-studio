@@ -747,6 +747,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "精确电荷守恒滴定曲线与酚酞/甲基橙变色带",
+        "caption": "拖动滴加体积滑块 0–40 mL，对照酚酞（8.2–10.0）与甲基橙（3.1–4.4）变色带验证等当点 pH 与指示剂选择。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "原理 · 半中和点 $\\mathrm{pH}=\\mathrm{p}K_a$ 与缓冲溶液",
         "condition": "25 ℃ 下一元弱酸 HA（电离常数 $K_a$）与其共轭碱 $\\mathrm{A^-}$ 共存的溶液；半中和点指 $c(\\mathrm{HA})=c(\\mathrm{A^-})$ 的状态。",
@@ -864,7 +870,11 @@
         ],
         "conclusion": "选 B。三个高频坑：等当点显碱性、中性点提前（$\\mathrm{pH}=7$ 与恰好完全反应不重合）；等当点浓度要按稀释后的 0.050 mol/L 算；水的电离程度最大点在等当点，落在弱酸共轭碱水解促进水电离这一点上。"
       }
-    ]
+    ],
+    "labMode": "chem-titration-prep",
+    "labPreset": {
+      "subMode": "titration"
+    }
   },
   {
     "id": "chemistry-chem-ion-concentration",

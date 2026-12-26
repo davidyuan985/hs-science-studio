@@ -972,6 +972,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "电学实验台：测电源电动势与内阻 U–I 图像偏移",
+        "caption": "切换电压表外接（分流）与电流表内接（分压），观察实测 U–I 实线相对真实虚线的截距 E 与斜率 r 偏差。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 闭合电路欧姆定律的能量证明与 $U$-$I$ 图线的意义",
         "condition": "电源电动势 $E$、内阻 $r$ 恒定，外电路为纯电阻 $R$，电流为 $I$，通电时间为 $t$。",
@@ -1103,7 +1109,11 @@
         ],
         "conclusion": "选 C。动态电路的标准流程是：总电阻 → 总电流 → 内电压 → 路端电压 → 用“串反并同”逐支路判断。凡是“输出功率一定增大”“效率一定增大”这类绝对化选项，都要立刻联想到 $R=r$ 处取极大、两侧变化方向相反。"
       }
-    ]
+    ],
+    "labMode": "phy-circuit-lab",
+    "labPreset": {
+      "exp": "emf-r"
+    }
   },
   {
     "id": "physics-phy-meter-experiments",
@@ -1166,6 +1176,12 @@
           "E=U+Ir"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "电学实验台：伏安法内外接临界电阻与误差对比",
+        "caption": "拖动待测电阻 Rx 与电表内阻 RA、RV，实时比较内接法（Rx+RA）与外接法（Rx//RV）的相对误差柱状图。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -1297,7 +1313,11 @@
         ],
         "conclusion": "选 C。判断顺序是“先内外接（与 $\\sqrt{R_AR_V}$ 比），再变阻器（与 $R_0$ 比）”：大电阻用内接且测量值偏大，$R_0\\ll R_x$ 时必须用分压。"
       }
-    ]
+    ],
+    "labMode": "phy-circuit-lab",
+    "labPreset": {
+      "exp": "vi-method"
+    }
   },
   {
     "id": "physics-phy-multimeter-sensor",

@@ -515,6 +515,10 @@ export const LESSON_ERROR_TAGS: Record<string, ErrorTagId[]> = {
   'bio-fusion-pcr-crispr': ['bio.biotech'],
   'bio-genetic-ext-signal': ['bio.genetics'],
   'bio-ecology-calc': ['bio.ecology'],
+  'phy-lab-mechanics-force': ['phy.dynamics'],
+  'phy-lab-mechanics-energy': ['phy.conservation'],
+  'chem-colloid-solution-prep': ['chem.experiment'],
+  'chem-apparatus-tg-gas': ['chem.experiment'],
 }
 
 export function getLessonErrorTags(lessonId: string): ErrorTagId[] {

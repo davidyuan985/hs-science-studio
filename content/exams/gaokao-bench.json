@@ -1,22 +1,28 @@
 {
   "source": "OpenLMLab/GAOKAO-Bench",
   "sinceYear": 2020,
-  "generatedAt": "2026-12-20T11:01:01.552Z",
-  "total": 118,
+  "generatedAt": "2026-12-27T00:00:59.130Z",
+  "total": 145,
   "byTopic": {
     "sets-logic": 15,
-    "vector-complex": 3,
+    "vector-complex": 8,
     "functions": 39,
     "conics": 22,
     "trig": 18,
     "prob-stat": 9,
     "sequence": 8,
-    "solid-geo": 4
+    "solid-geo": 8,
+    "basics": 4,
+    "derivative": 8,
+    "topics": 6
   },
   "byYear": {
     "2020": 55,
     "2021": 34,
-    "2022": 29
+    "2022": 29,
+    "2024": 6,
+    "2025": 3,
+    "2026": 18
   },
   "items": [
     {
@@ -1393,13 +1399,7 @@
         "又因为 $\\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}, a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}}}<a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}$ ，",
         "故 $b_{2}<b_{4}, b_{3}>b_{4}$;",
         "以此类推, 可得 $b_{1}>b_{3}>b_{5}>b_{7}>\\cdots, b_{7}>b_{8}$, 故 $\\mathrm{A}$ 错误;",
-        "$b_{1}>b_{7}>b_{8}$, 故 B 错误;",
-        "$$",
-        "\\begin{aligned}",
-        "& \\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\cdots \\frac{1}{a_{6}}}} \\text {, 得 } b_{2}<b_{6} \\text {, 故 C 错误; } \\\\",
-        "& a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}>a_{1}+\\frac{1}{a_{2}+\\cdots \\frac{1}{a_{6}+\\frac{1}{a_{7}}}} \\text {, 得 } b_{4}<b_{7} \\text {, 故 D 正确. }",
-        "\\end{aligned}",
-        "$$",
+        "$b_{1}>b_{7}>b_{8}$, 故 B 错误; $$\\begin{aligned} & \\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\cdots \\frac{1}{a_{6}}}} \\text {, 得 } b_{2}<b_{6} \\text {, 故 C 错误; } \\\\ & a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}>a_{1}+\\frac{1}{a_{2}+\\cdots \\frac{1}{a_{6}+\\frac{1}{a_{7}}}} \\text {, 得 } b_{4}<b_{7} \\text {, 故 D 正确. } \\end{aligned}$$",
         "故选: D."
       ],
       "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
@@ -1561,10 +1561,7 @@
         "所以 $y=g(x)$ 的图像关于点 $(3,6)$ 中心对称, 因为函数 $g(x)$ 的定义域为 $\\mathbf{R}$,",
         "所以 $g(3)=6$",
         "因为 $f(x)+g(x+2)=5$, 所以 $f(1)=5-g(3)=-1$.",
-        "所以",
-        "$$",
-        "\\sum_{k=1}^{22} f(k)=f(1)+f(2)+[f(3)+f(5)+\\ldots+f(21)]+[f(4)+f(6)+\\ldots+f(22)]=-1-3-10-10=-24",
-        "$$",
+        "所以 $$\\sum_{k=1}^{22} f(k)=f(1)+f(2)+[f(3)+f(5)+\\ldots+f(21)]+[f(4)+f(6)+\\ldots+f(22)]=-1-3-10-10=-24$$",
         "故选: D"
       ],
       "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
@@ -3016,10 +3013,7 @@
       ],
       "steps": [
         "【详解】对于 $\\mathrm{A}$ 选项, 甲同学周课外体育运动时长的样本中位数为 $\\frac{7.3+7.5}{2}=7.4, \\mathrm{~A}$ 选项 结论正确.",
-        "对于 $\\mathrm{B}$ 选项, 乙同学课外体育运动时长的样本平均数为:",
-        "$$",
-        "\\frac{6.3+7.4+7.6+8.1+8.2+8.2+8.5+8.6+8.6+8.6+8.6+9.0+9.2+9.3+9.8+10.1}{16}=8.50625>8",
-        "$$",
+        "对于 $\\mathrm{B}$ 选项, 乙同学课外体育运动时长的样本平均数为: $$\\frac{6.3+7.4+7.6+8.1+8.2+8.2+8.5+8.6+8.6+8.6+8.6+9.0+9.2+9.3+9.8+10.1}{16}=8.50625>8$$",
         "$\\mathrm{B}$ 选项结论正确.",
         "对于 $\\mathrm{C}$ 选项，甲同学周课外体育运动时长大于 8 的概率的估计值 $\\frac{6}{16}=0.375<0.4$, $\\mathrm{C}$ 选项结论错误.",
         "对于 $\\mathrm{D}$ 选项, 乙同学周课外体育运动时长大于 8 的概率的估计值 $\\frac{13}{16}=0.8125>0.6$,",
@@ -3327,6 +3321,687 @@
         "故选: A."
       ],
       "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+    },
+    {
+      "id": "supp-math-basics-01",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "basics",
+      "label": "自编补齐 · 二次根式化简",
+      "level": "L1",
+      "prompt": "化简 $\\sqrt{7 - 4\\sqrt{3}} + \\sqrt{7 + 4\\sqrt{3}}$ 的值为（ ）。",
+      "options": [
+        "$2\\sqrt{3}$",
+        "$2$",
+        "$2\\sqrt{7}$",
+        "$4$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "将根号内配方：$7 - 4\\sqrt{3} = (2 - \\sqrt{3})^2$，$7 + 4\\sqrt{3} = (2 + \\sqrt{3})^2$。",
+        "因为 $2 > \\sqrt{3}$，所以 $\\sqrt{7 - 4\\sqrt{3}} = 2 - \\sqrt{3}$，$\\sqrt{7 + 4\\sqrt{3}} = 2 + \\sqrt{3}$。",
+        "两式相加得 $(2 - \\sqrt{3}) + (2 + \\sqrt{3}) = 4$。"
+      ],
+      "conclusion": "选 D。双重根号化简优先配方成完全平方式，开方时注意判断底数正负。"
+    },
+    {
+      "id": "supp-math-basics-02",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "basics",
+      "label": "自编补齐 · 对称式求值",
+      "level": "L1",
+      "prompt": "已知 $x + \\frac{1}{x} = 3$，则 $x^3 + \\frac{1}{x^3}$ 的值为（ ）。",
+      "options": [
+        "$27$",
+        "$24$",
+        "$18$",
+        "$9$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "利用立方和恒等变形：$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$。",
+        "代入 $x + \\frac{1}{x} = 3$，得 $3^3 - 3\\times 3 = 27 - 9 = 18$。"
+      ],
+      "conclusion": "选 C。熟记 $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$ 可避免解出无理根。"
+    },
+    {
+      "id": "supp-math-basics-03",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "basics",
+      "label": "自编补齐 · 因式分解与韦达定理",
+      "level": "L2",
+      "prompt": "已知关于 $x$ 的方程 $x^2 - (k+2)x + 2k = 0$ 的两实根为 $x_1, x_2$，且满足 $x_1^2 + x_2^2 = 13$，则实数 $k$ 的值为（ ）。",
+      "options": [
+        "$3$",
+        "$\\pm 3$",
+        "$-3$",
+        "$\\pm 9$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "十字相乘因式分解：$(x - 2)(x - k) = 0$，故两实根为 $2$ 与 $k$（对任意实数 $k$ 判别式均非负）。",
+        "由 $x_1^2 + x_2^2 = 2^2 + k^2 = 13$，解得 $k^2 = 9$，即 $k = \\pm 3$。"
+      ],
+      "conclusion": "选 B。能直接因式分解的含参二次方程，优先分解出根再代入条件。"
+    },
+    {
+      "id": "supp-math-basics-04",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "basics",
+      "label": "自编补齐 · 分式不等式",
+      "level": "L2",
+      "prompt": "不等式 $\\frac{x - 3}{x + 1} \\le 0$ 的解集为（ ）。",
+      "options": [
+        "$(-1, 3]$",
+        "$[-1, 3]$",
+        "$(-\\infty, -1) \\cup [3, +\\infty)$",
+        "$(-1, 3)$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "分式不等式 $\\frac{x - 3}{x + 1} \\le 0$ 等价于 $(x - 3)(x + 1) \\le 0$ 且分母 $x + 1 \\ne 0$。",
+        "解得 $-1 < x \\le 3$，即区间 $(-1, 3]$。"
+      ],
+      "conclusion": "选 A。分式不等式含等号时，分子可为零但分母严禁为零。"
+    },
+    {
+      "id": "supp-math-deriv-01",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 曲线在某点处的切线",
+      "level": "L1",
+      "prompt": "曲线 $y = x^3 - 2x + 1$ 在点 $(1, 0)$ 处的切线方程为（ ）。",
+      "options": [
+        "$y = 2x - 2$",
+        "$y = x - 1$",
+        "$y = -x + 1$",
+        "$y = 3x - 3$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "验证点 $(1, 0)$ 在曲线上：$1^3 - 2\\times 1 + 1 = 0$，故 $(1, 0)$ 为切点。",
+        "求导得 $y' = 3x^2 - 2$，切线斜率 $k = y'|_{x=1} = 3 - 2 = 1$。",
+        "由点斜式得 $y - 0 = 1\\cdot(x - 1)$，即 $y = x - 1$。"
+      ],
+      "conclusion": "选 B。“在某点处”直接求该点导数作斜率，再用点斜式写出切线方程。"
+    },
+    {
+      "id": "supp-math-deriv-02",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 导数与单调区间",
+      "level": "L1",
+      "prompt": "函数 $f(x) = x\\mathrm{e}^x$ 的单调递减区间是（ ）。",
+      "options": [
+        "$(-1, +\\infty)$",
+        "$(-\\infty, 0)$",
+        "$(0, +\\infty)$",
+        "$(-\\infty, -1)$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "求导得 $f'(x) = \\mathrm{e}^x + x\\mathrm{e}^x = (x + 1)\\mathrm{e}^x$。",
+        "因为 $\\mathrm{e}^x > 0$ 恒成立，令 $f'(x) < 0$ 得 $x < -1$。",
+        "故函数单调递减区间为 $(-\\infty, -1)$。"
+      ],
+      "conclusion": "选 D。含 $\\mathrm{e}^x$ 的乘积求导后先提取正因式 $\\mathrm{e}^x$，再判断剩余因式符号。"
+    },
+    {
+      "id": "supp-math-deriv-03",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 函数极值",
+      "level": "L2",
+      "prompt": "函数 $f(x) = \\frac{\\ln x}{x}$ 的极大值为（ ）。",
+      "options": [
+        "$\\mathrm{e}$",
+        "$1$",
+        "$\\frac{1}{\\mathrm{e}}$",
+        "$0$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "定义域为 $(0, +\\infty)$，求导得 $f'(x) = \\frac{1 - \\ln x}{x^2}$。",
+        "令 $f'(x) = 0$ 得 $x = \\mathrm{e}$；当 $0 < x < \\mathrm{e}$ 时 $f'(x) > 0$，当 $x > \\mathrm{e}$ 时 $f'(x) < 0$。",
+        "故 $f(x)$ 在 $x = \\mathrm{e}$ 处取极大值 $f(\\mathrm{e}) = \\frac{1}{\\mathrm{e}}$。"
+      ],
+      "conclusion": "选 C。$f(x) = \\frac{\\ln x}{x}$ 是高频指对同构模型，在 $x = \\mathrm{e}$ 处取得极大值 $\\frac{1}{\\mathrm{e}}$。"
+    },
+    {
+      "id": "supp-math-deriv-04",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 已知单调性求参",
+      "level": "L2",
+      "prompt": "若函数 $f(x) = x^3 - ax$ 在区间 $[1, +\\infty)$ 上单调递增，则实数 $a$ 的取值范围是（ ）。",
+      "options": [
+        "$(-\\infty, 3]$",
+        "$(-\\infty, 3)$",
+        "$[3, +\\infty)$",
+        "$[0, 3]$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "函数在 $[1, +\\infty)$ 上单调递增等价于 $f'(x) = 3x^2 - a \\ge 0$ 在 $[1, +\\infty)$ 上恒成立。",
+        "参变分离得 $a \\le 3x^2$ 对所有 $x \\ge 1$ 恒成立。",
+        "当 $x \\ge 1$ 时 $(3x^2)_{\\min} = 3$，且 $a = 3$ 时 $f'(x) = 0$ 仅在孤立点 $x = 1$ 成立，故 $a \\le 3$。"
+      ],
+      "conclusion": "选 A。区间单调递增对应 $f'(x) \\ge 0$ 恒成立且不在任何子区间恒为零，端点等号可以取到。"
+    },
+    {
+      "id": "supp-math-deriv-05",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 闭区间最值",
+      "level": "L2",
+      "prompt": "已知函数 $f(x) = x^3 - 3x^2 + 2$，则 $f(x)$ 在区间 $[-1, 3]$ 上的最大值与最小值之差为（ ）。",
+      "options": [
+        "$2$",
+        "$3$",
+        "$6$",
+        "$4$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "求导得 $f'(x) = 3x^2 - 6x = 3x(x - 2)$，区间 $[-1, 3]$ 内的驻点为 $x = 0$ 与 $x = 2$。",
+        "计算端点与极值点函数值：$f(-1) = -2$，$f(0) = 2$，$f(2) = -2$，$f(3) = 2$。",
+        "故最大值为 $2$，最小值为 $-2$，二者之差为 $2 - (-2) = 4$。"
+      ],
+      "conclusion": "选 D。闭区间最值只需把区间内所有驻点与两个端点的函数值一并比较。"
+    },
+    {
+      "id": "supp-math-deriv-06",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 过曲线外一点求切点",
+      "level": "L2",
+      "prompt": "过原点作曲线 $y = \\mathrm{e}^x$ 的切线，则切点的坐标为（ ）。",
+      "options": [
+        "$(0, 1)$",
+        "$(\\mathrm{e}, \\mathrm{e}^{\\mathrm{e}})$",
+        "$(1, \\mathrm{e})$",
+        "$(-1, \\mathrm{e}^{-1})$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "设切点为 $(x_0, \\mathrm{e}^{x_0})$，由 $y' = \\mathrm{e}^x$ 得切线方程为 $y - \\mathrm{e}^{x_0} = \\mathrm{e}^{x_0}(x - x_0)$。",
+        "将原点 $(0, 0)$ 代入切线方程：$-\\mathrm{e}^{x_0} = -x_0\\mathrm{e}^{x_0}$。",
+        "因为 $\\mathrm{e}^{x_0} > 0$，解得 $x_0 = 1$，故切点坐标为 $(1, \\mathrm{e})$。"
+      ],
+      "conclusion": "选 C。“过某点作切线”必须先设切点坐标，再将已知点代入切线方程求解切点。"
+    },
+    {
+      "id": "supp-math-deriv-07",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 参变分离求恒成立最值",
+      "level": "L3",
+      "prompt": "若不等式 $\\mathrm{e}^x \\ge ax$ 对任意 $x > 0$ 恒成立，则实数 $a$ 的最大值为（ ）。",
+      "options": [
+        "$1$",
+        "$\\mathrm{e}$",
+        "$\\frac{1}{\\mathrm{e}}$",
+        "$2\\mathrm{e}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "因为 $x > 0$，参变分离得 $a \\le \\frac{\\mathrm{e}^x}{x}$ 对所有 $x > 0$ 恒成立。",
+        "令 $g(x) = \\frac{\\mathrm{e}^x}{x}$，求导得 $g'(x) = \\frac{(x - 1)\\mathrm{e}^x}{x^2}$。",
+        "当 $0 < x < 1$ 时 $g'(x) < 0$，当 $x > 1$ 时 $g'(x) > 0$，故 $g(x)_{\\min} = g(1) = \\mathrm{e}$，即 $a_{\\max} = \\mathrm{e}$。"
+      ],
+      "conclusion": "选 B。经典切线放缩 $\\mathrm{e}^x \\ge \\mathrm{e}x$（当且仅当 $x = 1$ 时取等号）可直接秒杀。"
+    },
+    {
+      "id": "supp-math-deriv-08",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "derivative",
+      "label": "自编补齐 · 构造原函数解不等式",
+      "level": "L3",
+      "prompt": "已知定义在 $(0, +\\infty)$ 上的可导函数 $f(x)$ 满足 $xf'(x) + f(x) > 0$，且 $f(2) = 1$，则不等式 $xf(x) > 2$ 的解集为（ ）。",
+      "options": [
+        "$(2, +\\infty)$",
+        "$(0, 2)$",
+        "$(1, +\\infty)$",
+        "$(0, 1)$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "构造辅助函数 $g(x) = xf(x)$，则 $g'(x) = xf'(x) + f(x) > 0$，故 $g(x)$ 在 $(0, +\\infty)$ 上严格单调递增。",
+        "计算 $g(2) = 2f(2) = 2$，原不等式等价于 $g(x) > g(2)$。",
+        "由单调递增性得 $x > 2$，解集为 $(2, +\\infty)$。"
+      ],
+      "conclusion": "选 A。看到 $xf'(x) + f(x)$ 立刻联想到 $[xf(x)]'$，将抽象导数条件转化为单调性。"
+    },
+    {
+      "id": "supp-math-topics-01",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 换元法求解析式",
+      "level": "L1",
+      "prompt": "已知 $f(x + 1) = x^2 + 2x$，则 $f(x)$ 的解析式为（ ）。",
+      "options": [
+        "$f(x) = x^2 + 1$",
+        "$f(x) = x^2 - 2x$",
+        "$f(x) = x^2 - 1$",
+        "$f(x) = x^2 + 2x - 1$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "令 $t = x + 1$，则 $x = t - 1$。",
+        "代入原式得 $f(t) = (t - 1)^2 + 2(t - 1) = t^2 - 2t + 1 + 2t - 2 = t^2 - 1$。",
+        "将变量 $t$ 换回 $x$，即 $f(x) = x^2 - 1$。"
+      ],
+      "conclusion": "选 C。配凑法也可直接看出 $x^2 + 2x = (x + 1)^2 - 1$。"
+    },
+    {
+      "id": "supp-math-topics-02",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 指数换元求最值",
+      "level": "L2",
+      "prompt": "函数 $y = 4^x - 2^{x+1} + 3$ 在 $x \\in [-1, 2]$ 上的最小值为（ ）。",
+      "options": [
+        "$3$",
+        "$\\frac{9}{4}$",
+        "$11$",
+        "$2$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "令 $t = 2^x$，当 $x \\in [-1, 2]$ 时，$t \\in \\left[\\frac{1}{2}, 4\\right]$。",
+        "原函数转化为 $y = t^2 - 2t + 3 = (t - 1)^2 + 2$。",
+        "对称轴 $t = 1 \\in \\left[\\frac{1}{2}, 4\\right]$，故当 $t = 1$（即 $x = 0$）时取得最小值 $2$。"
+      ],
+      "conclusion": "选 D。换元必先定新元范围，再按闭区间二次函数求最值。"
+    },
+    {
+      "id": "supp-math-topics-03",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 根式换元求最值",
+      "level": "L2",
+      "prompt": "函数 $y = x + \\sqrt{1 - 2x}$ 的最大值为（ ）。",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$1$",
+        "$\\frac{3}{2}$",
+        "$2$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "令 $t = \\sqrt{1 - 2x} \\ge 0$，则 $x = \\frac{1 - t^2}{2}$。",
+        "代入得 $y = \\frac{1 - t^2}{2} + t = -\\frac{1}{2}t^2 + t + \\frac{1}{2} = -\\frac{1}{2}(t - 1)^2 + 1$。",
+        "因为 $t = 1 \\ge 0$，故当 $t = 1$（即 $x = 0$）时取得最大值 $1$。"
+      ],
+      "conclusion": "选 B。形如 $ax + b\\sqrt{cx + d}$ 的函数用根式整体换元可化为二次函数。"
+    },
+    {
+      "id": "supp-math-topics-04",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 奇函数加常数结构",
+      "level": "L2",
+      "prompt": "已知函数 $f(x) = \\frac{x^3 + \\sin x + 2x^2 + 2}{x^2 + 1}$，若 $f(a) = 5$，则 $f(-a)$ 的值为（ ）。",
+      "options": [
+        "$-1$",
+        "$1$",
+        "$-5$",
+        "$3$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "拆分常数项：$f(x) = 2 + \\frac{x^3 + \\sin x}{x^2 + 1}$。",
+        "记 $g(x) = \\frac{x^3 + \\sin x}{x^2 + 1}$，易知 $g(-x) = -g(x)$ 为奇函数，故 $f(x) + f(-x) = 4$。",
+        "由 $f(a) = 5$ 得 $f(-a) = 4 - 5 = -1$。"
+      ],
+      "conclusion": "选 A。遇到复杂分式对称求值，先分离常数转化为“奇函数 + 常数”结构。"
+    },
+    {
+      "id": "supp-math-topics-05",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 三角换元求最值",
+      "level": "L3",
+      "prompt": "已知实数 $x, y$ 满足 $x^2 + y^2 = 4$，则 $x + \\sqrt{3}y$ 的最大值为（ ）。",
+      "options": [
+        "$2\\sqrt{3}$",
+        "$2 + 2\\sqrt{3}$",
+        "$8$",
+        "$4$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "由 $x^2 + y^2 = 4$，作三角换元设 $x = 2\\cos\\theta$，$y = 2\\sin\\theta$。",
+        "则 $x + \\sqrt{3}y = 2\\cos\\theta + 2\\sqrt{3}\\sin\\theta = 4\\sin\\left(\\theta + \\frac{\\pi}{6}\\right)$。",
+        "当 $\\sin\\left(\\theta + \\frac{\\pi}{6}\\right) = 1$ 时，取得最大值 $4$。"
+      ],
+      "conclusion": "选 D。也可用柯西不等式：$(x + \\sqrt{3}y)^2 \\le (1^2 + (\\sqrt{3})^2)(x^2 + y^2) = 16$，最大值为 $4$。"
+    },
+    {
+      "id": "supp-math-topics-06",
+      "year": 2026,
+      "region": "自编补齐",
+      "sourceType": "adapted",
+      "topic": "topics",
+      "label": "自编补齐 · 新定义集合运算",
+      "level": "L3",
+      "prompt": "对任意非空数集 $S$，定义 $S$ 的“和集”为 $S + S = \\{a + b \\mid a, b \\in S\\}$。若集合 $A = \\{1, 2, 4, 8\\}$，则 $A + A$ 中元素的个数为（ ）。",
+      "options": [
+        "$8$",
+        "$9$",
+        "$10$",
+        "$12$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "按 $a \\le b$ 枚举 $A$ 中任意两元素（允许相同）之和：",
+        "$1+1=2$，$1+2=3$，$1+4=5$，$1+8=9$；$2+2=4$，$2+4=6$，$2+8=10$；$4+4=8$，$4+8=12$；$8+8=16$。",
+        "由于 $A$ 中元素为 $2$ 的幂次，由二进制唯一性可知全部 $10$ 个和互不相等，故 $|A + A| = 10$。"
+      ],
+      "conclusion": "选 C。新定义题紧扣定义按序枚举，并善用二进制唯一性检验是否重复。"
+    },
+    {
+      "id": "gk-math-2024-nk1-q2",
+      "year": 2024,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅰ卷（数学）",
+      "topic": "vector-complex",
+      "label": "2024 新课标Ⅰ卷",
+      "level": "L1",
+      "prompt": "若 $\\frac{z}{z-1}=1+\\mathrm{i}$，则 $z=$（ ）。",
+      "options": [
+        "$-1-\\mathrm{i}$",
+        "$-1+\\mathrm{i}$",
+        "$1-\\mathrm{i}$",
+        "$1+\\mathrm{i}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "由 $\\frac{z}{z-1}=1+\\mathrm{i}$，去分母得 $z=(1+\\mathrm{i})(z-1)=z+\\mathrm{i}z-1-\\mathrm{i}$。",
+        "移项整理得 $\\mathrm{i}z=1+\\mathrm{i}$。",
+        "两边同除以 $\\mathrm{i}$（即同乘 $-\\mathrm{i}$）得 $z=\\frac{1+\\mathrm{i}}{\\mathrm{i}}=1-\\mathrm{i}$。"
+      ],
+      "conclusion": "正确答案为 C（$1-\\mathrm{i}$）。"
+    },
+    {
+      "id": "gk-math-2024-nk1-q3",
+      "year": 2024,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅰ卷（数学）",
+      "topic": "vector-complex",
+      "label": "2024 新课标Ⅰ卷",
+      "level": "L1",
+      "prompt": "已知向量 $\\boldsymbol{a}=(0,1)$，$\\boldsymbol{b}=(2,x)$，若 $\\boldsymbol{b}\\perp(\\boldsymbol{b}-4\\boldsymbol{a})$，则 $x=$（ ）。",
+      "options": [
+        "$-2$",
+        "$-1$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "计算 $\\boldsymbol{b}-4\\boldsymbol{a}=(2,x)-(0,4)=(2,x-4)$。",
+        "由 $\\boldsymbol{b}\\perp(\\boldsymbol{b}-4\\boldsymbol{a})$ 得数量积为零：$2\\times 2 + x(x-4)=0$。",
+        "化简得 $x^2-4x+4=(x-2)^2=0$，解得 $x=2$。"
+      ],
+      "conclusion": "正确答案为 D（$2$）。"
+    },
+    {
+      "id": "gk-math-2024-nk2-q1",
+      "year": 2024,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅱ卷（数学）",
+      "topic": "vector-complex",
+      "label": "2024 新课标Ⅱ卷",
+      "level": "L1",
+      "prompt": "已知 $z=-1-\\mathrm{i}$，则 $|z|=$（ ）。",
+      "options": [
+        "$0$",
+        "$1$",
+        "$\\sqrt{2}$",
+        "$2$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "复数 $z=-1-\\mathrm{i}$ 的实部为 $-1$，虚部为 $-1$。",
+        "由复数模的公式得 $|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$。"
+      ],
+      "conclusion": "正确答案为 C（$\\sqrt{2}$）。"
+    },
+    {
+      "id": "gk-math-2024-nk2-q3",
+      "year": 2024,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅱ卷（数学）",
+      "topic": "vector-complex",
+      "label": "2024 新课标Ⅱ卷",
+      "level": "L2",
+      "prompt": "已知向量 $\\boldsymbol{a},\\boldsymbol{b}$ 满足 $|\\boldsymbol{a}|=1$，$|\\boldsymbol{a}+2\\boldsymbol{b}|=2$，且 $(\\boldsymbol{b}-2\\boldsymbol{a})\\perp\\boldsymbol{b}$，则 $|\\boldsymbol{b}|=$（ ）。",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$\\frac{\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$1$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "由 $(\\boldsymbol{b}-2\\boldsymbol{a})\\perp\\boldsymbol{b}$ 得 $(\\boldsymbol{b}-2\\boldsymbol{a})\\cdot\\boldsymbol{b}=0$，即 $|\\boldsymbol{b}|^2=2\\boldsymbol{a}\\cdot\\boldsymbol{b}$。",
+        "将 $|\\boldsymbol{a}+2\\boldsymbol{b}|=2$ 两边平方得 $|\\boldsymbol{a}|^2+4\\boldsymbol{a}\\cdot\\boldsymbol{b}+4|\\boldsymbol{b}|^2=4$。",
+        "代入 $|\\boldsymbol{a}|=1$ 及 $4\\boldsymbol{a}\\cdot\\boldsymbol{b}=2|\\boldsymbol{b}|^2$，得 $1+6|\\boldsymbol{b}|^2=4$，故 $|\\boldsymbol{b}|^2=\\frac{1}{2}$，即 $|\\boldsymbol{b}|=\\frac{\\sqrt{2}}{2}$。"
+      ],
+      "conclusion": "正确答案为 B（$\\frac{\\sqrt{2}}{2}$）。"
+    },
+    {
+      "id": "gk-math-2025-nk2-q2",
+      "year": 2025,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2025年普通高等学校招生全国统一考试新课标Ⅱ卷（数学）",
+      "topic": "vector-complex",
+      "label": "2025 新课标Ⅱ卷",
+      "level": "L1",
+      "prompt": "已知 $z=1+\\mathrm{i}$，则 $\\frac{1}{z-1}=$（ ）。",
+      "options": [
+        "$-\\mathrm{i}$",
+        "$\\mathrm{i}$",
+        "$-1$",
+        "$1$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "将 $z=1+\\mathrm{i}$ 代入分母得 $z-1=\\mathrm{i}$。",
+        "因此 $\\frac{1}{z-1}=\\frac{1}{\\mathrm{i}}=\\frac{-\\mathrm{i}}{\\mathrm{i}(-\\mathrm{i})}=-\\mathrm{i}$。"
+      ],
+      "conclusion": "正确答案为 A（$-\\mathrm{i}$）。"
+    },
+    {
+      "id": "gk-math-2024-nk1-q5",
+      "year": 2024,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅰ卷（数学）",
+      "topic": "solid-geo",
+      "label": "2024 新课标Ⅰ卷",
+      "level": "L2",
+      "prompt": "已知圆柱和圆锥的底面半径相等，侧面积相等，且它们的高均为 $\\sqrt{3}$，则圆锥的体积为（ ）。",
+      "options": [
+        "$2\\sqrt{3}\\pi$",
+        "$3\\sqrt{3}\\pi$",
+        "$6\\sqrt{3}\\pi$",
+        "$9\\sqrt{3}\\pi$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "设底面半径为 $r$，圆柱侧面积为 $2\\pi r\\cdot\\sqrt{3}$，圆锥母线长为 $\\sqrt{r^2+3}$，圆锥侧面积为 $\\pi r\\sqrt{r^2+3}$。",
+        "由侧面积相等得 $2\\sqrt{3}=\\sqrt{r^2+3}$，平方得 $r^2+3=12$，解得 $r^2=9$（即 $r=3$）。",
+        "圆锥体积 $V=\\frac{1}{3}\\pi r^2 h=\\frac{1}{3}\\pi\\times 9\\times\\sqrt{3}=3\\sqrt{3}\\pi$。"
+      ],
+      "conclusion": "正确答案为 B（$3\\sqrt{3}\\pi$）。"
+    },
+    {
+      "id": "gk-math-2024-nk2-q7",
+      "year": 2024,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "gaokao",
+      "sourceRepo": "2024年普通高等学校招生全国统一考试新课标Ⅱ卷（数学）",
+      "topic": "solid-geo",
+      "label": "2024 新课标Ⅱ卷",
+      "level": "L2",
+      "prompt": "已知正三棱台 $ABC-A_1B_1C_1$ 的体积为 $\\frac{52}{3}$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（ ）。",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$1$",
+        "$2$",
+        "$3$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "上、下底面为正三角形，面积分别为 $S_1=\\frac{\\sqrt{3}}{4}\\times 2^2=\\sqrt{3}$，$S_2=\\frac{\\sqrt{3}}{4}\\times 6^2=9\\sqrt{3}$。",
+        "由棱台体积公式 $V=\\frac{1}{3}h(S_1+S_2+\\sqrt{S_1 S_2})=\\frac{1}{3}h(\\sqrt{3}+9\\sqrt{3}+3\\sqrt{3})=\\frac{13\\sqrt{3}}{3}h=\\frac{52}{3}$，解得高 $h=\\frac{4}{\\sqrt{3}}$。",
+        "侧棱 $A_1A$ 在底面 $ABC$ 上的射影长等于下、上底面外接圆半径之差：$d=\\frac{6}{\\sqrt{3}}-\\frac{2}{\\sqrt{3}}=\\frac{4}{\\sqrt{3}}$。",
+        "故线面角 $\\theta$ 满足 $\\tan\\theta=\\frac{h}{d}=1$。"
+      ],
+      "conclusion": "正确答案为 B（$1$）。"
+    },
+    {
+      "id": "mock-math-2025-8prov-q6",
+      "year": 2025,
+      "region": "八省联考",
+      "sourceType": "mock",
+      "sourceRepo": "2025年八省联考全国新高考适应性演练（数学）",
+      "topic": "solid-geo",
+      "label": "2025 八省联考",
+      "level": "L1",
+      "prompt": "底面直径和母线长均为 $2$ 的圆锥的体积为（ ）。",
+      "options": [
+        "$\\frac{\\sqrt{3}}{3}\\pi$",
+        "$\\pi$",
+        "$2\\pi$",
+        "$3\\pi$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "底面直径为 $2$，则底面半径 $r=1$；母线长 $l=2$。",
+        "由勾股定理得圆锥的高 $h=\\sqrt{l^2-r^2}=\\sqrt{2^2-1^2}=\\sqrt{3}$。",
+        "圆锥体积 $V=\\frac{1}{3}\\pi r^2 h=\\frac{1}{3}\\pi\\times 1^2\\times\\sqrt{3}=\\frac{\\sqrt{3}}{3}\\pi$。"
+      ],
+      "conclusion": "正确答案为 A（$\\frac{\\sqrt{3}}{3}\\pi$）。"
+    },
+    {
+      "id": "mock-math-2025-gdcat-q7",
+      "year": 2025,
+      "region": "广东高三联考",
+      "sourceType": "mock",
+      "sourceRepo": "2025届广东省高三年级综合能力测试（深圳高级中学二模·数学）",
+      "topic": "solid-geo",
+      "label": "2025 广东高三联考",
+      "level": "L3",
+      "prompt": "在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$M,N$ 分别为 $AB,CC_1$ 的中点，过直线 $MN$ 的平面截该正方体的内切球 $O$，所得截面圆的面积的最小值为（ ）。",
+      "options": [
+        "$\\frac{\\pi}{2}$",
+        "$\\frac{2\\pi}{3}$",
+        "$\\pi$",
+        "$\\frac{3\\pi}{2}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "建立空间直角坐标系，设 $A(0,0,0)$、$B(2,0,0)$、$C(2,2,0)$、$C_1(2,2,2)$，则正方体内切球球心 $O(1,1,1)$，半径 $R=1$，中点 $M(1,0,0)$、$N(2,2,1)$。",
+        "计算 $OM=ON=\\sqrt{2}$，设 $T$ 为 $MN$ 的中点，则 $T\\left(\\frac{3}{2},1,\\frac{1}{2}\\right)$ 且 $OT\\perp MN$，球心 $O$ 到直线 $MN$ 的距离为 $OT=\\sqrt{\\left(\\frac{1}{2}\\right)^2+0^2+\\left(-\\frac{1}{2}\\right)^2}=\\frac{\\sqrt{2}}{2}$。",
+        "过直线 $MN$ 的平面到球心 $O$ 的距离 $d\\le OT$，当且仅当该平面与 $OT$ 垂直时 $d$ 取最大值 $\\frac{\\sqrt{2}}{2}$，此时截面圆半径最小为 $r=\\sqrt{R^2-d_{\\max}^2}=\\sqrt{1-\\frac{1}{2}}=\\frac{\\sqrt{2}}{2}$。",
+        "因此最小截面圆面积为 $S=\\pi r^2=\\frac{\\pi}{2}$。"
+      ],
+      "conclusion": "正确答案为 A（$\\frac{\\pi}{2}$）。"
     }
   ]
 }

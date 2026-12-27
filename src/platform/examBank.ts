@@ -63,7 +63,7 @@ for (const data of [mathData, physicsData, chemistryData, biologyData]) {
       id: item.id,
       year: item.year,
       region: item.region,
-      sourceType: 'gaokao',
+      sourceType: item.sourceType ?? 'gaokao',
       label: item.label,
       level: item.level,
       prompt: item.prompt,

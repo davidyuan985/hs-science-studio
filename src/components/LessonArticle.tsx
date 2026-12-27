@@ -17,21 +17,21 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
  const lvl=<LevelBadge level={section.level}/>
  if(section.kind==='definition')
   return <section className="la-block la-def">
-   <h3 className="la-title"><span className="la-tag">定义</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag">定义</span>{lvl}<Text text={section.title}/></h3>
    <p className="la-body"><Text text={section.body}/></p>
    <Formulas items={section.formulas}/>
   </section>
 
  if(section.kind==='lab')
   return <section className="la-block la-lab">
-   <h3 className="la-title"><span className="la-tag lab">实验室</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag lab">实验室</span>{lvl}<Text text={section.title}/></h3>
    {section.caption&&<p className="la-caption"><Text text={section.caption}/></p>}
    <div className="la-lab-slot">{renderLab()}</div>
   </section>
 
  if(section.kind==='theorem')
   return <section className="la-block la-thm">
-   <h3 className="la-title"><span className="la-tag">定理</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag">定理</span>{lvl}<Text text={section.title}/></h3>
    {section.condition&&<p className="la-if"><b>条件</b><Text text={section.condition}/></p>}
    <p className="la-then"><b>结论</b><Text text={section.conclusion}/></p>
    <Formulas items={section.formulas}/>
@@ -40,7 +40,7 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
 
  if(section.kind==='corollary')
   return <section className="la-block la-cor">
-   <h3 className="la-title"><span className="la-tag">二级结论</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag">二级结论</span>{lvl}<Text text={section.title}/></h3>
    {section.condition&&<p className="la-if"><b>前提</b><Text text={section.condition}/></p>}
    <p className="la-then"><b>结论</b><Text text={section.conclusion}/></p>
    <Formulas items={section.formulas}/>
@@ -49,7 +49,7 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
 
  if(section.kind==='counterexample')
   return <section className="la-block la-ctr">
-   <h3 className="la-title"><span className="la-tag">反例辨析</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag">反例辨析</span>{lvl}<Text text={section.title}/></h3>
    <p className="la-claim"><b>常见误判</b><Text text={section.claim}/></p>
    <p className="la-flaw"><b>错因</b><Text text={section.flaw}/></p>
    <p className="la-counter"><b>反例</b><Text text={section.example}/></p>
@@ -57,13 +57,13 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
 
  if(section.kind==='rule')
   return <section className="la-block la-rule">
-   <h3 className="la-title"><span className="la-tag">法则</span>{lvl}{section.title}</h3>
+   <h3 className="la-title"><span className="la-tag">法则</span>{lvl}<Text text={section.title}/></h3>
    <ol className="la-steps">{section.steps.map((s,i)=><li key={i}><Text text={s}/></li>)}</ol>
    {section.warning&&<p className="la-warn"><b>易错</b><Text text={section.warning}/></p>}
   </section>
 
  return <section className="la-block la-ex">
-  <h3 className="la-title"><span className="la-tag">例题</span>{lvl}{section.title}</h3>
+  <h3 className="la-title"><span className="la-tag">例题</span>{lvl}<Text text={section.title}/></h3>
   <p className="la-ask"><Text text={section.prompt}/></p>
   <details className="la-solve"><summary>展开解析</summary>
    <ol className="la-steps">{section.steps.map((s,i)=><li key={i}><Text text={s}/></li>)}</ol>

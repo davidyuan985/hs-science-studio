@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { AssistantMarkdown } from './AssistantMarkdown'
+import { Text } from '../ui'
 import type { FlashcardItem, MindNode, StudioQuizItem, StudioResult } from './types'
 
 function FlashcardDeck({ cards }: { cards: FlashcardItem[] }) {
@@ -63,7 +64,7 @@ function StudioQuiz({ questions }: { questions: StudioQuizItem[] }) {
                   aria-pressed={ans === oi}
                   onClick={() => setPicked(prev => ({ ...prev, [qi]: oi }))}
                 >
-                  {opt}
+                  <Text text={opt} />
                 </button>
               ))}
             </div>
@@ -84,8 +85,8 @@ function MindBranch({ node, onAskNode }: { node: MindNode; onAskNode?: (prompt: 
   return (
     <li className="studio-mind-node">
       <button type="button" onClick={() => onAskNode?.(`请结合知识卡讲解「${node.label}」的核心联系与易错点`)}>
-        <strong>{node.label}</strong>
-        {node.detail ? `：${node.detail}` : ''}
+        <strong><Text text={node.label} /></strong>
+        {node.detail ? <>：<Text text={node.detail} /></> : null}
       </button>
       {node.children && node.children.length > 0 && (
         <ul className="studio-mind-list">

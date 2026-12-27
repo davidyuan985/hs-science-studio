@@ -1,25 +1,50 @@
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense, useState, type ReactNode } from 'react'
 import katex from 'katex'
 import 'katex/dist/katex.min.css'
 import { Lightbulb, Check, ArrowRight, RotateCcw, BookOpen } from 'lucide-react'
 import type { Quiz, State, Update } from './course'
 const Field = lazy(() => import('./Input'))
-export function Formula({ value }: { value: string }) {
+export function Formula({ value, display = false }: { value: string; display?: boolean }) {
   return (
     <span
-      className="formula"
+      className={display ? 'formula formula-display' : 'formula'}
       data-latex={value}
       dangerouslySetInnerHTML={{
-        __html: katex.renderToString(value, { throwOnError: false, trust: false }),
+        __html: katex.renderToString(value.trim(), { displayMode: display, throwOnError: false, strict: false, trust: false }),
       }}
     />
   )
 }
+const INLINE_TOKEN_RE = /(\\\$|\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)|\$([^$\n]+?)\$|\*\*([^*\n]+?)\*\*|`([^`\n]+?)`)/g
 export function Text({ text }: { text?: string }) {
   const safe = text ?? ''
-  const parts = safe.split('$')
-  if (parts.length % 2 === 0) return <>{safe}</>
-  return <>{parts.map((x, i) => (i % 2 ? <Formula key={i} value={x} /> : x))}</>
+  if (!safe) return null
+  const nodes: ReactNode[] = []
+  let last = 0
+  let idx = 0
+  INLINE_TOKEN_RE.lastIndex = 0
+  let m: RegExpExecArray | null
+  while ((m = INLINE_TOKEN_RE.exec(safe)) !== null) {
+    if (m.index > last) nodes.push(safe.slice(last, m.index))
+    if (m[1] === '\\$') {
+      nodes.push('$')
+    } else if (m[2] !== undefined) {
+      nodes.push(<Formula key={idx++} value={m[2]} display />)
+    } else if (m[3] !== undefined) {
+      nodes.push(<Formula key={idx++} value={m[3]} display />)
+    } else if (m[4] !== undefined) {
+      nodes.push(<Formula key={idx++} value={m[4]} />)
+    } else if (m[5] !== undefined) {
+      nodes.push(<Formula key={idx++} value={m[5]} />)
+    } else if (m[6] !== undefined) {
+      nodes.push(<strong key={idx++}>{m[6]}</strong>)
+    } else if (m[7] !== undefined) {
+      nodes.push(<code key={idx++}>{m[7]}</code>)
+    }
+    last = INLINE_TOKEN_RE.lastIndex
+  }
+  if (last < safe.length) nodes.push(safe.slice(last))
+  return <>{nodes}</>
 }
 export function QuizBox({
   quiz: q,
@@ -131,7 +156,7 @@ export function QuizBox({
         q.hints?.slice(0, hints).map((t, i) => (
           <div className="tip" key={i}>
             <Lightbulb size={18} />
-            提示 {i + 1}　{t}
+            提示 {i + 1}　<Text text={t} />
           </div>
         ))}
       <div className="qbuttons">
@@ -190,7 +215,7 @@ export function QuizBox({
           <div className="zones">
             {d.options.map((op, i) => (
               <button key={i} aria-pressed={w.diagnosis === i} onClick={() => update({ diagnosis: i })}>
-                {op}
+                <Text text={op} />
               </button>
             ))}
           </div>

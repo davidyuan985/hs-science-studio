@@ -1,3 +1,4 @@
+import './styles/tokens.css'
 import { lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BasicCourse } from './BasicCourse'

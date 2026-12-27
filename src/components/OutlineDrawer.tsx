@@ -12,6 +12,7 @@ import {badge,title as lessonTitle} from '../Foundation'
 import {readExamProgress,summarizeExamItems} from '../adaptive/examProgress'
 import type {KnowledgeLevel,SubjectId} from '../platform/schema'
 import {BIOLOGY_MODULES,CHEMISTRY_MODULES,PHYSICS_MODULES} from '../platform/subjectCatalog'
+import {Text} from '../ui'
 import './outline.css'
 
 /** 课时深度层级参考徽章：L1 基础 / L2 进阶 / L3 综合（替代旧版 0～40 分档） */
@@ -215,7 +216,7 @@ export function OutlineDrawer({open,subject,onSubjectChange,onClose,onJump}:Prop
      <ul>
       {entries.map(entry=><li key={entry.id}>
        <button type="button" data-item={entry.id} onClick={()=>{onJump(entry.id);onClose()}}>
-        <span className="outline-name">{entry.name}</span>
+        <span className="outline-name"><Text text={entry.name}/></span>
         <span className="outline-tags">
          {entry.levels.length>0
           ? entry.levels.map(lv=><i key={lv} className={'outline-lvl outline-lvl-'+lv.toLowerCase()}>{lv}</i>)

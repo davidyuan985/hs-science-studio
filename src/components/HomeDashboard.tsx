@@ -5,6 +5,7 @@ import type { SubjectId } from '../platform/schema'
 import type { SubjectRoute } from '../platform/subjectCatalog'
 import { SUBJECTS } from '../platform/subjects'
 import { BRAND } from '../platform/brand'
+import { Text } from '../ui'
 import './home-dashboard.css'
 
 export type HomeDashboardProps = {
@@ -228,8 +229,8 @@ export function HomeDashboard({
                       onClick={() => onOpenLesson(lesson.id)}
                     >
                       <span className="hd-lesson-main">
-                        <span className="hd-lesson-name">{lesson.name}</span>
-                        {lesson.tip && <span className="hd-lesson-tip">{lesson.tip}</span>}
+                        <span className="hd-lesson-name"><Text text={lesson.name} /></span>
+                        {lesson.tip && <span className="hd-lesson-tip"><Text text={lesson.tip} /></span>}
                         {lesson.exam && <span className="hd-lesson-exam">{lesson.exam}</span>}
                         <span className="hd-lesson-tags">
                           {lesson.article && <i className="hd-tag hd-tag--text">正文</i>}
@@ -384,8 +385,8 @@ export function HomeDashboard({
                       onClick={() => onOpenLesson(hit.id)}
                     >
                       <span className="hd-hit-main">
-                        <b className="hd-hit-name">{hit.name}</b>
-                        {hit.sub && <small className="hd-hit-sub">{hit.sub}</small>}
+                        <b className="hd-hit-name"><Text text={hit.name} /></b>
+                        {hit.sub && <small className="hd-hit-sub"><Text text={hit.sub} /></small>}
                         {hit.moduleTitle && (
                           <small className="hd-hit-module">{hit.moduleTitle}</small>
                         )}
@@ -447,7 +448,7 @@ export function HomeDashboard({
                     <span className="hd-card-current">
                       <small className="hd-card-label">当前进度</small>
                       <span className="hd-card-value">
-                        {module.currentLesson ? module.currentLesson.name : EMPTY_PROGRESS_HINT}
+                        {module.currentLesson ? <Text text={module.currentLesson.name} /> : EMPTY_PROGRESS_HINT}
                       </span>
                     </span>
 

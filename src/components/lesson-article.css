@@ -1,93 +1,353 @@
-/* 教材正文（定义 / 定理 / 运算法则 / 例题 / 穿插实验室）排版 */
+/* ═══════════════════════════════════════════════════════════════
+   教材正文（定义 / 定理 / 法则 / 例题 / 反例 / 实验室）
+   · Studyroom 书房编辑排版：衬线标题 + 柔和底色 + 左侧语义色条
+   · 全量使用 src/styles/tokens.css 语义令牌
+   ═══════════════════════════════════════════════════════════════ */
 
-.lesson-article{display:grid;gap:12px;margin:10px 0 16px}
-.lesson-article .la-head{padding:2px 0 6px;border-bottom:1px solid #e2ece8}
-.lesson-article .la-head small{display:block;font-size:12.5px;color:#68786f;letter-spacing:.02em}
-.lesson-article .la-head h2{margin:6px 0 8px;font-size:clamp(19px,4.4vw,23px);line-height:1.45;color:#16342f}
-.lesson-article .la-head .la-formulas{margin-top:6px}
+.lesson-article {
+  display: grid;
+  gap: 14px;
+  margin: 12px 0 18px;
+}
 
-.la-block{border:1px solid #dbe8e3;border-radius:16px;padding:12px 14px;background:#fff}
-.la-block.la-def{background:#f2f9f6;border-color:#c9e4d8}
-.la-block.la-thm{background:#f4f7fd;border-color:#cfdcf2}
-.la-block.la-rule{background:#fffaf0;border-color:#f0dfbe}
-.la-block.la-ex{background:#f7f8fb;border-color:#d7dfea}
-.la-block.la-lab{background:#f7fbfa;border-color:#cfe4dd}
-.la-block.la-cor{background:#f5f3ff;border-color:#d6cff5}
-.la-block.la-ctr{background:#fff5f7;border-color:#f2cbd4}
-.la-block.la-edge{background:#f6f8f9;border-color:#d9e2e6}
-.la-block.la-miss{background:#fff7f5;border-color:#f2d9d1}
+.lesson-article .la-head {
+  padding: 2px 0 10px;
+  border-bottom: 1px solid var(--line);
+}
 
-.la-title{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 8px;font-size:15px;line-height:1.5;color:#14352f}
-.la-tag{flex:none;display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:999px;background:#166b56;color:#fff}
-.la-def .la-tag{background:#12735d}
-.la-thm .la-tag{background:#2c5ba8}
-.la-rule .la-tag{background:#8a5c12}
-.la-ex .la-tag{background:#4c5f7d}
-.la-lab .la-tag{background:#1d6b78}
-.la-cor .la-tag{background:#5b3fa6}
-.la-ctr .la-tag{background:#b43354}
-.la-edge .la-tag{background:#546e7a}
-.la-miss .la-tag{background:#a44a2f}
-.la-lvl{flex:none;display:inline-block;font-style:normal;font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;letter-spacing:.04em}
-.la-lvl-l1{background:#e6f4ee;color:#146050}
-.la-lvl-l2{background:#e8f0fc;color:#274e91}
-.la-lvl-l3{background:#efeafd;color:#51359b}
-.la-claim,.la-flaw,.la-counter{margin:6px 0;font-size:14.5px;line-height:1.75;color:#2d2630;overflow-wrap:anywhere}
-.la-claim b,.la-flaw b,.la-counter b{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;margin-right:7px;border-radius:7px;vertical-align:1px}
-.la-claim b{background:#f8dce3;color:#8e2541}
-.la-flaw b{background:#f9e6d8;color:#8a4318}
-.la-counter b{background:#e4f2eb;color:#155847}
+.lesson-article .la-head small {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  letter-spacing: 0.03em;
+}
 
-.la-body,.la-caption,.la-if,.la-then,.la-ask,.la-answer,.la-note{margin:6px 0;line-height:1.78;color:#22403c;overflow-wrap:anywhere}
-.la-body{font-size:15px}
-.la-if,.la-then{font-size:15px}
-.la-ask{font-size:15px;color:#1c3340}
-.la-caption{font-size:13.5px;color:#4d6a66}
-.la-if b,.la-then b,.la-warn b,.la-answer b,.la-note b{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;margin-right:7px;border-radius:7px;background:#e5efec;color:#146050;vertical-align:1px}
-.la-warn{background:#fff2ea;border:1px solid #f0d5c2;border-radius:11px;padding:9px 11px;font-size:14px;line-height:1.72;color:#7a3a1e}
-.la-warn b{background:#f6ddcc;color:#8a3f1c}
-.la-answer{background:#eaf4ef;border-radius:11px;padding:9px 11px;font-size:14.5px;color:#124a3d}
-.la-answer b{background:#cfe7db;color:#0f4335}
-.la-note{background:#f1f6f4;border-left:3px solid #1b755f;border-radius:0 11px 11px 0;padding:9px 12px;font-size:14px;color:#1f4a44}
+.lesson-article .la-head h2 {
+  font-family: var(--font-serif);
+  margin: 6px 0 8px;
+  font-size: clamp(19px, 4.2vw, 23px);
+  line-height: 1.45;
+  color: var(--ink);
+}
 
-.la-formulas{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}
-.la-formulas .formula{display:inline-block;padding:6px 10px;border-radius:10px;background:#eef5f2;border:1px solid #dcebe4;max-width:100%;overflow-x:auto}
-.la-thm .la-formulas .formula{background:#eaf0fb;border-color:#d5e0f4}
-.la-rule .la-formulas .formula{background:#fdf3e2;border-color:#efdfc0}
-.la-cor .la-formulas .formula{background:#ede8ff;border-color:#d5cbf5}
+.lesson-article .la-head .la-formulas {
+  margin-top: 8px;
+}
 
-.la-steps{margin:6px 0 4px;padding-left:0;list-style:none;display:grid;gap:7px;counter-reset:la}
-.la-steps li{counter-increment:la;position:relative;padding-left:30px;font-size:14.5px;line-height:1.75;color:#22403c;overflow-wrap:anywhere}
-.la-steps li::before{content:counter(la);position:absolute;left:0;top:2px;width:21px;height:21px;border-radius:50%;background:#17604c;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
-.la-ex .la-steps li::before{background:#4c5f7d}
-.la-list{margin:6px 0 2px;padding-left:20px;display:grid;gap:6px}
-.la-list li{font-size:14px;line-height:1.72;color:#2b444a;overflow-wrap:anywhere}
+/* ── 知识块容器：统一细边框 + 左侧 3px 语义色条 ── */
+.la-block {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  background: var(--bg-subtle);
+  color: var(--ink);
+}
 
-.la-proof,.la-solve{margin-top:10px;border:1px solid #d7e3ea;border-radius:12px;padding:0 12px;background:#fbfdfe}
-.la-proof>summary,.la-solve>summary{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:650;color:#1b5686;cursor:pointer;padding:8px 0}
-.la-proof>p{margin:0 0 12px;font-size:14.5px;line-height:1.78;color:#20393f;overflow-wrap:anywhere}
-.la-solve{padding-bottom:4px}
-.la-solve .la-steps{margin-top:0}
+.la-block.la-def { border-left-color: var(--accent); }
+.la-block.la-thm { border-left-color: var(--lv2-fg); }
+.la-block.la-rule { border-left-color: var(--gold); }
+.la-block.la-ex { border-left-color: var(--ink-soft); background: var(--bg-card); }
+.la-block.la-lab { border-left-color: var(--tag-lab-fg); background: var(--bg-card); }
+.la-block.la-cor { border-left-color: var(--lv3-fg); }
+.la-block.la-ctr { border-left-color: var(--danger); }
+.la-block.la-edge { border-left-color: var(--ink-muted); }
+.la-block.la-miss { border-left-color: var(--warn); }
 
-.la-lab-slot{margin-top:8px}
-.la-lab-slot .visual-panel{background:transparent}
+.la-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ink);
+}
 
-/* `.trial .leaf p` 的间距规则优先级更高，这里显式对齐，避免正文段落被撑开 */
+.la-tag {
+  flex: none;
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.la-def .la-tag { background: var(--lv1-bg); color: var(--lv1-fg); border: 1px solid var(--lv1-bd); }
+.la-thm .la-tag { background: var(--lv2-bg); color: var(--lv2-fg); border: 1px solid var(--lv2-bd); }
+.la-rule .la-tag { background: var(--gold-soft); color: var(--warn); border: 1px solid var(--gold-bd); }
+.la-ex .la-tag { background: var(--tag-text-bg); color: var(--tag-text-fg); border: 1px solid var(--tag-text-bd); }
+.la-lab .la-tag { background: var(--tag-lab-bg); color: var(--tag-lab-fg); border: 1px solid var(--tag-lab-bd); }
+.la-cor .la-tag { background: var(--lv3-bg); color: var(--lv3-fg); border: 1px solid var(--lv3-bd); }
+.la-ctr .la-tag { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-bd); }
+.la-edge .la-tag { background: var(--tag-text-bg); color: var(--tag-text-fg); border: 1px solid var(--tag-text-bd); }
+.la-miss .la-tag { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn-bd); }
+
+.la-lvl {
+  flex: none;
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 6px;
+  letter-spacing: 0.04em;
+}
+.la-lvl-l1 { background: var(--lv1-bg); color: var(--lv1-fg); border: 1px solid var(--lv1-bd); }
+.la-lvl-l2 { background: var(--lv2-bg); color: var(--lv2-fg); border: 1px solid var(--lv2-bd); }
+.la-lvl-l3 { background: var(--lv3-bg); color: var(--lv3-fg); border: 1px solid var(--lv3-bd); }
+
+.la-claim,
+.la-flaw,
+.la-counter {
+  margin: 6px 0;
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.la-claim b,
+.la-flaw b,
+.la-counter b {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  margin-right: 7px;
+  border-radius: 7px;
+  vertical-align: 1px;
+}
+
+.la-claim b { background: var(--danger-soft); color: var(--danger); }
+.la-flaw b { background: var(--warn-soft); color: var(--warn); }
+.la-counter b { background: var(--ok-soft); color: var(--ok); }
+
+.la-body,
+.la-caption,
+.la-if,
+.la-then,
+.la-ask,
+.la-answer,
+.la-note {
+  margin: 6px 0;
+  line-height: 1.8;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.la-body,
+.la-if,
+.la-then,
+.la-ask {
+  font-size: 15px;
+}
+
+.la-ask {
+  color: var(--ink);
+}
+
+.la-caption {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.la-if b,
+.la-then b,
+.la-warn b,
+.la-answer b,
+.la-note b {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  margin-right: 7px;
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  vertical-align: 1px;
+}
+
+.la-warn {
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-bd);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.74;
+  color: var(--ink);
+}
+
+.la-warn b {
+  background: var(--gold-bd);
+  color: var(--ink);
+}
+
+.la-answer {
+  background: var(--ok-soft);
+  border: 1px solid var(--ok-bd);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.la-answer b {
+  background: var(--ok);
+  color: var(--on-accent);
+}
+
+.la-note {
+  background: var(--bg-card);
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 10px 13px;
+  font-size: 14px;
+  color: var(--ink-dim);
+}
+
+.la-formulas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 2px;
+}
+
+.la-formulas .formula {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.la-steps {
+  margin: 6px 0 4px;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  counter-reset: la;
+}
+
+.la-steps li {
+  counter-increment: la;
+  position: relative;
+  padding-left: 30px;
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.la-steps li::before {
+  content: counter(la);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.la-list {
+  margin: 6px 0 2px;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.la-list li {
+  font-size: 14px;
+  line-height: 1.74;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.la-proof,
+.la-solve {
+  margin-top: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 0 13px;
+  background: var(--bg-card);
+}
+
+.la-proof > summary,
+.la-solve > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.la-proof > p {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.la-solve {
+  padding-bottom: 6px;
+}
+
+.la-solve .la-steps {
+  margin-top: 0;
+}
+
+.la-lab-slot {
+  margin-top: 8px;
+}
+
+.la-lab-slot .visual-panel {
+  background: transparent;
+}
+
 .trial .lesson-article p,
-.trial .leaf .lesson-article p{margin:6px 0}
+.trial .leaf .lesson-article p {
+  margin: 6px 0;
+}
+
 .trial .lesson-article .la-warn,
 .trial .leaf .lesson-article .la-warn,
 .trial .lesson-article .la-answer,
 .trial .leaf .lesson-article .la-answer,
 .trial .lesson-article .la-note,
-.trial .leaf .lesson-article .la-note{margin:9px 0 3px}
+.trial .leaf .lesson-article .la-note {
+  margin: 9px 0 3px;
+}
 
-@media(max-width:430px){
- .lesson-article{gap:10px}
- .la-block{padding:11px 11px;border-radius:14px}
- .la-title{font-size:14.5px}
- .la-body,.la-if,.la-then,.la-ask{font-size:14.5px}
- .la-steps li{font-size:14px;padding-left:27px}
- .la-steps li::before{width:19px;height:19px;font-size:11.5px}
- .la-formulas .formula{width:100%}
+@media (max-width: 430px) {
+  .lesson-article { gap: 10px; }
+  .la-block { padding: 12px; border-radius: var(--radius-md); }
+  .la-title { font-size: 14.5px; }
+  .la-body, .la-if, .la-then, .la-ask { font-size: 14.5px; }
+  .la-steps li { font-size: 14px; padding-left: 27px; }
+  .la-steps li::before { width: 19px; height: 19px; font-size: 11.5px; }
+  .la-formulas .formula { width: 100%; }
 }

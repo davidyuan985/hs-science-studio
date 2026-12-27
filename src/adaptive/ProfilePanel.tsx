@@ -41,8 +41,8 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
         我的学习画像 · <strong>{TIER_LABELS[tier].label}</strong>
         {total > 0 ? `（已记录 ${total} 次作答）` : '（做圆锥曲线自测后自动积累）'}
       </summary>
-      <div style={{ display: 'grid', gap: 8, marginTop: 10, fontSize: '0.84rem' }}>
-        <p style={{ margin: 0 }}>
+      <div className="profile-body">
+        <p className="profile-tip">
           {TIER_LABELS[tier].tip}
           {profile.tierOverride ? '（当前为手动档位）' : '（当前由正确率与提示次数自动评估）'}
         </p>
@@ -51,17 +51,24 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
           const st = profile.tags[tag.id]
           const sum = (st?.right || 0) + (st?.wrong || 0)
           const pct = sum > 0 ? Math.round(((st?.right || 0) / sum) * 100) : 0
+          const barColor = sum === 0
+            ? 'var(--dot-idle)'
+            : pct >= 75
+              ? 'var(--ok)'
+              : pct >= 45
+                ? 'var(--warn)'
+                : 'var(--bad)'
           return (
-            <div key={tag.id} className="profile-tag-card" style={{ border: '1px solid #d7e5de', borderRadius: 9, padding: '7px 10px' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+            <div key={tag.id} className="profile-tag-card">
+              <div className="profile-tag-row">
                 <strong>{tag.label}</strong>
                 <span>{sum > 0 ? `${st?.right || 0}/${sum}（${pct}%）` : '暂无记录'}</span>
               </div>
-              <div style={{ height: 6, borderRadius: 999, background: '#dde8e2', marginTop: 5, overflow: 'hidden' }}>
-                <div style={{ width: `${sum > 0 ? pct : 0}%`, height: '100%', background: sum === 0 ? '#b7cbc2' : pct >= 75 ? '#14785f' : pct >= 45 ? '#d9822b' : '#c6491a' }} />
+              <div className="profile-track">
+                <div className="profile-fill" style={{ width: `${sum > 0 ? pct : 0}%`, background: barColor }} />
               </div>
               {st && st.wrong > 0 && (
-                <div style={{ marginTop: 5, textAlign: 'right' }}>
+                <div className="profile-remedy">
                   <button type="button" className="studio-btn" onClick={() => onJump(tag.remedyLessonId)}>
                     补缺：{tag.shortLabel} →
                   </button>
@@ -71,7 +78,7 @@ export function ProfilePanel({ onJump }: { onJump: (lessonId: string) => void })
           )
         })}
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 4 }}>
+        <div className="profile-actions">
           {weakestTag && (
             <button type="button" className="studio-btn" onClick={() => onJump(CONIC_ERROR_TAGS[weakestTag].remedyLessonId)}>
               优先补最弱项：{CONIC_ERROR_TAGS[weakestTag].shortLabel} →

@@ -18,10 +18,14 @@
 .advanced-title {
   padding: 34px 0 25px;
 }
+.advanced-title h1 {
+  font-family: var(--font-serif);
+  color: var(--ink);
+}
 .advanced-title small,
 .eyebrow {
   display: block;
-  color: var(--green);
+  color: var(--accent);
   font-weight: 650;
   letter-spacing: 1.2px;
   font-size: 14px;
@@ -54,25 +58,25 @@
   gap: 11px;
   padding: 0 12px;
   min-height: 56px;
-  color: #4a6059;
+  color: var(--ink-dim);
   font-size: 15px;
 }
 .advanced .level b {
   font-size: 13px;
-  color: var(--green);
+  color: var(--accent);
 }
 .advanced .level small {
   font-size: 12px;
   margin-left: auto;
-  color: #6a8177;
+  color: var(--ink-muted);
 }
 .advanced .level0 b,
 .advanced .level5 b {
   display: none;
 }
 .advanced .level[aria-current] {
-  background: #e4f4ec;
-  color: #116749;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
   font-weight: 650;
 }
 .route-tip {
@@ -84,7 +88,7 @@
   border-top: 1px solid var(--line);
   font-size: 13px;
   line-height: 1.65;
-  color: #697e78;
+  color: var(--ink-soft);
 }
 .advanced .lesson {
   padding: 32px 36px;
@@ -109,13 +113,15 @@
 .aux button,
 .review-open {
   font-size: 14px;
-  color: #216c56;
+  color: var(--accent);
   gap: 5px;
   padding: 0 4px;
 }
 .review-open {
   width: 100%;
-  background: #ffefcc;
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-bd);
+  color: var(--warn);
   margin-bottom: 14px;
 }
 .advanced .options button {
@@ -124,9 +130,9 @@
 .diag-top b {
   font-size: 15px;
   padding: 6px 13px;
-  color: var(--green);
-  background: #eff7f1;
-  border-radius: 20px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-pill);
 }
 .diag-progress {
   margin: 27px 0 35px;
@@ -135,7 +141,7 @@
   gap: 8px;
 }
 .diag-progress div {
-  color: #70837b;
+  color: var(--ink-muted);
   font-size: 14px;
 }
 .diag-progress div:before {
@@ -143,19 +149,20 @@
   content: '';
   height: 5px;
   border-radius: 5px;
-  background: #e5eee8;
+  background: var(--progress-track);
   margin-bottom: 10px;
 }
 .diag-progress .past {
-  color: var(--green);
+  color: var(--accent);
   font-weight: 600;
 }
 .diag-progress .past:before {
-  background: #279473;
+  background: var(--accent);
 }
 .advanced .diag-prompt {
   font-size: 21px;
   margin: 0 0 20px;
+  color: var(--ink);
 }
 .diag-options {
   grid-template-columns: repeat(2, 1fr);
@@ -170,15 +177,15 @@
   place-items: center;
   font-size: 14px;
   font-weight: 650;
-  color: #577269;
-  background: #eff5f1;
-  border-radius: 8px;
+  color: var(--ink-soft);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-sm);
   width: 31px;
   height: 31px;
 }
 .diag-options button[aria-pressed='true'] > span:first-child {
-  background: var(--green);
-  color: white;
+  background: var(--accent);
+  color: var(--on-accent);
 }
 .diagnostic-summary > div,
 .report-line,
@@ -200,7 +207,7 @@
 .diagnostic-summary span,
 .advanced .subtle,
 .advanced small {
-  color: #607970;
+  color: var(--ink-soft);
   font-size: 13px;
 }
 .diagnostic-summary .outline {
@@ -215,7 +222,7 @@
   gap: 6px;
 }
 .advanced .segments {
-  background: #f0f4f1;
+  background: var(--bg-subtle);
   padding: 4px;
   border-radius: 13px;
   width: fit-content;
@@ -224,13 +231,13 @@
 .advanced .segments button {
   padding: 0 16px;
   min-height: 42px;
-  color: #5b7269;
+  color: var(--ink-soft);
   font-size: 15px;
 }
 .advanced .segments button[aria-pressed='true'] {
-  color: var(--green);
-  background: white;
-  box-shadow: 0 1px 5px #133f2b19;
+  color: var(--accent);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
   font-weight: 650;
 }
 .advanced .topics {
@@ -239,21 +246,24 @@
 .hero-formula,
 .note-box,
 .intervals {
-  background: #eef7f2;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-bd);
   border-radius: 14px;
   padding: 17px 20px;
   margin: 16px 0;
   font-size: 19px;
   line-height: 1.7;
+  color: var(--ink);
 }
 .hero-formula {
   text-align: center;
-  color: #155940;
+  color: var(--accent-deep);
 }
 .note-box b {
   display: block;
   font-size: 16px;
   margin-bottom: 8px;
+  color: var(--ink);
 }
 .note-box p {
   margin: 5px 0;
@@ -265,29 +275,30 @@
 }
 .advanced summary {
   cursor: pointer;
-  color: #316954;
+  color: var(--accent);
   min-height: 40px;
   padding: 7px 0;
 }
 .advanced table {
   width: 100%;
-  border: 1px solid #dce7df;
+  border: 1px solid var(--line);
   margin: 18px 0;
   border-spacing: 0;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   overflow: hidden;
   text-align: center;
 }
 .advanced td {
   padding: 6px;
   border-bottom: 1px solid var(--line);
+  color: var(--ink);
 }
 .advanced tr:last-child td {
   border-bottom: 0;
 }
 .advanced td:first-child {
-  background: #f2f7f4;
-  color: #11795b;
+  background: var(--bg-subtle);
+  color: var(--accent);
 }
 .advanced .predict {
   display: flex;
@@ -308,12 +319,12 @@
   padding: 0 13px;
 }
 .measure {
-  background: #f5f7f5;
-  border: 1px solid #e6ede7;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
   padding: 12px 15px;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   margin: 12px 0;
-  color: #60766d;
+  color: var(--ink-soft);
   font-size: 14px;
 }
 .measure span {
@@ -326,14 +337,14 @@
 .measure b {
   font-size: 18px;
   font-variant-numeric: tabular-nums;
-  color: var(--green);
+  color: var(--accent);
 }
 .measure span:nth-child(2) b,
 .dual-chart[data-axis='t'] .dual-head {
-  color: #475bba;
+  color: var(--curve-c);
 }
 .measure span:last-child b {
-  color: #ad5b17;
+  color: var(--curve-b);
 }
 .duo {
   display: grid;
@@ -341,14 +352,15 @@
   gap: 12px;
 }
 .dual-chart {
-  border: 1px solid #dce5df;
+  border: 1px solid var(--line);
+  background: var(--bg-card);
   border-radius: 14px;
   padding: 10px;
   min-width: 0;
 }
 .dual-head {
   padding: 0 4px 5px;
-  color: var(--green);
+  color: var(--accent);
   font-size: 15px;
 }
 .dual-head b {
@@ -359,7 +371,8 @@
 }
 .canvas .board {
   height: 216px;
-  background: transparent;
+  background: var(--canvas-legacy-bg);
+  border-radius: var(--radius-sm);
   position: relative;
 }
 .band,
@@ -370,7 +383,7 @@
 }
 .band {
   right: 0;
-  background: #e0f5e9;
+  background: var(--accent-soft);
 }
 .no-t {
   font-size: 11px;
@@ -378,8 +391,14 @@
   text-align: center;
   top: 0;
   bottom: 0;
-  color: #75827e;
-  background: repeating-linear-gradient(-45deg, #f3f4f2, #f3f4f2 6px, #e9eeeb 6px, #e9eeeb 7px);
+  color: var(--ink-muted);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--bg-subtle),
+    var(--bg-subtle) 6px,
+    var(--line-soft) 6px,
+    var(--line-soft) 7px
+  );
 }
 .trace {
   border-left: 1.6px dashed var(--dot);
@@ -403,23 +422,21 @@
   height: 14px;
   width: 14px;
   border-radius: 50%;
-  border: 2px solid white;
-  box-shadow:
-    0 0 0 5px #52847924,
-    0 1px 5px #285a4830;
+  border: 2px solid var(--bg-card);
+  box-shadow: var(--shadow-sm);
 }
 .lab-key {
   margin: 10px 0 4px;
   font-size: 13px;
-  color: #59736b;
+  color: var(--ink-soft);
   line-height: 1.6;
 }
 .lab-key i {
   display: inline-block;
   width: 13px;
   height: 11px;
-  background: #e0f5e9;
-  border-bottom: 3px solid var(--green);
+  background: var(--accent-soft);
+  border-bottom: 3px solid var(--accent);
   margin-right: 6px;
 }
 .advanced .slider {
@@ -429,33 +446,37 @@
 .keys button {
   flex: 1;
   min-width: 0;
-  background: #f5f8f6;
-  border: 1px solid #dce6e0;
-  color: #285949;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  color: var(--ink-dim);
   font-size: 16px;
 }
 .presets button[aria-pressed='true'],
 .steps-track button[aria-current] {
-  color: white;
-  background: #16745b;
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
 }
 .probe {
   margin: 13px 0;
   line-height: 1.7;
   padding: 11px 14px;
-  background: #ebf8ee;
-  border-radius: 12px;
+  background: var(--ok-soft);
+  border: 1px solid var(--ok-bd);
+  border-radius: var(--radius-md);
   font-size: 15px;
+  color: var(--ink);
 }
 .probe b {
   display: block;
-  color: #116747;
+  color: var(--ok);
 }
 .probe.out {
-  background: #fff3dc;
+  background: var(--warn-soft);
+  border-color: var(--warn-bd);
 }
 .probe.out b {
-  color: #a6561f;
+  color: var(--warn);
 }
 .intervals > div {
   display: flex;
@@ -482,20 +503,20 @@
   font: inherit;
   font-weight: 400;
   resize: vertical;
-  border: 1px solid #b6cfc3;
-  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
   min-height: 51px;
   padding: 10px 14px;
   margin: 9px 0;
-  background: white;
-  color: #1d4134;
+  background: var(--bg-card);
+  color: var(--ink);
 }
 .math-entry input {
   font-size: 20px;
 }
 .advanced textarea:focus,
 .math-entry input:focus {
-  outline: 2px solid #4ba98f;
+  outline: 2px solid var(--focus-ring);
 }
 .math-entry .keys button {
   max-width: 65px;
@@ -505,8 +526,8 @@
   margin: 15px 0 21px;
 }
 .steps-track button {
-  background: #ecf5ef;
-  color: var(--green);
+  background: var(--accent-soft);
+  color: var(--accent);
   flex: 1;
   min-height: 44px;
 }
@@ -530,7 +551,7 @@
   overflow-wrap: anywhere;
 }
 .advanced dialog .report-line span {
-  color: var(--green);
+  color: var(--accent);
   text-align: right;
 }
 .advanced .self label {
@@ -541,7 +562,7 @@
   font-size: 15px;
 }
 .advanced input[type='checkbox'] {
-  accent-color: var(--green);
+  accent-color: var(--accent);
   width: 19px;
   height: 19px;
   flex: none;
@@ -585,7 +606,7 @@
     position: sticky;
     top: 0;
     z-index: 8;
-    background: #f6f8f5;
+    background: var(--bg-paper);
     padding: 7px 0 11px;
   }
   .advanced nav {
@@ -595,15 +616,15 @@
   .advanced .level {
     flex: 1;
     justify-content: center;
-    background: #fff;
+    background: var(--bg-card);
     border: 1px solid var(--line);
     padding: 0;
     min-height: 46px;
     gap: 0;
   }
   .advanced .level[aria-current] {
-    background: var(--green);
-    color: #fff;
+    background: var(--accent);
+    color: var(--on-accent);
   }
   .advanced .level b,
   .advanced .level0 b,
@@ -779,8 +800,8 @@
 .zoom {
   font-size: 14px;
   padding: 0 9px;
-  background: #eef4f2;
-  color: #196c55;
+  background: var(--bg-subtle);
+  color: var(--accent);
   white-space: nowrap;
   flex: none;
 }

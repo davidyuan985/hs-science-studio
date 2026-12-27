@@ -109,7 +109,7 @@ footer,
   gap: 40px;
   padding: 34px 0 60px;
 }
-aside:not(.companion-dock),
+aside:not(.companion-dock):not(.outline-drawer):not(.pwa-status),
 article,
 dialog {
   background: var(--bg-card);
@@ -117,7 +117,7 @@ dialog {
   box-shadow: var(--shadow-card);
   border-radius: 21px;
 }
-aside:not(.companion-dock) {
+aside:not(.companion-dock):not(.outline-drawer):not(.pwa-status) {
   padding: 16px;
   position: sticky;
   top: 14px;
@@ -891,7 +891,7 @@ dialog a {
     gap: 23px;
     grid-template-columns: 248px minmax(0, 1fr);
   }
-  aside:not(.companion-dock) {
+  aside:not(.companion-dock):not(.outline-drawer):not(.pwa-status) {
     padding: 11px;
   }
   .course {
@@ -939,7 +939,7 @@ dialog a {
     margin-left: 12px;
     padding-left: 12px;
   }
-  aside:not(.companion-dock) {
+  aside:not(.companion-dock):not(.outline-drawer):not(.pwa-status) {
     display: none;
   }
   .mobile {

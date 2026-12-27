@@ -1,8 +1,22 @@
-import gkbMath from '../../content/exams/gaokao-bench.json'
-import gkbPhysics from '../../content/exams/gaokao-bench-physics.json'
-import gkbChemistry from '../../content/exams/gaokao-bench-chemistry.json'
-import gkbBiology from '../../content/exams/gaokao-bench-biology.json'
 import type { ExamItem, SubjectId } from './schema'
+
+export type BankMeta = {
+  source: string
+  sinceYear: number
+  total: number
+  byYear: Record<string, number>
+  byTopic: Record<string, number>
+}
+
+export type LoadedBankItem = ExamItem & {
+  topic: string
+  sourceRepo?: string
+}
+
+export type LoadedSubjectBank = {
+  meta: BankMeta
+  items: LoadedBankItem[]
+}
 
 type RawImported = {
   total: number
@@ -10,55 +24,66 @@ type RawImported = {
   sinceYear: number
   byTopic: Record<string, number>
   byYear: Record<string, number>
-  items: Array<ExamItem & { topic: string; sourceRepo?: string }>
+  items: LoadedBankItem[]
 }
 
-const mathData = gkbMath as unknown as RawImported
-const physicsData = gkbPhysics as unknown as RawImported
-const chemistryData = gkbChemistry as unknown as RawImported
-const biologyData = gkbBiology as unknown as RawImported
-
-export const IMPORTED_BANK_META = {
-  source: mathData.source,
-  sinceYear: mathData.sinceYear,
-  total: mathData.total,
-  byYear: mathData.byYear,
-  byTopic: mathData.byTopic,
-}
-
-const EMPTY_META = {
+const EMPTY_META: BankMeta = {
   source: '',
   sinceYear: 0,
   total: 0,
-  byYear: {} as Record<string, number>,
-  byTopic: {} as Record<string, number>,
+  byYear: {},
+  byTopic: {},
 }
 
-export function getImportedBankMeta(subject: SubjectId) {
-  const data =
-    subject === 'math'
-      ? mathData
-      : subject === 'physics'
-        ? physicsData
-        : subject === 'chemistry'
-          ? chemistryData
-          : subject === 'biology'
-            ? biologyData
-            : null
-  if (!data) return EMPTY_META
-  return {
-    source: data.source,
-    sinceYear: data.sinceYear,
-    total: data.total,
-    byYear: data.byYear,
-    byTopic: data.byTopic,
+const subjectCache = new Map<SubjectId, LoadedSubjectBank>()
+const inFlight = new Map<SubjectId, Promise<LoadedSubjectBank>>()
+const byTopicCache = new Map<string, ExamItem[]>()
+
+async function importSubjectJson(subject: SubjectId): Promise<RawImported | null> {
+  switch (subject) {
+    case 'math': {
+      const mod = await import('../../content/exams/gaokao-bench.json')
+      return (mod.default ?? mod) as unknown as RawImported
+    }
+    case 'physics': {
+      const mod = await import('../../content/exams/gaokao-bench-physics.json')
+      return (mod.default ?? mod) as unknown as RawImported
+    }
+    case 'chemistry': {
+      const mod = await import('../../content/exams/gaokao-bench-chemistry.json')
+      return (mod.default ?? mod) as unknown as RawImported
+    }
+    case 'biology': {
+      const mod = await import('../../content/exams/gaokao-bench-biology.json')
+      return (mod.default ?? mod) as unknown as RawImported
+    }
+    default:
+      return null
   }
 }
 
-const byTopic = new Map<string, ExamItem[]>()
-for (const data of [mathData, physicsData, chemistryData, biologyData]) {
-  for (const item of data.items) {
-    const list = byTopic.get(item.topic) ?? []
+function normalizeBank(raw: RawImported | null): LoadedSubjectBank {
+  if (!raw) {
+    return { meta: { ...EMPTY_META, byYear: {}, byTopic: {} }, items: [] }
+  }
+  const items = Array.isArray(raw.items) ? raw.items : []
+  return {
+    meta: {
+      source: raw.source ?? '',
+      sinceYear: raw.sinceYear ?? 0,
+      total: raw.total ?? items.length,
+      byYear: raw.byYear ?? {},
+      byTopic: raw.byTopic ?? {},
+    },
+    items,
+  }
+}
+
+function indexByTopic(items: readonly LoadedBankItem[]) {
+  for (const item of items) {
+    const topic = item.topic
+    if (!topic) continue
+    const list = byTopicCache.get(topic) ?? []
     list.push({
       id: item.id,
       year: item.year,
@@ -69,13 +94,66 @@ for (const data of [mathData, physicsData, chemistryData, biologyData]) {
       prompt: item.prompt,
       options: item.options,
       answer: item.answer,
+      hint: item.hint,
       steps: item.steps,
       conclusion: item.conclusion,
     })
-    byTopic.set(item.topic, list)
+    byTopicCache.set(topic, list)
   }
 }
 
+export async function loadSubjectExamBank(subject: SubjectId): Promise<LoadedSubjectBank> {
+  const cached = subjectCache.get(subject)
+  if (cached) return cached
+
+  const pending = inFlight.get(subject)
+  if (pending) return pending
+
+  const promise = importSubjectJson(subject)
+    .then(raw => {
+      const loaded = normalizeBank(raw)
+      subjectCache.set(subject, loaded)
+      indexByTopic(loaded.items)
+      return loaded
+    })
+    .finally(() => {
+      inFlight.delete(subject)
+    })
+
+  inFlight.set(subject, promise)
+  return promise
+}
+
+export function getCachedBankMeta(subject: SubjectId): BankMeta {
+  return subjectCache.get(subject)?.meta ?? EMPTY_META
+}
+
+export function getCachedExamsByModule(moduleId: string): ExamItem[] {
+  return byTopicCache.get(moduleId) ?? []
+}
+
+export const IMPORTED_BANK_META: BankMeta = {
+  get source() {
+    return getCachedBankMeta('math').source
+  },
+  get sinceYear() {
+    return getCachedBankMeta('math').sinceYear
+  },
+  get total() {
+    return getCachedBankMeta('math').total
+  },
+  get byYear() {
+    return getCachedBankMeta('math').byYear
+  },
+  get byTopic() {
+    return getCachedBankMeta('math').byTopic
+  },
+}
+
+export function getImportedBankMeta(subject: SubjectId): BankMeta {
+  return getCachedBankMeta(subject)
+}
+
 export function getImportedExamsByModule(moduleId: string): ExamItem[] {
-  return byTopic.get(moduleId) ?? []
+  return getCachedExamsByModule(moduleId)
 }

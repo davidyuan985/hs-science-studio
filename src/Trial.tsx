@@ -2,8 +2,8 @@ import {aliases,firstQuestions,groups,paths,mods} from './catalogData'
 import {BackupPanel} from './BackupPanel'
 import {storage} from './storage'
 import {Text} from './ui'
-import {useEffect,useMemo,useState} from 'react'
-import {ArrowLeft,ListTree,Sun,Moon,PanelRightOpen,PanelRightClose} from 'lucide-react'
+import {lazy,Suspense,useEffect,useMemo,useState} from 'react'
+import {ArrowLeft,Library,ListTree,Sun,Moon,PanelRightOpen,PanelRightClose} from 'lucide-react'
 import {Normal} from './Normal'
 import {sample} from './sample'
 import apache from '../research/reuse/gaoshu/LICENSE?raw'
@@ -28,7 +28,7 @@ import {applyTheme,readTheme,type ThemeMode} from './platform/theme'
 import type {LabSnapshot,SubjectId} from './platform/schema'
 import {renderLabSlot} from './labs/registry'
 import {markCardRead} from './adaptive/cardRead'
-import {getImportedExamsByModule,getImportedBankMeta} from './platform/examBank'
+import {getCachedBankMeta,getCachedExamsByModule,loadSubjectExamBank,type BankMeta} from './platform/examBank'
 import {OutlineDrawer} from './components/OutlineDrawer'
 import {HomeDashboard} from './components/HomeDashboard'
 import {courseUrl} from './navigation'
@@ -38,6 +38,8 @@ import {CompanionPanel} from './companion/CompanionPanel'
 import {getKnowledgeByLesson,knowledgeCards} from './platform/knowledge'
 import {LessonArticle} from './components/LessonArticle'
 import {ExamPractice} from './components/ExamPractice'
+
+const QuestionBankViewLazy=lazy(()=>import('./components/QuestionBankView'))
 
 function Chapter({link}:{link:(id:string)=>void}){
  const [i,go]=useState(()=>{try{return Math.min(10,Math.max(0,Number(storage.getItem('normal-step'))||0))}catch{return 0}})
@@ -74,6 +76,8 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  useEffect(()=>{setLabSnapshot(undefined)},[active])
  const [selectedModuleId,setSelectedModuleId]=useState<string|null>(null)
  const [outline,openOutline]=useState(false)
+ const [bankOpen,setBankOpen]=useState(false)
+ const [bankRev,setBankRev]=useState(0)
  const [theme,setTheme]=useState<ThemeMode>(readTheme)
  const [dockOpen,setDockOpen]=useState<boolean>(readDockPref)
  const [isWide,setIsWide]=useState<boolean>(()=>(typeof window!=='undefined'?window.innerWidth>=1180:false))
@@ -89,11 +93,16 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   return ()=>mq.removeEventListener('change',sync)
  },[])
 
+ useEffect(()=>{
+  let alive=true
+  void loadSubjectExamBank(subject).then(()=>{if(alive)setBankRev(v=>v+1)}).catch(()=>{})
+  return ()=>{alive=false}
+ },[subject])
  const changeSubject=(next:SubjectId)=>{if(!SUBJECTS[next]?.enabled)return;setSubject(next);setSelectedModuleId(null);open('');setQuery('')}
  const toggleTheme=()=>setTheme(t=>t==='dark'?'light':'dark')
  const modules=useMemo(()=>buildModulesFor(subject),[active,selectedModuleId,subject])
- const importedBank=useMemo(()=>selectedModuleId?getImportedExamsByModule(selectedModuleId):[],[selectedModuleId])
- const importedMeta=useMemo(()=>getImportedBankMeta(subject),[subject])
+ const importedBank=useMemo(()=>selectedModuleId?getCachedExamsByModule(selectedModuleId):[],[selectedModuleId,bankRev])
+ const importedMeta:BankMeta=useMemo(()=>getCachedBankMeta(subject),[subject,bankRev])
  const [query,setQuery]=useState('')
  const [filter,apply]=useState(0)
  const [pathIndex,setPath]=useState(()=>{try{return Number(storage.getItem('lesson-path-'+at)??-1)}catch{return -1}})
@@ -171,7 +180,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
     <button
      type="button"
      className="brand"
-     onClick={()=>{choose(at);setSelectedModuleId(null)}}
+     onClick={()=>{setBankOpen(false);choose(at);setSelectedModuleId(null)}}
     >
      <span className="brand-mark" aria-hidden="true"><Mark/></span>
      <span className="brand-text">{BRAND.name}</span>
@@ -213,6 +222,10 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
      >
       {theme==='dark'?<Sun size={17}/>:<Moon size={17}/>}
      </button>
+     <button type="button" className="header-btn" aria-pressed={bankOpen} onClick={()=>setBankOpen(v=>!v)}>
+      <Library size={16}/>
+      <span>题库</span>
+     </button>
      <button type="button" className="outline-open" onClick={()=>openOutline(true)} aria-haspopup="dialog">
       <ListTree size={16}/>
       <span>全书总目录</span>
@@ -223,7 +236,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
 
   <div className={`workspace-shell${canDock&&dockOpen?' has-dock':''}`}>
    <main>
-    {foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>modCard.labMode?renderLabSlot(modCard,setLabSnapshot):null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>:active&&getKnowledgeByLesson(active)?(()=>{const card=getKnowledgeByLesson(active)!;const old=list.find(l=>l.id===active);const hasLabBlock=card.sections?.some(s=>s.kind==='lab');return <article className="leaf"><small>{(card.levels??['L1','L2','L3']).join(' / ')}　·　{card.chapter}</small><h1><Text text={card.title}/></h1><p><Text text={card.intuition}/></p>{card.labMode&&!hasLabBlock&&renderLabSlot(card,setLabSnapshot)}{card.sections?.length?<LessonArticle card={card} renderLab={()=>renderLabSlot(card,setLabSnapshot)}/>:null}{card.examItems?.length?<ExamPractice items={card.examItems}/>:null}{old&&<a className="jump" href={old.url}>打开互动图像旧版页 →</a>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>})():<>
+    {bankOpen?<Suspense fallback={<p style={{padding:'24px'}}>正在加载题库系统…</p>}><QuestionBankViewLazy subject={subject} onSubjectChange={changeSubject} onJumpLesson={id=>{setBankOpen(false);jump(id)}} onBack={()=>setBankOpen(false)}/></Suspense>:foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>modCard.labMode?renderLabSlot(modCard,setLabSnapshot):null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>:active&&getKnowledgeByLesson(active)?(()=>{const card=getKnowledgeByLesson(active)!;const old=list.find(l=>l.id===active);const hasLabBlock=card.sections?.some(s=>s.kind==='lab');return <article className="leaf"><small>{(card.levels??['L1','L2','L3']).join(' / ')}　·　{card.chapter}</small><h1><Text text={card.title}/></h1><p><Text text={card.intuition}/></p>{card.labMode&&!hasLabBlock&&renderLabSlot(card,setLabSnapshot)}{card.sections?.length?<LessonArticle card={card} renderLab={()=>renderLabSlot(card,setLabSnapshot)}/>:null}{card.examItems?.length?<ExamPractice items={card.examItems}/>:null}{old&&<a className="jump" href={old.url}>打开互动图像旧版页 →</a>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>})():<>
     <HomeDashboard
      subject={subject}
      onSubjectChange={changeSubject}
@@ -249,12 +262,12 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
      <details className="hd-meta-details"><summary>高中多学科知识体系路线（数学、物理、化学、生物已全部开放）</summary><div className="hd-subject-roadmap">{Object.values(SUBJECTS).map(s=><div key={s.id} className={`hd-roadmap-item${s.enabled?' is-enabled':''}`}><strong>{s.name}</strong> · {s.statusText}<br/><small>{s.description}</small></div>)}</div></details>
      <details className="hd-meta-details"><summary>模型来源与开源许可</summary><p>正弦定理、椭圆、割线和二面角取自 qzp001 的不变量动态模型实验室（gitcode.com/qzp001/gaoshu，8acf7a1，代码 Apache 2.0，文档 CC BY 4.0，creativecommons.org/licenses/by/4.0/）。正弦曲线来自一知未来 math-viz-demos（2c3a88d）。已调整手机排版、导航、说明和拖动轨迹。立体几何样章用 Three.js 投影。教学文字与教材例图对应，非教材原文。</p><pre>{apache+'\n'+mit+'\n'+three}</pre></details>
     </div></>}
-    {active&&path&&submenu>=0&&<div className="routebox routed"><small>{path[0]} · 第 {submenu+1} / {path[2].length} 节</small>
+    {active&&!bankOpen&&path&&submenu>=0&&<div className="routebox routed"><small>{path[0]} · 第 {submenu+1} / {path[2].length} 节</small>
     {path[2][submenu+1]?<button className="jump" onClick={()=>link(path[2][submenu+1])}>本组下一节 · {mods[path[2][submenu+1]]?.[0]||title(path[2][submenu+1])} →</button>:<button className="jump" onClick={()=>choose(at)}>回到本组目录</button>}</div>}
    </main>
 
-   {!foundations[active]&&(canDock?(dockOpen?<CompanionPanel context={companionContext} onJumpLesson={link} docked onCloseDock={()=>setDockOpen(false)}/>:null):<CompanionPanel context={companionContext} onJumpLesson={link}/>)}
+   {!bankOpen&&!foundations[active]&&(canDock?(dockOpen?<CompanionPanel context={companionContext} onJumpLesson={link} docked onCloseDock={()=>setDockOpen(false)}/>:null):<CompanionPanel context={companionContext} onJumpLesson={link}/>)}
   </div>
-  <OutlineDrawer open={outline} subject={subject} onSubjectChange={changeSubject} onClose={()=>openOutline(false)} onJump={jump}/>
+  <OutlineDrawer open={outline} subject={subject} onSubjectChange={changeSubject} onClose={()=>openOutline(false)} onJump={id=>{setBankOpen(false);jump(id)}}/>
  </div>
 }

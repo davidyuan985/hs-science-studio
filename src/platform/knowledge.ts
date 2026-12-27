@@ -86,6 +86,10 @@ export function listKnowledgeBySubject(subject: SubjectId): KnowledgeCard[] {
   return knowledgeCards.filter(card => card.subject === subject)
 }
 
+export function hasKnowledgeCard(lessonId: string): boolean {
+  return byLesson.has(lessonId)
+}
+
 export function isConicLesson(lessonId: string): boolean {
   return byLesson.has(lessonId)
 }

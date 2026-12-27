@@ -37,7 +37,7 @@ export default defineConfig(({ mode }) => {
       manifest: {
         id: pagesBase, name: fullName, short_name: BRAND.shortName,
         lang: 'zh-CN', start_url: pagesBase, scope: pagesBase,
-        theme_color: '#f7f8f4', background_color: '#f7f8f4', display: 'standalone',
+        theme_color: '#f3f8f4', background_color: '#f3f8f4', display: 'standalone',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
@@ -46,8 +46,8 @@ export default defineConfig(({ mode }) => {
       workbox: {
         cacheId: 'shijie-math',
         importScripts: ['./cache-cleanup.js'],
-        // 插件会单独加入 manifest。图标和其余静态资源统一从构建目录预缓存。
-        globPatterns: ['**/*.{html,js,css,woff,woff2,ttf,png,webp,svg,txt}'],
+        // 插件会单独加入 manifest。字体仅预缓存 woff2 以缩小离线包体积。
+        globPatterns: ['**/*.{html,js,css,woff2,png,webp,svg,txt}'],
         maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
         cleanupOutdatedCaches: false,
         clientsClaim: true,

@@ -1,0 +1,863 @@
+/* ═══════════════════════════════════════════════════════════════
+   统一分层题库系统（QuestionBankView）
+   · 100% 消费 src/styles/tokens.css 语义令牌，兼容浅绿 / 暖炭双主题
+   · 零硬编码 #fff / #000 背景或前景色
+   ═══════════════════════════════════════════════════════════════ */
+
+.qb {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 20px 18px 48px;
+  display: grid;
+  gap: 14px;
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.qb *,
+.qb *::before,
+.qb *::after {
+  box-sizing: border-box;
+}
+
+.qb button,
+.qb select,
+.qb input {
+  font-family: var(--font-sans);
+}
+
+.qb button {
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.qb button:focus-visible,
+.qb select:focus-visible,
+.qb input:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.qb button:disabled {
+  cursor: not-allowed;
+  opacity: 0.56;
+}
+
+/* ── 顶部标题栏 ── */
+.qb-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.qb-head-main {
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.qb-title {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 4.5vw, 28px);
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.qb-subtitle {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.qb-back {
+  flex: none;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-card);
+  color: var(--ink-dim);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.qb-back:hover {
+  background: var(--bg-subtle);
+  border-color: var(--accent-bd);
+  color: var(--ink);
+}
+
+/* ── 学科切换栏 ── */
+.qb-subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qb-subject-tab {
+  flex: none;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  color: var(--ink-dim);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.qb-subject-tab:hover {
+  background: var(--bg-subtle);
+  border-color: var(--accent-bd);
+  color: var(--ink);
+}
+
+.qb-subject-tab[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ── 难度分层面板与掌握进度条 ── */
+.qb-tier-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 12px;
+}
+
+.qb-tiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qb-tier-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--bg-paper);
+  color: var(--ink-dim);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.qb-tier-tab span {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  color: var(--ink-soft);
+}
+
+.qb-tier-tab:hover {
+  background: var(--bg-hover);
+  color: var(--ink);
+}
+
+.qb-tier-tab[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.qb-tier-tab[aria-pressed="true"] span {
+  background: var(--bg-overlay);
+  color: var(--on-accent);
+}
+
+.qb-tier-l1[aria-pressed="false"] {
+  border-color: var(--lv1-bd);
+}
+
+.qb-tier-l2[aria-pressed="false"] {
+  border-color: var(--lv2-bd);
+}
+
+.qb-tier-l3[aria-pressed="false"] {
+  border-color: var(--lv3-bd);
+}
+
+.qb-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.qb-progress-label {
+  flex: none;
+  font-size: 13px;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.qb-progress-track {
+  flex: 1 1 160px;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--progress-track);
+  overflow: hidden;
+  min-width: 100px;
+}
+
+.qb-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--progress-bar);
+  transition: width 0.25s ease;
+}
+
+.qb-progress-pct {
+  flex: none;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 36px;
+  text-align: right;
+}
+
+/* ── 快捷组卷栏 ── */
+.qb-quiz-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 11px 14px;
+}
+
+.qb-quiz-label {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-dim);
+}
+
+.qb-quiz-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+
+.qb-quiz-btn {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--accent-bd);
+  background: var(--bg-card);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.qb-quiz-btn:hover {
+  background: var(--accent-soft);
+}
+
+.qb-quiz-btn.is-active,
+.qb-quiz-btn[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+/* ── 筛选栏 ── */
+.qb-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  align-items: end;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.qb-field {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.qb-field span {
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--ink-soft);
+}
+
+.qb-field select,
+.qb-field input {
+  width: 100%;
+  min-height: 38px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-size: 13.5px;
+}
+
+.qb-field input::placeholder {
+  color: var(--ink-muted);
+}
+
+.qb-field-search {
+  grid-column: span 2;
+}
+
+.qb-clear-filters {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--bg-subtle);
+  color: var(--ink-dim);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.qb-clear-filters:hover {
+  background: var(--bg-hover);
+  color: var(--ink);
+}
+
+/* ── 组卷横幅与统计行 ── */
+.qb-quiz-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 15px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-bd);
+}
+
+.qb-quiz-banner-text {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.qb-quiz-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qb-result-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  padding: 0 2px;
+}
+
+/* ── 加载 / 空状态 / 错误 ── */
+.qb-state {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 28px 18px;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+
+.qb-state p {
+  margin: 0;
+}
+
+.qb-state-error {
+  background: var(--bad-soft);
+  border-color: var(--bad-bd);
+  color: var(--ink);
+}
+
+/* ── 题目卡片列表 ── */
+.qb-list {
+  display: grid;
+  gap: 14px;
+}
+
+.qb-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.qb-card-ok {
+  background: var(--ok-soft);
+  border-color: var(--ok-bd);
+}
+
+.qb-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.qb-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-right: 2px;
+}
+
+.qb-src,
+.qb-origin,
+.qb-lvl,
+.qb-status {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+}
+
+.qb-src-gaokao { background: var(--lv1-bg); color: var(--lv1-fg); border-color: var(--lv1-bd); }
+.qb-src-mock { background: var(--lv2-bg); color: var(--lv2-fg); border-color: var(--lv2-bd); }
+.qb-src-adapted { background: var(--gold-soft); color: var(--warn); border-color: var(--gold-bd); }
+
+.qb-origin-lesson { background: var(--tag-lab-bg); color: var(--tag-lab-fg); border-color: var(--tag-lab-bd); }
+.qb-origin-bank { background: var(--tag-exam-bg); color: var(--tag-exam-fg); border-color: var(--tag-exam-bd); }
+
+.qb-lvl { border-radius: 7px; padding: 1px 7px; font-size: 11px; font-style: normal; }
+.qb-lvl-l1 { background: var(--lv1-bg); color: var(--lv1-fg); border-color: var(--lv1-bd); }
+.qb-lvl-l2 { background: var(--lv2-bg); color: var(--lv2-fg); border-color: var(--lv2-bd); }
+.qb-lvl-l3 { background: var(--lv3-bg); color: var(--lv3-fg); border-color: var(--lv3-bd); }
+
+.qb-status-unseen { background: var(--bg-subtle); color: var(--ink-soft); border-color: var(--line); }
+.qb-status-review { background: var(--gold-soft); color: var(--warn); border-color: var(--gold-bd); }
+.qb-status-mastered { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-bd); }
+
+.qb-meta {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.qb-prompt {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.qb-hint {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-bd);
+  border-radius: var(--radius-md);
+  padding: 9px 12px;
+  overflow-wrap: anywhere;
+}
+
+.qb-hint b {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  margin-right: 7px;
+  border-radius: 7px;
+  background: var(--gold-bd);
+  color: var(--ink);
+}
+
+/* ── 选项按钮 ── */
+.qb-options {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.qb-opt {
+  display: flex;
+  width: 100%;
+  min-height: 46px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 9px;
+  padding: 10px 13px;
+  border-radius: var(--radius-md);
+  text-align: left;
+  border: 1.5px solid var(--line);
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-size: 14.5px;
+  line-height: 1.62;
+  overflow-wrap: anywhere;
+}
+
+.qb-opt:not(:disabled):hover {
+  background: var(--bg-subtle);
+  border-color: var(--accent-bd);
+}
+
+.qb-opt[aria-pressed="true"],
+.qb-opt.qb-opt-selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.qb-mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  margin-top: 2px;
+  border-radius: 6px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--bg-card);
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 700;
+  color: transparent;
+  line-height: 1;
+}
+
+.qb-mark-single {
+  border-radius: 50%;
+}
+
+.qb-opt[aria-pressed="true"] .qb-mark {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+
+.qb-opt-label {
+  flex: none;
+  font-weight: 700;
+  color: var(--ink-dim);
+}
+
+.qb-opt-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.qb-opt.qb-opt-correct,
+.qb-opt.qb-opt-correct[aria-pressed="true"] {
+  background: var(--ok-soft);
+  border-color: var(--ok);
+}
+
+.qb-opt.qb-opt-correct .qb-mark,
+.qb-opt.qb-opt-correct[aria-pressed="true"] .qb-mark {
+  background: var(--ok);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+
+.qb-opt.qb-opt-wrong,
+.qb-opt.qb-opt-wrong[aria-pressed="true"] {
+  background: var(--bad-soft);
+  border-color: var(--bad);
+}
+
+.qb-opt.qb-opt-wrong .qb-mark,
+.qb-opt.qb-opt-wrong[aria-pressed="true"] .qb-mark {
+  background: var(--bad);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+
+/* ── 操作按钮与微课/实验室跳转胶囊 ── */
+.qb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.qb-btn-primary,
+.qb-btn-subtle,
+.qb-btn-ghost {
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  font-size: 13.5px;
+  font-weight: 650;
+}
+
+.qb-btn-primary {
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: var(--on-accent);
+}
+
+.qb-btn-primary:not(:disabled):hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+}
+
+.qb-btn-subtle {
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  color: var(--accent);
+}
+
+.qb-btn-subtle:not(:disabled):hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-bd);
+}
+
+.qb-btn-ghost {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.qb-btn-ghost:not(:disabled):hover {
+  background: var(--bg-subtle);
+  color: var(--ink);
+}
+
+.qb-pill-lesson,
+.qb-pill-lab {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12.5px;
+  font-weight: 650;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.qb-pill-lesson {
+  background: var(--tag-info-bg);
+  border: 1px solid var(--tag-info-bd);
+  color: var(--tag-info-fg);
+}
+
+.qb-pill-lesson:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-bd);
+  color: var(--accent);
+}
+
+.qb-pill-lab {
+  background: var(--tag-lab-bg);
+  border: 1px solid var(--tag-lab-bd);
+  color: var(--tag-lab-fg);
+}
+
+.qb-pill-lab:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-bd);
+  color: var(--accent);
+}
+
+/* ── 判分反馈与解析区 ── */
+.qb-feedback {
+  margin: 0;
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.qb-feedback.qb-ok {
+  background: var(--ok-soft);
+  border: 1px solid var(--ok-bd);
+  color: var(--ink);
+}
+
+.qb-feedback.qb-no {
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-bd);
+  color: var(--ink);
+}
+
+.qb-sol {
+  margin-top: 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  background: var(--bg-subtle);
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.qb-sol[hidden] {
+  display: none;
+}
+
+.qb-sol-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.qb-steps {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  counter-reset: qb;
+}
+
+.qb-steps li {
+  counter-increment: qb;
+  position: relative;
+  padding-left: 30px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.qb-steps li::before {
+  content: counter(qb);
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qb-answer {
+  margin: 0;
+  background: var(--ok-soft);
+  border: 1px solid var(--ok-bd);
+  border-radius: var(--radius-md);
+  padding: 9px 11px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.qb-conclusion {
+  margin: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 9px 12px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink-dim);
+  overflow-wrap: anywhere;
+}
+
+.qb-answer b,
+.qb-conclusion b {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 1px 7px;
+  margin-right: 7px;
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* ── 分页栏 ── */
+.qb-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 8px 0 4px;
+}
+
+.qb-pager-info {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+/* ── 移动端适配（含 390px 窄屏） ── */
+@media (max-width: 640px) {
+  .qb-field-search {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 430px) {
+  .qb {
+    padding: 14px 12px 36px;
+    gap: 12px;
+  }
+
+  .qb-tier-panel,
+  .qb-filters,
+  .qb-card {
+    padding: 12px;
+    border-radius: var(--radius-md);
+  }
+
+  .qb-sol {
+    padding: 10px 11px;
+  }
+
+  .qb-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .qb-prompt {
+    font-size: 14.5px;
+  }
+}

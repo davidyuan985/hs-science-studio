@@ -1,28 +1,29 @@
 {
   "source": "OpenLMLab/GAOKAO-Bench",
   "sinceYear": 2020,
-  "generatedAt": "2026-12-27T00:00:59.130Z",
-  "total": 145,
+  "generatedAt": "2026-12-27T12:52:54.995398Z",
+  "total": 161,
   "byTopic": {
-    "sets-logic": 15,
-    "vector-complex": 8,
-    "functions": 39,
-    "conics": 22,
-    "trig": 18,
-    "prob-stat": 9,
-    "sequence": 8,
-    "solid-geo": 8,
+    "sets-logic": 16,
+    "vector-complex": 10,
+    "functions": 41,
+    "conics": 24,
+    "trig": 20,
+    "prob-stat": 10,
+    "sequence": 10,
+    "solid-geo": 10,
     "basics": 4,
-    "derivative": 8,
+    "derivative": 10,
     "topics": 6
   },
   "byYear": {
     "2020": 55,
     "2021": 34,
     "2022": 29,
-    "2024": 6,
-    "2025": 3,
-    "2026": 18
+    "2023": 6,
+    "2024": 10,
+    "2025": 7,
+    "2026": 20
   },
   "items": [
     {
@@ -1399,7 +1400,7 @@
         "又因为 $\\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}, a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}}}<a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}$ ，",
         "故 $b_{2}<b_{4}, b_{3}>b_{4}$;",
         "以此类推, 可得 $b_{1}>b_{3}>b_{5}>b_{7}>\\cdots, b_{7}>b_{8}$, 故 $\\mathrm{A}$ 错误;",
-        "$b_{1}>b_{7}>b_{8}$, 故 B 错误; $$\\begin{aligned} & \\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\cdots \\frac{1}{a_{6}}}} \\text {, 得 } b_{2}<b_{6} \\text {, 故 C 错误; } \\\\ & a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}>a_{1}+\\frac{1}{a_{2}+\\cdots \\frac{1}{a_{6}+\\frac{1}{a_{7}}}} \\text {, 得 } b_{4}<b_{7} \\text {, 故 D 正确. } \\end{aligned}$$",
+        "$b_{1}>b_{7}>b_{8}$, 故 B 错误; $\\begin{aligned} & \\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\cdots \\frac{1}{a_{6}}}} \\text {, 得 } b_{2}<b_{6} \\text {, 故 C 错误; } \\\\ & a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}>a_{1}+\\frac{1}{a_{2}+\\cdots \\frac{1}{a_{6}+\\frac{1}{a_{7}}}} \\text {, 得 } b_{4}<b_{7} \\text {, 故 D 正确. } \\end{aligned}$",
         "故选: D."
       ],
       "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
@@ -1561,7 +1562,7 @@
         "所以 $y=g(x)$ 的图像关于点 $(3,6)$ 中心对称, 因为函数 $g(x)$ 的定义域为 $\\mathbf{R}$,",
         "所以 $g(3)=6$",
         "因为 $f(x)+g(x+2)=5$, 所以 $f(1)=5-g(3)=-1$.",
-        "所以 $$\\sum_{k=1}^{22} f(k)=f(1)+f(2)+[f(3)+f(5)+\\ldots+f(21)]+[f(4)+f(6)+\\ldots+f(22)]=-1-3-10-10=-24$$",
+        "所以 $\\sum_{k=1}^{22} f(k)=f(1)+f(2)+[f(3)+f(5)+\\ldots+f(21)]+[f(4)+f(6)+\\ldots+f(22)]=-1-3-10-10=-24$",
         "故选: D"
       ],
       "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
@@ -3013,7 +3014,7 @@
       ],
       "steps": [
         "【详解】对于 $\\mathrm{A}$ 选项, 甲同学周课外体育运动时长的样本中位数为 $\\frac{7.3+7.5}{2}=7.4, \\mathrm{~A}$ 选项 结论正确.",
-        "对于 $\\mathrm{B}$ 选项, 乙同学课外体育运动时长的样本平均数为: $$\\frac{6.3+7.4+7.6+8.1+8.2+8.2+8.5+8.6+8.6+8.6+8.6+9.0+9.2+9.3+9.8+10.1}{16}=8.50625>8$$",
+        "对于 $\\mathrm{B}$ 选项, 乙同学课外体育运动时长的样本平均数为: $\\frac{6.3+7.4+7.6+8.1+8.2+8.2+8.5+8.6+8.6+8.6+8.6+9.0+9.2+9.3+9.8+10.1}{16}=8.50625>8$",
         "$\\mathrm{B}$ 选项结论正确.",
         "对于 $\\mathrm{C}$ 选项，甲同学周课外体育运动时长大于 8 的概率的估计值 $\\frac{6}{16}=0.375<0.4$, $\\mathrm{C}$ 选项结论错误.",
         "对于 $\\mathrm{D}$ 选项, 乙同学周课外体育运动时长大于 8 的概率的估计值 $\\frac{13}{16}=0.8125>0.6$,",
@@ -3277,7 +3278,7 @@
         "$\\frac{x^{2}}{18}+\\frac{y^{2}}{16}=1$",
         "$\\frac{x^{2}}{9}+\\frac{y^{2}}{8}=1$",
         "$\\frac{x^{2}}{3}+\\frac{y^{2}}{2}=1$",
-        "$$ \\frac{x^{2}}{2}+y^{2}=1 $$"
+        "$\\frac{x^{2}}{2}+y^{2}=1$"
       ],
       "answer": [
         1
@@ -4002,6 +4003,475 @@
         "因此最小截面圆面积为 $S=\\pi r^2=\\frac{\\pi}{2}$。"
       ],
       "conclusion": "正确答案为 A（$\\frac{\\pi}{2}$）。"
+    },
+    {
+      "id": "gk-math-p10-1",
+      "year": 2023,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "sets-logic",
+      "label": "2023 新课标Ⅰ卷改编",
+      "level": "L1",
+      "prompt": "已知集合 $A = \\{x \\in \\mathbb{R} \\mid x^2 - 4x + 3 \\le 0\\}$，$B = \\{x \\in \\mathbb{R} \\mid \\log_2(x - 1) < 1\\}$，下列说法正确的是（多选）",
+      "options": [
+        "$A \\cap B = (1, 3)$",
+        "$A \\cup B = (1, 3]$",
+        "“$x \\in B$”是“$x \\in A$”的充分不必要条件",
+        "命题“$\\forall x \\in B,\\; x^2 - 4x + 3 < 0$”的否定是“$\\exists x \\in B,\\; x^2 - 4x + 3 > 0$”"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "解不等式 $x^2 - 4x + 3 \\le 0$，即 $(x - 1)(x - 3) \\le 0$，得 $A = [1, 3]$。",
+        "解对数不等式 $\\log_2(x - 1) < 1 = \\log_2 2$，同时注意真数 $x - 1 > 0$，得 $0 < x - 1 < 2$，即 $B = (1, 3)$。",
+        "计算集合运算：$A \\cap B = (1, 3)$，故 A 正确；$A \\cup B = [1, 3]$，端点 $1 \\in A$ 不可遗漏，故 B 错误。",
+        "因为 $B = (1, 3) \\subsetneq [1, 3] = A$，所以“$x \\in B$”能推出“$x \\in A$”，但反之不成立，故 C 正确。",
+        "全称量词命题的否定需改变量词并否定结论，“$< 0$”的否定应为“$\\ge 0$”而非“$> 0$”，故 D 错误。"
+      ],
+      "conclusion": "正确选项为 A、C。"
+    },
+    {
+      "id": "gk-math-p10-2",
+      "year": 2023,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "vector-complex",
+      "label": "2023 新课标Ⅱ卷改编",
+      "level": "L1",
+      "prompt": "已知复数 $z$ 满足 $z(1 + \\mathrm{i}) = 2 - 4\\mathrm{i}$（其中 $\\mathrm{i}$ 为虚数单位），下列说法正确的是（多选）",
+      "options": [
+        "$z$ 的虚部为 $-3$",
+        "$\\overline{z}$ 在复平面内对应的点位于第二象限",
+        "$|z| = \\sqrt{10}$",
+        "$z$ 是方程 $x^2 - 2x + 10 = 0$ 的一个根"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        "由 $z(1 + \\mathrm{i}) = 2 - 4\\mathrm{i}$，分子分母同乘 $1 - \\mathrm{i}$ 得 $z = \\dfrac{(2 - 4\\mathrm{i})(1 - \\mathrm{i})}{1^2 + 1^2} = \\dfrac{2 - 6\\mathrm{i} + 4\\mathrm{i}^2}{2} = \\dfrac{-2 - 6\\mathrm{i}}{2} = -1 - 3\\mathrm{i}$。",
+        "A 正确：$z = -1 - 3\\mathrm{i}$ 的虚部是实数 $-3$（不含 $\\mathrm{i}$）。",
+        "B 正确：共轭复数 $\\overline{z} = -1 + 3\\mathrm{i}$，在复平面内对应的点为 $(-1, 3)$，横坐标为负、纵坐标为正，位于第二象限。",
+        "C 正确：$|z| = \\sqrt{(-1)^2 + (-3)^2} = \\sqrt{10}$。",
+        "D 错误：方程 $x^2 - 2x + 10 = 0$ 的根为 $x = 1 \\pm 3\\mathrm{i}$，而 $z = -1 - 3\\mathrm{i}$ 是 $x^2 + 2x + 10 = 0$ 的根。"
+      ],
+      "conclusion": "正确选项为 A、B、C。"
+    },
+    {
+      "id": "gk-math-p10-3",
+      "year": 2023,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "functions",
+      "label": "2023 新课标Ⅰ卷改编",
+      "level": "L2",
+      "prompt": "已知定义在 $\\mathbb{R}$ 上的函数 $f(x)$ 满足：对任意 $x \\in \\mathbb{R}$，均有 $f(x + 2) = -f(x)$，且 $f(x + 1)$ 为偶函数。当 $x \\in [0, 1]$ 时，$f(x) = 2^x - 1$，下列说法正确的是（多选）",
+      "options": [
+        "$f(x)$ 在区间 $[1, 3]$ 上单调递增",
+        "$f(x)$ 的一个周期为 $4$",
+        "$f(x)$ 是奇函数",
+        "$f\\left(\\dfrac{11}{2}\\right) = \\sqrt{2} - 1$"
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "steps": [
+        "由 $f(x + 2) = -f(x)$ 可得 $f(x + 4) = -f(x + 2) = f(x)$，故 $4$ 是 $f(x)$ 的一个周期，B 正确。",
+        "因为 $f(x + 1)$ 为偶函数，所以 $f(1 - x) = f(1 + x)$。结合 $f(1 + x) = -f(x - 1) = -f(-(1 - x))$，令 $u = 1 - x$，得 $f(u) = -f(-u)$，故 $f(x)$ 是奇函数，C 正确。",
+        "利用对称性与周期性求解析式：当 $x \\in [1, 2]$ 时，$2 - x \\in [0, 1]$，故 $f(x) = f(2 - x) = 2^{2-x} - 1$，单调递减；当 $x \\in [2, 3]$ 时，$x - 2 \\in [0, 1]$，故 $f(x) = -f(x - 2) = 1 - 2^{x-2}$，也单调递减。因 $f(2) = 0$，两段连续衔接，所以 $f(x)$ 在 $[1, 3]$ 上单调递减，A 错误。",
+        "利用周期性 $T = 4$ 与对称轴 $x = 1$：$f\\left(\\dfrac{11}{2}\\right) = f\\left(\\dfrac{11}{2} - 4\\right) = f\\left(\\dfrac{3}{2}\\right) = f\\left(2 - \\dfrac{3}{2}\\right) = f\\left(\\dfrac{1}{2}\\right) = 2^{1/2} - 1 = \\sqrt{2} - 1$，D 正确。"
+      ],
+      "conclusion": "正确选项为 B、C、D。"
+    },
+    {
+      "id": "gk-math-p10-4",
+      "year": 2023,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "trig",
+      "label": "2023 新课标Ⅱ卷改编",
+      "level": "L2",
+      "prompt": "已知函数 $f(x) = 2\\sin\\left(2x + \\dfrac{\\pi}{6}\\right)$，下列说法正确的是（多选）",
+      "options": [
+        "$f(x)$ 在区间 $\\left[-\\dfrac{\\pi}{4}, \\dfrac{\\pi}{4}\\right]$ 上单调递增",
+        "直线 $x = \\dfrac{\\pi}{6}$ 是曲线 $y = f(x)$ 的一条对称轴",
+        "将函数 $y = 2\\sin 2x$ 的图象向左平移 $\\dfrac{\\pi}{6}$ 个单位长度可得到曲线 $y = f(x)$",
+        "点 $\\left(\\dfrac{5\\pi}{12}, 0\\right)$ 是曲线 $y = f(x)$ 的一个对称中心"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "steps": [
+        "A 错误：当 $x \\in \\left[-\\dfrac{\\pi}{4}, \\dfrac{\\pi}{4}\\right]$ 时，相位 $2x + \\dfrac{\\pi}{6} \\in \\left[-\\dfrac{\\pi}{3}, \\dfrac{2\\pi}{3}\\right]$，该区间包含 $\\dfrac{\\pi}{2}$，故 $f(x)$ 先增后减，不单调。",
+        "B 正确：当 $x = \\dfrac{\\pi}{6}$ 时，$2x + \\dfrac{\\pi}{6} = \\dfrac{\\pi}{2}$，$f\\left(\\dfrac{\\pi}{6}\\right) = 2$ 为最大值，故直线 $x = \\dfrac{\\pi}{6}$ 是对称轴。",
+        "C 错误：将 $y = 2\\sin 2x$ 向左平移 $\\dfrac{\\pi}{6}$ 个单位得到 $y = 2\\sin\\left[2\\left(x + \\dfrac{\\pi}{6}\\right)\\right] = 2\\sin\\left(2x + \\dfrac{\\pi}{3}\\right) \\ne f(x)$，正确平移量应为向左平移 $\\dfrac{\\pi}{12}$ 个单位。",
+        "D 正确：当 $x = \\dfrac{5\\pi}{12}$ 时，$2x + \\dfrac{\\pi}{6} = \\pi$，$f\\left(\\dfrac{5\\pi}{12}\\right) = 0$，故点 $\\left(\\dfrac{5\\pi}{12}, 0\\right)$ 是对称中心。"
+      ],
+      "conclusion": "正确选项为 B、D。"
+    },
+    {
+      "id": "gk-math-p10-5",
+      "year": 2023,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "sequence",
+      "label": "2023 新课标Ⅰ卷改编",
+      "level": "L2",
+      "prompt": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $S_5 = 35$，$a_6 = 1$，下列说法正确的是（多选）",
+      "options": [
+        "数列 $\\{a_n\\}$ 的公差 $d = -2$",
+        "当且仅当 $n = 6$ 时，$S_n$ 取得最大值 $36$",
+        "使得 $S_n > 0$ 的正整数 $n$ 的最大值为 $12$",
+        "数列 $\\left\\{\\dfrac{S_n}{n}\\right\\}$ 是公差为 $-1$ 的等差数列"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "steps": [
+        "由等差数列性质，$S_5 = 5a_3 = 35$，得 $a_3 = 7$。又 $a_6 = 1$，故公差 $d = \\dfrac{a_6 - a_3}{6 - 3} = \\dfrac{1 - 7}{3} = -2$，A 正确。",
+        "由此得 $a_1 = a_3 - 2d = 11$，通项 $a_n = 13 - 2n$，前 $n$ 项和 $S_n = n(12 - n) = -(n - 6)^2 + 36$。",
+        "B 正确：由于 $S_n = -(n - 6)^2 + 36$，当且仅当 $n = 6$ 时 $S_n$ 取得最大值 $36$。",
+        "C 错误：由 $S_n = n(12 - n) > 0$（$n \\in \\mathbb{N}^*$）得 $1 \\le n \\le 11$；当 $n = 12$ 时 $S_{12} = 0$，故最大值为 $11$。",
+        "D 正确：$\\dfrac{S_n}{n} = 12 - n$，满足 $\\dfrac{S_{n+1}}{n+1} - \\dfrac{S_n}{n} = -1$，故是公差为 $-1$ 的等差数列。"
+      ],
+      "conclusion": "正确选项为 A、B、D。"
+    },
+    {
+      "id": "gk-math-p10-6",
+      "year": 2023,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "conics",
+      "label": "2023 新课标Ⅱ卷改编",
+      "level": "L2",
+      "prompt": "已知双曲线 $C: \\dfrac{x^2}{4} - \\dfrac{y^2}{5} = 1$ 的左、右焦点分别为 $F_1, F_2$，点 $P$ 是双曲线 $C$ 右支上一点，下列说法正确的是（多选）",
+      "options": [
+        "双曲线 $C$ 的离心率为 $\\dfrac{3}{2}$",
+        "焦点 $F_2$ 到双曲线 $C$ 的渐近线的距离为 $2$",
+        "$|PF_1|$ 的最小值为 $5$",
+        "若 $\\angle F_1PF_2 = 90^\\circ$，则 $\\triangle PF_1F_2$ 的面积为 $5$"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "steps": [
+        "由方程得 $a^2 = 4$，$b^2 = 5$，故 $a = 2$，$b = \\sqrt{5}$，$c = \\sqrt{a^2 + b^2} = 3$。",
+        "A 正确：离心率 $e = \\dfrac{c}{a} = \\dfrac{3}{2}$。",
+        "B 错误：渐近线方程为 $\\sqrt{5}x \\pm 2y = 0$，焦点 $F_2(3, 0)$ 到渐近线的距离为 $\\dfrac{|3\\sqrt{5}|}{\\sqrt{5 + 4}} = \\sqrt{5} = b$，并非 $2$。",
+        "C 正确：点 $P$ 在右支上，故 $|PF_1| - |PF_2| = 2a = 4$。又 $|PF_2| \\ge c - a = 1$（当 $P$ 为右顶点 $(2, 0)$ 时取等号），所以 $|PF_1| = |PF_2| + 4 \\ge 5$。",
+        "D 正确：当 $\\angle F_1PF_2 = 90^\\circ$ 时，$|PF_1|^2 + |PF_2|^2 = |F_1F_2|^2 = (2c)^2 = 36$。由 $(|PF_1| - |PF_2|)^2 = 16$ 相减得 $2|PF_1||PF_2| = 20$，故 $S_{\\triangle PF_1F_2} = \\dfrac{1}{2}|PF_1||PF_2| = 5$。"
+      ],
+      "conclusion": "正确选项为 A、C、D。"
+    },
+    {
+      "id": "gk-math-p10-7",
+      "year": 2024,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "solid-geo",
+      "label": "2024 新课标Ⅰ卷改编",
+      "level": "L2",
+      "prompt": "在棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$E, F$ 分别为棱 $BB_1, CC_1$ 的中点，下列说法正确的是（多选）",
+      "options": [
+        "$EF \\parallel$ 平面 $ADD_1A_1$",
+        "三棱锥 $A\\text{-}D_1EF$ 的体积为 $\\dfrac{4}{3}$",
+        "直线 $A_1C$ 与直线 $EF$ 所成的角为 $45^\\circ$",
+        "平面 $A_1D_1FE$ 与平面 $ABCD$ 所成锐二面角的余弦值为 $\\dfrac{2\\sqrt{5}}{5}$"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "steps": [
+        "以 $A$ 为原点，$AB, AD, AA_1$ 所在直线分别为 $x, y, z$ 轴建立空间直角坐标系，则 $A(0,0,0)$，$A_1(0,0,2)$，$C(2,2,0)$，$D_1(0,2,2)$，$E(2,0,1)$，$F(2,2,1)$。",
+        "A 正确：$\\overrightarrow{EF} = (0, 2, 0) = \\overrightarrow{AD}$，即 $EF \\parallel AD$，又 $AD \\subset$ 平面 $ADD_1A_1$，$EF \\not\\subset$ 平面 $ADD_1A_1$，故 $EF \\parallel$ 平面 $ADD_1A_1$。",
+        "B 正确：$\\overrightarrow{AD_1} = (0, 2, 2)$，$\\overrightarrow{AE} = (2, 0, 1)$，$\\overrightarrow{AF} = (2, 2, 1)$，三棱锥体积 $V_{A\\text{-}D_1EF} = \\dfrac{1}{6}\\left|\\det\\begin{pmatrix}0 & 2 & 2\\\\2 & 0 & 1\\\\2 & 2 & 1\\end{pmatrix}\\right| = \\dfrac{1}{6}|-2(2-2) + 2(4-0)| = \\dfrac{4}{3}$。",
+        "C 错误：$\\overrightarrow{A_1C} = (2, 2, -2)$，$\\overrightarrow{EF} = (0, 2, 0)$，设所成角为 $\\theta$，则 $\\cos\\theta = \\dfrac{|\\overrightarrow{A_1C}\\cdot\\overrightarrow{EF}|}{|\\overrightarrow{A_1C}||\\overrightarrow{EF}|} = \\dfrac{4}{2\\sqrt{3}\\times 2} = \\dfrac{\\sqrt{3}}{3} \\ne \\dfrac{\\sqrt{2}}{2}$，故 $\\theta \\ne 45^\\circ$。",
+        "D 正确：$\\overrightarrow{A_1D_1} = (0, 2, 0)$，$\\overrightarrow{A_1E} = (2, 0, -1)$，可求平面 $A_1D_1FE$ 的一个法向量为 $\\boldsymbol{n} = (1, 0, 2)$。平面 $ABCD$ 的法向量为 $\\boldsymbol{m} = (0, 0, 1)$，故锐二面角的余弦值为 $\\dfrac{|\\boldsymbol{n}\\cdot\\boldsymbol{m}|}{|\\boldsymbol{n}||\\boldsymbol{m}|} = \\dfrac{2}{\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$。"
+      ],
+      "conclusion": "正确选项为 A、B、D。"
+    },
+    {
+      "id": "gk-math-p10-8",
+      "year": 2024,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "prob-stat",
+      "label": "2024 新课标Ⅱ卷改编",
+      "level": "L2",
+      "prompt": "某次模拟考试的数学成绩 $X$ 近似服从正态分布 $N(100, \\sigma^2)$（$\\sigma > 0$），且 $P(X \\ge 115) = 0.2$；另设随机变量 $Y \\sim B(4, p)$，其中 $p = P(85 \\le X \\le 115)$。下列说法正确的是（多选）",
+      "options": [
+        "$p = 0.8$",
+        "$D(2Y - 1) = 1.92$",
+        "$P(85 < X < 100) = 0.3$",
+        "$E(2Y - 1) = 3.8$"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "steps": [
+        "由正态分布关于均值 $\\mu = 100$ 对称，得 $P(X \\le 85) = P(X \\ge 115) = 0.2$。",
+        "A 错误：$p = P(85 \\le X \\le 115) = 1 - P(X < 85) - P(X > 115) = 1 - 0.2 - 0.2 = 0.6$（不能漏减左侧尾部概率）。",
+        "C 正确：$P(85 < X < 100) = P(X < 100) - P(X \\le 85) = 0.5 - 0.2 = 0.3$（或由 $\\dfrac{p}{2} = 0.3$ 直接得出）。",
+        "由 $Y \\sim B(4, 0.6)$，得 $E(Y) = 4 \\times 0.6 = 2.4$，$D(Y) = 4 \\times 0.6 \\times 0.4 = 0.96$。",
+        "D 正确：$E(2Y - 1) = 2E(Y) - 1 = 2 \\times 2.4 - 1 = 3.8$。",
+        "B 错误：$D(2Y - 1) = 2^2 D(Y) = 4 \\times 0.96 = 3.84$，而非 $2 \\times 0.96 = 1.92$。"
+      ],
+      "conclusion": "正确选项为 C、D。"
+    },
+    {
+      "id": "gk-math-p10-9",
+      "year": 2024,
+      "region": "新课标Ⅰ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "derivative",
+      "label": "2024 新课标Ⅰ卷改编",
+      "level": "L3",
+      "prompt": "已知函数 $f(x) = \\mathrm{e}^x - a(x + 1)$（$a \\in \\mathbb{R}$），下列说法正确的是（多选）",
+      "options": [
+        "$f(x) \\ge 0$ 在 $\\mathbb{R}$ 上恒成立的充要条件是 $a = 1$",
+        "$f(x)$ 有且仅有两个零点的充要条件是 $a > 1$",
+        "当 $a > 1$ 时，设 $f(x)$ 的两个零点为 $x_1, x_2$（$x_1 < x_2$），则 $x_1 + x_2 < 2\\ln a$",
+        "当 $a > 1$ 时，设 $f(x)$ 的两个零点为 $x_1, x_2$（$x_1 < x_2$），则 $x_1 < -1$"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "steps": [
+        "求导得 $f'(x) = \\mathrm{e}^x - a$。若 $a < 0$，则 $f(x)$ 单调递增，且 $x \\to -\\infty$ 时 $f(x) \\to -\\infty$，$x \\to +\\infty$ 时 $f(x) \\to +\\infty$，仅有一个零点；若 $a = 0$，则 $f(x) = \\mathrm{e}^x > 0$ 恒成立，无零点。因此 $f(x) \\ge 0$ 恒成立包含 $a = 0$（事实上充要条件是 $0 \\le a \\le 1$），故 A 错误。",
+        "若 $a > 0$，则 $f(x)$ 在 $(-\\infty, \\ln a)$ 上单调递减，在 $(\\ln a, +\\infty)$ 上单调递增，最小值为 $f(\\ln a) = a - a(\\ln a + 1) = -a\\ln a$。当 $0 < a < 1$ 时最小值大于 $0$，无零点；当 $a = 1$ 时最小值为 $0$，仅有一个零点；当 $a > 1$ 时最小值小于 $0$，且 $x \\to \\pm\\infty$ 时均有 $f(x) \\to +\\infty$，故恰有两个零点 $x_1 < \\ln a < x_2$。综上 B 正确。",
+        "证明 C：对任意 $t > 0$，考察 $h(t) = f(\\ln a + t) - f(\\ln a - t) = a(\\mathrm{e}^t - \\mathrm{e}^{-t}) - 2at$。求导得 $h'(t) = a(\\mathrm{e}^t + \\mathrm{e}^{-t} - 2) = a(\\mathrm{e}^{t/2} - \\mathrm{e}^{-t/2})^2 > 0$，故 $h(t) > h(0) = 0$。取 $t = \\ln a - x_1 > 0$，得 $f(2\\ln a - x_1) > f(x_1) = 0 = f(x_2)$。由于 $2\\ln a - x_1 > \\ln a$，$x_2 > \\ln a$，且 $f(x)$ 在 $(\\ln a, +\\infty)$ 上单调递增，故 $2\\ln a - x_1 > x_2$，即 $x_1 + x_2 < 2\\ln a$，C 正确。",
+        "判断 D：当 $a > 1$ 时，$f(-1) = \\mathrm{e}^{-1} > 0$，$f(0) = 1 - a < 0$，而 $f(x)$ 在 $(-\\infty, \\ln a)$ 上单调递减且 $-1 < 0 < \\ln a$，故由零点存在定理得 $-1 < x_1 < 0$，D 错误。"
+      ],
+      "conclusion": "正确选项为 B、C。"
+    },
+    {
+      "id": "gk-math-p10-10",
+      "year": 2024,
+      "region": "新课标Ⅱ卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "functions",
+      "label": "2024 新课标Ⅱ卷改编",
+      "level": "L3",
+      "prompt": "已知函数 $f(x) = \\ln\\left(\\sqrt{x^2 + 1} + x\\right) + x^3 + 1$，下列说法正确的是（多选）",
+      "options": [
+        "$f(x)$ 的图象关于点 $(0, 1)$ 中心对称",
+        "对任意实数 $x_1, x_2$，若 $f(x_1) + f(x_2) > 2$，则 $x_1 + x_2 > 0$",
+        "对任意实数 $x$，均有 $f'(x) \\ge 1$，且当且仅当 $x = 0$ 时取等号",
+        "不等式 $f(x^2) + f(2x - 3) > 2$ 的解集为 $(-3, 1)$"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        "因为 $\\sqrt{x^2 + 1} > |x| \\ge -x$，所以 $f(x)$ 的定义域为 $\\mathbb{R}$。构造 $g(x) = f(x) - 1 = \\ln\\left(\\sqrt{x^2 + 1} + x\\right) + x^3$。",
+        "A 正确：$g(-x) = \\ln\\left(\\sqrt{x^2 + 1} - x\\right) - x^3 = \\ln\\dfrac{1}{\\sqrt{x^2 + 1} + x} - x^3 = -g(x)$，故 $g(x)$ 为奇函数，即 $f(x) + f(-x) = 2$，因此 $f(x)$ 的图象关于点 $(0, 1)$ 中心对称。",
+        "求导得 $f'(x) = g'(x) = \\dfrac{\\frac{x}{\\sqrt{x^2 + 1}} + 1}{\\sqrt{x^2 + 1} + x} + 3x^2 = \\dfrac{1}{\\sqrt{x^2 + 1}} + 3x^2$。",
+        "C 正确：令 $t = \\sqrt{x^2 + 1} \\ge 1$，则 $f'(x) = \\dfrac{1}{t} + 3(t^2 - 1)$。记 $\\varphi(t) = 3t^2 + \\dfrac{1}{t} - 3$（$t \\ge 1$），有 $\\varphi'(t) = 6t - \\dfrac{1}{t^2} \\ge 6 - 1 = 5 > 0$，故 $\\varphi(t)$ 在 $[1, +\\infty)$ 上严格递增，最小值为 $\\varphi(1) = 1$，且仅当 $t = 1$ 即 $x = 0$ 时取等号。",
+        "B 正确：因 $f'(x) \\ge 1 > 0$，所以 $g(x)$ 在 $\\mathbb{R}$ 上严格递增。由 $f(x_1) + f(x_2) > 2$ 得 $g(x_1) > -g(x_2) = g(-x_2)$，从而 $x_1 > -x_2$，即 $x_1 + x_2 > 0$。",
+        "D 错误：由 B 知 $f(x^2) + f(2x - 3) > 2 \\iff x^2 + 2x - 3 > 0 \\iff (x + 3)(x - 1) > 0$，解集应为 $(-\\infty, -3) \\cup (1, +\\infty)$。"
+      ],
+      "conclusion": "正确选项为 A、B、C。"
+    },
+    {
+      "id": "gk-math-p10-11",
+      "year": 2025,
+      "region": "联考",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "sequence",
+      "label": "2025 联考改编",
+      "level": "L3",
+      "prompt": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，满足 $a_1 = 1$，且对任意 $n \\in \\mathbb{N}^*$，有 $S_{n+1} = 2S_n + n + 1$，下列说法正确的是（多选）",
+      "options": [
+        "数列 $\\{S_n + n + 2\\}$ 是公比为 $2$ 的等比数列",
+        "记 $M_n = \\sum_{k=1}^{n} \\dfrac{1}{a_k}$，则存在 $n \\in \\mathbb{N}^*$，使得 $M_n \\ge \\dfrac{5}{3}$",
+        "对任意 $n \\in \\mathbb{N}^*$，都有 $a_n = 2^n - 1$",
+        "记 $T_n = \\sum_{k=1}^{n} \\dfrac{2^k}{a_k a_{k+1}}$，则对任意 $n \\in \\mathbb{N}^*$，均有 $T_n < 1$"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "steps": [
+        "A 正确：由 $S_{n+1} = 2S_n + n + 1$ 两边同时加上 $(n + 1) + 2 = n + 3$，得 $S_{n+1} + (n + 1) + 2 = 2S_n + 2n + 4 = 2(S_n + n + 2)$。又首项 $S_1 + 1 + 2 = a_1 + 3 = 4 \\ne 0$，故 $\\{S_n + n + 2\\}$ 是首项为 $4$、公比为 $2$ 的等比数列。",
+        "C 正确：由此得 $S_n + n + 2 = 4 \\cdot 2^{n-1} = 2^{n+1}$，即 $S_n = 2^{n+1} - n - 2$。当 $n \\ge 2$ 时，$a_n = S_n - S_{n-1} = (2^{n+1} - n - 2) - (2^n - n - 1) = 2^n - 1$；检验 $n = 1$ 时 $2^1 - 1 = 1 = a_1$，故通项 $a_n = 2^n - 1$ 对所有 $n \\in \\mathbb{N}^*$ 成立。",
+        "D 正确：利用裂项 $\\dfrac{2^k}{a_k a_{k+1}} = \\dfrac{(2^{k+1} - 1) - (2^k - 1)}{(2^k - 1)(2^{k+1} - 1)} = \\dfrac{1}{a_k} - \\dfrac{1}{a_{k+1}}$，累加得 $T_n = \\dfrac{1}{a_1} - \\dfrac{1}{a_{n+1}} = 1 - \\dfrac{1}{2^{n+1} - 1} < 1$。",
+        "B 错误：当 $k \\ge 2$ 时，$a_k = 2^k - 1 = 2^k(1 - 2^{-k}) \\ge \\dfrac{3}{4} \\cdot 2^k$，故 $\\dfrac{1}{a_k} \\le \\dfrac{4}{3} \\cdot \\dfrac{1}{2^k}$。于是 $M_1 = 1 < \\dfrac{5}{3}$；当 $n \\ge 2$ 时，$M_n \\le 1 + \\dfrac{4}{3}\\sum_{k=2}^{n} \\dfrac{1}{2^k} = 1 + \\dfrac{4}{3} \\cdot \\dfrac{\\frac{1}{4}(1 - 2^{1-n})}{1 - \\frac{1}{2}} = \\dfrac{5}{3} - \\dfrac{2}{3} \\cdot 2^{1-n} < \\dfrac{5}{3}$，故不存在这样的 $n$。"
+      ],
+      "conclusion": "正确选项为 A、C、D。"
+    },
+    {
+      "id": "gk-math-p10-12",
+      "year": 2025,
+      "region": "联考",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "conics",
+      "label": "2025 联考改编",
+      "level": "L3",
+      "prompt": "已知抛物线 $C: y^2 = 4x$ 的焦点为 $F$，过点 $F$ 的直线 $l$ 与抛物线 $C$ 交于 $A(x_1, y_1)$，$B(x_2, y_2)$ 两点，直线 $l$ 的倾斜角为 $\\theta$（$0 < \\theta < \\pi$），下列说法正确的是（多选）",
+      "options": [
+        "$\\dfrac{1}{|AF|} + \\dfrac{1}{|BF|} = 1$",
+        "$\\triangle OAB$ 面积的最小值为 $2$",
+        "以线段 $AB$ 为直径的圆与 $y$ 轴相切",
+        "存在直线 $l$，使得 $\\angle AOB = 90^\\circ$"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "steps": [
+        "焦点 $F(1, 0)$，准线方程为 $x = -1$。设直线 $l$ 的方程为 $x = my + 1$（$m = \\cot\\theta \\in \\mathbb{R}$），联立 $y^2 = 4x$ 得 $y^2 - 4my - 4 = 0$。由韦达定理得 $y_1 + y_2 = 4m$，$y_1 y_2 = -4$，从而 $x_1 x_2 = \\dfrac{(y_1 y_2)^2}{16} = 1$，$x_1 + x_2 = m(y_1 + y_2) + 2 = 4m^2 + 2$。",
+        "A 正确：由抛物线定义知 $|AF| = x_1 + 1$，$|BF| = x_2 + 1$，因此 $\\dfrac{1}{|AF|} + \\dfrac{1}{|BF|} = \\dfrac{x_1 + x_2 + 2}{x_1 x_2 + x_1 + x_2 + 1} = \\dfrac{x_1 + x_2 + 2}{x_1 + x_2 + 2} = 1$。",
+        "B 正确：$S_{\\triangle OAB} = \\dfrac{1}{2}|OF|\\cdot|y_1 - y_2| = \\dfrac{1}{2}\\sqrt{(y_1 + y_2)^2 - 4y_1 y_2} = \\dfrac{1}{2}\\sqrt{16m^2 + 16} = 2\\sqrt{m^2 + 1} \\ge 2$，当 $m = 0$（即 $l \\perp x$ 轴）时取得最小值 $2$。",
+        "C 错误：以 $AB$ 为直径的圆的圆心横坐标为 $\\dfrac{x_1 + x_2}{2}$，半径为 $R = \\dfrac{|AB|}{2} = \\dfrac{x_1 + x_2 + 2}{2} = \\dfrac{x_1 + x_2}{2} + 1$，正好等于圆心到准线 $x = -1$ 的距离，故该圆与准线相切，而与 $y$ 轴相交。",
+        "D 错误：$\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = x_1 x_2 + y_1 y_2 = 1 + (-4) = -3 < 0$，故 $\\angle AOB$ 恒为钝角，不可能为 $90^\\circ$。"
+      ],
+      "conclusion": "正确选项为 A、B。"
+    },
+    {
+      "id": "gk-math-p10-13",
+      "year": 2025,
+      "region": "联考",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "derivative",
+      "label": "2025 联考改编",
+      "level": "L3",
+      "prompt": "已知 $a = 0.1\\mathrm{e}^{0.1}$，$b = \\dfrac{1}{9}$，$c = -\\ln 0.9$，则 $a, b, c$ 的大小关系是",
+      "options": [
+        "$a < b < c$",
+        "$c < b < a$",
+        "$c < a < b$",
+        "$b < c < a$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "先比较 $a$ 与 $b$：注意到 $b = \\dfrac{1}{9} = \\dfrac{0.1}{0.9}$，故比较 $0.1\\mathrm{e}^{0.1}$ 与 $\\dfrac{0.1}{0.9}$ 等价于比较 $0.9$ 与 $\\mathrm{e}^{-0.1}$。",
+        "由常用切线不等式 $\\mathrm{e}^t > 1 + t$（$t \\ne 0$），取 $t = -0.1$ 得 $\\mathrm{e}^{-0.1} > 1 - 0.1 = 0.9$，即 $0.9\\mathrm{e}^{0.1} < 1$，两边同乘 $\\dfrac{0.1}{0.9}$ 得 $a = 0.1\\mathrm{e}^{0.1} < \\dfrac{0.1}{0.9} = b$。",
+        "再比较 $c$ 与 $a$：构造函数 $g(x) = x\\mathrm{e}^x + \\ln(1 - x)$（$x \\in [0, 0.1]$）。求导得 $g'(x) = (1 + x)\\mathrm{e}^x - \\dfrac{1}{1 - x} = \\dfrac{(1 - x^2)\\mathrm{e}^x - 1}{1 - x}$。",
+        "令 $h(x) = (1 - x^2)\\mathrm{e}^x - 1$（$x \\in [0, 0.1]$），则 $h'(x) = (1 - 2x - x^2)\\mathrm{e}^x$。在 $[0, 0.1]$ 上，$1 - 2x - x^2 \\ge 1 - 0.2 - 0.01 = 0.79 > 0$，故 $h'(x) > 0$，从而 $h(x) > h(0) = 0$（$x \\in (0, 0.1]$）。",
+        "因此 $g'(x) > 0$ 在 $(0, 0.1]$ 上恒成立，所以 $g(0.1) > g(0) = 0$，即 $0.1\\mathrm{e}^{0.1} + \\ln 0.9 > 0$，故 $c = -\\ln 0.9 < 0.1\\mathrm{e}^{0.1} = a$。",
+        "综上可得 $c < a < b$。"
+      ],
+      "conclusion": "正确选项为 C。"
+    },
+    {
+      "id": "gk-math-p10-14",
+      "year": 2025,
+      "region": "联考",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "trig",
+      "label": "2025 联考改编",
+      "level": "L3",
+      "prompt": "已知函数 $f(x) = \\sin\\left(\\omega x + \\dfrac{\\pi}{3}\\right)$（$\\omega > 0$）在区间 $[0, \\pi]$ 上恰有 $3$ 个零点，且在区间 $\\left(\\dfrac{3\\pi}{4}, \\pi\\right)$ 上单调，则 $\\omega$ 的取值范围是",
+      "options": [
+        "$\\left[\\dfrac{8}{3}, \\dfrac{11}{3}\\right)$",
+        "$\\left[\\dfrac{26}{9}, \\dfrac{19}{6}\\right]$",
+        "$\\left(\\dfrac{26}{9}, \\dfrac{19}{6}\\right)$",
+        "$\\left[\\dfrac{8}{3}, \\dfrac{19}{6}\\right]$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "令 $t = \\omega x + \\dfrac{\\pi}{3}$。当 $x \\in [0, \\pi]$ 时，$t \\in \\left[\\dfrac{\\pi}{3}, \\omega\\pi + \\dfrac{\\pi}{3}\\right]$。",
+        "函数 $y = \\sin t$ 在 $t \\ge \\dfrac{\\pi}{3}$ 时的前四个零点依次为 $\\pi, 2\\pi, 3\\pi, 4\\pi$。要在 $[0, \\pi]$ 上恰有 $3$ 个零点，必须满足 $3\\pi \\le \\omega\\pi + \\dfrac{\\pi}{3} < 4\\pi$，解得 $\\dfrac{8}{3} \\le \\omega < \\dfrac{11}{3}$。",
+        "再考虑单调性条件：当 $x \\in \\left(\\dfrac{3\\pi}{4}, \\pi\\right)$ 时，$t \\in \\left(\\dfrac{3\\omega}{4}\\pi + \\dfrac{\\pi}{3}, \\omega\\pi + \\dfrac{\\pi}{3}\\right)$。由 $\\dfrac{8}{3} \\le \\omega < \\dfrac{11}{3}$ 可知，右端点 $\\omega\\pi + \\dfrac{\\pi}{3} \\in [3\\pi, 4\\pi)$。",
+        "因 $y = \\sin t$ 的单调区间端点为 $k\\pi + \\dfrac{\\pi}{2}$（$k \\in \\mathbb{Z}$），要使开区间 $\\left(\\dfrac{3\\omega}{4}\\pi + \\dfrac{\\pi}{3}, \\omega\\pi + \\dfrac{\\pi}{3}\\right)$ 落在一个单调区间内，其只能包含于 $\\left[\\dfrac{5\\pi}{2}, \\dfrac{7\\pi}{2}\\right]$ 或 $\\left[\\dfrac{7\\pi}{2}, \\dfrac{9\\pi}{2}\\right]$。",
+        "若包含于 $\\left[\\dfrac{5\\pi}{2}, \\dfrac{7\\pi}{2}\\right]$，则 $\\dfrac{3\\omega}{4} + \\dfrac{1}{3} \\ge \\dfrac{5}{2}$ 且 $\\omega + \\dfrac{1}{3} \\le \\dfrac{7}{2}$，解得 $\\dfrac{26}{9} \\le \\omega \\le \\dfrac{19}{6}$（均在 $\\left[\\dfrac{8}{3}, \\dfrac{11}{3}\\right)$ 内）。注意由于 $\\left(\\dfrac{3\\pi}{4}, \\pi\\right)$ 是开区间，边界处恰在极值点时函数在开区间内仍严格单调，故两端均为闭区间。",
+        "若包含于 $\\left[\\dfrac{7\\pi}{2}, \\dfrac{9\\pi}{2}\\right]$，则需 $\\dfrac{3\\omega}{4} + \\dfrac{1}{3} \\ge \\dfrac{7}{2}$，得 $\\omega \\ge \\dfrac{38}{9} > \\dfrac{11}{3}$，与前一步矛盾，舍去。综上 $\\omega \\in \\left[\\dfrac{26}{9}, \\dfrac{19}{6}\\right]$。"
+      ],
+      "conclusion": "正确选项为 B。"
+    },
+    {
+      "id": "gk-math-p10-15",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "vector-complex",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "在 $\\triangle ABC$ 中，$AB = 4$，$AC = 2$，$\\angle BAC = 60^\\circ$，点 $D$ 在线段 $BC$ 上且 $\\overrightarrow{BD} = 2\\overrightarrow{DC}$，平面内的动点 $P$ 满足 $(\\overrightarrow{PA} + \\overrightarrow{PB}) \\cdot \\overrightarrow{PC} = 0$，则 $|\\overrightarrow{PD}|$ 的最大值为",
+      "options": [
+        "$2 + \\dfrac{\\sqrt{3}}{3}$",
+        "$1 + \\dfrac{2\\sqrt{3}}{3}$",
+        "$\\dfrac{4\\sqrt{3}}{3}$",
+        "$1 + \\dfrac{\\sqrt{3}}{3}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "设 $M$ 为边 $AB$ 的中点，则 $\\overrightarrow{PA} + \\overrightarrow{PB} = 2\\overrightarrow{PM}$。由条件得 $2\\overrightarrow{PM} \\cdot \\overrightarrow{PC} = 0$，即 $\\overrightarrow{PM} \\cdot \\overrightarrow{PC} = 0$，故动点 $P$ 的轨迹是以线段 $MC$ 为直径的圆。",
+        "以 $A$ 为原点、$\\overrightarrow{AB}$ 方向为 $x$ 轴正方向建立平面直角坐标系，则 $A(0, 0)$，$B(4, 0)$，$C(1, \\sqrt{3})$，$M(2, 0)$。",
+        "圆心 $N$ 为线段 $MC$ 的中点，坐标为 $N\\left(\\dfrac{3}{2}, \\dfrac{\\sqrt{3}}{2}\\right)$；直径 $|MC| = \\sqrt{(1 - 2)^2 + (\\sqrt{3} - 0)^2} = 2$，故圆的半径 $R = 1$。",
+        "由 $\\overrightarrow{BD} = 2\\overrightarrow{DC}$ 得 $D = \\dfrac{1}{3}B + \\dfrac{2}{3}C = \\left(2, \\dfrac{2\\sqrt{3}}{3}\\right)$。",
+        "计算圆心 $N$ 到定点 $D$ 的距离：$|ND| = \\sqrt{\\left(2 - \\dfrac{3}{2}\\right)^2 + \\left(\\dfrac{2\\sqrt{3}}{3} - \\dfrac{\\sqrt{3}}{2}\\right)^2} = \\sqrt{\\dfrac{1}{4} + \\dfrac{1}{12}} = \\dfrac{\\sqrt{3}}{3}$。",
+        "因为点 $P$ 在以 $N$ 为圆心、$R = 1$ 为半径的圆上运动，所以 $|\\overrightarrow{PD}|_{\\max} = |ND| + R = 1 + \\dfrac{\\sqrt{3}}{3}$。"
+      ],
+      "conclusion": "正确选项为 D。"
+    },
+    {
+      "id": "gk-math-p10-16",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase10-Adapted",
+      "topic": "solid-geo",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "在三棱锥 $P\\text{-}ABC$ 中，$\\triangle ABC$ 与 $\\triangle PBC$ 都是边长为 $2\\sqrt{3}$ 的等边三角形，且二面角 $P\\text{-}BC\\text{-}A$ 的大小为 $120^\\circ$，则三棱锥 $P\\text{-}ABC$ 的外接球表面积为",
+      "options": [
+        "$28\\pi$",
+        "$20\\pi$",
+        "$\\dfrac{52\\pi}{3}$",
+        "$32\\pi$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "取 $BC$ 的中点 $D$，连接 $AD, PD$。因为 $\\triangle ABC$ 与 $\\triangle PBC$ 都是边长为 $2\\sqrt{3}$ 的等边三角形，所以 $AD \\perp BC$，$PD \\perp BC$，且 $AD = PD = 3$，故 $\\angle ADP = 120^\\circ$ 是二面角 $P\\text{-}BC\\text{-}A$ 的平面角。",
+        "设 $O_1, O_2$ 分别为 $\\triangle ABC$ 与 $\\triangle PBC$ 的外心（即重心），则 $O_1$ 在 $AD$ 上且 $DO_1 = 1$，外接圆半径 $r_1 = O_1A = 2$；$O_2$ 在 $PD$ 上且 $DO_2 = 1$。",
+        "以 $D$ 为原点，$DC$ 为 $x$ 轴，$DA$ 为 $y$ 轴，过 $D$ 垂直于平面 $ABC$ 指向点 $P$ 同侧的方向为 $z$ 轴建立空间直角坐标系。则 $A(0, 3, 0)$，$B(-\\sqrt{3}, 0, 0)$，$C(\\sqrt{3}, 0, 0)$，$P\\left(0, -\\dfrac{3}{2}, \\dfrac{3\\sqrt{3}}{2}\\right)$。",
+        "三棱锥外接球球心 $O$ 必在过 $O_1(0, 1, 0)$ 且垂直于平面 $ABC$ 的直线上，故可设 $O(0, 1, z)$。",
+        "由 $|OA|^2 = |OP|^2$ 得 $2^2 + z^2 = \\left(1 + \\dfrac{3}{2}\\right)^2 + \\left(z - \\dfrac{3\\sqrt{3}}{2}\\right)^2$，展开得 $4 + z^2 = \\dfrac{25}{4} + z^2 - 3\\sqrt{3}z + \\dfrac{27}{4}$，即 $3\\sqrt{3}z = 9$，解得 $z = \\sqrt{3}$。",
+        "从而外接球半径满足 $R^2 = |OA|^2 = 4 + (\\sqrt{3})^2 = 7$，故表面积 $S = 4\\pi R^2 = 28\\pi$。"
+      ],
+      "conclusion": "正确选项为 A。"
     }
   ]
 }

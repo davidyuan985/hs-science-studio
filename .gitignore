@@ -39,3 +39,4 @@ research/*
 !.env.example
 /output/
 /my-materials/
+/.sync-data/

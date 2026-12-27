@@ -1,5 +1,6 @@
 import http from 'node:http'
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 
 // Load optional .env without overriding already-set process environment variables.
@@ -34,7 +35,44 @@ const FALLBACK_MODELS = (process.env.DEEPSEEK_FALLBACK_MODELS || process.env.OPE
   .filter(Boolean)
 const MODEL_CHAIN = [MODEL, ...new Set(FALLBACK_MODELS.filter(m => m !== MODEL))]
 const MAX_BODY_BYTES = 64 * 1024
+const MAX_SYNC_BACKUP_BYTES = 512 * 1024
+const MAX_SYNC_BODY_BYTES = 640 * 1024
+const SYNC_DATA_DIR = resolve(process.env.SYNC_DATA_DIR || '.sync-data')
+const SYNC_RATE_WINDOW_MS = 60 * 1000
+const SYNC_RATE_LIMIT = 20
+const syncRateMap = new Map()
 const CONTEXT_BYTE_BUDGET = 12288
+
+function validateSyncCode(raw) {
+  if (typeof raw !== 'string') return null
+  const clean = raw.trim().toUpperCase()
+  if (!/^[A-Z0-9_-]{6,32}$/.test(clean)) return null
+  return clean
+}
+
+function syncFilePath(code) {
+  const hash = createHash('sha256').update(code).digest('hex')
+  return join(SYNC_DATA_DIR, `${hash}.json`)
+}
+
+function checkSyncRate(req) {
+  const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || 'unknown').split(',')[0].trim()
+  const now = Date.now()
+  const prev = syncRateMap.get(ip) || []
+  const recent = prev.filter(ts => now - ts < SYNC_RATE_WINDOW_MS)
+  if (recent.length >= SYNC_RATE_LIMIT) {
+    syncRateMap.set(ip, recent)
+    return false
+  }
+  recent.push(now)
+  syncRateMap.set(ip, recent)
+  if (syncRateMap.size > 2000) {
+    for (const [k, list] of syncRateMap) {
+      if (!list.some(ts => now - ts < SYNC_RATE_WINDOW_MS)) syncRateMap.delete(k)
+    }
+  }
+  return true
+}
 
 function isConfigured() {
   return Boolean(API_KEY)
@@ -295,27 +333,36 @@ function sendJson(res, status, payload) {
   res.end(JSON.stringify(payload))
 }
 
-function readJsonBody(req) {
+function readJsonBody(req, limitBytes = MAX_BODY_BYTES) {
   return new Promise((resolveBody, rejectBody) => {
     const chunks = []
     let bytes = 0
+    let tooLarge = false
     req.on('data', chunk => {
       bytes += chunk.length
-      if (bytes > MAX_BODY_BYTES) {
-        rejectBody(new Error('请求体过大'))
+      if (bytes > limitBytes) {
+        tooLarge = true
+        const err = new Error('请求体过大')
+        err.statusCode = 413
+        rejectBody(err)
         req.destroy()
         return
       }
       chunks.push(chunk)
     })
     req.on('end', () => {
+      if (tooLarge) return
       try {
         resolveBody(chunks.length ? JSON.parse(Buffer.concat(chunks).toString('utf8')) : {})
       } catch {
-        rejectBody(new Error('JSON 格式无效'))
+        const err = new Error('JSON 格式无效')
+        err.statusCode = 400
+        rejectBody(err)
       }
     })
-    req.on('error', rejectBody)
+    req.on('error', err => {
+      if (!tooLarge) rejectBody(err)
+    })
   })
 }
 
@@ -336,6 +383,63 @@ const server = http.createServer(async (req, res) => {
       subjects: subjects.length ? subjects : ['math'],
     })
     return
+  }
+
+  if ((urlPath === '/api/ai/sync/push' || urlPath === '/api/ai/sync/pull') && req.method === 'POST') {
+    if (!checkSyncRate(req)) {
+      sendJson(res, 429, { error: '同步请求过于频繁，请 1 分钟后再试。' })
+      return
+    }
+    try {
+      const payload = await readJsonBody(req, MAX_SYNC_BODY_BYTES)
+      const code = validateSyncCode(payload.code)
+      if (!code) {
+        sendJson(res, 400, { error: '同步码无效：须为 6–32 位字母、数字、下划线或连字符。' })
+        return
+      }
+      const target = syncFilePath(code)
+      if (urlPath === '/api/ai/sync/push') {
+        const backup = payload.backup
+        if (typeof backup !== 'string') {
+          sendJson(res, 400, { error: '备份内容必须是字符串。' })
+          return
+        }
+        const bytes = Buffer.byteLength(backup, 'utf8')
+        if (bytes === 0 || bytes > MAX_SYNC_BACKUP_BYTES) {
+          sendJson(res, 413, { error: '备份内容为空或超过 512 KB 上限。' })
+          return
+        }
+        let parsed
+        try {
+          parsed = JSON.parse(backup)
+        } catch {
+          sendJson(res, 400, { error: '备份 JSON 格式无效。' })
+          return
+        }
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || !('local' in parsed) || !('progress' in parsed)) {
+          sendJson(res, 400, { error: '备份结构缺少 local 或 progress 字段。' })
+          return
+        }
+        mkdirSync(SYNC_DATA_DIR, { recursive: true })
+        const updatedAt = Date.now()
+        const tmp = `${target}.${process.pid}.${updatedAt}.tmp`
+        writeFileSync(tmp, JSON.stringify({ updatedAt, backup }), 'utf8')
+        renameSync(tmp, target)
+        sendJson(res, 200, { ok: true, updatedAt, bytes })
+        return
+      }
+      if (!existsSync(target)) {
+        sendJson(res, 404, { error: '该同步码尚无云端存档。' })
+        return
+      }
+      const saved = JSON.parse(readFileSync(target, 'utf8'))
+      sendJson(res, 200, { ok: true, updatedAt: saved.updatedAt || 0, backup: saved.backup || '' })
+      return
+    } catch (err) {
+      const status = err && typeof err.statusCode === 'number' ? err.statusCode : 500
+      sendJson(res, status, { error: err instanceof Error ? err.message : '云同步处理失败' })
+      return
+    }
   }
 
   if ((urlPath === '/api/ai/ask' || urlPath === '/api/ai/studio') && req.method === 'POST') {

@@ -65,7 +65,7 @@ function validateLocal(key:string,s:unknown){
   const parsed=JSON.parse(s)
   check(dict(parsed))
   const entries=Object.entries(parsed)
-  check(entries.length<=500)
+  check(entries.length<=2000)
   const statusOk=(v:unknown)=>typeof v==='string'&&['unseen','review','mastered'].includes(v)
   for(const [eid,rec] of entries){
    check(/^[\w.-]{1,100}$/.test(eid))

@@ -105,6 +105,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "单位圆与三角波联动变换实验室",
+        "caption": "实时拖动 $A,\\omega,\\varphi,B$，观察周期 $T=2\\pi/\\omega$、平移量 $-\\varphi/\\omega$ 与极值点移动。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由最值点定参数，再求 $x\\in[0,\\frac{\\pi}{2}]$ 上的值域",
         "prompt": "已知 $f(x)=A\\sin(\\omega x+\\varphi)$（$A>0$，$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）的图像上相邻两条对称轴相距 $\\frac{\\pi}{2}$，且 $x=\\frac{\\pi}{3}$ 时取最大值 $2$，$f(0)=1$。求 $f(x)$ 的解析式并求 $f(x)$ 在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的值域。",
@@ -148,7 +154,11 @@
         ],
         "conclusion": "选 A。若误按“先伸缩后平移”把相位写成 $\\frac{2\\pi}{3}$，会得到 $x=-\\frac{\\pi}{12}+\\frac{k\\pi}{2}$，四个选项全不符——这正说明平移量写错时答案必然整体错位。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "trig-wave"
+    }
   },
   {
     "id": "math-trig-doubleAngle",
@@ -266,6 +276,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "三角函数幅值与相位合成实验室",
+        "caption": "调节 $A,\\omega,\\varphi$ 观察化一后的波形特征、最值及单调区间。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 降幂扩角 + 辅助角 + 求区间最值",
         "prompt": "已知 $f(x)=\\sqrt{3}\\sin x\\cos x-\\cos^2 x+\\frac{1}{2}$，求 $f(x)$ 的最小正周期与在 $\\left[0,\\frac{\\pi}{2}\\right]$ 上的最大值、最小值。",
@@ -307,7 +323,11 @@
         ],
         "conclusion": "选 A。若忘了把分母 $\\sin^2\\theta+\\cos^2\\theta$ 也同除，只换了分子，会误得 B 或 C 这类把分母当 $1$ 的结果。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "trig-wave"
+    }
   },
   {
     "id": "math-trig-addition",
@@ -595,6 +615,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "单位圆与波形周期联动实验室",
+        "caption": "联动查看角变化对正弦/余弦值与周期极值的影响。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 射影定理与锐角三角形的角范围",
         "prompt": "在锐角三角形 $ABC$ 中，$a=2b\\cos B$（即边 $a$ 等于另两边在它上的投影关系），且 $a=1$。求角 $B$ 的取值范围与 $\\frac{a+b}{c}$ 的取值范围（第二问仅要求给出角的约束）。",
@@ -637,7 +663,11 @@
         ],
         "conclusion": "选 A。若不认出射影定理而硬把两边化角，会得到 $\\sin A\\cos B+\\sin B\\cos A=2\\sin C\\cos C$，即 $\\sin(A+B)=2\\sin C\\cos C$，再由 $\\sin(A+B)=\\sin C$ 约掉 $\\sin C$ 同样得 $\\cos C=\\frac{1}{2}$——两条路都通，但射影定理少一步，且不会在约 $\\sin C$ 时忘记它非零。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "trig-wave"
+    }
   },
   {
     "id": "math-trig-area",
@@ -941,6 +971,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "单位圆三角函数定义联动实验室",
+        "caption": "拖动角度 $\\theta$，实时对照单位圆坐标 $(\\cos\\theta,\\sin\\theta)$ 与正弦波形上的对应点。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 齐次求值与平方关系的配合使用",
         "prompt": "已知 $\\tan\\alpha=2$，求：（1）$\\frac{\\sin\\alpha+2\\cos\\alpha}{3\\sin\\alpha-\\cos\\alpha}$；（2）$\\sin^2\\alpha+2\\sin\\alpha\\cos\\alpha$。",
@@ -982,6 +1018,10 @@
         ],
         "conclusion": "选 A。若漏掉符号判断、误取 $\\sin\\alpha-\\cos\\alpha=-\\frac75$，会算出 $\\sin\\alpha=-\\frac35<0$，与 $\\alpha\\in(0,\\pi)$ 矛盾，最终错选 $\\frac34$ 或 $-\\frac34$；这类“知一求二”的题，符号完全由象限决定，验算时可以回代 $\\sin\\alpha+\\cos\\alpha=\\frac45-\\frac35=\\frac15$ 与 $\\sin^2\\alpha+\\cos^2\\alpha=1$ 双重检查。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "trig-wave"
+    }
   }
 ]

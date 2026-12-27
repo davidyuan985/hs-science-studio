@@ -113,6 +113,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "数列递推与前 n 项和实验室",
+        "caption": "调整公比 $p$、常数 $q$ 与首项 $a_1$，对照等差（$p=1$）与等比型递推的演化及 $S_n$ 趋势。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 用下标和性质一步算 S₁₁",
         "prompt": "等差数列 $\\{a_n\\}$ 中 $a_4+a_8=16$，求前 11 项和 $S_{11}$。",
@@ -163,7 +169,11 @@
         ],
         "conclusion": "选 A。$S_{2k-1}=(2k-1)a_k$ 是下标和性质的直接推论，全程不必求 $a_1$ 与 $d$。选项 C 的 90 是忘了除以 2。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sequence"
+    }
   },
   {
     "id": "math-sequence-sumDiff",
@@ -279,6 +289,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "通项递推与前 n 项和柱状图实验室",
+        "caption": "联动观察 $a_n$ 逐项变化与累加和 $S_n$ 的单调性和符号拐点。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由带常数项的 Sn 求通项（分段）",
         "prompt": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+2n+1$，求 $a_n$。",
@@ -330,7 +346,11 @@
         ],
         "conclusion": "选 B。$S_n$ 是带常数项的二次式，首项必然与后面不合群；选 A 就是漏了 $n=1$ 的检验，选 D 是把 $S_1$ 与差分式搞混。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sequence"
+    }
   },
   {
     "id": "math-sequence-ratio",
@@ -446,6 +466,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "一阶线性递推与不动点蛛网图实验室",
+        "caption": "观察 $a_{n+1}=pa_n+q$ 与 $y=x$ 的交点 $x^*=q/(1-p)$ 及蛛网收敛/发散判据。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 累加法求通项",
         "prompt": "已知 $a_1=1$，$a_{n+1}=a_n+2n$，求 $a_n$。",
@@ -510,7 +536,11 @@
         ],
         "conclusion": "选 A。若得 $2\\cdot3^{n-1}+1$，代 $n=1$ 会得 3 而不是 1，一步就能排掉；不动点符号写反就会掉进这个选项。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sequence"
+    }
   },
   {
     "id": "math-sequence-seqSplit",

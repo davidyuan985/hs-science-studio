@@ -7,7 +7,11 @@
     "title": "交集与并集 · 两条区间怎么叠",
     "chapter": "集合与常用逻辑 · 交集与并集",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "A\\cap B = \\{x \\mid x\\in A \\text{ 且 } x\\in B\\}",
       "A\\cup B = \\{x \\mid x\\in A \\text{ 或 } x\\in B\\}",
@@ -26,7 +30,9 @@
       "容斥原理符号记混，三个集合时漏掉“加回三者的公共部分”。"
     ],
     "prerequisites": [],
-    "errorTags": ["sets.operation"],
+    "errorTags": [
+      "sets.operation"
+    ],
     "example": {
       "prompt": "设 $A=\\{x\\mid x^2-2x-3<0\\}$，$B=\\{x\\mid x\\ge 1\\}$，求 $A\\cap B$ 与 $A\\cup B$。",
       "steps": [
@@ -111,6 +117,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "数轴区间交并补动态实验室",
+        "caption": "拖动区间 $A,B$ 端点，实时查看 $A\\cap B$、$A\\cup B$ 与 $\\complement_{\\mathbb{R}} A$。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 一元二次不等式的交集与并集",
         "prompt": "设 $A=\\{x\\mid x^2-2x-3<0\\}$，$B=\\{x\\mid x\\ge 1\\}$，求 $A\\cap B$ 与 $A\\cup B$。",
@@ -150,7 +162,9 @@
           "$\\{x \\mid 3 \\le x < 16\\}$",
           "$\\{x \\mid \\frac{1}{3} \\le x < 16\\}$"
         ],
-        "answer": [3],
+        "answer": [
+          3
+        ],
         "hint": "先把 $\\sqrt{x}$ 的定义域写出来，再两边平方。",
         "steps": [
           "$\\sqrt{x}$ 有意义要求 $x\\ge 0$；两边都是非负数，平方得 $x<16$，所以 $M=[0,16)$。",
@@ -173,7 +187,9 @@
           "$\\{-2\\}$",
           "$\\{2\\}$"
         ],
-        "answer": [2],
+        "answer": [
+          2
+        ],
         "hint": "先把 $x^2-x-6\\ge 0$ 解成 $x\\le -2$ 或 $x\\ge 3$，再逐个代 $M$ 里的数。",
         "steps": [
           "$x^2-x-6\\ge 0 \\iff (x-3)(x+2)\\ge 0$，解得 $x\\le -2$ 或 $x\\ge 3$，即 $N=(-\\infty,-2]\\cup[3,+\\infty)$。",
@@ -196,7 +212,9 @@
           "$\\{-3, -1, 0\\}$",
           "$\\{-1, 0, 2\\}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "$x\\mapsto x^3$ 在 $\\mathbb{R}$ 上单调递增，可以直接开立方，也可以把 $B$ 的元素逐个立方后比范围。",
         "steps": [
           "$x^3$ 在 $\\mathbb{R}$ 上单调递增，$-5<x^3<5 \\iff -\\sqrt[3]{5}<x<\\sqrt[3]{5}$；由 $1<\\sqrt[3]{5}<2$ 得 $A$ 大致是 $(-1.71,1.71)$。",
@@ -205,7 +223,11 @@
         ],
         "conclusion": "选 A。关键在于 $-\\sqrt[3]{5}$ 与 $\\sqrt[3]{5}$ 的估值：只要求出它落在 $1$ 与 $2$ 之间就够筛选了。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sets-venn"
+    }
   },
   {
     "id": "math-sets-complement",
@@ -215,7 +237,11 @@
     "title": "补集 · 全集里剩下的那些",
     "chapter": "集合与常用逻辑 · 全集与补集",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\complement_U A = \\{x \\mid x\\in U \\text{ 且 } x\\notin A\\}",
       "\\complement_U(A\\cup B) = \\complement_U A \\cap \\complement_U B",
@@ -233,8 +259,12 @@
       "端点漏检：$A=\\{x\\mid x\\le 1\\}$ 的补集写成 $\\{x\\mid x<1\\}$，把本属于 $A$ 的 $1$ 又放进来了。",
       "把德·摩根律记成 $\\complement_U(A\\cup B)=\\complement_U A\\cup\\complement_U B$（忘了并交互换）。"
     ],
-    "prerequisites": ["sets"],
-    "errorTags": ["sets.operation"],
+    "prerequisites": [
+      "sets"
+    ],
+    "errorTags": [
+      "sets.operation"
+    ],
     "example": {
       "prompt": "设全集 $U=\\mathbb{R}$，$A=\\{x\\mid x^2-4\\le 0\\}$，求 $\\complement_U A$。",
       "steps": [
@@ -352,8 +382,15 @@
         "label": "2025 新高考Ⅰ卷 · 第2题",
         "level": "L1",
         "prompt": "设全集 $U = \\{x \\mid x\\text{ 是小于 } 9 \\text{ 的正整数}\\}$，集合 $A = \\{1, 3, 5\\}$，则 $\\complement_U A$ 中元素的个数为",
-        "options": ["$2$", "$3$", "$5$", "$8$"],
-        "answer": [2],
+        "options": [
+          "$2$",
+          "$3$",
+          "$5$",
+          "$8$"
+        ],
+        "answer": [
+          2
+        ],
         "hint": "先数清全集有几个元素，再用“全集个数减 $A$ 的个数”。",
         "steps": [
           "全集 $U=\\{1,2,3,4,5,6,7,8\\}$，共 $8$ 个元素（注意“小于 $9$”不含 $9$，“正整数”不含 $0$）。",
@@ -375,7 +412,9 @@
           "$\\{x\\mid x\\le 1 \\text{ 或 } x>3\\}$",
           "$\\{x\\mid 1\\le x\\le 3\\}$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$，先去补再取交可以少算一步。",
         "steps": [
           "由德·摩根律，$\\complement_U(A\\cup B)=\\complement_U A\\cap\\complement_U B$。",
@@ -392,8 +431,15 @@
         "label": "浙江模拟改编 · 含参补集与端点检验",
         "level": "L3",
         "prompt": "设全集 $U=\\mathbb{R}$，集合 $A=\\{x\\mid x^2-2x-3\\le 0\\}$，$B=\\{x\\mid x\\ge a\\}$。若 $B\\subseteq \\complement_U A$，则实数 $a$ 的取值范围是",
-        "options": ["$a>3$", "$a\\ge 3$", "$a\\ge -1$", "$a>-1$"],
-        "answer": [0],
+        "options": [
+          "$a>3$",
+          "$a\\ge 3$",
+          "$a\\ge -1$",
+          "$a>-1$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "$B$ 是向右无限延伸的射线，要整条落在补集里，只能落到补集的右半边去，然后单独检验 $a=3$。",
         "steps": [
           "解 $A$：$x^2-2x-3\\le 0 \\iff (x-3)(x+1)\\le 0 \\iff -1\\le x\\le 3$，所以 $A=[-1,3]$。",
@@ -412,7 +458,11 @@
     "title": "子集 · 空集是最大的陷阱",
     "chapter": "集合与常用逻辑 · 子集与包含",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "A\\subseteq B \\iff \\forall x\\in A,\\ x\\in B",
       "A\\subseteq B \\iff A\\cap B=A \\iff A\\cup B=B",
@@ -430,8 +480,13 @@
       "把真子集个数记成 $2^n$，或把非空真子集个数写成 $2^n-1$（少减了集合本身）。",
       "写 $\\varnothing\\in A$ 而不是 $\\varnothing\\subseteq A$；$\\varnothing$ 是集合，不是元素。"
     ],
-    "prerequisites": ["sets"],
-    "errorTags": ["sets.inclusion", "sets.operation"],
+    "prerequisites": [
+      "sets"
+    ],
+    "errorTags": [
+      "sets.inclusion",
+      "sets.operation"
+    ],
     "example": {
       "prompt": "写出 $A=\\{1,2,3\\}$ 的子集、真子集、非空真子集的个数，并说明 $\\varnothing$ 与 $A$ 各自算在哪一类。",
       "steps": [
@@ -516,6 +571,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "子集包含关系与空集陷阱实验室",
+        "caption": "将端点调至 $a_1>a_2$ 构造空集，验证空集是任意集合的子集这一易错边界。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 子集、真子集、非空真子集的个数",
         "prompt": "求 $A=\\{1,2,3\\}$ 的子集、真子集、非空真子集的个数。",
@@ -549,8 +610,15 @@
         "label": "江苏模拟改编 · 含参 B⊆A 的空集陷阱",
         "level": "L3",
         "prompt": "已知集合 $A=\\{x\\mid -2\\le x\\le 5\\}$，$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$，若 $B\\subseteq A$，则实数 $m$ 的取值范围是",
-        "options": ["$m\\le 3$", "$2\\le m\\le 3$", "$m\\le 2$", "$-3\\le m\\le 3$"],
-        "answer": [0],
+        "options": [
+          "$m\\le 3$",
+          "$2\\le m\\le 3$",
+          "$m\\le 2$",
+          "$-3\\le m\\le 3$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先问一句：$B$ 会不会是空集？$m+1>2m-1$ 时 $B=\\varnothing$，包含关系自动成立。",
         "steps": [
           "第一支 $B=\\varnothing$：$m+1>2m-1 \\iff m<2$，此时 $B=\\varnothing\\subseteq A$ 恒成立，所以 $m<2$ 全部满足。",
@@ -567,8 +635,15 @@
         "label": "浙江模拟改编 · 容斥原理配子集个数",
         "level": "L3",
         "prompt": "已知集合 $A=\\{1,2,3,4,5\\}$，$B=\\{4,5,6\\}$，则 $A\\cup B$ 的真子集个数为",
-        "options": ["$63$", "$64$", "$31$", "$32$"],
-        "answer": [0],
+        "options": [
+          "$63$",
+          "$64$",
+          "$31$",
+          "$32$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先用容斥原理算出 $|A\\cup B|$，再用真子集个数 $2^n-1$。",
         "steps": [
           "$A\\cap B=\\{4,5\\}$，所以 $|A\\cap B|=2$。",
@@ -577,7 +652,11 @@
         ],
         "conclusion": "选 A。选 B 是把“真子集”当成了“子集”，多算了集合本身。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sets-venn"
+    }
   },
   {
     "id": "math-sets-logicUse",
@@ -587,7 +666,11 @@
     "title": "充分必要条件 · 小范围推大范围",
     "chapter": "集合与常用逻辑 · 充分条件与量词",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "p\\Rightarrow q \\iff A\\subseteq B\\quad(A=\\{x\\mid p(x)\\},\\ B=\\{x\\mid q(x)\\})",
       "\\neg(\\forall x\\in M,\\ p(x)) \\iff \\exists x\\in M,\\ \\neg p(x)",
@@ -605,8 +688,14 @@
       "否定全称命题时只否定结论、不改量词，写出 $\\forall x\\in\\mathbb{R},\\ x^2<0$ 这种既不真也不符合条件的答案。",
       "含参“$p$ 是 $q$ 的必要不充分条件”只列 $B\\subseteq A$，忘了还要排除 $B=A$（那会变成充要）。"
     ],
-    "prerequisites": ["subset", "complement"],
-    "errorTags": ["sets.logic", "sets.inclusion"],
+    "prerequisites": [
+      "subset",
+      "complement"
+    ],
+    "errorTags": [
+      "sets.logic",
+      "sets.inclusion"
+    ],
     "example": {
       "prompt": "设 $a\\in\\mathbb{R}$，判断 $p:\\ a>1$ 是 $q:\\ a^2>1$ 的什么条件。",
       "steps": [
@@ -691,6 +780,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "充分必要条件区间判定实验室",
+        "caption": "用小范围推大范围可视化判定 $A\\subseteq B$ 对应的充分/必要/充要/既不也不关系。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 用集合法判充分必要",
         "prompt": "设 $a\\in\\mathbb{R}$，判断 $p:\\ a>1$ 是 $q:\\ a^2>1$ 的什么条件。",
@@ -730,7 +825,9 @@
           "充要条件",
           "既不充分也不必要条件"
         ],
-        "answer": [3],
+        "answer": [
+          3
+        ],
         "hint": "两个方向各找一个反例：负数会让平方比较与本身比较方向相反。",
         "steps": [
           "先看充分性 $p\\Rightarrow q$（$p:\\ a^2>b^2$，$q:\\ a>b$）：取 $a=-2$，$b=1$，则 $a^2=4>1=b^2$，$p$ 成立但 $a<b$，$q$ 不成立，所以 $p\\nRightarrow q$，不充分。",
@@ -747,8 +844,15 @@
         "label": "广东模拟改编 · 必要不充分条件求参数",
         "level": "L2",
         "prompt": "已知 $p:\\ x\\in A$，$q:\\ x\\in B$，其中 $A=\\{x\\mid x^2-2x-8\\le 0\\}$，$B=\\{x\\mid 1-m\\le x\\le 1+m\\}$（$m>0$）。若 $p$ 是 $q$ 的必要不充分条件，则实数 $m$ 的取值范围是",
-        "options": ["$0<m<3$", "$0<m\\le 3$", "$m\\le 3$", "$0<m<2$"],
-        "answer": [0],
+        "options": [
+          "$0<m<3$",
+          "$0<m\\le 3$",
+          "$m\\le 3$",
+          "$0<m<2$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "$p$ 是 $q$ 的必要条件意味着 $q\\Rightarrow p$，即 $B\\subseteq A$；“不充分”还要再排除 $B=A$。",
         "steps": [
           "解 $A$：$x^2-2x-8\\le 0\\iff (x-4)(x+2)\\le 0$，得 $A=[-2,4]$；$B=[1-m,1+m]$ 且 $m>0$。",
@@ -771,7 +875,9 @@
           "$\\forall x\\in\\mathbb{R},\\ x^2+2x+3\\le 0$",
           "$\\exists x\\in\\mathbb{R},\\ x^2+2x+3>0$"
         ],
-        "answer": [0],
+        "answer": [
+          0
+        ],
         "hint": "口诀：改量词、否结论、范围不动。“$>$”的否定是“$\\le$”，不是“$<$”。",
         "steps": [
           "按否定口诀：全称量词 $\\forall$ 改为存在量词 $\\exists$，结论 $x^2+2x+3>0$ 的否定是 $x^2+2x+3\\le 0$，范围 $x\\in\\mathbb{R}$ 保持不动，得 $\\exists x\\in\\mathbb{R},\\ x^2+2x+3\\le 0$。",
@@ -780,6 +886,10 @@
         ],
         "conclusion": "选 A。否定全称命题必须同时改量词、否结论，两者缺一不可。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "sets-venn"
+    }
   }
 ]

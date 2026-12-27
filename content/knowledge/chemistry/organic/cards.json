@@ -121,6 +121,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "烯烃/卤代烃官能团转化与鉴别实验室",
+        "caption": "选择 $\\mathrm{Br_2/CCl_4}$、$\\mathrm{HBr}$、$\\mathrm{NaOH/EtOH}$ 等试剂查看加成与消去转化路径。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由 1-溴丙烷制备丙烯与 1-丙醇",
         "prompt": "以 1-溴丙烷为原料（其他无机试剂任选），分别写出制备丙烯和 1-丙醇的化学方程式及条件，并说明怎样检验制得的丙烯气体。",
@@ -174,7 +180,11 @@
         ],
         "conclusion": "选 C。这道题的胜负手就是那对条件：溶剂是“水”走取代、是“乙醇”走消去；苯的“三双键”与“溴水褪色”是两个必须拆掉的常见误解。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "functional-map"
+    }
   },
   {
     "id": "chemistry-chem-functional-groups",
@@ -312,6 +322,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "醇醛酸酯转化关系与特征鉴别实验室",
+        "caption": "切换银氨溶液、$\\mathrm{NaHCO_3}$、$\\mathrm{O_2/Cu}$ 等条件，对照官能团转化箭头与检验现象。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 乙醇、苯酚、乙醛、乙酸的鉴别",
         "prompt": "有四瓶未贴标签的溶液：乙醇、苯酚、乙醛、乙酸。可用试剂为 $\\mathrm{FeCl_3}$ 溶液、新制 $\\mathrm{Cu(OH)_2}$ 悬浊液与 $\\mathrm{NaHCO_3}$ 固体，设计步骤逐一区分并写出关键方程式。",
@@ -365,7 +381,11 @@
         ],
         "conclusion": "选 A。这四条分别对应四个高频误区：酸性顺序（决定 $\\mathrm{NaHCO_3}$/产物的走向）、醛被氧化而非被还原、酯化可逆且浓硫酸兼作吸水剂、“砖红/银镜只能证明醛基”。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "functional-map"
+    }
   },
   {
     "id": "chemistry-chem-isomers",
@@ -498,6 +518,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "不饱和度与同分异构体等效氢实验室",
+        "caption": "输入 C/H/N/O/X 实时计算不饱和度 $\\Omega$，对比经典分子式的同分异构体手性碳与核磁峰数。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · $\\mathrm{C_8H_{10}}$ 芳香烃中苯环一溴代物只有一种",
         "prompt": "分子式为 $\\mathrm{C_8H_{10}}$ 的芳香烃共有哪几种？其中苯环上的一溴代物只有一种的是哪一种？",
@@ -551,7 +577,11 @@
         ],
         "conclusion": "选 B。计数题的胜负手是三条：$\\Omega=1$ 必须同时想到双键和环；苯环取代要固定一个基团再按对称轴合并；一氯代物种数只按等效氢的类别数算。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "isomer-nmr"
+    }
   },
   {
     "id": "chemistry-chem-organic-synthesis",
@@ -691,6 +721,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "有机合成路线条件与反应类型实验室",
+        "caption": "交互式排查取代、消去、加成、氧化与酯化反应条件，梳理逆合成转化链。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由乙烯合成乙酸乙酯（四步路线）",
         "prompt": "以乙烯为主要原料（其他无机试剂任选），设计合成乙酸乙酯的路线，写出各步化学方程式并注明反应类型。",
@@ -745,7 +781,11 @@
         ],
         "conclusion": "选 A。合成路线的四条判据全在这一题里：$\\mathrm{NaCN}$ 使碳数 $+1$、$\\mathrm{NaOH}$ 水溶液走取代而乙醇溶液走消去、缩短碳链靠脱羧或氧化断键、敏感官能团要先保护。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "functional-map"
+    }
   },
   {
     "id": "chemistry-chem-arene-halide",
@@ -1070,6 +1110,12 @@
         "level": "L3"
       },
       {
+        "kind": "lab",
+        "title": "醛酮羧酸酯相互转化实验室",
+        "caption": "选择氧化、银镜与酸碱条件观察官能团衔接及反应注意事项。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 用一种试剂区分甲酸、乙醛、乙酸和乙醇",
         "prompt": "现有甲酸、乙醛、乙酸、乙醇四种溶液，只允许用一种试剂把它们一次区分开，写出所选试剂、操作步骤与现象。",
@@ -1124,7 +1170,11 @@
         ],
         "conclusion": "选 C。氧化还原方向、甲醛的两倍计量、蔗糖与麦芽糖的水解产物，是这一章的三个固定考点；判断酯水解的方向只需看介质是酸还是碱。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "functional-map"
+    }
   },
   {
     "id": "chemistry-chem-organic-naming-spec",
@@ -1253,6 +1303,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "不饱和度计算与核磁共振氢谱实验室",
+        "caption": "查看典型同分异构体的 $^1\\mathrm{H}$-NMR 模拟谱图、峰面积积分比与手性碳数目。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由元素分析与氢谱定出乙醇",
         "prompt": "某有机物 $X$ 的相对分子质量为 $46$，元素分析得 $w(\\mathrm{C})=52.17\\%$、$w(\\mathrm{H})=13.04\\%$，其余为氧。$X$ 能与钠反应放出 $\\mathrm{H_2}$，其核磁共振氢谱有 3 组峰、峰面积比 $3:2:1$。写出 $X$ 的分子式与结构简式。",
@@ -1306,7 +1362,11 @@
         ],
         "conclusion": "选 A。这一组选项的共同考点是“读数规则”：蒸馏看沸点差，氢谱看等效氢，红外看官能团，元素分析看实验式；实验式与分子式之间那一步永远需要相对分子质量。"
       }
-    ]
+    ],
+    "labMode": "chem-organic-lab",
+    "labPreset": {
+      "subMode": "isomer-nmr"
+    }
   },
   {
     "id": "chemistry-chem-organic-info-rxn",

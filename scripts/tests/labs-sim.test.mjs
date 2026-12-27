@@ -18,6 +18,11 @@ import { simulateBpm, simulateElectrolysis, simulateGalvanic } from '../../src/l
 import { simulateCrystal, simulateKsp } from '../../src/labs/chemistry/kspCrystalEngine.ts'
 import { simulateActionPotential, simulateCellDivision } from '../../src/labs/biology/nerveDivisionEngine.ts'
 import { simulatePhotosynthesis, simulatePopulation } from '../../src/labs/biology/ecologyMetabEngine.ts'
+import { simulateExpLog, simulateNike, simulateQuadInterval, simulateTrigWave } from '../../src/labs/math/funcTrigEngine.ts'
+import { REGRESSION_PRESETS, simulateBinomialNormal, simulateMarkov, simulateRegression } from '../../src/labs/math/probStatEngine.ts'
+import { simulateComplexProduct, simulateSequence, simulateSets, simulateVector } from '../../src/labs/math/seqVecSetEngine.ts'
+import { buildValenceOrbitalBoxes, getPeriodicAnomalies, getPeriodicTrend, simulateVsepr } from '../../src/labs/chemistry/structurePeriodicEngine.ts'
+import { calculateUnsaturation, getIsomersByFormula, getReagentInfo, summarizeIsomerNmr } from '../../src/labs/chemistry/organicEngine.ts'
 
 test('derivEngine: e^x - ax zero counts across a<0, a=0, 0<a<e, a=e, a>e', () => {
   assert.equal(countZeros('exp-ax', -1), 1)
@@ -305,4 +310,106 @@ test('ecologyMetabEngine: logistic K/2 max rate & C3 vs C4 photosynthesis', () =
   const c4 = simulatePhotosynthesis({ plantType: 'c4', light: 100, respRate: 4 })
   assert.ok(c4.pNet > c3.pNet)
   assert.ok(c3.lcp !== null && c4.lcp !== null)
+})
+
+test('funcTrigEngine: quad interval, nike AM-GM, trig period/phase, exp-log zeros', () => {
+  const q = simulateQuadInterval({ a: 1, h: 1, k: -2, L: -1, R: 2 })
+  assert.equal(q.minPoint.x, 1)
+  assert.equal(q.minValue, -2)
+  assert.equal(q.maxValue, 2)
+
+  const nk = simulateNike({ p: 4 })
+  assert.ok(Math.abs(nk.minX - 2) < 1e-6)
+  assert.ok(Math.abs(nk.minY - 4) < 1e-6)
+
+  const tr = simulateTrigWave({ A: 2, omega: 2, phi: Math.PI / 3, B: 1, theta: 0 })
+  assert.ok(Math.abs(tr.period - Math.PI) < 1e-6)
+  assert.ok(Math.abs(tr.phaseShift - (-Math.PI / 6)) < 1e-6)
+  assert.equal(tr.maxValue, 3)
+  assert.equal(tr.minValue, -1)
+
+  const dec = simulateExpLog({ base: 0.5, c: 0 })
+  assert.equal(dec.monotonicity, 'decreasing')
+  assert.equal(dec.zeroCount, 1)
+
+  const inc2 = simulateExpLog({ base: Math.E, c: 2 })
+  assert.equal(inc2.monotonicity, 'increasing')
+  assert.equal(inc2.zeroCount, 2)
+})
+
+test('probStatEngine: binomial-normal, OLS center point, Markov stationary limit', () => {
+  const bn = simulateBinomialNormal({ n: 20, p: 0.5, sigmaBand: 1 })
+  assert.ok(Math.abs(bn.mu - 10) < 1e-6)
+  assert.ok(Math.abs(bn.variance - 5) < 1e-6)
+  const sumPmf = bn.bars.reduce((s, b) => s + b.pmf, 0)
+  assert.ok(Math.abs(sumPmf - 1) < 1e-6)
+
+  const reg = simulateRegression(REGRESSION_PRESETS[0].points)
+  const yAtXBar = reg.slope * reg.xBar + reg.intercept
+  assert.ok(Math.abs(yAtXBar - reg.yBar) < 1e-6)
+  assert.ok(reg.rSquared >= 0 && reg.rSquared <= 1)
+
+  const mk = simulateMarkov({ p12: 0.2, p21: 0.6, p0State1: 0, steps: 20 })
+  assert.ok(Math.abs(mk.pi1 - 0.75) < 1e-6)
+  assert.ok(Math.abs(mk.steps[mk.steps.length - 1].p1 - 0.75) < 0.01)
+})
+
+test('seqVecSetEngine: fixed point & arithmetic guard, vector/complex, empty-set logic', () => {
+  const seq = simulateSequence({ p: 0.5, q: 3, a1: 2, count: 10 })
+  assert.equal(seq.isArithmetic, false)
+  assert.ok(Math.abs((seq.fixedPoint ?? 0) - 6) < 1e-6)
+
+  const arith = simulateSequence({ p: 1, q: 2, a1: 1, count: 5 })
+  assert.equal(arith.isArithmetic, true)
+  assert.equal(arith.fixedPoint, null)
+
+  const v = simulateVector({ ax: 3, ay: 4, bx: 4, by: -3 })
+  assert.ok(Math.abs(v.dot) < 1e-6)
+  assert.ok(Math.abs(v.angleDeg - 90) < 1e-4)
+
+  const cp = simulateComplexProduct({ r1: 2, deg1: 30, r2: 3, deg2: 60 })
+  assert.ok(Math.abs(cp.product.r - 6) < 1e-6)
+  assert.ok(Math.abs(cp.product.deg - 90) < 1e-6)
+
+  const emptyA = simulateSets({ a1: 3, a2: 1, b1: 0, b2: 4 })
+  assert.equal(emptyA.A.empty, true)
+  assert.equal(emptyA.relation, 'A-in-B')
+  assert.ok(emptyA.emptyWarning !== null)
+})
+
+test('structurePeriodicEngine: VSEPR angles/polarity, I1 anomalies, Hund orbital boxes', () => {
+  assert.equal(simulateVsepr('CO2').bondAngleDeg, 180)
+  assert.equal(simulateVsepr('CO2').polarity, 'nonpolar')
+  assert.ok(simulateVsepr('CH4').bondAngleDeg > simulateVsepr('NH3').bondAngleDeg)
+  assert.ok(simulateVsepr('NH3').bondAngleDeg > simulateVsepr('H2O').bondAngleDeg)
+  assert.equal(simulateVsepr('H2O').polarity, 'polar')
+
+  const anoms = getPeriodicAnomalies()
+  assert.equal(anoms.length, 4)
+  assert.ok(anoms.every(a => a.higherVal > a.lowerVal))
+
+  const p2en = getPeriodicTrend('electronegativity', 2)
+  assert.equal(p2en.points.find(p => p.symbol === 'Ne')?.value, null)
+
+  const nBoxes = buildValenceOrbitalBoxes(2, 2, 3)
+  assert.deepEqual(nBoxes.map(b => b.arrows.length), [2, 1, 1, 1])
+})
+
+test('organicEngine: unsaturation degree, reagent metadata, isomer NMR proton sums', () => {
+  assert.equal(calculateUnsaturation({ C: 4, H: 10, O: 1 }).omega, 0)
+  assert.equal(calculateUnsaturation({ C: 4, H: 8, O: 2 }).omega, 1)
+  assert.equal(calculateUnsaturation({ C: 8, H: 10 }).omega, 4)
+  assert.equal(calculateUnsaturation({ C: 2, H: 5, N: 1 }).omega, 1)
+  assert.equal(calculateUnsaturation({ C: 2, H: 10 }).valid, false)
+
+  assert.ok(getReagentInfo('tollens').activeEdgeIds.length >= 1)
+  const c4 = getIsomersByFormula('C4H10O')
+  assert.ok(c4.length >= 4)
+  for (const iso of c4) {
+    const s = summarizeIsomerNmr(iso.id)
+    assert.equal(s.totalProtons, 10)
+  }
+  const px = summarizeIsomerNmr('p-xylene')
+  assert.equal(px.groupCount, 2)
+  assert.equal(px.simplifiedRatioText, '3:2')
 })

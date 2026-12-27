@@ -122,6 +122,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "换元最值与对勾函数实验室",
+        "caption": "将复合最值换元为二次函数或对勾函数，实时验证新元取值范围对最值点的影响。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 指数换元配区间：边界与最值一起查",
         "prompt": "已知函数 $f(x)=4^{x}-2^{x+1}-3$，$x\\in[-1,2]$，求 $f(x)$ 的值域。",
@@ -164,7 +170,11 @@
         ],
         "conclusion": "选 A。忘掉 $t=2^{x}>0$ 而把 $t$ 当任意非零实数，$a=t+\\frac4t$ 会多出 $(-\\infty,-4]$ 这一支，误选 B；$a=4$ 时 $t=2>0$ 合法，端点是闭的，选 D 漏了解。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "quad-ineq"
+    }
   },
   {
     "id": "math-topics-transfer",
@@ -289,6 +299,12 @@
         "level": "L3"
       },
       {
+        "kind": "lab",
+        "title": "指对同构与零点定位实验室",
+        "caption": "对比指对曲线与直线的交点结构，观察底数与参数对零点个数的影响。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 同构构造加单调脱壳解不等式",
         "prompt": "解不等式 $e^{x-1}+x-1>x+\\ln x$。",
@@ -331,7 +347,11 @@
         ],
         "conclusion": "选 A。若把严格递增误记成“$f(u)\\ge f(v)\\Rightarrow u\\le v$”，方向整段翻转会误选 B；C、D 各只取了一支解，漏掉另一支。本题 $f$ 在 $\\mathbb{R}$ 上单调，没有定义域上的额外限制。"
       }
-    ]
+    ],
+    "labMode": "math-func-trig",
+    "labPreset": {
+      "subMode": "exp-log"
+    }
   },
   {
     "id": "math-topics-newDefProbe",

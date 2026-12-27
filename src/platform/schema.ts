@@ -122,6 +122,11 @@ export type LabMode =
   | 'chem-ksp-crystal'
   | 'bio-nerve-division'
   | 'bio-ecology-metab'
+  | 'math-func-trig'
+  | 'math-prob-stat'
+  | 'math-seq-vec-set'
+  | 'chem-structure-periodic'
+  | 'chem-organic-lab'
 
 export type KnowledgeCard = {
   id: string

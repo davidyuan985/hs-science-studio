@@ -28,6 +28,11 @@ const ElectrochemLabLazy = lazy(() => import('./chemistry/ElectrochemLab'))
 const KspCrystalLabLazy = lazy(() => import('./chemistry/KspCrystalLab'))
 const NerveDivisionLabLazy = lazy(() => import('./biology/NerveDivisionLab'))
 const EcologyMetabLabLazy = lazy(() => import('./biology/EcologyMetabLab'))
+const FuncTrigLabLazy = lazy(() => import('./math/FuncTrigLab'))
+const ProbStatLabLazy = lazy(() => import('./math/ProbStatLab'))
+const SeqVecSetLabLazy = lazy(() => import('./math/SeqVecSetLab'))
+const StructurePeriodicLabLazy = lazy(() => import('./chemistry/StructurePeriodicLab'))
+const OrganicLabLazy = lazy(() => import('./chemistry/OrganicLab'))
 
 export const LAB_REGISTRY: Record<LabMode, { label: string; component: LazyExoticComponent<ComponentType<LabComponentProps>> }> = {
   'line-ellipse': { label: '二次曲线三联动实验', component: ConicLabLazy },
@@ -51,6 +56,11 @@ export const LAB_REGISTRY: Record<LabMode, { label: string; component: LazyExoti
   'chem-ksp-crystal': { label: 'Ksp 沉淀溶解平衡与晶胞投影实验室', component: KspCrystalLabLazy },
   'bio-nerve-division': { label: '神经动作电位与细胞分裂动态实验室', component: NerveDivisionLabLazy },
   'bio-ecology-metab': { label: '种群 S/J 型曲线与光合补偿点实验室', component: EcologyMetabLabLazy },
+  'math-func-trig': { label: '函数最值、三角波与指对联动实验室', component: FuncTrigLabLazy },
+  'math-prob-stat': { label: '概率分布、回归拟合与马尔可夫链实验室', component: ProbStatLabLazy },
+  'math-seq-vec-set': { label: '数列蛛网、向量复数与集合区间实验室', component: SeqVecSetLabLazy },
+  'chem-structure-periodic': { label: 'VSEPR 分子构型与元素周期律实验室', component: StructurePeriodicLabLazy },
+  'chem-organic-lab': { label: '有机官能团转化与同分异构核磁实验室', component: OrganicLabLazy },
 }
 
 export function renderLabSlot(

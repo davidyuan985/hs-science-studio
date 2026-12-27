@@ -1,17 +1,17 @@
 {
   "source": "OpenLMLab/GAOKAO-Bench",
   "sinceYear": 2010,
-  "generatedAt": "2026-12-27T00:00:59.135Z",
-  "total": 71,
+  "generatedAt": "2026-12-27T12:25:47.663156Z",
+  "total": 135,
   "byTopic": {
-    "phy-thermo-modern": 8,
-    "phy-electric": 8,
-    "phy-curvilinear": 12,
-    "phy-dynamics": 9,
-    "phy-kinematics": 9,
-    "phy-magnetic": 9,
-    "phy-conservation": 8,
-    "phy-waves": 8
+    "phy-thermo-modern": 16,
+    "phy-electric": 16,
+    "phy-curvilinear": 20,
+    "phy-dynamics": 17,
+    "phy-kinematics": 17,
+    "phy-magnetic": 17,
+    "phy-conservation": 16,
+    "phy-waves": 16
   },
   "byYear": {
     "2010": 4,
@@ -26,9 +26,10 @@
     "2020": 4,
     "2021": 1,
     "2022": 4,
-    "2024": 21,
-    "2025": 2,
-    "2026": 8
+    "2023": 24,
+    "2024": 37,
+    "2025": 18,
+    "2026": 16
   },
   "items": [
     {
@@ -1958,6 +1959,1728 @@
         "D 错误：反氘核聚变与普通氘核聚变对称，同样存在质量亏损并释放能量。"
       ],
       "conclusion": "正确答案为 A。"
+    },
+    {
+      "id": "gk-phy-p9-kin-1",
+      "year": 2023,
+      "region": "全国新课标",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2023 全国新课标改编",
+      "level": "L1",
+      "prompt": "一辆汽车在平直公路上以 $v_0 = 20\\ \\mathrm{m/s}$ 匀速行驶，遇到紧急情况开始刹车，刹车时加速度大小为 $a = 5\\ \\mathrm{m/s^2}$。汽车从开始刹车起 $6\\ \\mathrm{s}$ 内的位移大小为（ ）。",
+      "options": [
+        "$30\\ \\mathrm{m}$",
+        "$40\\ \\mathrm{m}$",
+        "$80\\ \\mathrm{m}$",
+        "$60\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "先求汽车刹停所需时间：$t_{\\mathrm{stop}} = \\frac{v_0}{a} = \\frac{20}{5}\\ \\mathrm{s} = 4\\ \\mathrm{s}$。",
+        "由于 $4\\ \\mathrm{s} < 6\\ \\mathrm{s}$，汽车在 $4\\ \\mathrm{s}$ 末已停止，不会反向运动。",
+        "因此 $6\\ \\mathrm{s}$ 内的位移等于前 $4\\ \\mathrm{s}$ 的刹车位移：$x = \\frac{v_0^2}{2a} = \\frac{20^2}{2 \\times 5}\\ \\mathrm{m} = 40\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "选 B。汽车在 $4\\ \\mathrm{s}$ 末停下，$6\\ \\mathrm{s}$ 内位移大小为 $40\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-2",
+      "year": 2023,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2023 江苏卷改编",
+      "level": "L1",
+      "prompt": "从离地高 $h = 45\\ \\mathrm{m}$ 处由静止释放一小球，不计空气阻力，重力加速度取 $g = 10\\ \\mathrm{m/s^2}$。小球落地前最后 $1\\ \\mathrm{s}$ 内的位移大小为（ ）。",
+      "options": [
+        "$15\\ \\mathrm{m}$",
+        "$20\\ \\mathrm{m}$",
+        "$25\\ \\mathrm{m}$",
+        "$30\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "由 $h = \\frac{1}{2}gt^2$ 得总下落时间：$t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\times 45}{10}}\\ \\mathrm{s} = 3\\ \\mathrm{s}$。",
+        "前 $2\\ \\mathrm{s}$ 内下落位移为 $h_2 = \\frac{1}{2} \\times 10 \\times 2^2\\ \\mathrm{m} = 20\\ \\mathrm{m}$。",
+        "最后 $1\\ \\mathrm{s}$ 内位移为 $\\Delta h = h - h_2 = 45\\ \\mathrm{m} - 20\\ \\mathrm{m} = 25\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "选 C。落地前最后 $1\\ \\mathrm{s}$ 内的位移大小为 $25\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-3",
+      "year": 2023,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2023 山东卷改编",
+      "level": "L2",
+      "prompt": "一列高铁从静止开始做匀加速直线运动，车头通过沿途连续三段长度相等的区间，所用的时间分别为 $t_1$、$t_2$、$t_3$。下列关系正确的是（ ）。",
+      "options": [
+        "$t_1 : t_2 : t_3 = 1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$",
+        "$t_1 : t_2 : t_3 = 1 : 3 : 5$",
+        "$t_1 : t_2 : t_3 = 1 : \\sqrt{2} : \\sqrt{3}$",
+        "$t_1 : t_2 : t_3 = 1 : 2 : 3$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "设每段区间长度为 $x$，从静止开始通过位移 $x$、$2x$、$3x$ 所需的累计时间分别为 $T_1$、$T_2$、$T_3$。",
+        "由 $x = \\frac{1}{2}aT^2$ 得 $T_1 : T_2 : T_3 = 1 : \\sqrt{2} : \\sqrt{3}$。",
+        "各段所用时间 $t_1 = T_1$、$t_2 = T_2 - T_1$、$t_3 = T_3 - T_2$，故 $t_1 : t_2 : t_3 = 1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$。"
+      ],
+      "conclusion": "选 A。初速度为零的匀加速直线运动通过连续相等位移的时间比为 $1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-4",
+      "year": 2024,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2024 浙江卷改编",
+      "level": "L2",
+      "prompt": "一滑块沿斜面匀加速下滑，经过 $A$、$B$ 两点时的速度大小分别为 $v_A = 2\\ \\mathrm{m/s}$ 和 $v_B = 8\\ \\mathrm{m/s}$。则滑块经过 $A$、$B$ 间中间时刻的速度 $v_{t/2}$ 与经过 $A$、$B$ 间中点位置的速度 $v_{x/2}$ 大小分别为（ ）。",
+      "options": [
+        "$5\\ \\mathrm{m/s}$ 和 $4\\ \\mathrm{m/s}$",
+        "$\\sqrt{34}\\ \\mathrm{m/s}$ 和 $5\\ \\mathrm{m/s}$",
+        "$4\\ \\mathrm{m/s}$ 和 $\\sqrt{34}\\ \\mathrm{m/s}$",
+        "$5\\ \\mathrm{m/s}$ 和 $\\sqrt{34}\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "匀变速直线运动中间时刻的瞬时速度等于该段平均速度：$v_{t/2} = \\frac{v_A + v_B}{2} = \\frac{2 + 8}{2}\\ \\mathrm{m/s} = 5\\ \\mathrm{m/s}$。",
+        "中点位置的瞬时速度满足 $v_{x/2} = \\sqrt{\\frac{v_A^2 + v_B^2}{2}} = \\sqrt{\\frac{2^2 + 8^2}{2}}\\ \\mathrm{m/s} = \\sqrt{34}\\ \\mathrm{m/s}$。",
+        "验证：$v_{x/2} = \\sqrt{34}\\ \\mathrm{m/s} > 5\\ \\mathrm{m/s} = v_{t/2}$，符合匀变速运动中 $v_{x/2} > v_{t/2}$ 的结论。"
+      ],
+      "conclusion": "选 D。中间时刻速度为 $5\\ \\mathrm{m/s}$，中点位置速度为 $\\sqrt{34}\\ \\mathrm{m/s}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-5",
+      "year": 2024,
+      "region": "北京卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2024 北京卷改编",
+      "level": "L2",
+      "prompt": "（多选）甲、乙两质点沿同一直线运动，其位移随时间变化的函数关系分别为 $x_{\\text{甲}}(t) = 4t - t^2$ 和 $x_{\\text{乙}}(t) = 2t$（其中 $x$ 的单位为 $\\mathrm{m}$，$t$ 的单位为 $\\mathrm{s}$，$t \\ge 0$）。关于两质点在 $t \\ge 0$ 内的运动，下列说法正确的是（ ）。",
+      "options": [
+        "在 $t = 2\\ \\mathrm{s}$ 时两质点相遇，相遇位置坐标为 $x = 4\\ \\mathrm{m}$",
+        "在 $t = 2\\ \\mathrm{s}$ 时两质点的瞬时速度相同",
+        "在 $0 < t < 2\\ \\mathrm{s}$ 内，两质点间的最大距离为 $1\\ \\mathrm{m}$",
+        "甲质点在前 $3\\ \\mathrm{s}$ 内的路程为 $3\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "令 $x_{\\text{甲}}(t) = x_{\\text{乙}}(t)$，即 $4t - t^2 = 2t$，解得 $t = 0$ 或 $t = 2\\ \\mathrm{s}$，代入得 $x = 4\\ \\mathrm{m}$，A 正确。",
+        "甲的瞬时速度 $v_{\\text{甲}}(t) = 4 - 2t$，乙的瞬时速度 $v_{\\text{乙}}(t) = 2\\ \\mathrm{m/s}$。在 $t = 2\\ \\mathrm{s}$ 时 $v_{\\text{甲}} = 0 \\ne 2\\ \\mathrm{m/s}$，B 错误。",
+        "在 $0 < t < 2\\ \\mathrm{s}$ 内，两质点间距 $d(t) = (4t - t^2) - 2t = 2t - t^2 = 1 - (t - 1)^2$，当 $t = 1\\ \\mathrm{s}$（共速时刻）时取得最大值 $1\\ \\mathrm{m}$，C 正确。",
+        "甲在 $t = 2\\ \\mathrm{s}$ 时到达最远点 $x = 4\\ \\mathrm{m}$ 后反向，$t = 3\\ \\mathrm{s}$ 时 $x = 3\\ \\mathrm{m}$，故前 $3\\ \\mathrm{s}$ 内路程为 $4 + (4 - 3) = 5\\ \\mathrm{m}$，D 错误。"
+      ],
+      "conclusion": "选 AC。两质点在 $t = 2\\ \\mathrm{s}$、$x = 4\\ \\mathrm{m}$ 处相遇，相遇前在 $t = 1\\ \\mathrm{s}$ 时相距最远为 $1\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-6",
+      "year": 2025,
+      "region": "湖北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2025 湖北卷改编",
+      "level": "L2",
+      "prompt": "在“研究匀变速直线运动”实验中，打点计时器打点周期为 $0.02\\ \\mathrm{s}$，每相邻两个计数点间还有 $4$ 个点未画出。依次测得连续四段相邻计数点间的位移为 $x_1 = 2.40\\ \\mathrm{cm}$、$x_2 = 3.20\\ \\mathrm{cm}$、$x_3 = 4.00\\ \\mathrm{cm}$、$x_4 = 4.80\\ \\mathrm{cm}$。则物体的加速度大小 $a$ 和第 $2$ 个计数点（即 $x_1$ 与 $x_2$ 的公共点）的瞬时速度 $v_2$ 分别为（ ）。",
+      "options": [
+        "$0.80\\ \\mathrm{m/s^2}$，$0.32\\ \\mathrm{m/s}$",
+        "$0.80\\ \\mathrm{m/s^2}$，$0.28\\ \\mathrm{m/s}$",
+        "$0.08\\ \\mathrm{m/s^2}$，$0.28\\ \\mathrm{m/s}$",
+        "$0.40\\ \\mathrm{m/s^2}$，$0.56\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "相邻计数点间有 $4$ 个点未画出，故时间间隔 $T = 5 \\times 0.02\\ \\mathrm{s} = 0.1\\ \\mathrm{s}$。",
+        "相邻相等时间位移差 $\\Delta x = 0.80\\ \\mathrm{cm} = 0.008\\ \\mathrm{m}$，由 $\\Delta x = aT^2$ 得 $a = \\frac{0.008}{0.1^2}\\ \\mathrm{m/s^2} = 0.80\\ \\mathrm{m/s^2}$。",
+        "第 $2$ 个计数点是前两段的中间时刻，故 $v_2 = \\frac{x_1 + x_2}{2T} = \\frac{0.0240 + 0.0320}{2 \\times 0.1}\\ \\mathrm{m/s} = 0.28\\ \\mathrm{m/s}$。"
+      ],
+      "conclusion": "选 B。加速度大小为 $0.80\\ \\mathrm{m/s^2}$，第 $2$ 个计数点的瞬时速度为 $0.28\\ \\mathrm{m/s}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-7",
+      "year": 2025,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2025 浙江卷改编",
+      "level": "L3",
+      "prompt": "在平直公路上，甲车以 $v_{\\text{甲}} = 18\\ \\mathrm{m/s}$ 匀速行驶，发现前方 $d_0 = 25\\ \\mathrm{m}$ 处乙车正以 $v_{\\text{乙}} = 6\\ \\mathrm{m/s}$ 同向匀速行驶。甲车立即刹车做匀减速直线运动，若要保证两车不相撞，甲车刹车的最小加速度大小为（ ）。",
+      "options": [
+        "$1.44\\ \\mathrm{m/s^2}$",
+        "$2.40\\ \\mathrm{m/s^2}$",
+        "$2.88\\ \\mathrm{m/s^2}$",
+        "$3.24\\ \\mathrm{m/s^2}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "两车恰好不相撞的临界条件是：甲车减速到与乙车速度相等（$v_{\\text{甲}}' = v_{\\text{乙}} = 6\\ \\mathrm{m/s}$）时，恰好追上乙车。",
+        "设达到共速所用时间为 $t = \\frac{v_{\\text{甲}} - v_{\\text{乙}}}{a}$，相对位移 $\\Delta x = \\frac{v_{\\text{甲}} + v_{\\text{乙}}}{2}t - v_{\\text{乙}}t = \\frac{(v_{\\text{甲}} - v_{\\text{乙}})^2}{2a}$。",
+        "令 $\\Delta x = d_0 = 25\\ \\mathrm{m}$，解得 $a = \\frac{(18 - 6)^2}{2 \\times 25}\\ \\mathrm{m/s^2} = \\frac{144}{50}\\ \\mathrm{m/s^2} = 2.88\\ \\mathrm{m/s^2}$。"
+      ],
+      "conclusion": "选 C。甲车刹车的最小加速度大小为 $2.88\\ \\mathrm{m/s^2}$。"
+    },
+    {
+      "id": "gk-phy-p9-kin-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-kinematics",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "（多选）一无人机在竖直方向运动（规定向上为正方向），其 $v\\text{-}t$ 图像为折线：从 $t = 0$ 时的 $v = 0$ 开始匀加速至 $t = 2\\ \\mathrm{s}$ 时 $v = 6\\ \\mathrm{m/s}$；随后匀速至 $t = 5\\ \\mathrm{s}$；再匀减速至 $t = 9\\ \\mathrm{s}$ 时 $v = -6\\ \\mathrm{m/s}$。关于无人机在 $0\\sim 9\\ \\mathrm{s}$ 内的运动，下列说法正确的是（ ）。",
+      "options": [
+        "在 $t = 5\\ \\mathrm{s}$ 时无人机达到最高点",
+        "无人机上升的最大高度为 $30\\ \\mathrm{m}$",
+        "在 $t = 7\\ \\mathrm{s}$ 时无人机的加速度方向发生改变",
+        "$0\\sim 9\\ \\mathrm{s}$ 内无人机的平均速度大小为 $\\frac{8}{3}\\ \\mathrm{m/s}$，路程为 $36\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "steps": [
+        "$5\\sim 9\\ \\mathrm{s}$ 内加速度恒为 $a_3 = \\frac{-6 - 6}{9 - 5}\\ \\mathrm{m/s^2} = -3\\ \\mathrm{m/s^2}$，故在 $t = 7\\ \\mathrm{s}$ 时速度减为 $0$ 并开始向下运动，最高点在 $t = 7\\ \\mathrm{s}$，且该时刻加速度方向不变，A、C 错误。",
+        "各段与时间轴围成的面积：$x_{0\\sim 2} = \\frac{1}{2} \\times 2 \\times 6 = 6\\ \\mathrm{m}$，$x_{2\\sim 5} = 3 \\times 6 = 18\\ \\mathrm{m}$，$x_{5\\sim 7} = \\frac{1}{2} \\times 2 \\times 6 = 6\\ \\mathrm{m}$，$x_{7\\sim 9} = \\frac{1}{2} \\times 2 \\times (-6) = -6\\ \\mathrm{m}$。",
+        "最大高度为 $6 + 18 + 6 = 30\\ \\mathrm{m}$，B 正确。总位移为 $30 - 6 = 24\\ \\mathrm{m}$，平均速度为 $\\frac{24}{9} = \\frac{8}{3}\\ \\mathrm{m/s}$；总路程为 $30 + 6 = 36\\ \\mathrm{m}$，D 正确。"
+      ],
+      "conclusion": "选 BD。无人机在 $t = 7\\ \\mathrm{s}$ 时达到最大高度 $30\\ \\mathrm{m}$，全程平均速度大小为 $\\frac{8}{3}\\ \\mathrm{m/s}$，路程为 $36\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-1",
+      "year": 2023,
+      "region": "全国新课标",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2023 全国新课标改编",
+      "level": "L1",
+      "prompt": "一质量为 $m = 50\\ \\mathrm{kg}$ 的学生站在竖直运行的电梯内的体重计上。若电梯以 $a = 2\\ \\mathrm{m/s^2}$ 的加速度匀减速上升，取 $g = 10\\ \\mathrm{m/s^2}$，则体重计的示数为（ ）。",
+      "options": [
+        "$400\\ \\mathrm{N}$",
+        "$500\\ \\mathrm{N}$",
+        "$600\\ \\mathrm{N}$",
+        "$100\\ \\mathrm{N}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "电梯匀减速上升，加速度方向竖直向下，学生处于失重状态。",
+        "取竖直向下为正方向，由牛顿第二定律得 $mg - N = ma$。",
+        "解得支持力 $N = m(g - a) = 50 \\times (10 - 2)\\ \\mathrm{N} = 400\\ \\mathrm{N}$，由牛顿第三定律知体重计示数为 $400\\ \\mathrm{N}$。"
+      ],
+      "conclusion": "选 A。体重计示数为 $400\\ \\mathrm{N}$。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-2",
+      "year": 2023,
+      "region": "湖南卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2023 湖南卷改编",
+      "level": "L1",
+      "prompt": "质量为 $m$ 的小球处于静止状态，左侧系有一根水平轻绳，右上方系有一根与竖直方向夹角为 $45^\\circ$ 的轻弹簧（重力加速度为 $g$）。现突然剪断水平轻绳的瞬间，小球的加速度为（ ）。",
+      "options": [
+        "$0$",
+        "$\\sqrt{2}g$，沿弹簧方向",
+        "$g$，竖直向下",
+        "$g$，水平向右"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "剪断前小球平衡：弹簧弹力的竖直分力 $F_s \\cos 45^\\circ = mg$，水平分力 $F_s \\sin 45^\\circ = mg$（水平向右），轻绳拉力 $T = mg$（水平向左）。",
+        "剪断水平轻绳瞬间，轻绳拉力立即突变为 $0$，而轻弹簧的形变来不及改变，弹力 $F_s$ 保持不变。",
+        "此时小球受到的合外力与原绳拉力等大反向，即 $F_{\\text{合}} = mg$ 水平向右，故瞬间加速度为 $a = g$，方向水平向右。"
+      ],
+      "conclusion": "选 D。剪断水平轻绳瞬间小球加速度大小为 $g$，方向水平向右。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-3",
+      "year": 2023,
+      "region": "广东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2023 广东卷改编",
+      "level": "L2",
+      "prompt": "一倾角 $\\theta = 37^\\circ$ 的固定粗糙斜面上放置一质量为 $m = 2\\ \\mathrm{kg}$ 的物块，物块与斜面间的动摩擦因数 $\\mu = 0.5$（设最大静摩擦力等于滑动摩擦力）。已知 $\\sin 37^\\circ = 0.6$、$\\cos 37^\\circ = 0.8$、$g = 10\\ \\mathrm{m/s^2}$。现沿斜面向上施加一推力 $F = 10\\ \\mathrm{N}$，则物块受到的摩擦力为（ ）。",
+      "options": [
+        "$8\\ \\mathrm{N}$，沿斜面向上",
+        "$2\\ \\mathrm{N}$，沿斜面向上",
+        "$2\\ \\mathrm{N}$，沿斜面向下",
+        "$8\\ \\mathrm{N}$，沿斜面向下"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "重力沿斜面向下的分力为 $G_x = mg\\sin 37^\\circ = 2 \\times 10 \\times 0.6\\ \\mathrm{N} = 12\\ \\mathrm{N}$。",
+        "支持力 $N = mg\\cos 37^\\circ = 16\\ \\mathrm{N}$，最大静摩擦力 $f_{\\max} = \\mu N = 0.5 \\times 16\\ \\mathrm{N} = 8\\ \\mathrm{N}$。",
+        "因 $G_x - F = 12\\ \\mathrm{N} - 10\\ \\mathrm{N} = 2\\ \\mathrm{N} < f_{\\max} = 8\\ \\mathrm{N}$，物块保持静止，由平衡条件知静摩擦力大小为 $2\\ \\mathrm{N}$，方向沿斜面向上。"
+      ],
+      "conclusion": "选 B。物块处于静止状态，所受静摩擦力为 $2\\ \\mathrm{N}$，方向沿斜面向上。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-4",
+      "year": 2024,
+      "region": "全国甲卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2024 全国甲卷改编",
+      "level": "L2",
+      "prompt": "质量为 $m$ 的小球用不可伸长的轻绳悬挂于 $O$ 点，现施加一外力 $F$，且 $F$ 的方向始终与轻绳保持垂直，缓慢将小球拉起，使轻绳与竖直方向的夹角 $\\theta$ 从 $0^\\circ$ 缓慢增大到 $60^\\circ$（重力加速度为 $g$）。设轻绳拉力为 $T$，在此过程中（ ）。",
+      "options": [
+        "$F$ 不断减小，$T$ 不断增大",
+        "$F$ 和 $T$ 均不断增大，末态 $T = 2mg$",
+        "$F$ 不断增大，$T$ 不断减小，末态 $F = \\frac{\\sqrt{3}}{2}mg$、$T = \\frac{1}{2}mg$",
+        "$F$ 先增大后减小，$T$ 不断减小，末态 $F = \\frac{1}{2}mg$、$T = \\frac{\\sqrt{3}}{2}mg$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "因 $F$ 与轻绳始终垂直，沿轻绳方向与垂直轻绳方向建立正交分解，平衡方程为 $T = mg\\cos\\theta$、$F = mg\\sin\\theta$。",
+        "当 $\\theta$ 从 $0^\\circ$ 增大到 $60^\\circ$ 时，$\\sin\\theta$ 不断增大，$\\cos\\theta$ 不断减小，故 $F$ 不断增大、$T$ 不断减小。",
+        "在末态 $\\theta = 60^\\circ$ 时，$F = mg\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}mg$，$T = mg\\cos 60^\\circ = \\frac{1}{2}mg$。"
+      ],
+      "conclusion": "选 C。$F$ 增大至 $\\frac{\\sqrt{3}}{2}mg$，$T$ 减小至 $\\frac{1}{2}mg$。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-5",
+      "year": 2024,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2024 山东卷改编",
+      "level": "L2",
+      "prompt": "在“探究加速度与力、质量的关系”实验中，保持小车（含车内砝码）质量 $M$ 不变，通过悬挂钩码（总质量为 $m$）经定滑轮用水平细绳拉动小车（已完全平衡摩擦力且忽略滑轮摩擦）。若未满足 $m \\ll M$，则关于细绳实际拉力 $T$ 与实验图线的说法正确的是（ ）。",
+      "options": [
+        "细绳实际拉力 $T = \\frac{M}{M+m}mg < mg$，以 $mg$ 为横轴、$a$ 为纵轴作图时图线将向下弯曲",
+        "细绳实际拉力 $T = \\frac{m}{M+m}mg < mg$，以 $mg$ 为横轴、$a$ 为纵轴作图时图线将向上弯曲",
+        "细绳实际拉力 $T = \\frac{M}{M-m}mg > mg$，测得加速度偏大",
+        "只要完全平衡摩擦力，即使 $m = M$ 仍有 $T = mg$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "对小车和钩码分别列牛顿第二定律：$T = Ma$，$mg - T = ma$。",
+        "联立解得系统加速度 $a = \\frac{mg}{M+m}$，细绳实际拉力 $T = \\frac{M}{M+m}mg < mg$。",
+        "当以钩码重力 $mg$ 作为横轴作 $a\\text{-}mg$ 图像时，斜率随 $m$ 增大而减小，图线明显向下弯曲，只有 $m \\ll M$ 时才近似满足 $T \\approx mg$。"
+      ],
+      "conclusion": "选 A。未满足 $m \\ll M$ 时，实际拉力 $T = \\frac{M}{M+m}mg < mg$，图线向下弯曲。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-6",
+      "year": 2025,
+      "region": "福建卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2025 福建卷改编",
+      "level": "L2",
+      "prompt": "（多选）光滑水平面上叠放着质量分别为 $m_A = 1\\ \\mathrm{kg}$ 和 $m_B = 3\\ \\mathrm{kg}$ 的两物块 $A$、$B$（$A$ 在 $B$ 上），$A$、$B$ 间的动摩擦因数为 $\\mu = 0.2$（最大静摩擦力等于滑动摩擦力），重力加速度取 $g = 10\\ \\mathrm{m/s^2}$。下列说法正确的是（ ）。",
+      "options": [
+        "若水平拉力作用于 $B$，使 $A$、$B$ 发生相对滑动的最小拉力为 $8\\ \\mathrm{N}$",
+        "若水平拉力作用于 $A$，使 $A$、$B$ 发生相对滑动的最小拉力也为 $8\\ \\mathrm{N}$",
+        "当 $F = 11\\ \\mathrm{N}$ 水平拉 $B$ 时，$A$、$B$ 的加速度大小分别为 $2\\ \\mathrm{m/s^2}$ 和 $3\\ \\mathrm{m/s^2}$",
+        "当 $F = 6\\ \\mathrm{N}$ 水平拉 $B$ 时，$A$、$B$ 间的摩擦力大小为 $2\\ \\mathrm{N}$"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "$A$、$B$ 间最大静摩擦力 $f_{\\max} = \\mu m_A g = 0.2 \\times 1 \\times 10\\ \\mathrm{N} = 2\\ \\mathrm{N}$。",
+        "拉 $B$ 时，$A$ 能获得的最大加速度 $a_{A,\\max} = \\frac{f_{\\max}}{m_A} = 2\\ \\mathrm{m/s^2}$，故临界拉力 $F_{B,\\text{临}} = (m_A + m_B)a_{A,\\max} = 4 \\times 2\\ \\mathrm{N} = 8\\ \\mathrm{N}$，A 正确。",
+        "拉 $A$ 时，$B$ 能获得的最大加速度 $a_{B,\\max} = \\frac{f_{\\max}}{m_B} = \\frac{2}{3}\\ \\mathrm{m/s^2}$，临界拉力 $F_{A,\\text{临}} = 4 \\times \\frac{2}{3}\\ \\mathrm{N} = \\frac{8}{3}\\ \\mathrm{N}$，B 错误。",
+        "当 $F = 11\\ \\mathrm{N} > 8\\ \\mathrm{N}$ 拉 $B$ 时发生相对滑动，$a_A = 2\\ \\mathrm{m/s^2}$，$a_B = \\frac{11 - 2}{3}\\ \\mathrm{m/s^2} = 3\\ \\mathrm{m/s^2}$，C 正确。",
+        "当 $F = 6\\ \\mathrm{N} < 8\\ \\mathrm{N}$ 拉 $B$ 时二者一起加速，$a = \\frac{6}{4}\\ \\mathrm{m/s^2} = 1.5\\ \\mathrm{m/s^2}$，静摩擦力 $f = m_A a = 1.5\\ \\mathrm{N}$，D 错误。"
+      ],
+      "conclusion": "选 AC。拉 $B$ 的临界力为 $8\\ \\mathrm{N}$，以 $11\\ \\mathrm{N}$ 拉 $B$ 时两物块加速度分别为 $2\\ \\mathrm{m/s^2}$ 和 $3\\ \\mathrm{m/s^2}$。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-7",
+      "year": 2025,
+      "region": "辽宁卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2025 辽宁卷改编",
+      "level": "L3",
+      "prompt": "水平传送带以恒定速度 $v = 4\\ \\mathrm{m/s}$ 向右匀速运转，两轮间距为 $L = 10\\ \\mathrm{m}$。在左端由静止轻放一质量为 $m = 1\\ \\mathrm{kg}$ 的物块，物块与传送带间的动摩擦因数 $\\mu = 0.2$，取 $g = 10\\ \\mathrm{m/s^2}$。则物块从左端运动到右端的总时间 $t$ 和相对传送带留下的划痕长度 $\\Delta s$ 分别为（ ）。",
+      "options": [
+        "$3.5\\ \\mathrm{s}$，$8\\ \\mathrm{m}$",
+        "$3.5\\ \\mathrm{s}$，$4\\ \\mathrm{m}$",
+        "$\\sqrt{10}\\ \\mathrm{s}$，$4\\ \\mathrm{m}$",
+        "$3.0\\ \\mathrm{s}$，$2\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "加速阶段加速度 $a = \\mu g = 0.2 \\times 10\\ \\mathrm{m/s^2} = 2\\ \\mathrm{m/s^2}$，达到共速的时间 $t_1 = \\frac{v}{a} = \\frac{4}{2}\\ \\mathrm{s} = 2\\ \\mathrm{s}$。",
+        "加速阶段物块位移 $x_1 = \\frac{1}{2}at_1^2 = 4\\ \\mathrm{m} < L = 10\\ \\mathrm{m}$，此后物块随传送带匀速运动剩余位移 $x_2 = 6\\ \\mathrm{m}$，用时 $t_2 = \\frac{6}{4}\\ \\mathrm{s} = 1.5\\ \\mathrm{s}$，总时间 $t = 3.5\\ \\mathrm{s}$。",
+        "共速过程中传送带位移 $x_{\\text{带}} = vt_1 = 8\\ \\mathrm{m}$，故划痕长度 $\\Delta s = x_{\\text{带}} - x_1 = 8\\ \\mathrm{m} - 4\\ \\mathrm{m} = 4\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "选 B。总时间为 $3.5\\ \\mathrm{s}$，划痕长度为 $4\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-dyn-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-dynamics",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "（多选）一足够长的倾斜传送带与水平面夹角 $\\theta = 37^\\circ$，以恒定速率 $v = 6\\ \\mathrm{m/s}$ 沿斜面向下匀速运动。现将一质量 $m = 1\\ \\mathrm{kg}$ 的小物块无初速度轻放在传送带上端，物块与传送带间的动摩擦因数 $\\mu = 0.5$。取 $\\sin 37^\\circ = 0.6$、$\\cos 37^\\circ = 0.8$、$g = 10\\ \\mathrm{m/s^2}$。关于物块此后的运动，下列说法正确的是（ ）。",
+      "options": [
+        "共速前物块的加速度大小为 $2\\ \\mathrm{m/s^2}$",
+        "物块经过 $0.6\\ \\mathrm{s}$ 与传送带达到共同速度，此过程位移为 $1.8\\ \\mathrm{m}$",
+        "共速后物块随传送带一起做匀速直线运动",
+        "在 $t = 1.6\\ \\mathrm{s}$ 时物块的速率为 $8\\ \\mathrm{m/s}$，且摩擦力方向沿斜面向上"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "steps": [
+        "共速前物块相对传送带向上滑动，滑动摩擦力沿斜面向下，加速度 $a_1 = g(\\sin 37^\\circ + \\mu\\cos 37^\\circ) = 10 \\times (0.6 + 0.5 \\times 0.8)\\ \\mathrm{m/s^2} = 10\\ \\mathrm{m/s^2}$，A 错误。",
+        "达到共速的时间 $t_1 = \\frac{v}{a_1} = \\frac{6}{10}\\ \\mathrm{s} = 0.6\\ \\mathrm{s}$，位移 $x_1 = \\frac{1}{2}a_1 t_1^2 = 0.5 \\times 10 \\times 0.36\\ \\mathrm{m} = 1.8\\ \\mathrm{m}$，B 正确。",
+        "因 $\\mu = 0.5 < \\tan 37^\\circ = 0.75$（即 $mg\\sin 37^\\circ > \\mu mg\\cos 37^\\circ$），共速后物块继续沿斜面向下加速，摩擦力反向为沿斜面向上，加速度 $a_2 = g(\\sin 37^\\circ - \\mu\\cos 37^\\circ) = 2\\ \\mathrm{m/s^2}$，C 错误。",
+        "在 $t = 1.6\\ \\mathrm{s}$ 时（共速后又加速了 $1.0\\ \\mathrm{s}$），速率 $v' = 6 + 2 \\times 1.0\\ \\mathrm{m/s} = 8\\ \\mathrm{m/s}$，摩擦力方向沿斜面向上，D 正确。"
+      ],
+      "conclusion": "选 BD。物块在 $0.6\\ \\mathrm{s}$ 时共速（位移 $1.8\\ \\mathrm{m}$），之后以 $2\\ \\mathrm{m/s^2}$ 继续加速，$1.6\\ \\mathrm{s}$ 时速率达 $8\\ \\mathrm{m/s}$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-1",
+      "year": 2023,
+      "region": "全国乙卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2023 全国乙卷改编",
+      "level": "L1",
+      "prompt": "一条河宽 $d = 120\\ \\mathrm{m}$，水流速度恒为 $v_{\\text{水}} = 3\\ \\mathrm{m/s}$，小船在静水中的速度大小为 $v_{\\text{船}} = 5\\ \\mathrm{m/s}$。小船渡河的最短时间 $t_{\\min}$ 和以最短位移渡河时的时间 $t_2$ 分别为（ ）。",
+      "options": [
+        "$24\\ \\mathrm{s}$，$24\\ \\mathrm{s}$",
+        "$30\\ \\mathrm{s}$，$24\\ \\mathrm{s}$",
+        "$24\\ \\mathrm{s}$，$30\\ \\mathrm{s}$",
+        "$40\\ \\mathrm{s}$，$30\\ \\mathrm{s}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "船头垂直河岸时渡河时间最短：$t_{\\min} = \\frac{d}{v_{\\text{船}}} = \\frac{120}{5}\\ \\mathrm{s} = 24\\ \\mathrm{s}$。",
+        "由于 $v_{\\text{船}} > v_{\\text{水}}$，合速度可垂直河岸，最短位移等于河宽 $120\\ \\mathrm{m}$，此时垂直河岸的合速度 $v_{\\perp} = \\sqrt{v_{\\text{船}}^2 - v_{\\text{水}}^2} = \\sqrt{5^2 - 3^2}\\ \\mathrm{m/s} = 4\\ \\mathrm{m/s}$。",
+        "最短位移渡河时间为 $t_2 = \\frac{d}{v_{\\perp}} = \\frac{120}{4}\\ \\mathrm{s} = 30\\ \\mathrm{s}$。"
+      ],
+      "conclusion": "选 C。最短时间为 $24\\ \\mathrm{s}$，最短位移渡河时间为 $30\\ \\mathrm{s}$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-2",
+      "year": 2023,
+      "region": "全国新课标",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2023 全国新课标改编",
+      "level": "L2",
+      "prompt": "在倾角为 $\\theta = 37^\\circ$ 的足够长斜面上，从某点以水平初速度 $v_0 = 15\\ \\mathrm{m/s}$ 抛出一个小球，不计空气阻力。已知 $\\sin 37^\\circ = 0.6$、$\\cos 37^\\circ = 0.8$、$\\tan 37^\\circ = \\frac{3}{4}$、$g = 10\\ \\mathrm{m/s^2}$。小球从抛出到落回斜面的飞行时间 $t$ 和落回斜面时速度方向与水平方向夹角 $\\alpha$ 的正切值 $\\tan\\alpha$ 分别为（ ）。",
+      "options": [
+        "$2.25\\ \\mathrm{s}$，$1.5$",
+        "$2.25\\ \\mathrm{s}$，$0.75$",
+        "$1.125\\ \\mathrm{s}$，$1.5$",
+        "$3.0\\ \\mathrm{s}$，$1.25$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "落回斜面时位移偏角等于斜面倾角 $\\theta$：$\\tan\\theta = \\frac{y}{x} = \\frac{\\frac{1}{2}gt^2}{v_0 t} = \\frac{gt}{2v_0}$。",
+        "代入数据解得飞行时间：$t = \\frac{2v_0 \\tan\\theta}{g} = \\frac{2 \\times 15 \\times 0.75}{10}\\ \\mathrm{s} = 2.25\\ \\mathrm{s}$。",
+        "由平抛运动结论 $\\tan\\alpha = 2\\tan\\theta$，得 $\\tan\\alpha = \\frac{gt}{v_0} = 2 \\times 0.75 = 1.5$。"
+      ],
+      "conclusion": "选 A。飞行时间为 $2.25\\ \\mathrm{s}$，$\\tan\\alpha = 1.5$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-3",
+      "year": 2023,
+      "region": "河北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2023 河北卷改编",
+      "level": "L2",
+      "prompt": "铁路弯道的轨道半径为 $R = 400\\ \\mathrm{m}$，内外轨倾斜角度 $\\theta$ 满足 $\\tan\\theta = 0.1$，重力加速度取 $g = 10\\ \\mathrm{m/s^2}$。当火车以规定速率 $v_0$ 转弯时，车轮对内外轨均无侧向挤压，则 $v_0$ 的大小为（ ）。",
+      "options": [
+        "$10\\ \\mathrm{m/s}$",
+        "$40\\ \\mathrm{m/s}$",
+        "$10\\sqrt{2}\\ \\mathrm{m/s}$",
+        "$20\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "无侧向挤压时，仅由重力和轨道支持力的合力提供向心力，水平向心力 $F_n = mg\\tan\\theta$。",
+        "由牛顿第二定律 $mg\\tan\\theta = m\\frac{v_0^2}{R}$，得 $v_0 = \\sqrt{gR\\tan\\theta}$。",
+        "代入数值：$v_0 = \\sqrt{10 \\times 400 \\times 0.1}\\ \\mathrm{m/s} = \\sqrt{400}\\ \\mathrm{m/s} = 20\\ \\mathrm{m/s}$。"
+      ],
+      "conclusion": "选 D。火车转弯的规定速率为 $20\\ \\mathrm{m/s}$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-4",
+      "year": 2024,
+      "region": "北京卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2024 北京卷改编",
+      "level": "L2",
+      "prompt": "长为 $L = 0.4\\ \\mathrm{m}$ 的轻绳和同样长为 $L = 0.4\\ \\mathrm{m}$ 的轻杆，一端均固定于 $O$ 点，另一端各拴接一质量为 $m = 0.5\\ \\mathrm{kg}$ 的小球，在竖直平面内做圆周运动，取 $g = 10\\ \\mathrm{m/s^2}$。下列说法正确的是（ ）。",
+      "options": [
+        "轻绳小球通过最高点的最小速度为 $0$",
+        "轻绳小球通过最高点的最小速度为 $2\\ \\mathrm{m/s}$，轻杆小球以 $1\\ \\mathrm{m/s}$ 通过最高点时受到杆竖直向上的支持力为 $3.75\\ \\mathrm{N}$",
+        "轻杆小球通过最高点的速度为 $1\\ \\mathrm{m/s}$ 时，受到杆竖直向下的拉力为 $3.75\\ \\mathrm{N}$",
+        "轻绳小球通过最高点的最小速度为 $4\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "轻绳只能受拉不能受压，故轻绳小球通过最高点的临界最小速度满足 $mg = m\\frac{v_{\\min}^2}{L}$，得 $v_{\\min} = \\sqrt{gL} = \\sqrt{10 \\times 0.4}\\ \\mathrm{m/s} = 2\\ \\mathrm{m/s}$。",
+        "轻杆可提供支持力，小球以 $v = 1\\ \\mathrm{m/s} < 2\\ \\mathrm{m/s}$ 通过最高点时，杆提供竖直向上的支持力 $N$。",
+        "由 $mg - N = m\\frac{v^2}{L}$ 得 $N = 0.5 \\times 10 - \\frac{0.5 \\times 1^2}{0.4}\\ \\mathrm{N} = 5 - 1.25\\ \\mathrm{N} = 3.75\\ \\mathrm{N}$。"
+      ],
+      "conclusion": "选 B。轻绳临界速度为 $2\\ \\mathrm{m/s}$，轻杆小球在 $1\\ \\mathrm{m/s}$ 时受到 $3.75\\ \\mathrm{N}$ 向上的支持力。"
+    },
+    {
+      "id": "gk-phy-p9-curv-5",
+      "year": 2024,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2024 山东卷改编",
+      "level": "L2",
+      "prompt": "地球同步卫星的轨道半径约为近地卫星轨道半径的 $n$ 倍（均视为匀速圆周运动）。则同步卫星与近地卫星的线速度大小之比、向心加速度大小之比、周期之比分别为（ ）。",
+      "options": [
+        "$\\sqrt{n} : 1$，$n^2 : 1$，$1 : n\\sqrt{n}$",
+        "$1 : n$，$1 : n^2$，$n : 1$",
+        "$1 : \\sqrt{n}$，$1 : n^2$，$n\\sqrt{n} : 1$",
+        "$1 : \\sqrt{n}$，$1 : n$，$n^2 : 1$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "万有引力提供向心力：$G\\frac{Mm}{r^2} = m\\frac{v^2}{r} = ma = m\\frac{4\\pi^2}{T^2}r$。",
+        "由此得 $v = \\sqrt{\\frac{GM}{r}} \\propto r^{-1/2}$，$a = \\frac{GM}{r^2} \\propto r^{-2}$，$T = 2\\pi\\sqrt{\\frac{r^3}{GM}} \\propto r^{3/2}$。",
+        "已知 $r_{\\text{同}} : r_{\\text{近}} = n : 1$，故 $v_{\\text{同}} : v_{\\text{近}} = 1 : \\sqrt{n}$，$a_{\\text{同}} : a_{\\text{近}} = 1 : n^2$，$T_{\\text{同}} : T_{\\text{近}} = n^{3/2} : 1 = n\\sqrt{n} : 1$。"
+      ],
+      "conclusion": "选 C。满足“高轨低速大周期”，三个比值依次为 $1 : \\sqrt{n}$、$1 : n^2$、$n\\sqrt{n} : 1$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-6",
+      "year": 2025,
+      "region": "全国新课标",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2025 全国新课标改编",
+      "level": "L2",
+      "prompt": "（多选）某探测器先在近地圆轨道 $1$ 上运行，在 $P$ 点点火加速进入椭圆转移轨道 $2$，再在远地点 $Q$ 点点火加速进入更高的圆轨道 $3$（轨道 $1$ 与 $2$ 相切于 $P$ 点，轨道 $2$ 与 $3$ 相切于 $Q$ 点）。下列比较正确的是（ ）。",
+      "options": [
+        "探测器在轨道 $2$ 经过 $P$ 点的速度大于在轨道 $1$ 经过 $P$ 点的速度，且在两轨道 $P$ 点的加速度相等",
+        "探测器在轨道 $2$ 经过 $Q$ 点的速度大于在轨道 $3$ 经过 $Q$ 点的速度",
+        "三条轨道的运行周期满足 $T_1 < T_2 < T_3$",
+        "探测器在轨道 $3$ 运行的线速度大于在轨道 $1$ 运行的线速度"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "从轨道 $1$ 进入轨道 $2$ 需在 $P$ 点点火加速做离心运动，故 $v_{2P} > v_{1P}$；两轨道在 $P$ 点到地心距离相同，受万有引力相同，故 $a_{2P} = a_{1P}$，A 正确。",
+        "从轨道 $2$ 的远地点 $Q$ 进入圆轨道 $3$ 需点火加速，故 $v_{3Q} > v_{2Q}$，B 错误。",
+        "由开普勒第三定律 $\\frac{a^3}{T^2} = k$，三条轨道的半长轴满足 $r_1 < a_2 < r_3$，故 $T_1 < T_2 < T_3$，C 正确。",
+        "对圆轨道由 $v = \\sqrt{\\frac{GM}{r}}$ 知 $r_3 > r_1 \\implies v_3 < v_1$，D 错误。"
+      ],
+      "conclusion": "选 AC。变轨点加速度由万有引力唯一决定，轨道周期满足 $T_1 < T_2 < T_3$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-7",
+      "year": 2025,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2025 江苏卷改编",
+      "level": "L3",
+      "prompt": "在水平地面上，以初速度大小 $v_0 = 20\\ \\mathrm{m/s}$ 斜向上抛出一铅球（忽略抛出点高度及空气阻力），取 $g = 10\\ \\mathrm{m/s^2}$。当抛射角为 $\\theta$ 时水平射程达到最大，该最大水平射程 $R_{\\max}$ 以及此时的最大高度 $H$ 分别为（ ）。",
+      "options": [
+        "$40\\ \\mathrm{m}$，$20\\ \\mathrm{m}$",
+        "$20\\sqrt{2}\\ \\mathrm{m}$，$10\\ \\mathrm{m}$",
+        "$40\\ \\mathrm{m}$，$5\\ \\mathrm{m}$",
+        "$40\\ \\mathrm{m}$，$10\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "水平射程公式为 $R = \\frac{v_0^2 \\sin 2\\theta}{g}$，当 $\\theta = 45^\\circ$ 时 $\\sin 2\\theta = 1$ 取得最大射程：$R_{\\max} = \\frac{20^2}{10}\\ \\mathrm{m} = 40\\ \\mathrm{m}$。",
+        "此时竖直初速度 $v_{0y} = v_0 \\sin 45^\\circ = 10\\sqrt{2}\\ \\mathrm{m/s}$。",
+        "最大高度 $H = \\frac{v_{0y}^2}{2g} = \\frac{(10\\sqrt{2})^2}{2 \\times 10}\\ \\mathrm{m} = \\frac{200}{20}\\ \\mathrm{m} = 10\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "选 D。抛射角为 $45^\\circ$ 时射程最大为 $40\\ \\mathrm{m}$，对应最大高度为 $10\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-curv-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-curvilinear",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "（多选）两个质量均为 $m$ 的小球 $A$、$B$，分别用长为 $L_A$ 和 $L_B$ 的轻绳悬挂在天花板下的同一点 $O$，两球在同一水平面内做匀速圆周运动（构成两个圆锥摆），悬点 $O$ 到该水平面的竖直高度为 $h$。若 $L_A > L_B$（即摆角 $\\theta_A > \\theta_B$），下列说法正确的是（ ）。",
+      "options": [
+        "两球的运动周期满足 $T_A > T_B$",
+        "两球的角速度相等，线速度满足 $v_A > v_B$",
+        "两根轻绳的拉力满足 $F_{TA} > F_{TB}$",
+        "两球的向心加速度大小相等"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "steps": [
+        "对圆锥摆，由 $mg\\tan\\theta = m\\omega^2 (h\\tan\\theta)$ 得 $\\omega = \\sqrt{\\frac{g}{h}}$，周期 $T = 2\\pi\\sqrt{\\frac{h}{g}}$。因两球处于同一水平面（$h$ 相同），故 $\\omega_A = \\omega_B$、$T_A = T_B$，A 错误。",
+        "线速度 $v = \\omega r = \\omega h\\tan\\theta$，由于 $\\theta_A > \\theta_B$，故 $v_A > v_B$，B 正确。",
+        "轻绳拉力 $F_T = \\frac{mg}{\\cos\\theta}$，因 $\\theta_A > \\theta_B$ 有 $\\cos\\theta_A < \\cos\\theta_B$，故 $F_{TA} > F_{TB}$，C 正确。",
+        "向心加速度 $a_n = g\\tan\\theta$，故 $a_A > a_B$，D 错误。"
+      ],
+      "conclusion": "选 BC。高度相同的圆锥摆等角速度、等周期，摆角越大的球线速度、绳拉力及向心加速度均越大。"
+    },
+    {
+      "id": "gk-phy-p9-cons-1",
+      "year": 2023,
+      "region": "全国甲卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2023 全国甲卷改编",
+      "level": "L1",
+      "prompt": "一质量为 $m = 0.2\\ \\mathrm{kg}$ 的网球以 $v_1 = 20\\ \\mathrm{m/s}$ 的速度水平向右撞击竖直墙壁，碰撞后以 $v_2 = 15\\ \\mathrm{m/s}$ 的速度水平向左反弹，接触时间为 $\\Delta t = 0.05\\ \\mathrm{s}$。网球受到墙壁的平均作用力大小为（ ）。",
+      "options": [
+        "$20\\ \\mathrm{N}$",
+        "$140\\ \\mathrm{N}$",
+        "$70\\ \\mathrm{N}$",
+        "$160\\ \\mathrm{N}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "规定水平向左为正方向，则初速度 $v_0 = -20\\ \\mathrm{m/s}$，末速度 $v = +15\\ \\mathrm{m/s}$。",
+        "由动量定理 $\\bar{F}\\Delta t = m(v - v_0)$，得冲量 $\\Delta p = 0.2 \\times [15 - (-20)]\\ \\mathrm{N\\cdot s} = 7\\ \\mathrm{N\\cdot s}$。",
+        "解得平均作用力 $\\bar{F} = \\frac{7}{0.05}\\ \\mathrm{N} = 140\\ \\mathrm{N}$。"
+      ],
+      "conclusion": "选 B。注意速度反向时动量变化量大小相加，平均作用力大小为 $140\\ \\mathrm{N}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-2",
+      "year": 2023,
+      "region": "广东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2023 广东卷改编",
+      "level": "L2",
+      "prompt": "高压水枪喷口横截面积为 $S = 2 \\times 10^{-4}\\ \\mathrm{m^2}$，喷出水流的速度恒为 $v = 20\\ \\mathrm{m/s}$，水的密度 $\\rho = 1.0 \\times 10^3\\ \\mathrm{kg/m^3}$。水流垂直冲击竖直墙面后立即沿墙面散开（法向速度减为零）。则水流对墙面的平均冲击力大小为（ ）。",
+      "options": [
+        "$80\\ \\mathrm{N}$",
+        "$40\\ \\mathrm{N}$",
+        "$160\\ \\mathrm{N}$",
+        "$4\\ \\mathrm{N}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "取极短时间 $\\Delta t$ 内撞击墙面的水柱为研究对象，其质量 $\\Delta m = \\rho S v \\Delta t$。",
+        "由动量定理，墙面对水柱的平均冲力满足 $F\\Delta t = \\Delta m \\cdot v = \\rho S v^2 \\Delta t$，故 $F = \\rho S v^2$。",
+        "代入数值：$F = 1.0 \\times 10^3 \\times 2 \\times 10^{-4} \\times 20^2\\ \\mathrm{N} = 80\\ \\mathrm{N}$，由牛顿第三定律知水流对墙面的冲击力为 $80\\ \\mathrm{N}$。"
+      ],
+      "conclusion": "选 A。水流对墙面的平均冲击力大小为 $80\\ \\mathrm{N}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-3",
+      "year": 2023,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2023 浙江卷改编",
+      "level": "L2",
+      "prompt": "在光滑水平面上，质量为 $m_1 = 2\\ \\mathrm{kg}$ 的小球以 $v_0 = 6\\ \\mathrm{m/s}$ 的速度向右运动，与静止的质量为 $m_2 = 4\\ \\mathrm{kg}$ 的小球发生一维弹性正碰。规定向右为正方向，碰后两球的速度分别为（ ）。",
+      "options": [
+        "$v_1 = 2\\ \\mathrm{m/s}$，$v_2 = 2\\ \\mathrm{m/s}$",
+        "$v_1 = 0$，$v_2 = 3\\ \\mathrm{m/s}$",
+        "$v_1 = -4\\ \\mathrm{m/s}$，$v_2 = 5\\ \\mathrm{m/s}$",
+        "$v_1 = -2\\ \\mathrm{m/s}$，$v_2 = 4\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "由动量守恒与机械能守恒，一维弹性正碰（$m_2$ 初速为零）的碰后速度公式为 $v_1 = \\frac{m_1 - m_2}{m_1 + m_2}v_0$、$v_2 = \\frac{2m_1}{m_1 + m_2}v_0$。",
+        "代入数值：$v_1 = \\frac{2 - 4}{2 + 4} \\times 6\\ \\mathrm{m/s} = -2\\ \\mathrm{m/s}$，$v_2 = \\frac{2 \\times 2}{2 + 4} \\times 6\\ \\mathrm{m/s} = 4\\ \\mathrm{m/s}$。",
+        "检验：碰前总动量 $12\\ \\mathrm{kg\\cdot m/s}$，碰后 $2(-2)+4(4)=12\\ \\mathrm{kg\\cdot m/s}$；碰前总动能 $36\\ \\mathrm{J}$，碰后 $4+32=36\\ \\mathrm{J}$，完全守恒。"
+      ],
+      "conclusion": "选 D。小质量球以 $2\\ \\mathrm{m/s}$ 反弹，大质量球以 $4\\ \\mathrm{m/s}$ 向右运动。"
+    },
+    {
+      "id": "gk-phy-p9-cons-4",
+      "year": 2024,
+      "region": "全国新课标",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2024 全国新课标改编",
+      "level": "L2",
+      "prompt": "在光滑水平面上，质量为 $m = 0.02\\ \\mathrm{kg}$ 的子弹以 $v_0 = 500\\ \\mathrm{m/s}$ 的水平速度射入静止的质量为 $M = 0.98\\ \\mathrm{kg}$ 的木块并留在其中。此过程两者的共同速度 $v$ 及系统损失的机械能 $\\Delta E$ 分别为（ ）。",
+      "options": [
+        "$10\\ \\mathrm{m/s}$，$50\\ \\mathrm{J}$",
+        "$5\\ \\mathrm{m/s}$，$2450\\ \\mathrm{J}$",
+        "$10\\ \\mathrm{m/s}$，$2450\\ \\mathrm{J}$",
+        "$10\\ \\mathrm{m/s}$，$2500\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "由动量守恒 $mv_0 = (m + M)v$，得共同速度 $v = \\frac{0.02 \\times 500}{0.02 + 0.98}\\ \\mathrm{m/s} = 10\\ \\mathrm{m/s}$。",
+        "初动能 $E_0 = \\frac{1}{2}mv_0^2 = 0.5 \\times 0.02 \\times 500^2\\ \\mathrm{J} = 2500\\ \\mathrm{J}$。",
+        "末动能 $E = \\frac{1}{2}(m+M)v^2 = 0.5 \\times 1.00 \\times 10^2\\ \\mathrm{J} = 50\\ \\mathrm{J}$，损失机械能 $\\Delta E = E_0 - E = 2450\\ \\mathrm{J}$。"
+      ],
+      "conclusion": "选 C。共同速度为 $10\\ \\mathrm{m/s}$，系统损失的机械能为 $2450\\ \\mathrm{J}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-5",
+      "year": 2024,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2024 江苏卷改编",
+      "level": "L2",
+      "prompt": "质量为 $M = 180\\ \\mathrm{kg}$、长为 $L = 4\\ \\mathrm{m}$ 的小船静止在平静水面上（忽略水的阻力），质量为 $m = 60\\ \\mathrm{kg}$ 的人站在船头。若人从船头缓慢走到船尾，在此过程中小船相对地面移动的位移大小为（ ）。",
+      "options": [
+        "$1\\ \\mathrm{m}$",
+        "$3\\ \\mathrm{m}$",
+        "$2\\ \\mathrm{m}$",
+        "$\\frac{4}{3}\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "系统水平方向不受外力，动量守恒且总动量为零，满足“人船模型”关系 $m x_{\\text{人}} = M x_{\\text{船}}$。",
+        "人相对船移动的距离为船长，即两相对地面的位移大小之和满足 $x_{\\text{人}} + x_{\\text{船}} = L = 4\\ \\mathrm{m}$。",
+        "联立解得 $x_{\\text{船}} = \\frac{m}{m + M}L = \\frac{60}{60 + 180} \\times 4\\ \\mathrm{m} = 1\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "选 A。小船相对地面移动了 $1\\ \\mathrm{m}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-6",
+      "year": 2025,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2025 山东卷改编",
+      "level": "L2",
+      "prompt": "（多选）一辆质量为 $m = 2 \\times 10^3\\ \\mathrm{kg}$ 的电动汽车在平直公路上行驶，额定功率为 $P = 60\\ \\mathrm{kW}$，所受阻力恒为 $f = 2 \\times 10^3\\ \\mathrm{N}$。若汽车从静止开始以恒定加速度 $a = 1\\ \\mathrm{m/s^2}$ 启动，达额定功率后保持功率不变直至匀速。下列说法正确的是（ ）。",
+      "options": [
+        "汽车所能达到的最大速度为 $15\\ \\mathrm{m/s}$",
+        "汽车匀加速启动过程持续的时间为 $15\\ \\mathrm{s}$",
+        "汽车以恒定额定功率加速阶段，速度均匀增大",
+        "当汽车速度为 $20\\ \\mathrm{m/s}$ 时，其加速度大小为 $0.5\\ \\mathrm{m/s^2}$"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "steps": [
+        "最大速度对应牵引力等于阻力：$v_{\\max} = \\frac{P}{f} = \\frac{6 \\times 10^4}{2 \\times 10^3}\\ \\mathrm{m/s} = 30\\ \\mathrm{m/s}$，A 错误。",
+        "匀加速阶段牵引力 $F = f + ma = 2000 + 2000 \\times 1\\ \\mathrm{N} = 4000\\ \\mathrm{N}$，达额定功率时速度 $v_1 = \\frac{P}{F} = 15\\ \\mathrm{m/s}$，持续时间 $t_1 = \\frac{v_1}{a} = 15\\ \\mathrm{s}$，B 正确。",
+        "恒功率加速阶段，$F = \\frac{P}{v}$ 随速度增大而减小，加速度逐渐减小直至零，速度非均匀增大，C 错误。",
+        "当 $v = 20\\ \\mathrm{m/s}$ 时，汽车已进入恒功率阶段，$F' = \\frac{6 \\times 10^4}{20}\\ \\mathrm{N} = 3000\\ \\mathrm{N}$，故 $a' = \\frac{F' - f}{m} = \\frac{3000 - 2000}{2000}\\ \\mathrm{m/s^2} = 0.5\\ \\mathrm{m/s^2}$，D 正确。"
+      ],
+      "conclusion": "选 BD。匀加速启动持续 $15\\ \\mathrm{s}$，速度达 $20\\ \\mathrm{m/s}$ 时加速度为 $0.5\\ \\mathrm{m/s^2}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-7",
+      "year": 2025,
+      "region": "湖北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2025 湖北卷改编",
+      "level": "L3",
+      "prompt": "一质量为 $m = 2\\ \\mathrm{kg}$ 的滑块从半径 $R = 2\\ \\mathrm{m}$ 的固定四分之一粗糙圆弧轨道顶端由静止滑下，到达底端后继续在动摩擦因数 $\\mu = 0.25$ 的水平轨道上滑行 $s = 5\\ \\mathrm{m}$ 恰好停下，取 $g = 10\\ \\mathrm{m/s^2}$。则滑块到达圆弧底端时的速度大小 $v$ 及在圆弧轨道上克服摩擦力所做的功 $W_f$ 分别为（ ）。",
+      "options": [
+        "$2\\sqrt{10}\\ \\mathrm{m/s}$，$0\\ \\mathrm{J}$",
+        "$5\\ \\mathrm{m/s}$，$25\\ \\mathrm{J}$",
+        "$5\\ \\mathrm{m/s}$，$15\\ \\mathrm{J}$",
+        "$\\sqrt{15}\\ \\mathrm{m/s}$，$25\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "对水平轨道滑行段应用动能定理：$-\\mu mgs = 0 - \\frac{1}{2}mv^2$，得 $\\frac{1}{2}mv^2 = 0.25 \\times 2 \\times 10 \\times 5\\ \\mathrm{J} = 25\\ \\mathrm{J}$，解得底端速度 $v = \\sqrt{\\frac{2 \\times 25}{2}}\\ \\mathrm{m/s} = 5\\ \\mathrm{m/s}$。",
+        "对圆弧下滑段应用动能定理：$mgR - W_f = \\frac{1}{2}mv^2$。",
+        "代入 $mgR = 2 \\times 10 \\times 2\\ \\mathrm{J} = 40\\ \\mathrm{J}$，解得 $W_f = 40\\ \\mathrm{J} - 25\\ \\mathrm{J} = 15\\ \\mathrm{J}$。"
+      ],
+      "conclusion": "选 C。圆弧底端速度为 $5\\ \\mathrm{m/s}$，滑块在圆弧上克服摩擦力做功 $15\\ \\mathrm{J}$。"
+    },
+    {
+      "id": "gk-phy-p9-cons-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-conservation",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "（多选）光滑水平面上放置质量分别为 $m_A = 1\\ \\mathrm{kg}$ 和 $m_B = 3\\ \\mathrm{kg}$ 的两物块 $A$、$B$，其间夹有一轻弹簧（弹簧与两物块均不拴接）。用外力压紧弹簧使之储存弹性势能 $E_p = 24\\ \\mathrm{J}$，然后同时撤去外力释放两物块，直到两物块与弹簧完全分离。下列说法正确的是（ ）。",
+      "options": [
+        "两物块分离后，$A$、$B$ 的速率分别为 $6\\ \\mathrm{m/s}$ 和 $2\\ \\mathrm{m/s}$",
+        "弹性势能均分给两物块，分离后 $E_{kA} = E_{kB} = 12\\ \\mathrm{J}$",
+        "释放到分离过程中，弹簧对 $A$ 和对 $B$ 的冲量大小相等，均为 $6\\ \\mathrm{N\\cdot s}$",
+        "释放到分离过程中，弹簧对 $A$ 和对 $B$ 做的功相等"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "系统水平方向动量守恒：$m_A v_A = m_B v_B \\implies v_A = 3v_B$。",
+        "系统机械能守恒：$\\frac{1}{2}m_A v_A^2 + \\frac{1}{2}m_B v_B^2 = E_p = 24\\ \\mathrm{J}$。代入 $v_A = 3v_B$ 得 $\\frac{1}{2}(1)(9v_B^2) + \\frac{1}{2}(3)v_B^2 = 6v_B^2 = 24$，解得 $v_B = 2\\ \\mathrm{m/s}$、$v_A = 6\\ \\mathrm{m/s}$，A 正确。",
+        "分离后动能分别为 $E_{kA} = \\frac{1}{2} \\times 1 \\times 6^2 = 18\\ \\mathrm{J}$，$E_{kB} = \\frac{1}{2} \\times 3 \\times 2^2 = 6\\ \\mathrm{J}$，弹簧做功不相等，B、D 错误。",
+        "由动量定理，弹簧对 $A$、$B$ 的冲量大小分别为 $I_A = m_A v_A = 6\\ \\mathrm{N\\cdot s}$、$I_B = m_B v_B = 6\\ \\mathrm{N\\cdot s}$，C 正确。"
+      ],
+      "conclusion": "选 AC。分离后 $A$、$B$ 速率为 $6\\ \\mathrm{m/s}$ 与 $2\\ \\mathrm{m/s}$，弹簧对两者冲量大小均为 $6\\ \\mathrm{N\\cdot s}$。"
+    },
+    {
+      "id": "gk-phy-p9-wav-1",
+      "year": 2023,
+      "region": "全国乙卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2023 全国乙卷改编",
+      "level": "L1",
+      "prompt": "一水平弹簧振子沿 $x$ 轴做简谐运动，平衡位置为坐标原点 $O$，其振动方程为 $x = 0.04\\cos(5\\pi t)\\ \\mathrm{m}$。下列说法正确的是（　　）",
+      "options": [
+        "振子的振动频率为 $5\\ \\mathrm{Hz}$",
+        "在 $t = 0.1\\ \\mathrm{s}$ 时，振子正通过平衡位置向 $x$ 轴负方向运动",
+        "在 $t = 0.2\\ \\mathrm{s}$ 时，振子所受回复力方向沿 $x$ 轴负方向",
+        "振子在一个周期内通过的路程为 $0.08\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "由振动方程 $x = A\\cos(\\omega t)$ 得振幅 $A = 0.04\\ \\mathrm{m}$，角频率 $\\omega = 5\\pi\\ \\mathrm{rad/s}$。",
+        "周期 $T = \\frac{2\\pi}{\\omega} = 0.4\\ \\mathrm{s}$，频率 $f = \\frac{1}{T} = 2.5\\ \\mathrm{Hz}$，故选项 A 错误。",
+        "速度表达式为 $v = -A\\omega\\sin(\\omega t) = -0.2\\pi\\sin(5\\pi t)\\ \\mathrm{m/s}$；在 $t = 0.1\\ \\mathrm{s}$ 时，$5\\pi t = \\frac{\\pi}{2}$，此时 $x = 0$，$v = -0.2\\pi\\ \\mathrm{m/s} < 0$，振子正通过平衡位置向 $x$ 轴负方向运动，选项 B 正确。",
+        "在 $t = 0.2\\ \\mathrm{s}$ 时，$x = -0.04\\ \\mathrm{m}$，回复力 $F = -kx > 0$，方向沿 $x$ 轴正方向，选项 C 错误。",
+        "简谐运动中一个周期内振子通过的路程为 $4A = 0.16\\ \\mathrm{m}$，选项 D 错误。"
+      ],
+      "conclusion": "利用振动方程读出 $A$ 与 $\\omega$，结合 $v$、$F=-kx$ 的相位关系判断，只有选项 B 正确。"
+    },
+    {
+      "id": "gk-phy-p9-wav-2",
+      "year": 2023,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2023 浙江卷改编",
+      "level": "L2",
+      "prompt": "在同一地点，甲、乙两个单摆均做小角度简谐运动。已知甲摆摆长 $L_1 = 1.0\\ \\mathrm{m}$，在某段时间内恰好完成 $30$ 次全振动，乙摆在同一段时间内恰好完成 $50$ 次全振动，则乙摆的摆长 $L_2$ 为（　　）",
+      "options": [
+        "$0.36\\ \\mathrm{m}$",
+        "$0.60\\ \\mathrm{m}$",
+        "$1.67\\ \\mathrm{m}$",
+        "$2.78\\ \\mathrm{m}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "设该段时间为 $t$，则甲、乙两单摆的周期分别为 $T_1 = \\frac{t}{30}$ 和 $T_2 = \\frac{t}{50}$，故周期之比 $\\frac{T_1}{T_2} = \\frac{5}{3}$。",
+        "在同一地点重力加速度 $g$ 相同，由单摆周期公式 $T = 2\\pi\\sqrt{\\frac{L}{g}}$ 可得 $\\frac{L_2}{L_1} = \\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25}$。",
+        "代入 $L_1 = 1.0\\ \\mathrm{m}$，解得 $L_2 = 0.36\\ \\mathrm{m}$。"
+      ],
+      "conclusion": "由周期与摆长平方根成正比得到 $L_2 = 0.36\\ \\mathrm{m}$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-wav-3",
+      "year": 2023,
+      "region": "湖南卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2023 湖南卷改编",
+      "level": "L3",
+      "prompt": "（多选）一列简谐横波沿 $x$ 轴传播，周期 $T = 0.4\\ \\mathrm{s}$。平衡位置在 $x_P = 0$ 的质点 $P$ 与在 $x_Q = 6\\ \\mathrm{m}$ 的质点 $Q$ 在 $t = 0$ 时刻的状态为：$P$ 位于正向最大位移处（波峰），$Q$ 位于平衡位置且向 $y$ 轴正方向运动。下列说法正确的有（　　）",
+      "options": [
+        "若波沿 $x$ 轴正方向传播，波速可能为 $12\\ \\mathrm{m/s}$",
+        "若波沿 $x$ 轴正方向传播，波长可能为 $8\\ \\mathrm{m}$",
+        "若波沿 $x$ 轴负方向传播，波速可能为 $20\\ \\mathrm{m/s}$",
+        "若波沿 $x$ 轴负方向传播，波速可能为 $15\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "两质点平衡位置间距 $\\Delta x = x_Q - x_P = 6\\ \\mathrm{m}$。",
+        "若波沿 $x$ 轴正方向传播，结合波形平移法，波峰左侧向右上运动、波峰右侧向上运动直至波峰到达，故 $x_Q$ 处从平衡位置向上运动对应 $\\Delta x = \\left(n + \\frac{1}{4}\\right)\\lambda$（$n = 0, 1, 2, \\dots$）。",
+        "由此得 $\\lambda = \\frac{24}{4n+1}\\ \\mathrm{m}$，波速 $v = \\frac{\\lambda}{T} = \\frac{60}{4n+1}\\ \\mathrm{m/s}$。当 $n = 1$ 时，$v = 12\\ \\mathrm{m/s}$，选项 A 正确；而 $\\frac{24}{4n+1} = 8$ 无整数解，选项 B 错误。",
+        "若波沿 $x$ 轴负方向传播，同理有 $\\Delta x = \\left(n + \\frac{3}{4}\\right)\\lambda$（$n = 0, 1, 2, \\dots$），解得 $\\lambda = \\frac{24}{4n+3}\\ \\mathrm{m}$，波速 $v = \\frac{60}{4n+3}\\ \\mathrm{m/s}$。",
+        "当 $n = 0$ 时，$v = 20\\ \\mathrm{m/s}$，选项 C 正确；而 $\\frac{60}{4n+3} = 15$ 得 $4n + 3 = 4$，无整数解，选项 D 错误。"
+      ],
+      "conclusion": "分正向和负向传播两种情况写出周期性通解，只有选项 A、C 满足整数 $n$ 条件。"
+    },
+    {
+      "id": "gk-phy-p9-wav-4",
+      "year": 2024,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2024 山东卷改编",
+      "level": "L2",
+      "prompt": "均匀介质中有两个相干波源 $S_1$ 和 $S_2$，相距 $2.0\\ \\mathrm{m}$，它们以相同的频率、相同的振幅同相振动，产生波长 $\\lambda = 0.8\\ \\mathrm{m}$ 的波。在线段 $S_1S_2$ 上（不含 $S_1$、$S_2$ 两端点），振动加强点的个数为（　　）",
+      "options": [
+        "$3$ 个",
+        "$4$ 个",
+        "$5$ 个",
+        "$7$ 个"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "两波源同相振动，介质中某点成为振动加强点的条件是到两波源的波程差 $\\Delta r = |r_1 - r_2| = k\\lambda$（$k = 0, 1, 2, \\dots$）。",
+        "在线段 $S_1S_2$ 上（不含端点），波程差满足 $0 \\le \\Delta r < S_1S_2 = 2.0\\ \\mathrm{m}$。",
+        "代入 $\\lambda = 0.8\\ \\mathrm{m}$，得 $0.8k < 2.0$，即 $k < 2.5$，故 $k$ 可取 $0$、$1$、$2$。",
+        "$k = 0$ 对应中点，有 $1$ 个加强点；$k = 1$（$\\Delta r = 0.8\\ \\mathrm{m}$）和 $k = 2$（$\\Delta r = 1.6\\ \\mathrm{m}$）在中点两侧各对称分布 $2$ 个加强点。",
+        "合计加强点个数为 $1 + 2 + 2 = 5$ 个。"
+      ],
+      "conclusion": "中点 $k=0$ 加两侧各 $2$ 个对称加强点，共 $5$ 个，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-wav-5",
+      "year": 2024,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2024 江苏卷改编",
+      "level": "L2",
+      "prompt": "一平静液槽内盛有折射率 $n = \\frac{4}{3}$ 的透明液体，槽底有一发光小珠，液体实际深度为 $h = 1.6\\ \\mathrm{m}$。已知真空中光速 $c = 3.0\\times 10^8\\ \\mathrm{m/s}$。从液面正上方竖直向下观察（小角度近轴近似），该发光小珠的视深和光在该液体中的传播速度分别为（　　）",
+      "options": [
+        "$1.2\\ \\mathrm{m}$，$2.25\\times 10^8\\ \\mathrm{m/s}$",
+        "$1.2\\ \\mathrm{m}$，$4.0\\times 10^8\\ \\mathrm{m/s}$",
+        "$2.13\\ \\mathrm{m}$，$2.25\\times 10^8\\ \\mathrm{m/s}$",
+        "$1.2\\ \\mathrm{m}$，$2.0\\times 10^8\\ \\mathrm{m/s}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "在近轴小角度近似下，光从液体射入空气时 $\\sin\\theta_1 \\approx \\tan\\theta_1$、$\\sin\\theta_2 \\approx \\tan\\theta_2$，由折射定律 $n\\sin\\theta_1 = \\sin\\theta_2$ 可得视深公式 $h' = \\frac{h}{n}$。",
+        "代入数值计算：$h' = \\frac{1.6}{4/3}\\ \\mathrm{m} = 1.2\\ \\mathrm{m}$。",
+        "光在介质中的传播速度为 $v = \\frac{c}{n} = \\frac{3.0\\times 10^8}{4/3}\\ \\mathrm{m/s} = 2.25\\times 10^8\\ \\mathrm{m/s}$。"
+      ],
+      "conclusion": "视深变浅为 $1.2\\ \\mathrm{m}$，光速减小为 $2.25\\times 10^8\\ \\mathrm{m/s}$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-wav-6",
+      "year": 2025,
+      "region": "广东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2025 广东卷改编",
+      "level": "L3",
+      "prompt": "一段长度为 $L = 1.0\\ \\mathrm{km}$ 的直圆柱形阶跃型光纤置于空气中，其纤芯折射率 $n_1 = 1.5$，包层折射率 $n_2 = 1.2$。一束细光从空气（折射率近似为 $1$）以入射角 $i$ 射入光纤平坦前端面，经折射后射向纤芯与包层的侧壁界面。已知 $\\sin 53^\\circ = 0.8$、$\\cos 53^\\circ = 0.6$，真空中光速 $c = 3.0\\times 10^8\\ \\mathrm{m/s}$。为保证光在侧壁发生全反射，入射角正弦 $\\sin i$ 的最大值以及满足全反射条件的光线中，最长与最短传播时间之差分别为（　　）",
+      "options": [
+        "$0.6$，$1.25\\times 10^{-6}\\ \\mathrm{s}$",
+        "$0.8$，$2.5\\times 10^{-6}\\ \\mathrm{s}$",
+        "$0.9$，$1.67\\times 10^{-6}\\ \\mathrm{s}$",
+        "$0.9$，$1.25\\times 10^{-6}\\ \\mathrm{s}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "光从纤芯射向包层时，全反射临界角 $C$ 满足 $\\sin C = \\frac{n_2}{n_1} = \\frac{1.2}{1.5} = 0.8$，故 $C = 53^\\circ$，$\\cos C = 0.6$。",
+        "设端面折射角为 $r$，侧壁入射角为 $\\theta = 90^\\circ - r$。要发生全反射需满足 $\\theta \\ge C$，即 $r \\le 90^\\circ - C$，因此 $\\sin r \\le \\cos C = 0.6$。",
+        "由端面折射定律 $\\sin i = n_1\\sin r$，得 $\\sin i_{\\max} = 1.5 \\times 0.6 = 0.9$。",
+        "光在纤芯中的传播速度为 $v = \\frac{c}{n_1} = 2.0\\times 10^8\\ \\mathrm{m/s}$。沿轴线入射时路径最短，传播时间 $t_{\\min} = \\frac{L}{v} = \\frac{1.0\\times 10^3}{2.0\\times 10^8}\\ \\mathrm{s} = 5.0\\times 10^{-6}\\ \\mathrm{s}$。",
+        "以临界角 $C$ 发生全反射时，总路程为 $s_{\\max} = \\frac{L}{\\sin C} = \\frac{1.0\\times 10^3}{0.8}\\ \\mathrm{m} = 1.25\\times 10^3\\ \\mathrm{m}$，最长时间 $t_{\\max} = \\frac{s_{\\max}}{v} = 6.25\\times 10^{-6}\\ \\mathrm{s}$。",
+        "时间差 $\\Delta t = t_{\\max} - t_{\\min} = 1.25\\times 10^{-6}\\ \\mathrm{s}$。"
+      ],
+      "conclusion": "数值孔径 $\\sin i_{\\max} = 0.9$，最长与最短传播时间差为 $1.25\\times 10^{-6}\\ \\mathrm{s}$，选 D。"
+    },
+    {
+      "id": "gk-phy-p9-wav-7",
+      "year": 2025,
+      "region": "湖北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2025 湖北卷改编",
+      "level": "L2",
+      "prompt": "（多选）在杨氏双缝干涉实验中，双缝间距 $d = 0.25\\ \\mathrm{mm}$，双缝到光屏的距离 $L = 1.0\\ \\mathrm{m}$。用某一单色光照射时，测得光屏上相邻两条亮条纹中心间距为 $\\Delta x = 2.4\\ \\mathrm{mm}$。下列说法正确的有（　　）",
+      "options": [
+        "该单色光的波长为 $600\\ \\mathrm{nm}$",
+        "若换用波长更短的紫光照射，相邻亮条纹间距将变大",
+        "若仅将双缝间距增大为 $0.50\\ \\mathrm{mm}$，相邻亮条纹间距变为 $1.2\\ \\mathrm{mm}$",
+        "若仅将光屏向双缝靠近，光屏上条纹间距不变"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "由双缝干涉条纹间距公式 $\\Delta x = \\frac{L\\lambda}{d}$，可得波长 $\\lambda = \\frac{d\\Delta x}{L} = \\frac{0.25\\times 10^{-3} \\times 2.4\\times 10^{-3}}{1.0}\\ \\mathrm{m} = 6.0\\times 10^{-7}\\ \\mathrm{m} = 600\\ \\mathrm{nm}$，选项 A 正确。",
+        "换用波长更短的紫光，$L$、$d$ 不变，$\\lambda$ 减小，则 $\\Delta x$ 减小，选项 B 错误。",
+        "仅将 $d$ 增大为原来的 $2$ 倍（$0.50\\ \\mathrm{mm}$），$\\Delta x$ 变为原来的一半，即 $1.2\\ \\mathrm{mm}$，选项 C 正确。",
+        "仅将光屏向双缝靠近，$L$ 减小，$\\Delta x$ 减小，选项 D 错误。"
+      ],
+      "conclusion": "依据 $\\Delta x = \\frac{L\\lambda}{d}$ 直接计算和判断比例关系，选项 A、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-wav-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-waves",
+      "label": "2026 联考模拟",
+      "level": "L1",
+      "prompt": "关于机械波与光波的衍射、偏振现象，下列说法正确的是（　　）",
+      "options": [
+        "泊松亮斑是两列相干光在圆盘背后发生干涉形成的",
+        "空气中的声波在传播时也能产生明显的偏振现象",
+        "障碍物尺寸远大于波长时，波的衍射现象最为明显",
+        "只有横波才能发生偏振现象，光的偏振现象证明光是横波"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "偏振是横波特有的性质，光的偏振实验直接说明光波是横波，选项 D 正确。",
+        "空气中的声波是纵波，不能发生偏振现象，选项 B 错误。",
+        "只有当障碍物或孔的尺寸与波长相差不多或比波长更小时，才能观察到明显的衍射现象，选项 C 错误。",
+        "泊松亮斑是光绕过小圆盘发生衍射并在阴影中心形成的亮斑，而非干涉现象，选项 A 错误。"
+      ],
+      "conclusion": "偏振是横波独有特性，泊松亮斑属于圆盘衍射，选 D。"
+    },
+    {
+      "id": "gk-phy-p9-ele-1",
+      "year": 2023,
+      "region": "新课标卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2023 新课标卷改编",
+      "level": "L2",
+      "prompt": "在光滑绝缘水平直线上，有两个固定的点电荷 $A$（电荷量为 $+9Q$）和 $B$（电荷量为 $+Q$），二者相距 $L$。若在直线上引入第三个自由点电荷 $C$，使得解除 $A$、$B$ 的固定后三个点电荷都能保持静止平衡，则点电荷 $C$ 的位置和电荷量应为（　　）",
+      "options": [
+        "位于 $A$、$B$ 之间且距 $B$ 为 $\\frac{L}{4}$，电荷量为 $-\\frac{9}{16}Q$",
+        "位于 $A$、$B$ 之间且距 $A$ 为 $\\frac{L}{4}$，电荷量为 $-\\frac{9}{16}Q$",
+        "位于 $A$、$B$ 之间且距 $B$ 为 $\\frac{L}{4}$，电荷量为 $-\\frac{3}{4}Q$",
+        "位于 $A$、$B$ 之间且距 $B$ 为 $\\frac{L}{3}$，电荷量为 $-\\frac{9}{16}Q$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "根据三点电荷共线平衡规律“两同夹一异、两大夹一小、近小远大”，$A$、$B$ 均带正电，故 $C$ 必须带负电且位于 $A$、$B$ 之间，更靠近电荷量较小的 $B$。",
+        "设 $C$ 距 $B$ 为 $x$，则距 $A$ 为 $L - x$。对 $C$ 列库仑力平衡方程：$\\frac{k(9Q)|q_C|}{(L-x)^2} = \\frac{kQ|q_C|}{x^2}$，化简得 $\\frac{3}{L-x} = \\frac{1}{x}$，解得 $x = \\frac{L}{4}$。",
+        "再对 $B$ 列平衡方程：$\\frac{k(9Q)Q}{L^2} = \\frac{kQ|q_C|}{(L/4)^2}$，解得 $|q_C| = \\frac{9}{16}Q$，考虑到电性为负，故 $q_C = -\\frac{9}{16}Q$。",
+        "检验 $A$ 的受力：斥力 $\\frac{9kQ^2}{L^2}$，引力 $\\frac{k(9Q)(9Q/16)}{(3L/4)^2} = \\frac{9kQ^2}{L^2}$，合力为零。"
+      ],
+      "conclusion": "点电荷 $C$ 位于 $A$、$B$ 之间距 $B$ 为 $\\frac{L}{4}$ 处，电荷量为 $-\\frac{9}{16}Q$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-ele-2",
+      "year": 2023,
+      "region": "福建卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2023 福建卷改编",
+      "level": "L1",
+      "prompt": "在某静电场中，将一电荷量 $q = +2.0\\times 10^{-6}\\ \\mathrm{C}$ 的试探电荷从电势 $\\varphi_A = 15\\ \\mathrm{V}$ 的 $A$ 点移动到电势 $\\varphi_B = -5\\ \\mathrm{V}$ 的 $B$ 点。此过程中电场力做的功以及电荷电势能的变化分别是（　　）",
+      "options": [
+        "电场力做功为 $-4.0\\times 10^{-5}\\ \\mathrm{J}$，电势能增加 $4.0\\times 10^{-5}\\ \\mathrm{J}$",
+        "电场力做功为 $+2.0\\times 10^{-5}\\ \\mathrm{J}$，电势能减少 $2.0\\times 10^{-5}\\ \\mathrm{J}$",
+        "电场力做功为 $+4.0\\times 10^{-5}\\ \\mathrm{J}$，电势能减少 $4.0\\times 10^{-5}\\ \\mathrm{J}$",
+        "电场力做功为 $+4.0\\times 10^{-5}\\ \\mathrm{J}$，电势能增加 $4.0\\times 10^{-5}\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "$A$、$B$ 两点间的电势差为 $U_{AB} = \\varphi_A - \\varphi_B = 15 - (-5)\\ \\mathrm{V} = 20\\ \\mathrm{V}$。",
+        "电场力做功 $W_{AB} = qU_{AB} = 2.0\\times 10^{-6} \\times 20\\ \\mathrm{J} = +4.0\\times 10^{-5}\\ \\mathrm{J}$。",
+        "电场力做正功，电势能减少，变化量 $\\Delta E_p = -W_{AB} = -4.0\\times 10^{-5}\\ \\mathrm{J}$，即电势能减少 $4.0\\times 10^{-5}\\ \\mathrm{J}$。"
+      ],
+      "conclusion": "注意 $U_{AB}$ 中负电势的符号运算以及 $W_{AB} = -\\Delta E_p$，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-ele-3",
+      "year": 2023,
+      "region": "北京卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2023 北京卷改编",
+      "level": "L2",
+      "prompt": "真空中，在平面直角坐标系的 $(-a, 0)$ 和 $(+a, 0)$ 处分别固定两个点电荷 $+Q$ 和 $-Q$，取无穷远处电势为零，静电力常量为 $k$。对于 $y$ 轴上的点 $M(0, a)$ 和 $x$ 轴上的点 $N(2a, 0)$，下列说法正确的是（　　）",
+      "options": [
+        "$M$ 点电势为零，$N$ 点电势为 $-\\frac{2kQ}{3a}$",
+        "$M$ 点电势为零，$N$ 点电势为 $+\\frac{2kQ}{3a}$",
+        "$M$ 点场强为零，$N$ 点场强方向沿 $x$ 轴负方向",
+        "$M$ 点电势为 $\\frac{\\sqrt{2}kQ}{a}$，$N$ 点电势为 $-\\frac{4kQ}{3a}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "电势是标量，满足代数叠加。$M(0, a)$ 到两电荷的距离均为 $\\sqrt{2}a$，故 $\\varphi_M = \\frac{kQ}{\\sqrt{2}a} + \\frac{k(-Q)}{\\sqrt{2}a} = 0$。",
+        "$N(2a, 0)$ 到 $+Q$ 的距离为 $3a$，到 $-Q$ 的距离为 $a$，故 $\\varphi_N = \\frac{kQ}{3a} + \\frac{k(-Q)}{a} = -\\frac{2kQ}{3a}$，因此选项 A 正确、B 和 D 错误。",
+        "在 $M$ 点，两电荷产生的场强 $y$ 分量相互抵消，$x$ 分量均沿 $x$ 轴正方向，合场强不为零，故选项 C 错误。"
+      ],
+      "conclusion": "等量异种电荷中垂面上电势处处为零但场强不为零，$N$ 点电势叠加得 $-\\frac{2kQ}{3a}$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-ele-4",
+      "year": 2024,
+      "region": "天津卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2024 天津卷改编",
+      "level": "L2",
+      "prompt": "（多选）一水平放置的平行板电容器充电后与电源断开，下极板带负电并接地（电势为零），上极板带正电。在两极板间的固定点 $P$ 处（距下极板高度为 $h$）电势为 $\\varphi_P$。现保持下极板不动，将上极板竖直向上缓慢移动一小段距离（忽略边缘效应），下列说法正确的有（　　）",
+      "options": [
+        "电容器的电容 $C$ 减小，两板间电压 $U$ 增大",
+        "两板间的电场强度 $E$ 减小",
+        "$P$ 点的电势 $\\varphi_P$ 保持不变",
+        "电容器储存的电场能减小"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "电容器与电源断开，电荷量 $Q$ 保持不变。上极板上移使板间距 $d$ 增大，由电容决定式 $C = \\frac{\\varepsilon_r S}{4\\pi k d}$ 知 $C$ 减小。",
+        "由 $U = \\frac{Q}{C}$ 知，两板间电压 $U$ 增大，选项 A 正确。",
+        "结合以上两式得板间场强 $E = \\frac{U}{d} = \\frac{4\\pi k Q}{\\varepsilon_r S}$，与板间距 $d$ 无关，故 $E$ 保持不变，选项 B 错误。",
+        "下极板接地且电场方向竖直向下，则 $\\varphi_P = Eh$，因 $E$ 与 $h$ 均不变，故 $\\varphi_P$ 保持不变，选项 C 正确。",
+        "电容器储存的电场能 $W = \\frac{Q^2}{2C}$，因 $Q$ 不变、$C$ 减小，电场能增大（外力克服极板引力做正功），选项 D 错误。"
+      ],
+      "conclusion": "断开电源后 $Q$ 恒定，改变板间距 $d$ 不改变场强 $E$，故选项 A、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-ele-5",
+      "year": 2024,
+      "region": "重庆卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2024 重庆卷改编",
+      "level": "L3",
+      "prompt": "一个初速度为零的电子经电压 $U_1 = 1000\\ \\mathrm{V}$ 加速后，垂直于电场方向从偏转极板中央水平射入匀强偏转电场。偏转极板板长 $L = 0.08\\ \\mathrm{m}$，板间距 $d = 0.04\\ \\mathrm{m}$，两板间电压 $U_2 = 200\\ \\mathrm{V}$。不计电子重力，电子射出偏转电场时的竖直偏移量 $y$、速度偏转角正切值 $\\tan\\theta$ 以及出射动能 $E_k$ 分别为（　　）",
+      "options": [
+        "$8\\ \\mathrm{mm}$，$0.2$，$1200\\ \\mathrm{eV}$",
+        "$16\\ \\mathrm{mm}$，$0.2$，$1080\\ \\mathrm{eV}$",
+        "$8\\ \\mathrm{mm}$，$0.1$，$1040\\ \\mathrm{eV}$",
+        "$8\\ \\mathrm{mm}$，$0.2$，$1040\\ \\mathrm{eV}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "在加速电场中由动能定理得 $\\frac{1}{2}mv_0^2 = eU_1$，即 $mv_0^2 = 2eU_1$。",
+        "在偏转电场中加速度 $a = \\frac{eU_2}{md}$，穿越时间 $t = \\frac{L}{v_0}$。",
+        "竖直偏移量 $y = \\frac{1}{2}at^2 = \\frac{U_2 L^2}{4U_1 d} = \\frac{200 \\times 0.08^2}{4 \\times 1000 \\times 0.04}\\ \\mathrm{m} = 0.008\\ \\mathrm{m} = 8\\ \\mathrm{mm} < \\frac{d}{2} = 20\\ \\mathrm{mm}$，电子能顺利射出。",
+        "速度偏转角正切值 $\\tan\\theta = \\frac{v_y}{v_0} = \\frac{at}{v_0} = \\frac{U_2 L}{2U_1 d} = \\frac{2y}{L} = \\frac{2 \\times 0.008}{0.08} = 0.2$。",
+        "出射动能 $E_k = eU_1 + e\\frac{U_2}{d}y = 1000\\ \\mathrm{eV} + 200 \\times \\frac{0.008}{0.04}\\ \\mathrm{eV} = 1040\\ \\mathrm{eV}$。"
+      ],
+      "conclusion": "结合偏移量公式、$\\tan\\theta = \\frac{2y}{L}$ 与动能定理，得出选 D。"
+    },
+    {
+      "id": "gk-phy-p9-ele-6",
+      "year": 2025,
+      "region": "全国甲卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2025 全国甲卷改编",
+      "level": "L2",
+      "prompt": "某直流电路由电动势为 $E$、内阻为 $r$ 的电源和外电路组成。外电路中定值电阻 $R_1$ 与“定值电阻 $R_2$ 和滑动变阻器 $R_3$ 的并联部分”串联。理想电压表测量并联部分两端电压，理想电流表测量通过定值电阻 $R_2$ 的电流。当滑动变阻器接入电路的阻值 $R_3$ 增大时，下列说法正确的是（　　）",
+      "options": [
+        "电压表示数增大，电流表示数增大，通过 $R_3$ 的电流增大",
+        "电压表示数增大，电流表示数增大，通过 $R_3$ 的电流减小",
+        "电压表示数增大，电流表示数减小，通过 $R_3$ 的电流减小",
+        "电压表示数减小，电流表示数增大，通过 $R_3$ 的电流增大"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "$R_3$ 增大使并联总电阻增大，电路总电阻 $R_{\\text{tot}}$ 增大，由闭合电路欧姆定律得干路电流 $I_{\\text{tot}} = \\frac{E}{R_{\\text{tot}}}$ 减小。",
+        "内阻 $r$ 与 $R_1$ 分得的电压之和 $I_{\\text{tot}}(r + R_1)$ 减小，因此并联部分电压 $U_{\\text{par}} = E - I_{\\text{tot}}(r + R_1)$ 增大，即电压表示数增大。",
+        "定值电阻 $R_2$ 两端电压增大，故通过 $R_2$ 的电流 $I_2 = \\frac{U_{\\text{par}}}{R_2}$ 增大，即电流表示数增大。",
+        "通过 $R_3$ 的电流 $I_3 = I_{\\text{tot}} - I_2$，因 $I_{\\text{tot}}$ 减小而 $I_2$ 增大，故 $I_3$ 必然减小。"
+      ],
+      "conclusion": "按“局部分支—整体—其他分支”推导，电压表、电流表示数均增大，而 $I_3$ 减小，选 B。"
+    },
+    {
+      "id": "gk-phy-p9-ele-7",
+      "year": 2025,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2025 浙江卷改编",
+      "level": "L2",
+      "prompt": "用伏安法测量一待测电阻 $R_x$ 的阻值。已知 $R_x$ 约为 $50\\ \\Omega$，电压表内阻 $R_V = 3000\\ \\Omega$，电流表内阻 $R_A = 0.5\\ \\Omega$。为减小系统误差，关于电流表的接法以及测量值与真实值的大小关系，下列说法正确的是（　　）",
+      "options": [
+        "应采用电流表外接法，测量值大于真实值",
+        "应采用电流表外接法，测量值小于真实值",
+        "应采用电流表内接法，测量值大于真实值",
+        "应采用电流表内接法，测量值小于真实值"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "比较临界阻值 $\\sqrt{R_V R_A} = \\sqrt{3000 \\times 0.5}\\ \\Omega = \\sqrt{1500}\\ \\Omega \\approx 38.7\\ \\Omega$。",
+        "由于 $R_x \\approx 50\\ \\Omega > \\sqrt{R_V R_A}$（即相对误差方面，内接法 $\\frac{R_A}{R_x} = 1\\%$ 小于外接法 $\\frac{R_x}{R_V + R_x} \\approx 1.64\\%$），$R_x$ 相对属于“大电阻”，应采用电流表内接法。",
+        "内接法中电压表测的是 $R_x$ 与电流表两端的总电压，因此 $R_{\\text{meas}} = \\frac{U}{I} = R_x + R_A > R_x$，测量值偏大。"
+      ],
+      "conclusion": "因 $R_x > \\sqrt{R_V R_A}$，应选用电流表内接法且测量值大于真实值，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-ele-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-electric",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "（多选）电动势 $E = 24\\ \\mathrm{V}$、内阻 $r = 1\\ \\Omega$ 的直流电源，与定值电阻 $R_0 = 1\\ \\Omega$ 及小型直流电动机（线圈电阻 $R_M = 2\\ \\Omega$）串联组成闭合电路。当电动机正常稳定转动时，电路中的电流为 $I = 2\\ \\mathrm{A}$。下列说法正确的有（　　）",
+      "options": [
+        "电动机两端的电压为 $4\\ \\mathrm{V}$",
+        "电动机的机械输出功率为 $32\\ \\mathrm{W}$",
+        "电动机的效率为 $80\\%$",
+        "若电动机转子被卡住不转，电路中的电流为 $12\\ \\mathrm{A}$"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "steps": [
+        "电动机正常转动时为非纯电阻用电器，不能用 $U_M = IR_M$ 计算电压。由闭合电路欧姆定律得电动机两端电压 $U_M = E - I(r + R_0) = 24 - 2 \\times (1 + 1)\\ \\mathrm{V} = 20\\ \\mathrm{V}$，选项 A 错误。",
+        "电动机的输入电功率 $P_{\\text{in}} = U_M I = 20 \\times 2\\ \\mathrm{W} = 40\\ \\mathrm{W}$，线圈发热功率 $P_{\\text{heat}} = I^2 R_M = 2^2 \\times 2\\ \\mathrm{W} = 8\\ \\mathrm{W}$。",
+        "机械输出功率 $P_{\\text{out}} = P_{\\text{in}} - P_{\\text{heat}} = 40 - 8\\ \\mathrm{W} = 32\\ \\mathrm{W}$，选项 B 正确。",
+        "电动机的效率 $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} = \\frac{32}{40} = 80\\%$，选项 C 正确。",
+        "若电动机被卡住不转，则成为纯电阻电路，电流 $I_{\\text{stall}} = \\frac{E}{r + R_0 + R_M} = \\frac{24}{1 + 1 + 2}\\ \\mathrm{A} = 6\\ \\mathrm{A}$，选项 D 错误。"
+      ],
+      "conclusion": "区分非纯电阻与纯电阻电路公式，得输出功率 $32\\ \\mathrm{W}$、效率 $80\\%$，选项 B、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-mag-1",
+      "year": 2023,
+      "region": "河北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2023 河北卷改编",
+      "level": "L1",
+      "prompt": "两根平行光滑导电导轨固定在倾角 $\\theta = 37^\\circ$ 的斜面上，导轨间距 $L = 0.5\\ \\mathrm{m}$，整个装置处于磁感应强度 $B = 1.0\\ \\mathrm{T}$、方向竖直向上的匀强磁场中。一质量 $m = 0.2\\ \\mathrm{kg}$ 的金属棒水平垂直架在导轨上，通以恒定电流 $I$ 后恰好保持静止。已知 $g = 10\\ \\mathrm{m/s}^2$，$\\sin 37^\\circ = 0.6$，$\\cos 37^\\circ = 0.8$，则电流 $I$ 和导轨对金属棒的总支持力 $N$ 分别为（　　）",
+      "options": [
+        "$I = 2.4\\ \\mathrm{A}$，$N = 1.6\\ \\mathrm{N}$",
+        "$I = 3.0\\ \\mathrm{A}$，$N = 2.5\\ \\mathrm{N}$",
+        "$I = 3.0\\ \\mathrm{A}$，$N = 1.6\\ \\mathrm{N}$",
+        "$I = 4.0\\ \\mathrm{A}$，$N = 2.5\\ \\mathrm{N}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "磁场竖直向上、金属棒水平，故安培力 $F_A = BIL$ 沿水平方向（指向斜面内侧）。",
+        "建立沿斜面与垂直斜面的直角坐标系，由平衡条件得：沿斜面方向 $F_A\\cos\\theta = mg\\sin\\theta$，垂直斜面方向 $N = mg\\cos\\theta + F_A\\sin\\theta$。",
+        "解得 $F_A = mg\\tan\\theta = 0.2 \\times 10 \\times \\frac{0.6}{0.8}\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$，从而 $I = \\frac{F_A}{BL} = \\frac{1.5}{1.0 \\times 0.5}\\ \\mathrm{A} = 3.0\\ \\mathrm{A}$。",
+        "支持力 $N = 2.0 \\times 0.8 + 1.5 \\times 0.6\\ \\mathrm{N} = 1.6 + 0.9\\ \\mathrm{N} = 2.5\\ \\mathrm{N}$（也可由 $N = \\frac{mg}{\\cos\\theta} = 2.5\\ \\mathrm{N}$ 直接求得）。"
+      ],
+      "conclusion": "水平安培力在垂直斜面方向有分力，因此 $I = 3.0\\ \\mathrm{A}$、$N = 2.5\\ \\mathrm{N}$，选 B。"
+    },
+    {
+      "id": "gk-phy-p9-mag-2",
+      "year": 2023,
+      "region": "辽宁卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2023 辽宁卷改编",
+      "level": "L2",
+      "prompt": "在 $xy$ 平面的 $y > 0$ 区域内存在垂直纸面向里的匀强磁场，磁感应强度为 $B$。一质量为 $m$、电荷量为 $+q$ 的粒子（不计重力）从原点 $O(0, 0)$ 以速度 $v$ 射入磁场，速度方向位于第一象限且与 $x$ 轴正方向成 $30^\\circ$ 角。该粒子再次回到 $x$ 轴时的位置坐标 $x$ 以及在磁场中的运动时间 $t$ 分别为（　　）",
+      "options": [
+        "$x = -\\frac{mv}{qB}$，$t = \\frac{5\\pi m}{3qB}$",
+        "$x = -\\frac{mv}{qB}$，$t = \\frac{\\pi m}{3qB}$",
+        "$x = +\\frac{mv}{qB}$，$t = \\frac{5\\pi m}{3qB}$",
+        "$x = -\\frac{\\sqrt{3}mv}{qB}$，$t = \\frac{2\\pi m}{3qB}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "粒子在洛伦兹力作用下做匀速圆周运动，半径 $R = \\frac{mv}{qB}$，周期 $T = \\frac{2\\pi m}{qB}$。",
+        "由左手定则，正粒子在原点初速度沿与 $+x$ 轴成 $30^\\circ$ 方向，磁场垂直向里，所受洛伦兹力指向第二象限（与 $+x$ 轴成 $120^\\circ$），故圆心坐标为 $C\\left(-R\\sin 30^\\circ, R\\cos 30^\\circ\\right) = \\left(-\\frac{R}{2}, \\frac{\\sqrt{3}R}{2}\\right)$。",
+        "圆轨迹与 $x$ 轴的另一交点与原点关于 $x = -\\frac{R}{2}$ 对称，故出射点坐标为 $x = -R = -\\frac{mv}{qB}$。",
+        "弦切角为 $180^\\circ - 30^\\circ = 150^\\circ$（粒子走优弧），对应的圆心角为 $\\alpha = 300^\\circ = \\frac{5\\pi}{3}$，运动时间 $t = \\frac{\\alpha}{2\\pi}T = \\frac{5}{6} \\times \\frac{2\\pi m}{qB} = \\frac{5\\pi m}{3qB}$。"
+      ],
+      "conclusion": "粒子逆时针沿优弧运动，$x = -\\frac{mv}{qB}$ 且 $t = \\frac{5\\pi m}{3qB}$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-mag-3",
+      "year": 2023,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2023 山东卷改编",
+      "level": "L2",
+      "prompt": "半径为 $R_0$、圆心为 $O$ 的圆形区域内存在垂直纸面的匀强磁场，磁感应强度为 $B$。一质量为 $m$、电荷量为 $q$ 的带电粒子（不计重力）从边界上一点正对圆心 $O$ 射入磁场，离开磁场时速度方向偏转了 $60^\\circ$。则粒子的轨道半径 $r$ 和在磁场中的运动时间 $t$ 分别为（　　）",
+      "options": [
+        "$r = \\frac{\\sqrt{3}}{3}R_0$，$t = \\frac{\\pi m}{3qB}$",
+        "$r = \\sqrt{3}R_0$，$t = \\frac{\\pi m}{3qB}$",
+        "$r = \\sqrt{3}R_0$，$t = \\frac{2\\pi m}{3qB}$",
+        "$r = R_0$，$t = \\frac{\\pi m}{2qB}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "带电粒子沿圆形磁场半径方向入射时，由几何对称性可知必沿另一条半径方向射出。",
+        "设入射点为 $A$、出射点为 $B$、轨迹圆心为 $C$。因为 $CA \\perp OA$、$CB \\perp OB$，速度偏转角 $\\delta = 60^\\circ$ 恰好等于轨迹圆心角 $\\angle ACB = 60^\\circ$。",
+        "在直角三角形 $OAC$ 中，$\\angle ACO = \\frac{\\angle ACB}{2} = 30^\\circ$，故 $r = \\frac{R_0}{\\tan 30^\\circ} = \\sqrt{3}R_0$。",
+        "运动时间 $t = \\frac{\\angle ACB}{2\\pi}T = \\frac{60^\\circ}{360^\\circ} \\cdot \\frac{2\\pi m}{qB} = \\frac{\\pi m}{3qB}$。"
+      ],
+      "conclusion": "径向入射圆心角等于速度偏转角 $60^\\circ$，轨道半径为 $\\sqrt{3}R_0$，选 B。"
+    },
+    {
+      "id": "gk-phy-p9-mag-4",
+      "year": 2024,
+      "region": "广东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2024 广东卷改编",
+      "level": "L2",
+      "prompt": "某质谱仪由速度选择器和偏转磁场两部分组成。速度选择器内相互垂直的匀强电场和匀强磁场分别为 $E = 2.0\\times 10^4\\ \\mathrm{V/m}$ 和 $B_1 = 0.05\\ \\mathrm{T}$。正离子沿直线穿过狭缝后垂直进入磁感应强度 $B_2 = 0.20\\ \\mathrm{T}$ 的匀强偏转磁场，最终打在记录底片上，落点与狭缝的距离为 $D = 0.40\\ \\mathrm{m}$。不计离子重力，则该离子的速度 $v$ 与比荷 $\\frac{q}{m}$ 分别为（　　）",
+      "options": [
+        "$v = 4.0\\times 10^5\\ \\mathrm{m/s}$，$\\frac{q}{m} = 5.0\\times 10^6\\ \\mathrm{C/kg}$",
+        "$v = 4.0\\times 10^5\\ \\mathrm{m/s}$，$\\frac{q}{m} = 2.0\\times 10^7\\ \\mathrm{C/kg}$",
+        "$v = 1.0\\times 10^5\\ \\mathrm{m/s}$，$\\frac{q}{m} = 1.0\\times 10^7\\ \\mathrm{C/kg}$",
+        "$v = 4.0\\times 10^5\\ \\mathrm{m/s}$，$\\frac{q}{m} = 1.0\\times 10^7\\ \\mathrm{C/kg}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "在速度选择器中电场力与洛伦兹力平衡：$qE = qvB_1$，解得 $v = \\frac{E}{B_1} = \\frac{2.0\\times 10^4}{0.05}\\ \\mathrm{m/s} = 4.0\\times 10^5\\ \\mathrm{m/s}$。",
+        "离子在偏转磁场中做半圆运动，落点与狭缝的距离等于轨道直径，故轨道半径 $R = \\frac{D}{2} = 0.20\\ \\mathrm{m}$。",
+        "由 $qvB_2 = m\\frac{v^2}{R}$ 得比荷 $\\frac{q}{m} = \\frac{v}{B_2 R} = \\frac{4.0\\times 10^5}{0.20 \\times 0.20}\\ \\mathrm{C/kg} = 1.0\\times 10^7\\ \\mathrm{C/kg}$。"
+      ],
+      "conclusion": "注意 $D$ 为半圆直径（$R = 0.20\\ \\mathrm{m}$），计算得选 D。"
+    },
+    {
+      "id": "gk-phy-p9-mag-5",
+      "year": 2024,
+      "region": "湖南卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2024 湖南卷改编",
+      "level": "L3",
+      "prompt": "空间中存在沿 $y$ 轴正方向的匀强电场 $E$ 和垂直 $xy$ 平面向里的匀强磁场 $B$（不计重力）。一质量为 $m$、电荷量为 $+q$ 的带电粒子从坐标原点 $O(0, 0)$ 由静止释放。粒子运动过程中能到达的最大 $y$ 坐标 $y_{\\max}$ 和运动过程中的最大速率 $v_{\\max}$ 分别为（　　）",
+      "options": [
+        "$y_{\\max} = \\frac{mE}{qB^2}$，$v_{\\max} = \\frac{\\sqrt{2}E}{B}$",
+        "$y_{\\max} = \\frac{2mE}{qB^2}$，$v_{\\max} = \\frac{E}{B}$",
+        "$y_{\\max} = \\frac{2mE}{qB^2}$，$v_{\\max} = \\frac{2E}{B}$",
+        "$y_{\\max} = \\frac{mE}{2qB^2}$，$v_{\\max} = \\frac{E}{B}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "采用配速法将初速度 $\\vec{v}_0 = \\vec{0}$ 分解为 $\\vec{v}_1 + \\vec{v}_2$，选取漂移速度 $\\vec{v}_1$ 沿 $x$ 轴负方向且大小 $v_1 = \\frac{E}{B}$。",
+        "由左手定则，速度 $\\vec{v}_1$ 产生的洛伦兹力大小 $qv_1B = qE$、方向沿 $y$ 轴负方向，恰好与电场力平衡，故该分运动为沿 $-x$ 方向的匀速直线运动。",
+        "另一分速度初值为 $\\vec{v}_2$（沿 $x$ 轴正方向，大小 $v_2 = \\frac{E}{B}$），它在洛伦兹力作用下做匀速圆周运动，半径 $R = \\frac{mv_2}{qB} = \\frac{mE}{qB^2}$，轨迹向 $y > 0$ 一侧偏转。",
+        "因此合运动为摆线，粒子最高点在圆周运动顶端：$y_{\\max} = 2R = \\frac{2mE}{qB^2}$。此时 $\\vec{v}_2$ 反向至 $-x$ 方向，与 $\\vec{v}_1$ 同向叠加，最大速率 $v_{\\max} = v_1 + v_2 = \\frac{2E}{B}$。",
+        "用动能定理验算：$qEy_{\\max} = \\frac{2mE^2}{B^2} = \\frac{1}{2}mv_{\\max}^2$，完全一致。"
+      ],
+      "conclusion": "由配速法得摆线最高点 $y_{\\max} = \\frac{2mE}{qB^2}$ 及最大速率 $v_{\\max} = \\frac{2E}{B}$，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-mag-6",
+      "year": 2025,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2025 江苏卷改编",
+      "level": "L2",
+      "prompt": "（多选）一匝数 $N = 100$、边长 $a = 0.20\\ \\mathrm{m}$、自身电阻 $R = 4\\ \\Omega$ 的正方形闭合金属线圈，与外电阻 $R_0 = 6\\ \\Omega$ 串联组成回路。垂直穿过线圈平面的匀强磁场在 $\\Delta t = 0.2\\ \\mathrm{s}$ 内由垂直纸面向里的 $0.2\\ \\mathrm{T}$ 均匀变化到垂直纸面向外的 $0.3\\ \\mathrm{T}$。关于该过程，下列说法正确的有（　　）",
+      "options": [
+        "线圈中产生的感应电动势大小为 $2\\ \\mathrm{V}$",
+        "线圈中产生的感应电动势大小为 $10\\ \\mathrm{V}$",
+        "该过程中通过电阻 $R_0$ 的电荷量为 $0.20\\ \\mathrm{C}$",
+        "该过程中电阻 $R_0$ 上产生的焦耳热为 $2.0\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "steps": [
+        "线圈面积 $S = a^2 = 0.04\\ \\mathrm{m}^2$。磁场发生反向，故 $|\\Delta B| = |0.3 - (-0.2)|\\ \\mathrm{T} = 0.5\\ \\mathrm{T}$，磁通量变化量 $\\Delta\\Phi = |\\Delta B|S = 0.02\\ \\mathrm{Wb}$。",
+        "由法拉第电磁感应定律得感应电动势 $E = N\\frac{\\Delta\\Phi}{\\Delta t} = 100 \\times \\frac{0.02}{0.2}\\ \\mathrm{V} = 10\\ \\mathrm{V}$，选项 A 错误、B 正确。",
+        "回路总电阻 $R_{\\text{tot}} = R + R_0 = 10\\ \\Omega$，感应电流 $I = \\frac{E}{R_{\\text{tot}}} = 1.0\\ \\mathrm{A}$，通过 $R_0$ 的电荷量 $q = I\\Delta t = 1.0 \\times 0.2\\ \\mathrm{C} = 0.20\\ \\mathrm{C}$，选项 C 正确。",
+        "电阻 $R_0$ 产生的焦耳热为 $Q_0 = I^2 R_0 \\Delta t = 1.0^2 \\times 6 \\times 0.2\\ \\mathrm{J} = 1.2\\ \\mathrm{J}$（$2.0\\ \\mathrm{J}$ 为回路总热量），选项 D 错误。"
+      ],
+      "conclusion": "注意磁场反向时 $|\\Delta B|$ 为绝对值之和，以及区分总热量与 $R_0$ 的热量，选项 B、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-mag-7",
+      "year": 2025,
+      "region": "山东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2025 山东卷改编",
+      "level": "L3",
+      "prompt": "两根足够长的光滑平行金属导轨水平放置，间距 $L = 1.0\\ \\mathrm{m}$，电阻不计，左端连接一定值电阻 $R = 2\\ \\Omega$。导轨所在空间存在竖直方向的匀强磁场 $B = 2.0\\ \\mathrm{T}$。质量 $m = 0.5\\ \\mathrm{kg}$、电阻 $r = 2\\ \\Omega$ 的导体棒垂直导轨静止放置，现用恒定水平拉力 $F = 2.0\\ \\mathrm{N}$ 向右拉动导体棒，导体棒移动 $x = 3.0\\ \\mathrm{m}$ 时已达到最大速度。则导体棒的最大速度 $v_m$ 以及该过程中定值电阻 $R$ 上产生的焦耳热 $Q_R$ 分别为（　　）",
+      "options": [
+        "$v_m = 1.0\\ \\mathrm{m/s}$，$Q_R = 2.5\\ \\mathrm{J}$",
+        "$v_m = 2.0\\ \\mathrm{m/s}$，$Q_R = 5.0\\ \\mathrm{J}$",
+        "$v_m = 2.0\\ \\mathrm{m/s}$，$Q_R = 2.5\\ \\mathrm{J}$",
+        "$v_m = 2.0\\ \\mathrm{m/s}$，$Q_R = 3.0\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "达到最大速度 $v_m$ 时，拉力与安培力平衡：$F = \\frac{B^2 L^2 v_m}{R + r}$。代入数值 $2.0 = \\frac{2.0^2 \\times 1.0^2 \\times v_m}{2 + 2}$，解得 $v_m = 2.0\\ \\mathrm{m/s}$。",
+        "由功能关系，拉力做功等于导体棒动能增加量与回路总焦耳热之和：$Fx = \\frac{1}{2}mv_m^2 + Q_{\\text{tot}}$。",
+        "计算得 $Fx = 2.0 \\times 3.0\\ \\mathrm{J} = 6.0\\ \\mathrm{J}$，$\\frac{1}{2}mv_m^2 = \\frac{1}{2} \\times 0.5 \\times 2.0^2\\ \\mathrm{J} = 1.0\\ \\mathrm{J}$，故 $Q_{\\text{tot}} = 5.0\\ \\mathrm{J}$。",
+        "因 $R$ 与 $r$ 串联，按电阻分配热量得 $Q_R = \\frac{R}{R + r}Q_{\\text{tot}} = \\frac{2}{4} \\times 5.0\\ \\mathrm{J} = 2.5\\ \\mathrm{J}$。"
+      ],
+      "conclusion": "导体棒收尾速度为 $2.0\\ \\mathrm{m/s}$，定值电阻 $R$ 分得总热量的一半即 $2.5\\ \\mathrm{J}$，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-mag-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-magnetic",
+      "label": "2026 联考模拟",
+      "level": "L2",
+      "prompt": "（多选）一理想变压器原、副线圈匝数之比 $n_1 : n_2 = 10 : 1$，原线圈直接接在瞬时值表达式为 $u = 220\\sqrt{2}\\sin(100\\pi t)\\ \\mathrm{V}$ 的交流电源上。副线圈接有定值电阻 $R_1 = 11\\ \\Omega$，且与“开关 $S$ 和定值电阻 $R_2 = 11\\ \\Omega$ 串联支路”并联。下列说法正确的有（　　）",
+      "options": [
+        "副线圈输出交变电压的频率为 $5\\ \\mathrm{Hz}$",
+        "开关 $S$ 断开时，副线圈电流的有效值为 $2.0\\ \\mathrm{A}$",
+        "闭合开关 $S$ 后，副线圈输出电压将减小",
+        "闭合开关 $S$ 后，变压器的输入功率变为 $88\\ \\mathrm{W}$"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "steps": [
+        "理想变压器不改变交变电流的频率，由 $\\omega = 100\\pi\\ \\mathrm{rad/s}$ 得 $f = \\frac{\\omega}{2\\pi} = 50\\ \\mathrm{Hz}$，选项 A 错误。",
+        "原线圈电压有效值 $U_1 = 220\\ \\mathrm{V}$，由 $\\frac{U_1}{U_2} = \\frac{n_1}{n_2}$ 得副线圈电压有效值 $U_2 = 22\\ \\mathrm{V}$。",
+        "开关 $S$ 断开时，负载只有 $R_1$，副线圈电流有效值 $I_2 = \\frac{U_2}{R_1} = \\frac{22}{11}\\ \\mathrm{A} = 2.0\\ \\mathrm{A}$，选项 B 正确。",
+        "原线圈无串联电阻，故 $U_1$ 与 $U_2$ 由电源和匝数比决定，闭合 $S$ 后 $U_2$ 保持 $22\\ \\mathrm{V}$ 不变，选项 C 错误。",
+        "闭合 $S$ 后，并联总电阻 $R_{\\text{load}} = \\frac{11 \\times 11}{11 + 11}\\ \\Omega = 5.5\\ \\Omega$，输出功率 $P_2 = \\frac{U_2^2}{R_{\\text{load}}} = \\frac{22^2}{5.5}\\ \\mathrm{W} = 88\\ \\mathrm{W}$，理想变压器输入功率 $P_1 = P_2 = 88\\ \\mathrm{W}$，选项 D 正确。"
+      ],
+      "conclusion": "理想变压器副线圈电压 $U_2$ 不随负载改变，闭合 $S$ 后功率加倍至 $88\\ \\mathrm{W}$，选项 B、D 正确。"
+    },
+    {
+      "id": "gk-phy-p9-mod-1",
+      "year": 2023,
+      "region": "海南卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2023 海南卷改编",
+      "level": "L3",
+      "prompt": "一定质量的理想气体经历 $A \\to B \\to C \\to A$ 的闭合循环过程：$A \\to B$ 为等压膨胀，压强 $p_A = p_B = 2.0\\times 10^5\\ \\mathrm{Pa}$，体积由 $V_A = 1.0\\times 10^{-3}\\ \\mathrm{m}^3$ 增至 $V_B = 3.0\\times 10^{-3}\\ \\mathrm{m}^3$；$B \\to C$ 为等容降温，压强降至 $p_C = 1.0\\times 10^5\\ \\mathrm{Pa}$；$C \\to A$ 在 $p$-$V$ 图上为一条直线回到状态 $A$。下列说法正确的是（　　）",
+      "options": [
+        "整个循环过程中，气体从外界净吸收热量 $100\\ \\mathrm{J}$",
+        "整个循环过程中，气体向外界净放出热量 $100\\ \\mathrm{J}$",
+        "整个循环过程中，气体从外界净吸收热量 $200\\ \\mathrm{J}$",
+        "过程 $C \\to A$ 中，气体对外界做正功 $300\\ \\mathrm{J}$"
+      ],
+      "answer": [
+        0
+      ],
+      "steps": [
+        "在 $p$-$V$ 图上计算各段做功：$A \\to B$ 气体对外做功 $W_{\\text{by},AB} = p_A(V_B - V_A) = 2.0\\times 10^5 \\times 2.0\\times 10^{-3}\\ \\mathrm{J} = 400\\ \\mathrm{J}$；$B \\to C$ 等容，做功为 $0$。",
+        "$C \\to A$ 气体被压缩，外界对气体做正功，大小等于梯形面积 $\\frac{1}{2}(p_C + p_A)(V_C - V_A) = \\frac{1}{2}(3.0\\times 10^5)(2.0\\times 10^{-3})\\ \\mathrm{J} = 300\\ \\mathrm{J}$，故气体对外做负功 $-300\\ \\mathrm{J}$，选项 D 错误。",
+        "整个循环为顺时针三角形，气体对外净做功 $W_{\\text{by}} = 400 - 300\\ \\mathrm{J} = 100\\ \\mathrm{J}$，即在 $\\Delta U = Q + W$ 约定下 $W = -100\\ \\mathrm{J}$。",
+        "因循环回到初态，$\\Delta U = 0$，由热力学第一定律得 $Q = -W = +100\\ \\mathrm{J}$，即气体从外界净吸收热量 $100\\ \\mathrm{J}$。"
+      ],
+      "conclusion": "顺时针循环净对外做功等于三角形面积 $100\\ \\mathrm{J}$，故净吸热 $100\\ \\mathrm{J}$，选 A。"
+    },
+    {
+      "id": "gk-phy-p9-mod-2",
+      "year": 2023,
+      "region": "湖北卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2023 湖北卷改编",
+      "level": "L2",
+      "prompt": "一根粗细均匀、一端封闭一端开口的足够长玻璃管内，有一段长 $h = 15\\ \\mathrm{cm}$ 的水银柱封闭着一定质量的理想气体。已知大气压强 $p_0 = 75\\ \\mathrm{cmHg}$。当玻璃管开口向上竖直放置时，管内被封闭气柱的长度为 $L_1 = 20\\ \\mathrm{cm}$。现保持环境温度不变，将玻璃管缓慢倒置使开口向下竖直放置（水银未溢出），则稳定后气柱的长度 $L_2$ 为（　　）",
+      "options": [
+        "$13.3\\ \\mathrm{cm}$",
+        "$24\\ \\mathrm{cm}$",
+        "$30\\ \\mathrm{cm}$",
+        "$36\\ \\mathrm{cm}$"
+      ],
+      "answer": [
+        2
+      ],
+      "steps": [
+        "开口向上竖直放置时，封闭气体压强 $p_1 = p_0 + h = 75 + 15\\ \\mathrm{cmHg} = 90\\ \\mathrm{cmHg}$。",
+        "开口向下竖直放置时，封闭气体压强 $p_2 = p_0 - h = 75 - 15\\ \\mathrm{cmHg} = 60\\ \\mathrm{cmHg}$。",
+        "气体发生等温变化，由玻意耳定律 $p_1 L_1 S = p_2 L_2 S$ 得 $L_2 = \\frac{p_1 L_1}{p_2} = \\frac{90 \\times 20}{60}\\ \\mathrm{cm} = 30\\ \\mathrm{cm}$。"
+      ],
+      "conclusion": "由等温玻意耳定律得倒置后气柱长度为 $30\\ \\mathrm{cm}$，选 C。"
+    },
+    {
+      "id": "gk-phy-p9-mod-3",
+      "year": 2023,
+      "region": "全国乙卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2023 全国乙卷改编",
+      "level": "L1",
+      "prompt": "（多选）关于分子动理论与热力学定律，下列说法正确的有（　　）",
+      "options": [
+        "温度是分子平均动能的标志，物体温度升高时，所有分子的动能都增大",
+        "布朗运动是指液体中悬浮微粒的无规则运动，它间接反映了液体分子的无规则热运动",
+        "两分子间距从平衡位置 $r_0$ 开始逐渐增大时，分子力先增大后减小，分子势能一直增大",
+        "第二类永动机不可能制成，因为它违背了能量守恒定律"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "steps": [
+        "温度是统计平均量，温度升高时分子平均动能增大，但并非每个分子的动能都增大，选项 A 错误。",
+        "布朗运动是悬浮微粒受液体分子无规则撞击而产生的运动，间接反映了液体分子的热运动，选项 B 正确。",
+        "当 $r > r_0$ 时分子力表现为引力，其大小先从零增大到极大值再随距离趋近零，且距离增大过程中引力做负功，故分子势能一直增大，选项 C 正确。",
+        "第二类永动机不违背能量守恒定律（热力学第一定律），它违背的是热力学第二定律，选项 D 错误。"
+      ],
+      "conclusion": "区分统计平均量、分子势能单调性与热力学第二定律表述，选项 B、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-mod-4",
+      "year": 2024,
+      "region": "北京卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2024 北京卷改编",
+      "level": "L2",
+      "prompt": "用光子能量为 $4.5\\ \\mathrm{eV}$ 的单色光照射某种金属表面发生光电效应，已知该金属的逸出功为 $W_0 = 2.5\\ \\mathrm{eV}$。下列说法正确的是（　　）",
+      "options": [
+        "遏止电压为 $2.0\\ \\mathrm{V}$；仅将入射光强加倍，遏止电压变为 $4.0\\ \\mathrm{V}$",
+        "遏止电压为 $2.0\\ \\mathrm{V}$；仅将入射光强加倍，饱和光电流加倍",
+        "遏止电压为 $4.5\\ \\mathrm{V}$；仅将入射光强加倍，饱和光电流不变",
+        "若改用光子能量为 $2.2\\ \\mathrm{eV}$ 的强光照射足够长时间，仍能发生光电效应"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "由爱因斯坦光电效应方程，光电子最大初动能 $E_{k\\max} = h\\nu - W_0 = 4.5 - 2.5\\ \\mathrm{eV} = 2.0\\ \\mathrm{eV}$。",
+        "遏止电压 $U_c = \\frac{E_{k\\max}}{e} = 2.0\\ \\mathrm{V}$，它只取决于入射光频率和金属逸出功，与光强无关。",
+        "在入射光频率不变时仅将光强加倍，单位时间照射的光子数加倍，饱和光电流随之加倍，故选项 B 正确、A 和 C 错误。",
+        "光子能量 $2.2\\ \\mathrm{eV} < W_0 = 2.5\\ \\mathrm{eV}$，低于截止频率，无论光强多大或照射多久均不能发生光电效应，选项 D 错误。"
+      ],
+      "conclusion": "频率决定遏止电压，光强决定饱和光电流，选 B。"
+    },
+    {
+      "id": "gk-phy-p9-mod-5",
+      "year": 2024,
+      "region": "江苏卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2024 江苏卷改编",
+      "level": "L2",
+      "prompt": "质子（质量为 $m$、电荷量为 $e$）和 $\\alpha$ 粒子（质量为 $4m$、电荷量为 $2e$）均从静止开始经同一加速电压 $U$ 加速（不计相对论效应）。它们加速后的德布罗意波长之比 $\\lambda_p : \\lambda_\\alpha$ 为（　　）",
+      "options": [
+        "$\\sqrt{2} : 1$",
+        "$1 : 2\\sqrt{2}$",
+        "$2 : 1$",
+        "$2\\sqrt{2} : 1$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "经电压 $U$ 加速后粒子的动能为 $E_k = qU$，对应的动量大小 $p = \\sqrt{2mE_k} = \\sqrt{2mqU}$。",
+        "由德布罗意波长公式 $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mqU}}$，可得波长与 $\\sqrt{mq}$ 成反比。",
+        "代入数值：$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{4m \\cdot 2e}{m \\cdot e}} = \\sqrt{8} = 2\\sqrt{2}$。"
+      ],
+      "conclusion": "$\\alpha$ 粒子动量更大，故德布罗意波长更短，$\\lambda_p : \\lambda_\\alpha = 2\\sqrt{2} : 1$，选 D。"
+    },
+    {
+      "id": "gk-phy-p9-mod-6",
+      "year": 2025,
+      "region": "浙江卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2025 浙江卷改编",
+      "level": "L2",
+      "prompt": "一群氢原子处于 $n = 4$ 的激发态，已知氢原子各能级能量分别为 $E_1 = -13.6\\ \\mathrm{eV}$、$E_2 = -3.4\\ \\mathrm{eV}$、$E_3 = -1.51\\ \\mathrm{eV}$、$E_4 = -0.85\\ \\mathrm{eV}$。现用这些氢原子向低能级跃迁时辐射的光子去照射逸出功为 $W_0 = 2.5\\ \\mathrm{eV}$ 的某金属板。下列说法正确的是（　　）",
+      "options": [
+        "最多辐射 $6$ 种光子，其中有 $3$ 种能使该金属发生光电效应",
+        "最多辐射 $6$ 种光子，其中有 $4$ 种能使该金属发生光电效应",
+        "最多辐射 $3$ 种光子，其中有 $3$ 种能使该金属发生光电效应",
+        "最多辐射 $6$ 种光子，其中能量最小的光子能量为 $1.89\\ \\mathrm{eV}$"
+      ],
+      "answer": [
+        1
+      ],
+      "steps": [
+        "一群氢原子从 $n = 4$ 向低能级跃迁，最多可辐射的光子种类数为 $\\binom{4}{2} = 6$ 种。",
+        "逐一计算 6 种跃迁的光子能量：$4\\to 1$ 为 $12.75\\ \\mathrm{eV}$，$3\\to 1$ 为 $12.09\\ \\mathrm{eV}$，$2\\to 1$ 为 $10.20\\ \\mathrm{eV}$，$4\\to 2$ 为 $(-0.85)-(-3.4) = 2.55\\ \\mathrm{eV}$，$3\\to 2$ 为 $1.89\\ \\mathrm{eV}$，$4\\to 3$ 为 $0.66\\ \\mathrm{eV}$。",
+        "能量大于 $W_0 = 2.5\\ \\mathrm{eV}$ 的光子有 $4\\to 1$、$3\\to 1$、$2\\to 1$、$4\\to 2$，共 $4$ 种；能量最小的光子为 $4\\to 3$ 的 $0.66\\ \\mathrm{eV}$。"
+      ],
+      "conclusion": "特别注意 $4\\to 2$ 的光子能量 $2.55\\ \\mathrm{eV}$ 略大于 $2.5\\ \\mathrm{eV}$，共 $4$ 种能产生光电效应，选 B。"
+    },
+    {
+      "id": "gk-phy-p9-mod-7",
+      "year": 2025,
+      "region": "广东卷",
+      "sourceType": "adapted",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2025 广东卷改编",
+      "level": "L1",
+      "prompt": "（多选）关于原子核衰变及半衰期，下列说法正确的有（　　）",
+      "options": [
+        "${}^{238}_{92}\\mathrm{U}$ 衰变为 ${}^{206}_{82}\\mathrm{Pb}$ 共经过 $8$ 次 $\\alpha$ 衰变和 $6$ 次 $\\beta^-$ 衰变",
+        "${}^{238}_{92}\\mathrm{U}$ 衰变为 ${}^{206}_{82}\\mathrm{Pb}$ 共经过 $6$ 次 $\\alpha$ 衰变和 $8$ 次 $\\beta^-$ 衰变",
+        "若某放射性元素的半衰期为 $4\\ \\mathrm{d}$，经过 $12\\ \\mathrm{d}$ 后，已有 $\\frac{7}{8}$ 的原子核发生了衰变",
+        "升高温度或增大压强可以缩短放射性元素的半衰期"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "steps": [
+        "设经过 $x$ 次 $\\alpha$ 衰变和 $y$ 次 $\\beta^-$ 衰变。由质量数守恒得 $238 = 206 + 4x$，解得 $x = 8$。",
+        "由电荷数守恒得 $92 = 82 + 2x - y = 82 + 16 - y$，解得 $y = 6$，故选项 A 正确、B 错误。",
+        "$12\\ \\mathrm{d}$ 等于 $3$ 个半衰期，剩余未衰变原子核占比为 $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$，因此已衰变比例为 $1 - \\frac{1}{8} = \\frac{7}{8}$，选项 C 正确。",
+        "半衰期仅由原子核内部结构决定，不受温度、压强等外部物理化学条件影响，选项 D 错误。"
+      ],
+      "conclusion": "质量数定 $\\alpha$、电荷数定 $\\beta^-$，并牢记半衰期不随环境变化，选项 A、C 正确。"
+    },
+    {
+      "id": "gk-phy-p9-mod-8",
+      "year": 2026,
+      "region": "联考模拟",
+      "sourceType": "mock",
+      "sourceRepo": "ShiJieMath-Phase9-Adapted",
+      "topic": "phy-thermo-modern",
+      "label": "2026 联考模拟",
+      "level": "L3",
+      "prompt": "氘核和氚核的聚变方程为 ${}^{2}_{1}\\mathrm{H} + {}^{3}_{1}\\mathrm{H} \\to {}^{4}_{2}\\mathrm{He} + {}^{1}_{0}\\mathrm{n}$。已知各原子核质量分别为 $m_{\\mathrm{D}} = 2.0141\\ \\mathrm{u}$、$m_{\\mathrm{T}} = 3.0160\\ \\mathrm{u}$、$m_{\\mathrm{He}} = 4.0026\\ \\mathrm{u}$、$m_{\\mathrm{n}} = 1.0087\\ \\mathrm{u}$，$1\\ \\mathrm{u}$ 相当于 $931.5\\ \\mathrm{MeV}$ 的能量。下列说法正确的是（　　）",
+      "options": [
+        "该反应质量亏损为 $0.0188\\ \\mathrm{u}$，释放核能约为 $17.5\\ \\mathrm{MeV}$，且反应前核子的总结合能大于反应后",
+        "该反应质量亏损为 $0.0288\\ \\mathrm{u}$，释放核能约为 $26.8\\ \\mathrm{MeV}$",
+        "该反应质量亏损为 $0.0188\\ \\mathrm{u}$，释放核能约为 $17.5\\ \\mathrm{MeV}$，若反应前两核动能忽略不计，生成的氦核动能约为 $14.0\\ \\mathrm{MeV}$",
+        "该反应质量亏损为 $0.0188\\ \\mathrm{u}$，释放核能约为 $17.5\\ \\mathrm{MeV}$，若反应前两核动能忽略不计，生成的中子动能约为 $14.0\\ \\mathrm{MeV}$"
+      ],
+      "answer": [
+        3
+      ],
+      "steps": [
+        "计算质量亏损：$\\Delta m = (m_{\\mathrm{D}} + m_{\\mathrm{T}}) - (m_{\\mathrm{He}} + m_{\\mathrm{n}}) = (2.0141 + 3.0160) - (4.0026 + 1.0087)\\ \\mathrm{u} = 5.0301 - 5.0113\\ \\mathrm{u} = 0.0188\\ \\mathrm{u}$，选项 B 错误。",
+        "释放的核能：$\\Delta E = \\Delta m \\cdot 931.5\\ \\mathrm{MeV/u} = 0.0188 \\times 931.5\\ \\mathrm{MeV} \\approx 17.5\\ \\mathrm{MeV}$。",
+        "放能核反应中产物的平均结合能及总结合能均大于反应物，选项 A 错误。",
+        "反应前总动量近似为零，由动量守恒 $m_{\\mathrm{He}}v_{\\mathrm{He}} = m_{\\mathrm{n}}v_{\\mathrm{n}}$ 得动能与质量成反比：$\\frac{E_{k,\\mathrm{n}}}{E_{k,\\mathrm{He}}} = \\frac{m_{\\mathrm{He}}}{m_{\\mathrm{n}}} \\approx \\frac{4}{1}$。",
+        "因此中子获得约 $\\frac{4}{5} \\times 17.5\\ \\mathrm{MeV} = 14.0\\ \\mathrm{MeV}$ 的动能，氦核获得约 $3.5\\ \\mathrm{MeV}$ 的动能，选项 D 正确、C 错误。"
+      ],
+      "conclusion": "质量亏损 $0.0188\\ \\mathrm{u}$ 释放约 $17.5\\ \\mathrm{MeV}$ 核能，轻产物中子分得约 $14.0\\ \\mathrm{MeV}$，选 D。"
     }
   ]
 }

@@ -136,6 +136,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "价层电子轨道排布与第一电离能实验室",
+        "caption": "点击第 2、3 周期元素查看 $2s/2p$ 或 $3s/3p$ 轨道箭头排布及洪特规则半满/全满特例。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由原子序数写排布、判离子与未成对电子",
         "prompt": "写出基态 $\\mathrm{Fe}$、$\\mathrm{Fe}^{2+}$、$\\mathrm{Fe}^{3+}$ 的电子排布式，并指出 $\\mathrm{Fe}^{3+}$ 中未成对电子数。",
@@ -188,7 +194,11 @@
         ],
         "conclusion": "选 B。Cr 半充满、Cu 全充满是必须记牢的两条特例；离子的排布永远先失最外层电子。"
       }
-    ]
+    ],
+    "labMode": "chem-structure-periodic",
+    "labPreset": {
+      "subMode": "periodic"
+    }
   },
   {
     "id": "chemistry-chem-periodic-law",
@@ -318,6 +328,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "第二、三周期性质递变趋势实验室",
+        "caption": "切换原子半径、第一电离能 $I_1$ 与电负性曲线，标出 Be>B、N>O、Mg>Al、P>S 反常点。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 由性质条件反推元素并比较性质",
         "prompt": "短周期主族元素 X、Y、Z、W 原子序数依次增大。X 的最外层电子数是内层电子数的 2 倍；Y 的最简单氢化物水溶液呈碱性；Z 的最高价氧化物对应水化物的碱性在同周期中最强，且其简单离子与 Ne 原子的电子层结构相同；W 与 Z 同周期，其最高价含氧酸是已知最强的无机含氧酸。确定 X、Y、Z、W 并比较 $r(\\mathrm{Y^{3-}})$ 与 $r(\\mathrm{Z^+})$、简单氢化物的稳定性。",
@@ -373,7 +389,11 @@
         ],
         "conclusion": "选 A。位构性推断的胜负手是把每个条件都翻成原子序数，再统一比较；半径比较必须先看电子层数，同层再看核电荷数。"
       }
-    ]
+    ],
+    "labMode": "chem-structure-periodic",
+    "labPreset": {
+      "subMode": "periodic"
+    }
   },
   {
     "id": "chemistry-chem-chemical-bond",
@@ -507,6 +527,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "典型分子 VSEPR 构型与键角实验室",
+        "caption": "切换 $\\mathrm{CO_2,BF_3,SO_2,CH_4,NH_3,H_2O,PCl_3,NH_4^+}$ 查看杂化类型、立体构型与极性。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 五种粒子的价层电子对、杂化与构型",
         "prompt": "判断 $\\mathrm{NH_3}$、$\\mathrm{H_2O}$、$\\mathrm{SO_2}$、$\\mathrm{SO_4^{2-}}$、$\\mathrm{NH_4^+}$ 的中心原子价层电子对数、杂化方式与粒子构型，并比较 $\\mathrm{CH_4}$、$\\mathrm{NH_3}$、$\\mathrm{H_2O}$ 的键角。",
@@ -563,7 +589,11 @@
         ],
         "conclusion": "选 A。分子晶体熔沸点比较先看有无氢键，再看相对分子质量；σ/π 计数永远是“每根键 1σ，双键补 1π、三键补 2π”。"
       }
-    ]
+    ],
+    "labMode": "chem-structure-periodic",
+    "labPreset": {
+      "subMode": "vsepr"
+    }
   },
   {
     "id": "chemistry-chem-mole-avogadro",
@@ -887,6 +917,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "杂化轨道与孤对电子排斥实验室",
+        "caption": "对比 $\\mathrm{CH_4(109.5^\\circ)>NH_3(107^\\circ)>H_2O(104.5^\\circ)}$ 理解孤对电子压缩键角规律。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 用 $(a-xb)/2$ 判断 $\\mathrm{SO_2}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{NH_4^+}$、$\\mathrm{O_3}$ 的杂化与构型",
         "prompt": "分别指出 $\\mathrm{SO_2}$、$\\mathrm{CO_3^{2-}}$、$\\mathrm{NH_4^+}$、$\\mathrm{O_3}$ 中中心原子的杂化类型、价层电子对数与粒子的空间构型，并在最后比较 $\\mathrm{SO_2}$ 与 $\\mathrm{O_3}$ 的键角。",
@@ -942,7 +978,11 @@
         ],
         "conclusion": "选 C。判型顺序固定为“算孤电子对 $\\to$ 定价层电子对 $\\to$ 定杂化与电子对构型 $\\to$ 删孤对得实际构型”，$\\pi$ 键与孤对的去向是两处最易出错的地方。"
       }
-    ]
+    ],
+    "labMode": "chem-structure-periodic",
+    "labPreset": {
+      "subMode": "vsepr"
+    }
   },
   {
     "id": "chemistry-chem-polarity-intermol",
@@ -1075,6 +1115,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "分子对称性与极性判定实验室",
+        "caption": "结合空间构型与键偶极抵消判断极性分子与非极性分子。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 第六主族氢化物沸点的排序与反常解释",
         "prompt": "已知 $\\mathrm{H_2O}$、$\\mathrm{H_2S}$、$\\mathrm{H_2Se}$、$\\mathrm{H_2Te}$ 的沸点依次为 $100\\ ^\\circ\\mathrm{C}$、$-60.3\\ ^\\circ\\mathrm{C}$、$-41.3\\ ^\\circ\\mathrm{C}$、$-2.2\\ ^\\circ\\mathrm{C}$。请按沸点由高到低排序，并解释 $\\mathrm{H_2O}$ 反常的原因。",
@@ -1128,6 +1174,10 @@
         ],
         "conclusion": "选 B。分子极性看键矢量能否抵消；氢键的作用要区分分子间（升高熔沸点）与分子内（降低熔沸点）；同族氢化物沸点顺序中，$\\mathrm{H_2O}$、$\\mathrm{NH_3}$、$\\mathrm{HF}$ 是三个必须记住的例外峰。"
       }
-    ]
+    ],
+    "labMode": "chem-structure-periodic",
+    "labPreset": {
+      "subMode": "vsepr"
+    }
   }
 ]

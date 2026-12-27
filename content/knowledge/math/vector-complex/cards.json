@@ -7,7 +7,11 @@
     "title": "平面向量基本定理 · 两根基底撑起整个平面",
     "chapter": "平面向量与复数 · 平面向量基本定理与共线",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\vec a=\\lambda_1\\vec e_1+\\lambda_2\\vec e_2\\quad(\\vec e_1,\\vec e_2\\text{ 不共线，系数唯一})",
       "\\vec b\\parallel\\vec a\\ (\\vec a\\ne\\vec 0)\\iff \\exists\\lambda\\in\\mathbb R,\\ \\vec b=\\lambda\\vec a",
@@ -28,7 +32,9 @@
       "三点共线时忘记检查端点重合（\\lambda=0 或 \\mu=0 对应 P 与 A 或 B 重合）。"
     ],
     "prerequisites": [],
-    "errorTags": ["vec.algebra"],
+    "errorTags": [
+      "vec.algebra"
+    ],
     "example": {
       "prompt": "设 O 为平面内一点，\\overrightarrow{OA}=\\vec a,\\ \\overrightarrow{OB}=\\vec b（\\vec a,\\vec b 不共线），点 P 满足 \\overrightarrow{OP}=2\\vec a+t\\vec b。若 A、B、P 三点共线，求 t 与 \\overrightarrow{AP}。",
       "steps": [
@@ -113,6 +119,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "平面向量投影与分解实验室",
+        "caption": "拖动向量 $\\vec{a},\\vec{b}$ 分量，直观观察数量积、夹角与投影向量变化。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 用基底分解表示向量",
         "prompt": "在 \\triangle ABC 中，D 是 BC 的中点，E 是 AD 的中点，设 \\overrightarrow{AB}=\\vec a,\\ \\overrightarrow{AC}=\\vec b，用 \\vec a,\\vec b 表示 \\overrightarrow{BE}。",
@@ -148,8 +160,15 @@
         "label": "自编精选 · 重心与三点共线的系数和",
         "level": "L3",
         "prompt": "设 G 是 \\triangle ABC 的重心，若 \\overrightarrow{AG}=x\\overrightarrow{AB}+y\\overrightarrow{AC}，则 x+y=",
-        "options": ["$\\frac13$", "$\\frac23$", "$1$", "$\\frac43$"],
-        "answer": [1],
+        "options": [
+          "$\\frac13$",
+          "$\\frac23$",
+          "$1$",
+          "$\\frac43$"
+        ],
+        "answer": [
+          1
+        ],
         "hint": "重心在中线靠顶点一侧的三分之二处，先写成中线的形式再拆成 $\\overrightarrow{AB},\\overrightarrow{AC}$。",
         "steps": [
           "重心 G 在中线 AM（M 为 BC 中点）上，且 AG=\\frac23 AM，而 M 满足 \\overrightarrow{AM}=\\frac12(\\overrightarrow{AB}+\\overrightarrow{AC})。",
@@ -158,7 +177,11 @@
         ],
         "conclusion": "选 B。系数和为 1 才在直线 BC 上，重心和的是 \\frac23，正好对应“重心到 BC 的距离是高的三分之一”。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "vector-complex"
+    }
   },
   {
     "id": "math-vec-vector",
@@ -168,7 +191,11 @@
     "title": "向量数量积 · 投影、极化恒等式与最值",
     "chapter": "平面向量与复数 · 向量数量积、投影与最值",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta=x_1x_2+y_1y_2",
       "\\vec b\\ \\text{在}\\ \\vec a\\ \\text{上的投影}=\\frac{\\vec a\\cdot\\vec b}{|\\vec a|},\\quad \\text{投影向量}=\\frac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a",
@@ -190,8 +217,12 @@
       "求 |\\vec a+\\vec b| 时直接写 |\\vec a|+|\\vec b|，忘了中间还有 2\\vec a\\cdot\\vec b，结果偏大。",
       "建系后坐标算错：把 \\vec a\\cdot\\vec b 写成 x_1y_2+x_2y_1，或把余弦的符号处理反了。"
     ],
-    "prerequisites": ["basis"],
-    "errorTags": ["vec.algebra"],
+    "prerequisites": [
+      "basis"
+    ],
+    "errorTags": [
+      "vec.algebra"
+    ],
     "example": {
       "prompt": "已知 |\\vec a|=1,\\ |\\vec b|=2,\\ \\vec a\\cdot\\vec b=1，求 |\\vec a+\\vec b|、|\\vec a-\\vec b|，并由此验证极化恒等式。",
       "steps": [
@@ -279,6 +310,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "数量积、投影与极化恒等式实验室",
+        "caption": "联动查看 $\\vec{a}\\cdot\\vec{b}$、投影长度及极化恒等式数值核验。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 投影与数量积的计算",
         "prompt": "已知 |\\vec a|=2,\\ |\\vec b|=3,\\ \\vec a 与 \\vec b 的夹角为 120^\\circ，求 \\vec a\\cdot\\vec b、\\vec b 在 \\vec a 上的投影，以及 \\vec a\\cdot(2\\vec a-\\vec b)。",
@@ -313,8 +350,15 @@
         "label": "自编精选 · 极化恒等式配圆上动点",
         "level": "L3",
         "prompt": "正方形 ABCD 的边长为 2，点 P 在以 A 为圆心、1 为半径的圆上运动，则 \\overrightarrow{PB}\\cdot\\overrightarrow{PD} 的最大值为",
-        "options": ["$1+2\\sqrt2$", "$2\\sqrt2$", "$3+2\\sqrt2$", "$2$"],
-        "answer": [0],
+        "options": [
+          "$1+2\\sqrt2$",
+          "$2\\sqrt2$",
+          "$3+2\\sqrt2$",
+          "$2$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "B、D 都是定点，取 BD 的中点 M 用极化恒等式，再看 P 到 M 的最远距离。",
         "steps": [
           "建系：A(0,0),\\ B(2,0),\\ C(2,2),\\ D(0,2)，BD 的中点 M=(1,1)，|BD|=2\\sqrt2，故 \\frac14|BD|^2=2。",
@@ -324,7 +368,11 @@
         ],
         "conclusion": "选 A。极化恒等式把点积换成 |PM|^2-2，圆上点到定点的最远距离就是 |AM|+r，取等位置在射线 AM 与圆的交点处。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "vector-complex"
+    }
   },
   {
     "id": "math-vec-complex",
@@ -334,7 +382,11 @@
     "title": "复数概念 · 共轭、模与复平面上的圆",
     "chapter": "平面向量与复数 · 复数概念、共轭与模",
     "stage": 0,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "z=a+bi\\ (a,b\\in\\mathbb R),\\quad \\bar z=a-bi",
       "|z|=\\sqrt{a^2+b^2},\\quad z\\bar z=|z|^2",
@@ -357,7 +409,9 @@
       "认为纯虚数包含 0（把 0 当作纯虚数），或认为复数可以像实数一样比大小。"
     ],
     "prerequisites": [],
-    "errorTags": ["vec.algebra"],
+    "errorTags": [
+      "vec.algebra"
+    ],
     "example": {
       "prompt": "已知复数 z=2-2\\sqrt3 i。求它的实部与虚部、共轭 \\bar z、模 |z| 与三角形式，并说明它在复平面内对应的点在第几象限。",
       "steps": [
@@ -446,6 +500,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "复平面乘法旋转与模长伸缩实验室",
+        "caption": "调整 $z_1,z_2$ 观察 $|z_1z_2|=|z_1||z_2|$ 与辐角相加的几何意义。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · 共轭与模的运算性质",
         "prompt": "已知 z_1=1+2i,\\ z_2=3-i，求 |z_1+z_2|、|z_1z_2| 与 \\overline{z_1z_2}，并用 |z_1||z_2| 校验。",
@@ -481,8 +541,15 @@
         "label": "自编精选 · 轨迹圆上 |z| 的最大值",
         "level": "L3",
         "prompt": "已知复数 z 满足 |z-1-i|=1，则 |z| 的最大值为",
-        "options": ["$\\sqrt2-1$", "$\\sqrt2$", "$\\sqrt2+1$", "$2$"],
-        "answer": [2],
+        "options": [
+          "$\\sqrt2-1$",
+          "$\\sqrt2$",
+          "$\\sqrt2+1$",
+          "$2$"
+        ],
+        "answer": [
+          2
+        ],
         "hint": "先认出条件表示一个圆，再用 |z|=|(z-z_0)+z_0|\\le|z-z_0|+|z_0|。",
         "steps": [
           "条件 |z-(1+i)|=1 表示以 (1,1) 为圆心、1 为半径的圆，圆心到原点距离 |1+i|=\\sqrt2。",
@@ -492,7 +559,11 @@
         ],
         "conclusion": "选 C。圆心到原点的距离 \\sqrt2 加上半径 1 就是最远距离；漏掉三角形不等式而直接用 |z|=1 会误选 B。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "vector-complex"
+    }
   },
   {
     "id": "math-vec-squareI",
@@ -502,7 +573,11 @@
     "title": "复数乘法 · i 的周期与旋转 90°",
     "chapter": "平面向量与复数 · 复数乘法与 i 的周期性",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "i^2=-1,\\quad i^3=-i,\\quad i^4=1,\\quad i^{4k+r}=i^r\\ (k\\in\\mathbb Z,\\ r\\in\\{0,1,2,3\\})",
       "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
@@ -524,8 +599,12 @@
       "求 i^{2025} 时用错周期：2025=4\\times 506+1，结果是 i，不是 -1 或 1。",
       "把乘 (1+i) 说成“旋转 90°”，或把旋转 90° 说成“乘 1+i”。"
     ],
-    "prerequisites": ["complex"],
-    "errorTags": ["vec.algebra"],
+    "prerequisites": [
+      "complex"
+    ],
+    "errorTags": [
+      "vec.algebra"
+    ],
     "example": {
       "prompt": "计算 (1+i)^{2025}，并说明结果对应的点在复平面内的位置。",
       "steps": [
@@ -614,6 +693,12 @@
         "level": "L2"
       },
       {
+        "kind": "lab",
+        "title": "复数旋转与模长倍增实验室",
+        "caption": "体验乘以虚数或任意复数在复平面上引发的逆时针旋转与缩放变换。",
+        "level": "L2"
+      },
+      {
         "kind": "example",
         "title": "典型例题 · i 的周期与旋转 90°",
         "prompt": "计算 i^{2025}+i^{2026}+i^{2027}+i^{2028}，并求把点 z_0=3-i 绕原点逆时针旋转 90° 后对应的复数。",
@@ -649,8 +734,15 @@
         "label": "自编精选 · i 的周期配 (1+i)^2=2i",
         "level": "L3",
         "prompt": "若复数 z=i^{2025}+(1+i)^2，则 |z|=",
-        "options": ["$1$", "$2$", "$3$", "$\\sqrt5$"],
-        "answer": [2],
+        "options": [
+          "$1$",
+          "$2$",
+          "$3$",
+          "$\\sqrt5$"
+        ],
+        "answer": [
+          2
+        ],
         "hint": "两项分别用 i 的周期和 (1+i)^2=2i 化简，再求模。",
         "steps": [
           "降幂：2025=4\\times 506+1，所以 i^{2025}=i^{4\\times 506+1}=i^1=i。",
@@ -660,7 +752,11 @@
         ],
         "conclusion": "选 C。两个 L3 速算式各用一次：(1+i)^2=2i 与 i^{4k+r}=i^r；写作 3i 后模就是虚部的绝对值。"
       }
-    ]
+    ],
+    "labMode": "math-seq-vec-set",
+    "labPreset": {
+      "subMode": "vector-complex"
+    }
   },
   {
     "id": "math-vec-divideI",
@@ -670,7 +766,11 @@
     "title": "复数除法 · 分母实数化与虚根成对",
     "chapter": "平面向量与复数 · 复数除法与分母实数化",
     "stage": 1,
-    "levels": ["L1", "L2", "L3"],
+    "levels": [
+      "L1",
+      "L2",
+      "L3"
+    ],
     "formulas": [
       "\\frac{z_1}{z_2}=\\frac{z_1\\bar z_2}{z_2\\bar z_2}=\\frac{z_1\\bar z_2}{|z_2|^2}\\quad(z_2\\ne 0)",
       "\\frac{a+bi}{c+di}=\\frac{(ac+bd)+(bc-ad)i}{c^2+d^2}",
@@ -693,8 +793,13 @@
       "由实系数方程的一个虚根求方程时漏掉“共轭虚根也是根”，只用一个根去解 p,q 导致少一个条件。",
       "韦达定理符号写错：x_1+x_2=-\\frac ba,\\ x_1x_2=\\frac ca（不是 -\\frac ca）。"
     ],
-    "prerequisites": ["complex", "squareI"],
-    "errorTags": ["vec.algebra"],
+    "prerequisites": [
+      "complex",
+      "squareI"
+    ],
+    "errorTags": [
+      "vec.algebra"
+    ],
     "example": {
       "prompt": "计算 \\frac{2+i}{1-2i}，并求它的模与共轭。",
       "steps": [
@@ -815,8 +920,15 @@
         "label": "自编精选 · 分母实数化配实系数方程虚根成对",
         "level": "L3",
         "prompt": "已知复数 z=\\frac{1+i}{1-i}，若 1+z 是关于 x 的实系数一元二次方程 x^2+px+q=0 的一个根，则 p、q 的值为",
-        "options": ["$p=-2,\\ q=2$", "$p=2,\\ q=-2$", "$p=-2,\\ q=-2$", "$p=2,\\ q=2$"],
-        "answer": [0],
+        "options": [
+          "$p=-2,\\ q=2$",
+          "$p=2,\\ q=-2$",
+          "$p=-2,\\ q=-2$",
+          "$p=2,\\ q=2$"
+        ],
+        "answer": [
+          0
+        ],
         "hint": "先把 z 分母实数化，再由实系数方程的虚根成对，用韦达定理定 p、q。",
         "steps": [
           "分母实数化：z=\\frac{1+i}{1-i}=\\frac{(1+i)^2}{(1-i)(1+i)}=\\frac{2i}{2}=i，所以 1+z=1+i。",

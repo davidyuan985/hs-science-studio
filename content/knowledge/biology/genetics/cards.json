@@ -65,6 +65,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "减数分裂 DNA、染色体与染色单体联动图",
+        "caption": "逐步切换减 I 与减 II 各时期，对照着丝粒分裂前后单染色体 DNA 倍数（2 与 1）。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 减数分裂中染色体与核 DNA 的数量变化规律",
         "condition": "以体细胞染色体数为 2n 的二倍体生物为例，原始生殖细胞（如精原细胞）依次完成减数分裂Ⅰ、减数分裂Ⅱ；不考虑突变与染色体不分离。",
@@ -170,7 +176,12 @@
         ],
         "conclusion": "选 A。减数分裂数量题只认两条判据：染色体数 = 着丝粒数，有单体时 1 条染色体 = 2 个 DNA；再记牢“减Ⅰ分同源、减Ⅱ分姐妹”，四项就能全部否掉。"
       }
-    ]
+    ],
+    "labMode": "bio-nerve-division",
+    "labPreset": {
+      "subMode": "division",
+      "mode": "meiosis"
+    }
   },
   {
     "id": "biology-bio-mendel",

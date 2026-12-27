@@ -416,6 +416,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "细胞呼吸速率与净光合光补偿点联动台",
+        "caption": "拖动呼吸速率滑块观察净光合曲线整体下移及光补偿点向右移动的规律。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 呼吸方式的气体比例判据（耗氧量与产 CO2 量的关系）",
         "condition": "以葡萄糖为唯一底物，讨论细胞在某一 O2 条件下的呼吸方式；记 $V(\\mathrm{O_2})$ 为耗氧量、$V(\\mathrm{CO_2})$ 为 CO2 释放量。",
@@ -520,7 +526,11 @@
         ],
         "conclusion": "选 C。呼吸气体题的固定两步：用比值判方式，用差额 $V(\\mathrm{CO_2})-V(\\mathrm{O_2})$ 算无氧那部分。"
       }
-    ]
+    ],
+    "labMode": "bio-ecology-metab",
+    "labPreset": {
+      "subMode": "photosynthesis"
+    }
   },
   {
     "id": "biology-bio-photosynthesis",
@@ -774,6 +784,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "C₃ 与 C₄ 光合速率曲线及光补偿点对比",
+        "caption": "切换 C₃/C₄ 植物并调节光照与呼吸速率，实时查看总光合、净光合与光补偿点移动。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · Rubisco 的双功能决定了光呼吸无法避免",
         "condition": "叶片受高温、强光、干旱等影响而气孔部分关闭，胞间 $\\mathrm{CO_2}$ 浓度下降而 $\\mathrm{O_2}$ 相对升高，温度同时上升。",
@@ -880,6 +896,10 @@
         ],
         "conclusion": "选 B。三条判据：固定与脱羧的细胞位置（C4 空间隔离）、气孔与液泡 pH 的昼夜走向（CAM 时间隔离，夜间 pH 降低、白天升高）、$\\mathrm{CO_2}$ 补偿点 $C_4 < C_3$。"
       }
-    ]
+    ],
+    "labMode": "bio-ecology-metab",
+    "labPreset": {
+      "subMode": "photosynthesis"
+    }
   }
 ]

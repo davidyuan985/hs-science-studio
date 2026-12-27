@@ -59,6 +59,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "波动与光学互动台：振动波形与质点方向判定",
+        "caption": "切换波传播方向并拖动时刻/探测点，实时核对质点振动方向（上坡下、下坡上）与波速关系。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 简谐运动的运动学、动力学规律（周期与振幅无关）",
         "condition": "质量为 $m$ 的质点受回复力 $F = -kx$（$k$ 为正常数），在光滑水平面上做简谐运动。",
@@ -181,7 +187,11 @@
         ],
         "conclusion": "选 D。$T \\propto \\frac{1}{\\sqrt{g}}$，$g$ 从 $10$ 降到 $1.6$，周期放大 $2.5$ 倍。选项 A 把比例关系用反了（写成 $2.0\\times\\sqrt{0.16} = 0.80$）；选项 B 把倍率 $2.5$ 直接当成了周期；选项 C 的 $0.16\\,\\mathrm{m}$ 是误把地面周期 $2.0\\,\\mathrm{s}$ 当作新周期、代入 $l = \\frac{g'T^2}{4\\pi^2}$ 算出的错摆长。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "wave"
+    }
   },
   {
     "id": "physics-phy-wave",
@@ -242,6 +252,12 @@
           "\\lambda\\ (\\text{波形图上读数}),\\quad T\\ (\\text{振动图上读数})"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "机械波传播仿真：同侧法与波形平移验证",
+        "caption": "拖动时刻滑块观察波形平移，切换向左/向右传播核对各质点瞬时速度方向。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -351,7 +367,11 @@
         ],
         "conclusion": "选 B。$v = 10\\,\\mathrm{m/s}$ 对应波沿 $-x$ 方向传播、$0.3\\,\\mathrm{s}$ 内平移到左侧等价于右移 $3\\,\\mathrm{m}$ 的情形（校核：$\\Delta x = v\\Delta t = 3.0\\,\\mathrm{m}$，右移 $3\\,\\mathrm{m}$ 与左移 $1\\,\\mathrm{m}$ 相差一个波长，波形恰好与 $t = 0.3\\,\\mathrm{s}$ 的图一致）。其余三项代入 $\\Delta x = v\\Delta t$ 分别得 $1.5\\,\\mathrm{m}$、$6.0\\,\\mathrm{m}$、$4.0\\,\\mathrm{m}$，都不满足 $\\Delta x \\equiv 1\\ (\\mathrm{mod}\\ 4)$ 或 $\\equiv 3\\ (\\mathrm{mod}\\ 4)$，故不可能。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "wave"
+    }
   },
   {
     "id": "physics-phy-wave-interference",
@@ -415,6 +435,12 @@
           "\\text{相干条件：同频率、相差恒定、振动方向相同}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "双缝干涉条纹间距与波长色带实验台",
+        "caption": "调节双缝间距 d、缝屏距 L 与入射光波长 λ，实时观测条纹间距 Δx=(L/d)λ 与彩色条纹。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -532,7 +558,11 @@
         ],
         "conclusion": "选 B。选项 A（4 个）其实是减弱点的个数（$\\Delta x = \\pm 1.0,\\ \\pm 3.0\\,\\mathrm{m}$ 共 4 个）；选项 C 是把 $\\frac{d}{\\lambda}$ 误当成 $2.5$ 后算 $2\\times 2.5 + 1 = 6$；选项 D 是加强点与减弱点一起数（$5 + 4 = 9$）。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "interference"
+    }
   },
   {
     "id": "physics-phy-refraction",
@@ -597,6 +627,12 @@
           "\\sin C = \\frac{1}{n}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "光的折射与全反射临界角光路实验台",
+        "caption": "调节介质折射率 n 与入射角 θ，观察折射光线如何逼近界面并发生全反射。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -713,7 +749,11 @@
         ],
         "conclusion": "选 B。选项 A 的 $30^\\circ$ 是误用入射角 $45^\\circ$（$\\sin\\theta_2 = \\frac{\\sin45^\\circ}{\\sqrt2} = 0.5$）得到的；选项 C 把折射角与临界角的位置对调；选项 D 的 $60^\\circ$ 既不是临界角（$45^\\circ$）也不是任何一步的结果，属把入射角直接抄作临界角。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "refraction"
+    }
   },
   {
     "id": "physics-phy-light-wave",
@@ -777,6 +817,12 @@
           "\\text{暗纹：} \\Delta r = (2k+1)\\frac{\\lambda}{2}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "光的双缝干涉色彩与条纹间距模拟",
+        "caption": "拖动波长滑块（400–700 nm），对比紫光与红光干涉条纹的疏密差异。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -894,7 +940,11 @@
         ],
         "conclusion": "选 C。选项 B（$0.96\\,\\mathrm{mm}$）是把“相邻亮纹与相邻暗纹的间距”$\\frac{\\Delta x}{2}$ 当成了相邻亮纹间距；选项 D（$3.84\\,\\mathrm{mm}$）是漏掉因子 2（把 $d$ 当成 $0.125\\,\\mathrm{mm}$、或把 $L$ 误取为 $1.60\\,\\mathrm{m}$）得到的；选项 A（$0.48\\,\\mathrm{mm}$）是把缝距误取为 $1.0\\,\\mathrm{mm}$ 的结果。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "interference"
+    }
   },
   {
     "id": "physics-phy-prism-fiber",
@@ -962,6 +1012,12 @@
           "A = r_1 + r_2"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "全反射临界角与光导纤维传输条件模拟",
+        "caption": "拖动入射角与折射率，直观核验 sin C = 1/n 与全反射光路跳转。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -1088,7 +1144,11 @@
         ],
         "conclusion": "选 C。$\\sin\\theta_{\\max} = \\sqrt{n_1^2 - n_2^2} = \\sqrt{2.25 - 1.44} = 0.9$，$t_{\\max} = \\frac{n_1^2 L}{n_2 c} = 6.25\\times10^{-6}\\,\\mathrm{s}$。选项 A 把临界角的正弦 $\\sin C = 0.8$ 当成了 $\\sin\\theta_{\\max}$，时间也误用了沿轴直射的最短时间 $t_{\\min} = 5.0\\times10^{-6}\\,\\mathrm{s}$；选项 B 的时间按 $\\frac{n_1 L}{c\\sin\\theta_{\\max}} = \\frac{1500}{3.0\\times10^8\\times0.9} \\approx 5.6\\times10^{-6}\\,\\mathrm{s}$ 算得，错在拿端面入射角充当临界角的正弦；选项 D 的 $0.6$ 是内芯折射角的正弦（漏乘 $n_1$），$7.5\\times10^{-6}\\,\\mathrm{s}$ 是误把临界角取成 $\\sin C = \\frac{1}{n_1}$ 得到的错值。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "refraction"
+    }
   },
   {
     "id": "physics-phy-forced-resonance",
@@ -1154,6 +1214,12 @@
           "f_{\\text{受迫}} = f_{\\text{驱}}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "简谐波周期、波长与波速联动实验台",
+        "caption": "调节波长 λ 与周期 T 观察传播速度与波形变化，辅助区分振动周期与空间波长。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -1277,6 +1343,10 @@
         ],
         "conclusion": "选 B。摆长 $0.25\\,\\mathrm{m}$，稳定后以 $2.0\\,\\mathrm{Hz}$ 振动且振幅小于 $4.0\\,\\mathrm{cm}$。选项 A 把受迫振动频率错当成固有频率，还以为振幅保持不变；选项 C 认为偏离共振后振幅变大，与共振曲线形状相反；选项 D 的 $1.0\\,\\mathrm{m}$ 是漏掉公式中因子 $4$（误用 $l = \\frac{gT^2}{\\pi^2}$）算出的错摆长。"
       }
-    ]
+    ],
+    "labMode": "phy-waves-optics",
+    "labPreset": {
+      "exp": "wave"
+    }
   }
 ]

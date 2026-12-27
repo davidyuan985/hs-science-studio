@@ -13,7 +13,24 @@ function LevelBadge({level}:{level?:string}){
  return level?<i className={'la-lvl la-lvl-'+level.toLowerCase()}>{level}</i>:null
 }
 
-function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNode}){
+/** 识别数学中偏向竞赛/大学分析风格或 L3 层次的严谨推导，统一标注“高考不要求掌握证明过程” */
+const EXT_MATH_PROOF_RE = /(泰勒|洛必达|中值定理|拉格朗日|柯西|对数均值|ALG|马尔可夫|极点极线|仿射|齐次|硬解|不动点|特征根|归纳法)/
+
+function isExtensionMathProof(subject: string | undefined, section: Extract<LessonSection, {kind:'theorem'|'corollary'}>): boolean {
+ return subject === 'math' && (section.level === 'L3' || EXT_MATH_PROOF_RE.test((section.title || '') + (section.proof || '')))
+}
+
+function ProofDetails({subject,section,defaultLabel}:{subject?:string;section:Extract<LessonSection,{kind:'theorem'|'corollary'}>;defaultLabel:string}){
+ if(!section.proof)return null
+ const isExt=isExtensionMathProof(subject,section)
+ return <details className="la-proof">
+  <summary>{isExt?'展开推导与证明（拓展阅读 · 高考不要求掌握证明过程）':defaultLabel}</summary>
+  {isExt&&<p className="la-proof-tip">高考考点提示：本段严谨推导仅供学有余力者理解来龙去脉，高中考试不要求独立书写该证明过程，请重点掌握上方「前提/条件」与「结论」。</p>}
+  <p><Text text={section.proof}/></p>
+ </details>
+}
+
+function Block({subject,section,renderLab}:{subject?:string;section:LessonSection;renderLab:()=>ReactNode}){
  const lvl=<LevelBadge level={section.level}/>
  if(section.kind==='definition')
   return <section className="la-block la-def">
@@ -35,7 +52,7 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
    {section.condition&&<p className="la-if"><b>条件</b><Text text={section.condition}/></p>}
    <p className="la-then"><b>结论</b><Text text={section.conclusion}/></p>
    <Formulas items={section.formulas}/>
-   {section.proof&&<details className="la-proof"><summary>查看证明</summary><p><Text text={section.proof}/></p></details>}
+   <ProofDetails subject={subject} section={section} defaultLabel="查看证明"/>
   </section>
 
  if(section.kind==='corollary')
@@ -44,7 +61,7 @@ function Block({section,renderLab}:{section:LessonSection;renderLab:()=>ReactNod
    {section.condition&&<p className="la-if"><b>前提</b><Text text={section.condition}/></p>}
    <p className="la-then"><b>结论</b><Text text={section.conclusion}/></p>
    <Formulas items={section.formulas}/>
-   {section.proof&&<details className="la-proof"><summary>展开推导与证明</summary><p><Text text={section.proof}/></p></details>}
+   <ProofDetails subject={subject} section={section} defaultLabel="展开推导与证明（选读 · 理解结论即可）"/>
   </section>
 
  if(section.kind==='counterexample')
@@ -86,7 +103,7 @@ export function LessonArticle({card,renderLab}:{card:KnowledgeCard;renderLab:()=
    <h2><Text text={card.title}/></h2>
    {formulas.length>0&&<Formulas items={formulas.slice(0,3)}/>}
   </header>
-  {sections.map((s,i)=><Block key={i} section={s} renderLab={renderLab}/>)}
+  {sections.map((s,i)=><Block key={i} subject={card.subject} section={s} renderLab={renderLab}/>)}
   {card.intuition&&<p className="la-note"><b>看穿它</b><Text text={card.intuition}/></p>}
   {boundaries.length>0&&<section className="la-block la-edge">
    <h3 className="la-title"><span className="la-tag">边界</span>什么时候这样用不成立</h3>

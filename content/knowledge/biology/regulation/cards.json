@@ -219,6 +219,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "神经纤维动作电位与全或无原则仿真台",
+        "caption": "切换阈下/阈上/强刺激并调节胞外 Na⁺ 浓度，观察动作电位峰值与 Na⁺ 内流的关系。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定理 · 兴奋的产生、传导与传递（离子机制与方向）",
         "condition": "离体神经纤维，置于适宜成分的细胞外液中并给予适宜强度的刺激；突触结构保持完整。",
@@ -326,7 +332,11 @@
         ],
         "conclusion": "选 C。偏转次数三步走：能否依次到达（定次数）、是否同时到达（同时则 0 次）、静息是否已有电位差（一内一外时直接画动作电位曲线）。"
       }
-    ]
+    ],
+    "labMode": "bio-nerve-division",
+    "labPreset": {
+      "subMode": "nerve"
+    }
   },
   {
     "id": "biology-bio-immune-hormone",

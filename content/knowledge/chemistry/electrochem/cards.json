@@ -66,6 +66,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "铜锌盐桥原电池电子流向与质量变化台",
+        "caption": "拖动转移电子物质的量，实时核算 Zn 极减重、Cu 极增重与盐桥 K⁺/Cl⁻ 迁移方向。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "原理 · 正负极的判定规则与离子迁移方向",
         "condition": "装置已构成原电池且反应自发进行（$\\Delta G<0$）；电解质为溶液或熔融电解质。",
@@ -181,7 +187,11 @@
         ],
         "conclusion": "选 B。盐桥的离子迁移永远记“阳正阴负”；燃料电池判极记“燃料负极、氧化剂正极”，配平则按介质选 $\\mathrm{H^+}$ 或 $\\mathrm{OH^-}$，并检查电荷是否守恒。"
       }
-    ]
+    ],
+    "labMode": "chem-electrochem-lab",
+    "labPreset": {
+      "subMode": "galvanic"
+    }
   },
   {
     "id": "chemistry-chem-electrolysis",
@@ -250,6 +260,12 @@
           "\\text{总反应}:\\ \\mathrm{CuCl_2}\\xrightarrow{\\text{电解}}\\mathrm{Cu}+\\mathrm{Cl_2}\\uparrow"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "电解池放电产物、pH 变化与溶液复原台",
+        "caption": "切换 NaCl/CuSO₄/H₂SO₄/CuCl₂ 四种体系，实时计算标况气体体积与复原所需物质。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -376,7 +392,11 @@
         ],
         "conclusion": "选 C。电解池判极只看电源极性（接负极=阴极、还原），产物由放电顺序定，应用类题目还要分清阳极是活性电极（电镀、精炼）还是惰性电极（氯碱工业）。"
       }
-    ]
+    ],
+    "labMode": "chem-electrochem-lab",
+    "labPreset": {
+      "subMode": "electrolysis"
+    }
   },
   {
     "id": "chemistry-chem-corrosion-battery",
@@ -448,6 +468,12 @@
           "\\text{铁锈}:\\ \\mathrm{Fe_2O_3}\\cdot x\\mathrm{H_2O}"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "原电池电极反应与离子迁移可视化实验台",
+        "caption": "结合铜锌盐桥模型核对负极氧化/正极还原与阴阳离子定向移动规律。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -575,7 +601,11 @@
         ],
         "conclusion": "选 B。腐蚀类型看水膜酸性，牺牲阳极法靠原电池（加入块作负极），外加电流法靠电解池（被保护金属接电源负极）；二次电池充电时“负极变阴极、正极变阳极”，方向全反。"
       }
-    ]
+    ],
+    "labMode": "chem-electrochem-lab",
+    "labPreset": {
+      "subMode": "galvanic"
+    }
   },
   {
     "id": "chemistry-chem-bipolar-membrane",
@@ -648,6 +678,12 @@
           "\\text{BPM}:\\ \\text{阴膜层}|\\text{催化解离层}|\\text{阳膜层},\\qquad \\mathrm{H_2O}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{OH^-}\\ (\\text{界面})"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "双极膜（BPM）三室电解制酸碱模拟台",
+        "caption": "切换电源正常/反接极性，观察 H⁺/OH⁻/Na⁺/SO₄²⁻ 跨膜定向迁移与酸碱室产物。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -765,6 +801,10 @@
         ],
         "conclusion": "选 B。双极膜记三句话：阳膜层朝阴极、$\\mathrm{H^+}$ 向阴极进酸室、$\\mathrm{OH^-}$ 向阳极进碱室；计量永远是 $n(e^-):n(\\mathrm{H_2O}):n(\\mathrm{H^+}):n(\\mathrm{OH^-})=1:1:1:1$。"
       }
-    ]
+    ],
+    "labMode": "chem-electrochem-lab",
+    "labPreset": {
+      "subMode": "bpm"
+    }
   }
 ]

@@ -312,6 +312,17 @@
   overflow-wrap: anywhere;
 }
 
+.la-proof > p.la-proof-tip {
+  margin: 0 0 10px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px dashed var(--accent-bd);
+  background: var(--bg-subtle);
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .la-solve {
   padding-bottom: 6px;
 }

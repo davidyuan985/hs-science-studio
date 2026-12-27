@@ -116,6 +116,12 @@ export type LabMode =
   | 'chem-apparatus-tg'
   | 'bio-micro-chroma'
   | 'bio-electrophoresis'
+  | 'phy-waves-optics'
+  | 'phy-modern-meter'
+  | 'chem-electrochem-lab'
+  | 'chem-ksp-crystal'
+  | 'bio-nerve-division'
+  | 'bio-ecology-metab'
 
 export type KnowledgeCard = {
   id: string

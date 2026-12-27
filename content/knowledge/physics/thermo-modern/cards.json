@@ -230,6 +230,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "理想气体等温线 p–V 双曲线对比实验台",
+        "caption": "拖动温度 T 与体积 V，实时对比当前等温线与 300 K 参考等温线的压强变化。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定律 · 三大实验定律与理想气体状态方程（含推导）",
         "condition": "一定质量的理想气体（压强不太大、温度不太低）。",
@@ -337,7 +343,11 @@
         ],
         "conclusion": "选 B。若误用 $p_1V = p_2V$（把胎内气体当成定质量）会得到矛盾结果；若把每次充入的 $p_0V_0$ 错算成 $p_0V$（把轮胎容积当打气筒容积）会得到 $n = 20$ 之类的结果。"
       }
-    ]
+    ],
+    "labMode": "phy-modern-meter",
+    "labPreset": {
+      "exp": "gas"
+    }
   },
   {
     "id": "physics-phy-thermo-laws",
@@ -581,6 +591,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "光电效应 Ekmax–ν 直线与截止频率实验台",
+        "caption": "切换铯/钠/锌/钨四种金属，拖动入射光频率验证截止频率 ν₀、最大初动能与遏止电压 Uc。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "定律 · 爱因斯坦光电效应方程",
         "condition": "频率为 $\\nu$ 的单色光照射逸出功为 $W_0$ 的金属，且 $h\\nu > W_0$。",
@@ -687,7 +703,11 @@
         ],
         "conclusion": "选 C。四条分别对应本章四大易混点：光强只管电子个数、极限频率不可逾越、$U_c$–$\\nu$ 图斜率是 $h/e$、波长与动能开平方反比。"
       }
-    ]
+    ],
+    "labMode": "phy-modern-meter",
+    "labPreset": {
+      "exp": "photoelectric"
+    }
   },
   {
     "id": "physics-phy-atom-nucleus",

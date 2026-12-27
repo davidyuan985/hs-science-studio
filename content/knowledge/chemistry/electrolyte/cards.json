@@ -403,6 +403,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "难溶电解质溶解平衡与沉淀转化辅助台",
+        "caption": "利用 pM–pX 平衡图直观比较不同计量比盐（1:1 与 2:1）的曲线斜率与离子积。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "原理 · 水解常数 $K_h$ 与影响水解平衡的因素",
         "condition": "以 0.10 mol/L $\\mathrm{CH_3COONa}$ 溶液为例（25 ℃，$K_a(\\mathrm{CH_3COOH})=1.8\\times10^{-5}$，$K_w=1.0\\times10^{-14}$）。",
@@ -507,7 +513,11 @@
         ],
         "conclusion": "选 B。三大守恒最容易漏的是系数（$\\mathrm{Na_2CO_3}$ 的 2 倍）与方向（碱性溶液 $c(\\mathrm{OH^-})>c(\\mathrm{H^+})$）；“恰好中和”得到的若是强碱弱酸盐，溶液一定显碱性。"
       }
-    ]
+    ],
+    "labMode": "chem-ksp-crystal",
+    "labPreset": {
+      "subMode": "ksp"
+    }
   },
   {
     "id": "chemistry-chem-ksp",
@@ -573,6 +583,12 @@
           "\\mathrm{Ag_2CrO_4}:\\ K_{sp}=c^2(\\mathrm{Ag^+})\\cdot c(\\mathrm{CrO_4^{2-}})"
         ],
         "level": "L1"
+      },
+      {
+        "kind": "lab",
+        "title": "沉淀溶解平衡 pM–pX 直线与 Q/Ksp 判据台",
+        "caption": "切换 AgCl/Ag₂CrO₄/AgI 并拖动 pM、pX 滑块，实时判定沉淀/饱和/未饱和与转化常数。",
+        "level": "L2"
       },
       {
         "kind": "theorem",
@@ -679,7 +695,11 @@
         ],
         "conclusion": "选 B。三条硬规矩：跨类型必须先换算成溶解度再比；同离子效应使被沉淀离子浓度减小；沉淀转化方向是 $K_{sp}$ 大 → $K_{sp}$ 小，且“沉淀完全”永远不是“浓度为 0”。"
       }
-    ]
+    ],
+    "labMode": "chem-ksp-crystal",
+    "labPreset": {
+      "subMode": "ksp"
+    }
   },
   {
     "id": "chemistry-chem-titration-curve",
@@ -943,6 +963,12 @@
         "level": "L1"
       },
       {
+        "kind": "lab",
+        "title": "离子积曲线与难溶盐转化定量模拟器",
+        "caption": "调整金属离子与阴离子负对数浓度，练习用 Qc 与 Ksp 快速判读溶液状态。",
+        "level": "L2"
+      },
+      {
         "kind": "theorem",
         "title": "原理 · 三大守恒的来源、写法与“电荷 − 物料 = 质子”",
         "condition": "25 ℃ 下浓度为 $c_0$ 的 $\\mathrm{Na_2CO_3}$ 溶液，只考虑 $\\mathrm{CO_3^{2-}}$ 的两步水解与水的电离。",
@@ -1060,6 +1086,10 @@
         ],
         "conclusion": "选 B。三个高频坑：质子守恒的系数（$\\mathrm{Na_2CO_3}$ 中 $\\mathrm{H_2CO_3}$ 前是 2）、等浓度混合液的电离与水解竞争（$\\mathrm{CH_3COOH}+\\mathrm{CH_3COONa}$ 显酸性、$\\mathrm{HCN}+\\mathrm{NaCN}$ 显碱性）、$\\mathrm{NaHCO_3}$ 的质子守恒左端多出 $c(\\mathrm{CO_3^{2-}})$。"
       }
-    ]
+    ],
+    "labMode": "chem-ksp-crystal",
+    "labPreset": {
+      "subMode": "ksp"
+    }
   }
 ]

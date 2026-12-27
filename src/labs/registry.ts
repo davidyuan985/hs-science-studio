@@ -22,6 +22,12 @@ const TitrationPrepLabLazy = lazy(() => import('./chemistry/TitrationPrepLab'))
 const ApparatusTgLabLazy = lazy(() => import('./chemistry/ApparatusTgLab'))
 const MicroChromaLabLazy = lazy(() => import('./biology/MicroChromaLab'))
 const ElectrophoresisLabLazy = lazy(() => import('./biology/ElectrophoresisLab'))
+const WavesOpticsLabLazy = lazy(() => import('./physics/WavesOpticsLab'))
+const ModernMeterLabLazy = lazy(() => import('./physics/ModernMeterLab'))
+const ElectrochemLabLazy = lazy(() => import('./chemistry/ElectrochemLab'))
+const KspCrystalLabLazy = lazy(() => import('./chemistry/KspCrystalLab'))
+const NerveDivisionLabLazy = lazy(() => import('./biology/NerveDivisionLab'))
+const EcologyMetabLabLazy = lazy(() => import('./biology/EcologyMetabLab'))
 
 export const LAB_REGISTRY: Record<LabMode, { label: string; component: LazyExoticComponent<ComponentType<LabComponentProps>> }> = {
   'line-ellipse': { label: '二次曲线三联动实验', component: ConicLabLazy },
@@ -39,6 +45,12 @@ export const LAB_REGISTRY: Record<LabMode, { label: string; component: LazyExoti
   'chem-apparatus-tg': { label: '热重（TG）曲线与无水装置链诊断实验室', component: ApparatusTgLabLazy },
   'bio-micro-chroma': { label: '显微镜、色素层析与质壁分离实验室', component: MicroChromaLabLazy },
   'bio-electrophoresis': { label: '酶切电泳与遗传系谱基因诊断实验室', component: ElectrophoresisLabLazy },
+  'phy-waves-optics': { label: '机械波、折射全反射与双缝干涉实验室', component: WavesOpticsLabLazy },
+  'phy-modern-meter': { label: '多用电表、光电效应与气体定律实验室', component: ModernMeterLabLazy },
+  'chem-electrochem-lab': { label: '原电池、电解池与双极膜电化学实验室', component: ElectrochemLabLazy },
+  'chem-ksp-crystal': { label: 'Ksp 沉淀溶解平衡与晶胞投影实验室', component: KspCrystalLabLazy },
+  'bio-nerve-division': { label: '神经动作电位与细胞分裂动态实验室', component: NerveDivisionLabLazy },
+  'bio-ecology-metab': { label: '种群 S/J 型曲线与光合补偿点实验室', component: EcologyMetabLabLazy },
 }
 
 export function renderLabSlot(

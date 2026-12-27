@@ -12,6 +12,12 @@ import { simulateTitration, simulateVolumetric, solveTitrationPH } from '../../s
 import { diagnoseApparatus, simulateTgCurve } from '../../src/labs/chemistry/apparatusTgEngine.ts'
 import { simulateChromatography, simulateMicroscope, simulatePlasmolysis } from '../../src/labs/biology/microChromaEngine.ts'
 import { bpToMigration, buildPedigreeGel, buildRestrictionGel } from '../../src/labs/biology/electrophoresisEngine.ts'
+import { simulateDoubleSlit, simulateRefraction, simulateWave } from '../../src/labs/physics/wavesOpticsEngine.ts'
+import { simulateIdealGas, simulateOhmmeter, simulatePhotoelectric } from '../../src/labs/physics/modernMeterEngine.ts'
+import { simulateBpm, simulateElectrolysis, simulateGalvanic } from '../../src/labs/chemistry/electrochemEngine.ts'
+import { simulateCrystal, simulateKsp } from '../../src/labs/chemistry/kspCrystalEngine.ts'
+import { simulateActionPotential, simulateCellDivision } from '../../src/labs/biology/nerveDivisionEngine.ts'
+import { simulatePhotosynthesis, simulatePopulation } from '../../src/labs/biology/ecologyMetabEngine.ts'
 
 test('derivEngine: e^x - ax zero counts across a<0, a=0, 0<a<e, a=e, a>e', () => {
   assert.equal(countZeros('exp-ax', -1), 1)
@@ -206,4 +212,97 @@ test('electrophoresisEngine: HindIII orientation bands and semi-log migration or
   assert.equal(ar.normalBp, 1200)
   assert.deepEqual(ar.mutantFragmentsBp, [700, 500])
   assert.ok(ar.lanes.length >= 4)
+})
+
+test('wavesOpticsEngine: wave speed, TIR critical angle, double-slit Δx in mm', () => {
+  const w = simulateWave({ lambdaM: 4, periodS: 2, dir: 'right', tSec: 0, probeX: 0 })
+  assert.equal(w.speed, 2)
+  assert.equal(w.probeDir, 'up')
+
+  const tir = simulateRefraction({ n: 1.5, angleDeg: 45 })
+  assert.equal(tir.isTIR, true)
+  assert.equal(tir.refractDeg, null)
+  assert.ok(Math.abs(tir.critDeg - (Math.asin(1 / 1.5) * 180) / Math.PI) < 1e-4)
+
+  const ds = simulateDoubleSlit({ dMm: 0.2, lM: 1.0, lambdaNm: 600 })
+  assert.ok(Math.abs(ds.deltaXMm - 3.0) < 1e-6)
+  assert.equal(ds.fringes.length, 9)
+})
+
+test('modernMeterEngine: ohmmeter zone, photoelectric cutoff & gas P-V', () => {
+  const good = simulateOhmmeter({ rangeMult: 10, rxOhm: 150 })
+  assert.equal(good.zone, 'good')
+  assert.ok(Math.abs(good.deflectFrac - 0.5) < 1e-6)
+
+  const big = simulateOhmmeter({ rangeMult: 10, rxOhm: 2000 })
+  assert.equal(big.zone, 'too-big')
+
+  const peNo = simulatePhotoelectric({ metalId: 'w', freq14: 5 })
+  assert.equal(peNo.emitted, false)
+  assert.equal(peNo.ekMaxEv, 0)
+
+  const peYes = simulatePhotoelectric({ metalId: 'cs', freq14: 8 })
+  assert.equal(peYes.emitted, true)
+  assert.ok(peYes.ekMaxEv > 1.0 && Math.abs(peYes.ucVolt - peYes.ekMaxEv) < 1e-6)
+
+  const g = simulateIdealGas({ tempK: 400, volL: 10, nMol: 1 })
+  assert.ok(Math.abs(g.pKPa - (8.314 * 400) / 10) < 1e-4)
+})
+
+test('electrochemEngine: galvanic masses, electrolysis gas volumes, BPM polarity', () => {
+  const gal = simulateGalvanic({ molE: 2 })
+  assert.equal(gal.znLossG, 65)
+  assert.equal(gal.cuGainG, 64)
+
+  assert.ok(Math.abs(simulateElectrolysis({ electrolyte: 'nacl', molE: 1 }).gasVolL - 22.4) < 1e-6)
+  assert.ok(Math.abs(simulateElectrolysis({ electrolyte: 'cuso4', molE: 1 }).gasVolL - 5.6) < 1e-6)
+  assert.ok(Math.abs(simulateElectrolysis({ electrolyte: 'h2so4', molE: 1 }).gasVolL - 16.8) < 1e-6)
+  assert.ok(Math.abs(simulateElectrolysis({ electrolyte: 'cucl2', molE: 1 }).gasVolL - 11.2) < 1e-6)
+
+  const bpmOk = simulateBpm({ reversePolarity: false })
+  const bpmRev = simulateBpm({ reversePolarity: true })
+  assert.equal(bpmOk.isReversed, false)
+  assert.equal(bpmRev.isReversed, true)
+})
+
+test('kspCrystalEngine: AgCl/Ag2CrO4/AgI state & crystal FCC/BCC/NaCl metrics', () => {
+  const p = simulateKsp({ saltId: 'agcl', pM: 4, pX: 4 })
+  assert.equal(p.state, 'precipitate')
+  const u = simulateKsp({ saltId: 'agcl', pM: 7, pX: 7 })
+  assert.equal(u.state, 'unsaturated')
+  const cr = simulateKsp({ saltId: 'ag2cro4', pM: 4, pX: 3 })
+  assert.ok(Math.abs(cr.logQ - (-11)) < 1e-6)
+  assert.equal(cr.state, 'precipitate')
+
+  assert.equal(simulateCrystal({ type: 'fcc' }).coordNum, 12)
+  assert.equal(simulateCrystal({ type: 'bcc' }).coordNum, 8)
+  assert.equal(simulateCrystal({ type: 'nacl' }).coordNum, 6)
+})
+
+test('nerveDivisionEngine: all-or-none peak invariance & mitosis/meiosis counts', () => {
+  const sub = simulateActionPotential({ extNaRatio: 1, stimulusLevel: 'sub' })
+  const supra = simulateActionPotential({ extNaRatio: 1, stimulusLevel: 'supra' })
+  const strong = simulateActionPotential({ extNaRatio: 1, stimulusLevel: 'strong' })
+  assert.equal(sub.fired, false)
+  assert.equal(supra.fired, true)
+  assert.equal(supra.peakMv, strong.peakMv)
+
+  const mAna = simulateCellDivision({ mode: 'mitosis', stageIndex: 3 })
+  assert.equal(mAna.current.chromosomes, 8)
+  assert.equal(mAna.current.chromatids, 0)
+  const gam = simulateCellDivision({ mode: 'meiosis', stageIndex: 5 })
+  assert.equal(gam.current.nuclearDNA, 2)
+  assert.equal(gam.current.chromosomes, 2)
+})
+
+test('ecologyMetabEngine: logistic K/2 max rate & C3 vs C4 photosynthesis', () => {
+  const pop = simulatePopulation({ K: 1000, r: 0.4, N0: 50 })
+  assert.equal(pop.halfK, 500)
+  assert.ok(Math.abs(pop.maxRate - 100) < 1e-6)
+  assert.ok(pop.tHalfK > 0)
+
+  const c3 = simulatePhotosynthesis({ plantType: 'c3', light: 100, respRate: 4 })
+  const c4 = simulatePhotosynthesis({ plantType: 'c4', light: 100, respRate: 4 })
+  assert.ok(c4.pNet > c3.pNet)
+  assert.ok(c3.lcp !== null && c4.lcp !== null)
 })

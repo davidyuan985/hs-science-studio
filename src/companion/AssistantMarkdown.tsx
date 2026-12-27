@@ -29,24 +29,33 @@ function renderInline(
   keyPrefix = 'in',
 ): ReactNode[] {
   const tokens: ReactNode[] = []
-  const re = /(\$[^$]+\$|\*\*[^*]+\*\*|\[([a-zA-Z0-9_-]{3,40})\])/g
+  const re = /(\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)|\$([^$\n]+?)\$|\*\*([^*]+?)\*\*|`([^`\n]+?)`|\[([a-zA-Z0-9_-]{3,40})\])/g
   let last = 0
   let idx = 0
   let m: RegExpExecArray | null
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) tokens.push(text.slice(last, m.index))
     const raw = m[0]
-    if (raw.startsWith('$') && raw.endsWith('$')) {
+    if (m[2] !== undefined || m[3] !== undefined) {
+      tokens.push(
+        <span
+          key={`${keyPrefix}-dm-${idx++}`}
+          dangerouslySetInnerHTML={{ __html: renderMath(m[2] ?? m[3], true) }}
+        />,
+      )
+    } else if (m[4] !== undefined || m[5] !== undefined) {
       tokens.push(
         <span
           key={`${keyPrefix}-m-${idx++}`}
-          dangerouslySetInnerHTML={{ __html: renderMath(raw.slice(1, -1), false) }}
+          dangerouslySetInnerHTML={{ __html: renderMath(m[4] ?? m[5], false) }}
         />,
       )
-    } else if (raw.startsWith('**') && raw.endsWith('**')) {
-      tokens.push(<strong key={`${keyPrefix}-b-${idx++}`}>{raw.slice(2, -2)}</strong>)
-    } else if (m[2] && sourceMap.has(m[2])) {
-      const src = sourceMap.get(m[2])!
+    } else if (m[6] !== undefined) {
+      tokens.push(<strong key={`${keyPrefix}-b-${idx++}`}>{m[6]}</strong>)
+    } else if (m[7] !== undefined) {
+      tokens.push(<code key={`${keyPrefix}-cd-${idx++}`}>{m[7]}</code>)
+    } else if (m[8] && sourceMap.has(m[8])) {
+      const src = sourceMap.get(m[8])!
       tokens.push(
         <button
           key={`${keyPrefix}-c-${idx++}`}
@@ -95,8 +104,12 @@ export function AssistantMarkdown({
             />
           )
         }
-        if (trimmed.startsWith('### ')) {
-          return <h4 key={i}>{trimmed.slice(4)}</h4>
+        if (/^#{2,4}\s+/.test(trimmed)) {
+          return (
+            <h4 key={i}>
+              {renderInline(trimmed.replace(/^#{2,4}\s+/, ''), sourceMap, onLocate, `h-${i}`)}
+            </h4>
+          )
         }
         const lines = trimmed.split(/\r?\n/)
         if (lines.every(line => /^[-*•]\s+/.test(line.trim()))) {
@@ -108,6 +121,17 @@ export function AssistantMarkdown({
                 </li>
               ))}
             </ul>
+          )
+        }
+        if (lines.every(line => /^\d+[.)、]\s+/.test(line.trim()))) {
+          return (
+            <ol key={i}>
+              {lines.map((line, j) => (
+                <li key={j}>
+                  {renderInline(line.trim().replace(/^\d+[.)、]\s+/, ''), sourceMap, onLocate, `oli-${i}-${j}`)}
+                </li>
+              ))}
+            </ol>
           )
         }
         return (

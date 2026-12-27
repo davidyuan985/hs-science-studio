@@ -15,7 +15,7 @@
     "formulas": [
       "y=A\\sin(\\omega x+\\varphi):\\ T=\\frac{2\\pi}{|\\omega|},\\ A=\\frac{y_{\\max}-y_{\\min}}{2},\\ b=\\frac{y_{\\max}+y_{\\min}}{2}",
       "y=\\sin x \\xrightarrow{\\text{左移}\\ \\varphi\\ (\\varphi>0)} y=\\sin(x+\\varphi) \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin(\\omega x+\\varphi)",
-      "y=\\sin x \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\\\frac{\\varphi}{\\omega}} y=\\sin\\!\\left(\\omega x+\\varphi\\right)",
+      "y=\\sin x \\xrightarrow{\\text{横向缩短为 }\\frac{1}{\\omega}} y=\\sin\\omega x \\xrightarrow{\\text{左移}\\ \\\\frac{\\varphi}{\\omega}} y=\\sin\\!\\left(\\omega x+\\varphi\\right)",
       "对称轴: x=\\frac{k\\pi}{\\omega}+\\frac{\\frac{\\pi}{2}-\\varphi}{\\omega};\\quad \\text{对称中心}: \\left(\\frac{k\\pi}{\\omega}-\\frac{\\varphi}{\\omega},\\ b\\right)\\ (k\\in\\mathbb{Z})",
       "y=\\cos x:\\ \\text{轴 } x=k\\pi,\\ \\text{中心}\\ \\left(k\\pi+\\frac{\\pi}{2},0\\right);\\quad y=\\tan x:\\ \\text{中心}\\ \\left(\\frac{k\\pi}{2},0\\right)"
     ],
@@ -171,7 +171,7 @@
       "a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi),\\quad \\tan\\varphi=\\frac{b}{a}\\ (\\text{与点 }(a,b)\\text{ 所在象限同})",
       "a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\cos(x-\\theta),\\quad \\tan\\theta=\\frac{a}{b}"
     ],
-    "intuition": "二倍角公式是“一个角换成一个角的两倍”，降幂公式反过来用“两倍角换成角”把平方变成一次——$\\cos 2\\alpha$ 出现时，`平方` 这种二次项就被吸收掉了，于是函数从 $\\sin^2 x$ 变成 $\\cos 2x$，周期、最值、单调性全都看得见了。辅助角公式是把 $a\\sin x$ 与 $b\\cos x$ 这两条不同名的项合成一条波：系数 $(a,b)$ 就是直角三角形两条直角边，斜边 $\\sqrt{a^2+b^2}$ 是振幅，$\\varphi$ 就是斜边对应那条直角边的角。",
+    "intuition": "二倍角公式是“一个角换成一个角的两倍”，降幂公式反过来用“两倍角换成角”把平方变成一次——$\\cos 2\\alpha$ 出现时，「平方」 这种二次项就被吸收掉了，于是函数从 $\\sin^2 x$ 变成 $\\cos 2x$，周期、最值、单调性全都看得见了。辅助角公式是把 $a\\sin x$ 与 $b\\cos x$ 这两条不同名的项合成一条波：系数 $(a,b)$ 就是直角三角形两条直角边，斜边 $\\sqrt{a^2+b^2}$ 是振幅，$\\varphi$ 就是斜边对应那条直角边的角。",
     "boundaries": [
       "降幂会把角扩大一倍：$\\sin^2 x=\\frac{1-\\cos 2x}{2}$ 里出现的是 $2x$，所以周期从 $\\pi$ 变成 $\\pi$（对 $\\sin^2 x$ 本身而言），求单调区间时必须按 $2x$ 的区间解。",
       "辅助角 $\\varphi$ 由点 $(a,b)$ 的象限唯一确定，不能只看 $\\tan\\varphi=\\frac{b}{a}$ 的正负：$a=-1,b=1$ 时 $\\varphi$ 在第二象限，$\\varphi=\\frac{3\\pi}{4}$，而不是 $-\\frac{\\pi}{4}$。",
@@ -733,7 +733,7 @@
         "title": "反例辨析 · 不等式的等号取不到，“最大值”就成了上确界",
         "claim": "在锐角三角形 $ABC$ 中，$a=2$，$A=\\frac{\\pi}{4}$，则面积的最大值是 $\\frac{a^2}{4}\\cot\\frac{A}{2}=\\cot\\frac{\\pi}{8}=1+\\sqrt{2}$。",
         "flaw": "公式 $S\\le\\frac{a^2}{4}\\cot\\frac{A}{2}$ 的等号条件是 $b=c$，此时 $B=C=\\frac{\\pi-A}{2}=\\frac{3\\pi}{8}$。这组角是锐角（$\\frac{3\\pi}{8}=67.5^\\circ<90^\\circ$），所以这个例子恰好取得到；问题在于换成 $A=\\frac{2\\pi}{3}$ 就不成立——$B=C=\\frac{\\pi-A}{2}=\\frac{\\pi}{6}$ 时三角形无锐角问题（$A$ 本身已大于 $\\frac{\\pi}{2}$），若题目同时给了 $B<\\frac{\\pi}{2}$、$C<\\frac{\\pi}{2}$ 与 $A\\ge\\frac{\\pi}{2}$ 则矛盾。真正的坑是：锐角条件下若 $A$ 定得很小时，$B=C$ 虽可取，而 $S$ 的表达式还要看分母。",
-        "example": "举一个等号失效的实例：在锐角三角形 $ABC$ 中，$b=2$、$c$ 可变、$A=\\frac{\\pi}{6}$——这时 $B+C=\\frac{5\\pi}{6}$，锐角要求 $B<\\frac{\\pi}{2}$ 且 $C<\\frac{\\pi}{2}\\iff B>\\frac{\\pi}{6}$，于是 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$。面积 $S=\\frac{1}{2}bc\\sin A=\\frac{1}{2}\\cdot 2\\cdot c\\cdot\\frac{1}{2}=\\frac{c}{2}$，而由正弦定理 $c=\\frac{b\\sin C}{\\sin B}=\\frac{2\\sin C}{\\sin B}=\\frac{2\\sin\\left(\\frac{5\\pi}{6}-B\\right)}{\\sin B}$。此时 $b=c$ 会要求 $B=C=\\frac{5\\pi}{12}>\\frac{\\pi}{2}$，与锐角条件冲突！所以“$b=c$ 时面积最大”这条界在此不在可行域内，$S$ 只能在 $B\\to\\frac{\\pi}{2}$– 与 $B\\to\\frac{\\pi}{6}$+ 处分别逼近上确界，**没有最大值**，只有范围。$B=\\frac{\\pi}{3}$ 时 $C=\\frac{\\pi}{2}$ 是直角，$c=\\frac{2\\sin\\frac{\\pi}{2}}{\\sin\\frac{\\pi}{3}}=\\frac{4}{\\sqrt{3}}$，$S=\\frac{2}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$（此点已被锐角排除）。",
+        "example": "举一个等号失效的实例：在锐角三角形 $ABC$ 中，$b=2$、$c$ 可变、$A=\\frac{\\pi}{6}$——这时 $B+C=\\frac{5\\pi}{6}$，锐角要求 $B<\\frac{\\pi}{2}$ 且 $C<\\frac{\\pi}{2}\\iff B>\\frac{\\pi}{6}$，于是 $B\\in\\left(\\frac{\\pi}{6},\\frac{\\pi}{2}\\right)$。面积 $S=\\frac{1}{2}bc\\sin A=\\frac{1}{2}\\cdot 2\\cdot c\\cdot\\frac{1}{2}=\\frac{c}{2}$，而由正弦定理 $c=\\frac{b\\sin C}{\\sin B}=\\frac{2\\sin C}{\\sin B}=\\frac{2\\sin\\left(\\frac{5\\pi}{6}-B\\right)}{\\sin B}$。此时 $b=c$ 会要求 $B=C=\\frac{5\\pi}{12}>\\frac{\\pi}{2}$，与锐角条件冲突！所以“$b=c$ 时面积最大”这条界在此不在可行域内，$S$ 只能在 $B\\to\\frac{\\pi}{2}$– 与 $B\\to\\frac{\\pi}{6}$+ 处分别逼近上确界，「没有最大值」，只有范围。$B=\\frac{\\pi}{3}$ 时 $C=\\frac{\\pi}{2}$ 是直角，$c=\\frac{2\\sin\\frac{\\pi}{2}}{\\sin\\frac{\\pi}{3}}=\\frac{4}{\\sqrt{3}}$，$S=\\frac{2}{\\sqrt{3}}=\\frac{2\\sqrt{3}}{3}$（此点已被锐角排除）。",
         "level": "L3"
       },
       {

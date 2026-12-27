@@ -430,7 +430,7 @@
         "prompt": "质量 $m = 1\\ \\mathrm{kg}$ 的小球用轻绳 $AO$、$BO$ 悬挂，$O$ 为结点且位置固定，$AO$ 与竖直方向成 $37^\\circ$，$BO$ 初始沿水平方向。取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ = 0.6$，$\\cos37^\\circ = 0.8$。求 $BO$ 拉力的大小范围和 $BO$ 拉力最小时 $AO$ 的拉力。",
         "steps": [
           "对 $O$ 点受力分析：$mg = 10\\ \\mathrm{N}$ 竖直向下、$T_A$ 沿 $AO$、$T_B$ 沿 $BO$。三力平衡，用矢量三角形：$mg$ 是固定边，$T_A$ 的方向固定（与竖直成 $37^\\circ$），$T_B$ 连接定点与 $AO$ 所在直线。",
-          "$T_B$ 的最小值就是定点到这条直线的距离：$T_B_{\\min} = mg\\sin37^\\circ = 10 \\times 0.6 = 6\\ \\mathrm{N}$，此时 $T_B \\perp T_A$。",
+          "$T_B$ 的最小值就是定点到这条直线的距离：$T_{B,\\min} = mg\\sin37^\\circ = 10 \\times 0.6 = 6\\ \\mathrm{N}$，此时 $T_B \\perp T_A$。",
           "此时用 $T_A = mg\\cos37^\\circ = 10 \\times 0.8 = 8\\ \\mathrm{N}$；验算 $\\sqrt{6^2 + 8^2} = 10\\ \\mathrm{N} = mg$，方向与重力相反，正确。",
           "$T_B$ 的最大值出现在 $BO$ 转到竖直向上时：此时 $AO$ 不再受力（$T_A = 0$），$T_B$ 独担重力，$T_B = 10\\ \\mathrm{N}$。",
           "结论：$BO$ 由水平缓慢转到竖直向上的过程中，$T_B$ 从 $7.5\\ \\mathrm{N}$ 先减小到 $6\\ \\mathrm{N}$ 再增大到 $10\\ \\mathrm{N}$，即 $6\\ \\mathrm{N} \\le T_B \\le 10\\ \\mathrm{N}$。"

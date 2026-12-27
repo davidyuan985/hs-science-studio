@@ -615,7 +615,7 @@
           "\\text{停光}: \\mathrm{C_3}\\uparrow,\\ \\mathrm{C_5}\\downarrow",
           "\\text{断} \\mathrm{CO_2}: \\mathrm{C_3}\\downarrow,\\ \\mathrm{C_5}\\uparrow",
           "\\text{光增强}: \\mathrm{C_3}\\downarrow,\\ \\mathrm{C_5}\\uparrow",
-          "\\text{CO_2} \\text{升高}: \\mathrm{C_3}\\uparrow,\\ \\mathrm{C_5}\\downarrow"
+          "\\mathrm{CO_2} \\text{升高}: \\mathrm{C_3}\\uparrow,\\ \\mathrm{C_5}\\downarrow"
         ],
         "level": "L3"
       },

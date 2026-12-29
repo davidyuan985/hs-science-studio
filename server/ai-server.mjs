@@ -36,7 +36,7 @@ const FALLBACK_MODELS = (process.env.DEEPSEEK_FALLBACK_MODELS || process.env.OPE
 const MODEL_CHAIN = [MODEL, ...new Set(FALLBACK_MODELS.filter(m => m !== MODEL))]
 const BACKUP_BASE_URL = (process.env.BACKUP_BASE_URL || process.env.DASHSCOPE_BASE_URL || '').replace(/\/+$/, '')
 const BACKUP_API_KEY = process.env.BACKUP_API_KEY || process.env.DASHSCOPE_API_KEY || ''
-const BACKUP_MODELS = (process.env.BACKUP_MODELS || 'qwen-flash,qwen-plus')
+const BACKUP_MODELS = (process.env.BACKUP_MODELS || 'deepseek-v4.1-flash,qwen-flash,qwen-plus')
   .split(',')
   .map(s => s.trim())
   .filter(Boolean)

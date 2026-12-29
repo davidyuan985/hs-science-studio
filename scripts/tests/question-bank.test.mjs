@@ -8,6 +8,7 @@ import {
   pickQuizSet,
 } from '../../src/platform/questionBank.ts'
 import { parseTheoremTokens } from '../../src/platform/freeResponseBank.ts'
+import { filterMnemonics, getMnemonicsForLesson } from '../../src/platform/mnemonicBank.ts'
 
 function mkExam(id, level, answer, prompt = `Prompt ${id}`) {
   return {
@@ -123,4 +124,23 @@ test('freeResponseBank: parseTheoremTokens parses inline theorem links cleanly',
   assert.deepEqual(segs[3], { kind: 'theorem', lessonId: 'vietaChord', label: '韦达定理' })
   assert.equal(segs[0].kind, 'text')
   assert.equal(segs[4].kind, 'text')
+})
+
+test('mnemonicBank: filterMnemonics & getMnemonicsForLesson match primary and related lessons', () => {
+  const sample = [
+    {
+      id: 'm1', subject: 'math', module: '三角函数与解三角形', lessonId: 'addition', relatedLessonIds: ['wave'],
+      phrase: '奇变偶不变，符号看象限', shortTag: '诱导公式', formula: '', breakdown: ['k奇变偶不变'], pitfall: '', quickCheck: { q: 'q1', a: 'a1' },
+    },
+    {
+      id: 'm2', subject: 'biology', module: '稳态与调节', lessonId: 'bio-nerve', relatedLessonIds: [],
+      phrase: '全或无', shortTag: '动作电位', formula: '', breakdown: ['阈上刺激'], pitfall: '', quickCheck: { q: 'q2', a: 'a2' },
+    },
+  ]
+  const prog = { m1: 'known' }
+  assert.equal(filterMnemonics(sample, { query: '全或无' }, prog).length, 1)
+  assert.equal(filterMnemonics(sample, { status: 'known' }, prog).length, 1)
+  assert.equal(filterMnemonics(sample, { status: 'review' }, prog).length, 0)
+  assert.equal(getMnemonicsForLesson(sample, 'wave').length, 1)
+  assert.equal(getMnemonicsForLesson(sample, 'addition')[0].id, 'm1')
 })

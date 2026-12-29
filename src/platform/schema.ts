@@ -186,6 +186,23 @@ export type FreeResponseItem = {
   summary: string
 }
 
+export type MnemonicItem = {
+  id: string
+  subject: SubjectId
+  module: string
+  lessonId: string
+  relatedLessonIds: string[]
+  phrase: string
+  shortTag: string
+  formula: string
+  breakdown: string[]
+  pitfall: string
+  quickCheck: {
+    q: string
+    a: string
+  }
+}
+
 export type LabSnapshot = {
   mode: LabMode
   lessonId: string

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "mn-chem-1",
+    "subject": "chemistry",
+    "module": "元素化合物与工业流程",
+    "lessonId": "chem-redox-ionic",
+    "relatedLessonIds": ["chem-galvanic-cell", "chem-metal-acid-calc"],
+    "phrase": "升失氧，降得还",
+    "shortTag": "氧化还原",
+    "formula": "\\text{还原剂}\\xrightarrow{\\text{失 }e^-\\text{, 化合价}\\uparrow}\\text{氧化产物};\\quad \\text{氧化剂}\\xrightarrow{\\text{得 }e^-\\text{, 化合价}\\downarrow}\\text{还原产物}",
+    "breakdown": [
+      "升失氧：化合价升高 $\\to$ 失去电子（或电子对偏离） $\\to$ 发生氧化反应，该物质作还原剂，对应生成氧化产物。",
+      "降得还：化合价降低 $\\to$ 得到电子（或电子对偏向） $\\to$ 发生还原反应，该物质作氧化剂，对应生成还原产物。",
+      "口诀反向亦稳：氧化剂具有氧化性（得电子被还原），还原剂具有还原性（失电子被氧化）；双线桥箭尾指向反应物，箭头指向同元素产物。"
+    ],
+    "pitfall": "遇 $\\text{Na}_2\\text{O}_2$（O 为 $-1$ 价）、$\\text{H}_2\\text{O}_2$、$\\text{Cl}_2$ 通碱及 $\\text{NO}_2$ 溶水等歧化反应，同一物质既作氧化剂又作还原剂，转移电子数切勿重复翻倍（如 $2\\text{Na}_2\\text{O}_2 + 2\\text{H}_2\\text{O} = 4\\text{NaOH} + \\text{O}_2\\uparrow$ 只转移 $2\\text{ mol } e^-$）；还有 $\\text{Fe}_3\\text{O}_4$、$\\text{FeS}_2$ 需按平均价或拆分价态算电子得失，切勿漏算。",
+    "quickCheck": {
+      "q": "反应 $\\text{Cl}_2 + 2\\text{NaOH} = \\text{NaCl} + \\text{NaClO} + \\text{H}_2\\text{O}$ 中，每消耗 $1\\text{ mol } \\text{Cl}_2$ 转移电子多少 mol？还原产物是什么？",
+      "a": "转移 $1\\text{ mol } e^-$（一半 Cl 从 $0\\to +1$，一半从 $0\\to -1$）；还原产物是 $\\text{NaCl}$（价降得电子对应产物）。"
+    }
+  },
+  {
+    "id": "mn-chem-2",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-galvanic-cell",
+    "relatedLessonIds": ["chem-electrolysis", "chem-corrosion-battery"],
+    "phrase": "负氧正还，阳氧阴还",
+    "shortTag": "电极反应",
+    "formula": "\\text{原电池：负极(失 }e^-\\text{, 氧化), 正极(得 }e^-\\text{, 还原)};\\quad \\text{电解池：阳极(失 }e^-\\text{, 氧化), 阴极(得 }e^-\\text{, 还原)}",
+    "breakdown": [
+      "原电池（化学能转电能）：负极失电子发生氧化反应，正极得电子发生还原反应；电子从负极经外电路流向正极。",
+      "电解池（电能转化学能）：接电源正极的是阳极，失电子发生氧化反应；接电源负极的是阴极，得电子发生还原反应。",
+      "二次电池充电时电极名称反转但口诀不变：原负极接电源负极变阴极（得电子还原），原正极接电源正极变阳极（失电子氧化）。"
+    ],
+    "pitfall": "活性阳极陷阱：电解池中只要阳极不是惰性电极（如 Cu、Fe、Ag、Zn 等，Pt/Au/石墨除外），则是阳极材料本身先失电子溶解，而非溶液中的 $\\text{Cl}^-$ 或 $\\text{OH}^-$ 放电；原电池负极也并非一定是更活泼金属——例如 $\\text{Mg}$–$\\text{Al}$–$\\text{NaOH}$ 电池中 $\\text{Al}$ 作负极，$\\text{Fe}$–$\\text{Cu}$–浓 $\\text{HNO}_3$ 中 $\\text{Fe}$ 钝化反而 $\\text{Cu}$ 作负极。",
+    "quickCheck": {
+      "q": "以 Cu 作阳极、石墨作阴极电解 $\\text{NaCl}$ 溶液，阳极先放电的微粒是什么？",
+      "a": "阳极 Cu 自身失电子：$\\text{Cu} - 2e^- = \\text{Cu}^{2+}$，而不是溶液中的 $\\text{Cl}^-$ 放电。"
+    }
+  },
+  {
+    "id": "mn-chem-3",
+    "subject": "chemistry",
+    "module": "电化学",
+    "lessonId": "chem-electrolysis",
+    "relatedLessonIds": ["chem-galvanic-cell", "chem-bipolar-membrane"],
+    "phrase": "阴极阳离子聚，阳极阴离子移",
+    "shortTag": "离子迁移",
+    "formula": "\\text{电解池：阳离子}\\to\\text{阴极,\\; 阴离子}\\to\\text{阳极};\\quad \\text{原电池：阳离子}\\to\\text{正极,\\; 阴离子}\\to\\text{负极}",
+    "breakdown": [
+      "异性相吸本质：电解池中阴极富电子带负电，吸引阳离子移向阴极；阳极失电子带正电，吸引阴离子移向阳极。",
+      "原电池中同样按电荷方向走：电子经外电路跑到正极，内电路里阳离子移向正极、阴离子移向负极，形成闭合回路且保持两侧电中性。",
+      "离子交换膜题型一步定位：阳离子交换膜只放行阳离子（如 $\\text{Na}^+$、$\\text{H}^+$），阴离子交换膜只放行阴离子（如 $\\text{OH}^-$、$\\text{Cl}^-$），双极膜内 $\\text{H}^+$ 向阴极侧/正极侧移，$\\text{OH}^-$ 向阳极侧/负极侧移。"
+    ],
+    "pitfall": "绝对禁止写“电子进入溶液或穿过离子交换膜”。电子只走外电路导线，内电路靠阴阳离子定向移动导电；此外“移向某极”不等于“在该极放电”，例如氯碱工业中 $\\text{Na}^+$ 移向阴极区，但实际在阴极得电子放电的是 $\\text{H}_2\\text{O}$（或 $\\text{H}^+$）而非 $\\text{Na}^+$。",
+    "quickCheck": {
+      "q": "氢氧燃料电池（KOH 电解液）放电时，溶液中的 $\\text{OH}^-$ 向通入哪种气体的电极移动？",
+      "a": "原电池中阴离子移向负极；$\\text{H}_2$ 失电子作负极，故 $\\text{OH}^-$ 移向通入 $\\text{H}_2$ 的负极。"
+    }
+  },
+  {
+    "id": "mn-chem-4",
+    "subject": "chemistry",
+    "module": "电解质溶液",
+    "lessonId": "chem-hydrolysis",
+    "relatedLessonIds": ["chem-ionization", "chem-ion-concentration"],
+    "phrase": "有弱才水解，越弱越水解，谁强显谁性",
+    "shortTag": "盐类水解",
+    "formula": "K_h = \\frac{K_w}{K_a\\text{ 或 }K_b},\\quad \\text{如 }\\text{A}^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{HA} + \\text{OH}^-",
+    "breakdown": [
+      "有弱才水解：强酸强碱盐（如 $\\text{NaCl}$、$\\text{KNO}_3$）不水解呈中性；含弱酸阴离子或弱碱阳离子的盐才会水解。",
+      "越弱越水解：对应的酸或碱电离常数 $K_a$、$K_b$ 越小，其共轭离子的水解常数 $K_h = K_w / K_a$（或 $K_w / K_b$）越大，水解程度越强、同浓度溶液碱性或酸性越明显。",
+      "谁强显谁性：强碱弱酸盐显碱性，强酸弱碱盐显酸性；弱酸弱碱盐（如 $\\text{CH}_3\\text{COONH}_4$）需比 $K_a$ 与 $K_b$，哪边对应更弱就由另一边显性。"
+    ],
+    "pitfall": "三大高频反例：一是 $\\text{NaHSO}_3$、$\\text{NaH}_2\\text{PO}_4$ 虽含弱酸根，但电离大于水解故显酸性（不能套“强碱弱酸盐显碱性”）；二是 $\\text{NaHCO}_3$、$\\text{NaHS}$、$\\text{Na}_2\\text{HPO}_4$ 才是水解大于电离显碱性；三是“越稀越水解”指水解程度增大，但离子浓度减小（如稀释 $\\text{CH}_3\\text{COONa}$ 时 $c(\\text{OH}^-)$ 反而下降）。注意区分不水解却显酸性的 $\\text{NaHSO}_4$（$\\text{HSO}_4^-$ 直接电离出 $\\text{H}^+$）。另外，弱双水解（如 $\\text{CH}_3\\text{COONH}_4$）仍用“$\\rightleftharpoons$”；仅 $\\text{Al}^{3+}$、$\\text{Fe}^{3+}$ 与 $\\text{CO}_3^{2-}$、$\\text{HCO}_3^-$、$[\\text{Al(OH)}_4]^-$（或 $\\text{AlO}_2^-$）、$\\text{ClO}^-$ 等发生完全双水解时，才直接写“$=$”并标气体/沉淀符号（$\\text{Fe}^{3+}$ 遇 $\\text{S}^{2-}$/$\\text{HS}^-$ 优先发生氧化还原反应）。",
+    "quickCheck": {
+      "q": "已知 $K_a(\\text{CH}_3\\text{COOH}) > K_a(\\text{HClO}) > K_{a2}(\\text{H}_2\\text{CO}_3)$，同浓度的 $\\text{CH}_3\\text{COONa}$、$\\text{NaClO}$、$\\text{Na}_2\\text{CO}_3$ 溶液 pH 由大到小怎么排？",
+      "a": "酸性越弱其盐水解越强碱性越强，故 pH：$\\text{Na}_2\\text{CO}_3 > \\text{NaClO} > \\text{CH}_3\\text{COONa}$。"
+    }
+  },
+  {
+    "id": "mn-chem-5",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-balance-graph",
+    "relatedLessonIds": ["chem-balance-law", "chem-reaction-rate"],
+    "phrase": "先拐先平数值大",
+    "shortTag": "平衡图像",
+    "formula": "T\\uparrow\\text{ 或 }p\\uparrow \\implies v\\uparrow \\implies t_{\\text{平}}\\downarrow\\text{ (曲线先出现拐点)}",
+    "breakdown": [
+      "看拐点判快慢：在其他条件相同时，先出现折点并达到平台（平衡）的曲线反应速率更大。",
+      "数值大：影响同一反应的温度 $T$ 或压强 $p$（有气体参与且速率随压变）越高，反应越快，对应曲线所标注的条件数值 $T$ 或 $p$ 越大。",
+      "再看平台高低定 $\\Delta H$ 或 $\\Delta n$：结合升温或加压后纵坐标（如转化率、百分含量）升高还是降低，反推反应是吸热还是放热、气体分子数增还是减。"
+    ],
+    "pitfall": "若两条曲线“先拐后拐不同，但平台高度完全相同”，很可能是加了催化剂（仅加快速率不改平衡），或者是 $\\Delta n(\\text{气})=0$ 的反应改变了压强！此外“数值大”仅针对温度 $T$、压强 $p$ 或反应物浓度本身，绝不是说纵坐标转化率或平衡产率一定更大；若横轴为时间、纵轴为剩余物浓度，平台越低反而转化越彻底。",
+    "quickCheck": {
+      "q": "某气体反应 $a\\text{A}(g) \\rightleftharpoons b\\text{B}(g)$ 在 $p_1$、$p_2$ 下的 $\\text{B}\\%$–$t$ 图像中，$p_2$ 先拐先平且平衡时 $\\text{B}\\%$ 更低，由此可得哪两个结论？",
+      "a": "先拐先平故 $p_2 > p_1$；加压平衡逆移使 $\\text{B}\\%$ 降低，故 $a < b$（正反应气体分子数增大）。"
+    }
+  },
+  {
+    "id": "mn-chem-6",
+    "subject": "chemistry",
+    "module": "化学反应速率与平衡",
+    "lessonId": "chem-balance-graph",
+    "relatedLessonIds": ["chem-balance-law", "chem-mechanism-kp"],
+    "phrase": "定一议二",
+    "shortTag": "多变量图",
+    "formula": "\\left.\\frac{\\partial \\alpha}{\\partial T}\\right|_{p}\\text{ 与 }\\left.\\frac{\\partial \\alpha}{\\partial p}\\right|_{T}",
+    "breakdown": [
+      "面对同时出现温度 $T$、压强 $p$、时间 $t$ 或投料比三个变量的曲线（如等温线、等压线图），一次只研究一个自变量对因变量的影响。",
+      "定一：作一条平行于纵轴的辅助竖线，锁定横坐标变量（如恒定 $T$ 或恒定 $p$），读出与不同曲线的交点纵坐标变化。",
+      "议二：再沿同一条曲线向右看（锁定曲线代表的变量，改变横轴变量），把两条独立结论交叉验证是否指向同一个 $\\Delta H$ 符号和 $\\Delta n$ 方向。"
+    ],
+    "pitfall": "别把“平衡曲线”和“非平衡过程曲线”混为一谈！在“某时刻产率–温度”图中，低温段反应尚未达到平衡，随温度升高产率上升是因为速率变快，不能误判为吸热反应；只有最高点（拐点）之后达到平衡随升温下降的那一段，才能用“定一议二”判断 $\\Delta H < 0$。另外恒容通入惰性气体压强虽增大，但各分压不变，平衡不移动。",
+    "quickCheck": {
+      "q": "横轴为压强 $p$、纵轴为反应物转化率 $\\alpha$ 的两支曲线分别标有 $T_1$ 与 $T_2$（已知 $\\Delta H < 0$），同一压强下 $T_1$ 曲线在 $T_2$ 上方，谁的温度更高？",
+      "a": "作等压竖线（定 $p$），升温使放热反应平衡逆移、转化率降低；$T_1$ 转化率更高，故 $T_1 < T_2$。"
+    }
+  },
+  {
+    "id": "mn-chem-7",
+    "subject": "chemistry",
+    "module": "化学实验基础与探究",
+    "lessonId": "chem-lab-prep-purify",
+    "relatedLessonIds": ["chem-apparatus-tg-gas", "chem-experiment-design"],
+    "phrase": "洗气长进短出，收集重下轻上",
+    "shortTag": "万能瓶",
+    "formula": "\\text{洗气/干燥：长管进、短管出};\\quad \\text{排液集气：短管进、长管出};\\quad \\text{排空气：}\\rho>\\rho_{\\text{空}}\\text{长进, }\\rho<\\rho_{\\text{空}}\\text{短进}",
+    "breakdown": [
+      "洗气、干燥或检验（瓶内有液体试剂）：必须长进短出，让气体鼓泡充分接触液体，若接反会把液体压出瓶外。",
+      "排空气法收集（空瓶）：密度比空气大（$M > 29$，如 $\\text{Cl}_2$、$\\text{CO}_2$、$\\text{SO}_2$）长管进将空气从上部短管赶出；密度比空气小（如 $\\text{H}_2$、$\\text{NH}_3$）短管进将空气从底部长管赶出。",
+      "排水/排液集气或量气（瓶内满水）：气体短管进，水从长管压出到量筒；气体越集越多，液面下降。若瓶口倒置使用，进出管功能对调。"
+    ],
+    "pitfall": "最易失分的两种变体：一是 $\\text{NO}$ 密度（$30$）虽略大于空气（$29$），但遇 $\\text{O}_2$ 立即变红棕色 $\\text{NO}_2$，严禁用排空气法收集，只能用排水法（短进长出）；二是排饱和 $\\text{NaCl}$ 溶液集 $\\text{Cl}_2$ 或排水集 $\\text{O}_2$ 测体积时，长管进水端往往接量筒，需“调平两侧液面、冷却至室温、平视凹液面”三步读数。",
+    "quickCheck": {
+      "q": "用正放的万能瓶收集 $\\text{NH}_3$ 并配接尾气吸收装置，进气管是长管还是短管？若改用装满水的该瓶测 $\\text{H}_2$ 体积呢？",
+      "a": "排空气收集 $\\text{NH}_3$（$M=17<29$）选短进长出；排水测 $\\text{H}_2$ 体积仍是短进长出（水从长管排入量筒）。"
+    }
+  },
+  {
+    "id": "mn-chem-8",
+    "subject": "chemistry",
+    "module": "化学实验基础与探究",
+    "lessonId": "chem-substance-test",
+    "relatedLessonIds": ["chem-lab-prep-purify", "chem-experiment-design"],
+    "phrase": "冷凝管下进上出",
+    "shortTag": "冷凝流向",
+    "formula": "\\text{冷却水：下口进}\\longrightarrow\\text{上口出 (逆流换热，充满夹套)}",
+    "breakdown": [
+      "下口进、上口出有两个核心目的：一是保证冷水始终充满整个冷凝夹套不留气泡，二是与高温蒸汽逆流换热，冷凝效率最高。",
+      "蒸馏/分馏装置配直形冷凝管，倾斜放置收集馏分；加热回流反应配球形冷凝管，竖直放置增大接触面积并让液滴流回烧瓶。",
+      "若用蛇形冷凝管，同样遵循下进上出，一般竖直用于低沸点物质回流，忌倾斜放置以防馏分滞留在弯管中。"
+    ],
+    "pitfall": "若把冷却水接成“上进下出”，不仅水流不满夹套导致冷凝效果差，更危险的是炽热玻璃管局部骤冷骤热极易炸裂！另外冷凝管绝不可用于“蒸馏烧瓶+直形冷凝管+密封接收瓶”，接收器（锥形瓶/牛角管）必须与大气相通；同时温度计水银球在蒸馏时应齐平于蒸馏烧瓶支管口处，而不是插入液面以下。",
+    "quickCheck": {
+      "q": "实验室用乙醇、乙酸与浓硫酸制备并回流乙酸乙酯时，应选直形还是球形冷凝管？冷却水怎么通？",
+      "a": "回流选竖直放置的球形冷凝管，冷却水下口进、上口出；若后续蒸馏收集粗品再换倾斜直形冷凝管。"
+    }
+  },
+  {
+    "id": "mn-chem-9",
+    "subject": "chemistry",
+    "module": "化学实验基础与探究",
+    "lessonId": "chem-lab-prep-purify",
+    "relatedLessonIds": ["chem-apparatus-tg-gas", "chem-nonmetals-cl-s-n"],
+    "phrase": "防倒吸看肚大或液封",
+    "shortTag": "防倒吸",
+    "formula": "\\text{大容积缓冲(肚大)} \\;\\vert\\; \\text{倒扣漏斗贴液面} \\;\\vert\\; \\text{不溶有机层隔离(液封)} \\;\\vert\\; \\text{安全瓶短进短出}",
+    "breakdown": [
+      "适用于极易溶于水或反应液的尾气（如 $\\text{HCl}$、$\\text{NH}_3$、$\\text{SO}_2$ 遇碱液），本质是切断液体被负压吸回发生装置的路径。",
+      "肚大缓冲法：倒扣漏斗（边缘刚接触液面）、球形干燥管或大肚管接在吸收液中，即使瞬间倒吸，液面迅速下降脱离管口，液体便靠重力回落。",
+      "液封隔离法与安全瓶法：下层放密度大于水且不溶该气体的有机溶剂（如 $\\text{CCl}_4$ 吸收 $\\text{NH}_3$ / $\\text{HCl}$ 尾气），导管插入下层 $\\text{CCl}_4$ 中，气体气泡上升到上层水/碱液才被吸收；或在发生器与吸收瓶之间串一个短进短出的空安全瓶。"
+    ],
+    "pitfall": "审题看液面位置和密度！倒扣漏斗若“没入液面太深”就失去了防倒吸作用，必须恰好贴近或略触液面；液封时绝不能选密度小于水的苯（上层）却把导管伸入下层水里——那样直接倒吸！正确做法是选下层 $\\text{CCl}_4$ 并把导管伸入 $\\text{CCl}_4$ 中。此外溶解度不大的气体（如 $\\text{Cl}_2$ 用 $\\text{NaOH}$ 吸收）平时虽可直通，但高浓度尾气也常加防倒吸结构。",
+    "quickCheck": {
+      "q": "吸收 $\\text{NH}_3$ 尾气时，使用装有水与 $\\text{CCl}_4$ 分层液体的烧杯，导气管末端应插入上层水还是下层 $\\text{CCl}_4$？如果换成苯和水呢？",
+      "a": "应插入下层 $\\text{CCl}_4$（$\\text{NH}_3$ 不溶于 $\\text{CCl}_4$，上升至上层水被吸收，水不会倒吸入导管）；若换成密度小于水的苯，水在下层，无法起到导管先经有机层的隔离防倒吸作用。"
+    }
+  },
+  {
+    "id": "mn-chem-10",
+    "subject": "chemistry",
+    "module": "物质结构与周期律",
+    "lessonId": "chem-atom-electron",
+    "relatedLessonIds": ["chem-periodic-law"],
+    "phrase": "第一电离能二五反常",
+    "shortTag": "电离能",
+    "formula": "I_1(\\text{Be}) > I_1(\\text{B}),\\; I_1(\\text{N}) > I_1(\\text{O}),\\; I_1(\\text{Mg}) > I_1(\\text{Al}),\\; I_1(\\text{P}) > I_1(\\text{S})",
+    "breakdown": [
+      "同周期主族元素从左到右，随核电荷数增大、半径减小，第一电离能 $I_1$ 总体呈增大趋势。",
+      "II A 族大于 III A 族：如 $\\text{Be}(2s^2)$、$\\text{Mg}(3s^2)$ 的 $ns$ 轨道处于全充满稳定态，而 $\\text{B}(2s^2 2p^1)$、$\\text{Al}(3s^2 3p^1)$ 失一个 $p$ 电子更容易，故 $I_1(\\text{Be})>I_1(\\text{B})$、$I_1(\\text{Mg})>I_1(\\text{Al})$。",
+      "V A 族大于 VI A 族：如 $\\text{N}(2s^2 2p^3)$、$\\text{P}(3s^2 3p^3)$ 的 $np$ 轨道处于半充满稳定态，而 $\\text{O}(2s^2 2p^4)$、$\\text{S}(3s^2 3p^4)$ 同一轨道多出成对电子排斥力大，易失去一个，故 $I_1(\\text{N})>I_1(\\text{O})$、$I_1(\\text{P})>I_1(\\text{S})$。"
+    ],
+    "pitfall": "二五反常只管“第一电离能 $I_1$”，千万不要套到电负性上！电负性是 $\\text{O} > \\text{N}$、$\\text{B} > \\text{Be}$、$\\text{S} > \\text{P}$、$\\text{Al} > \\text{Mg}$，完全没有二五反常。还要警惕“第二电离能 $I_2$”的错位移动：例如 $\\text{O}^+$ 变成半充满 $2p^3$，导致 $I_2(\\text{O}) > I_2(\\text{N})$，以及 $\\text{Na}^+$ 是全满稳定结构导致 $I_2(\\text{Na})$ 极大突跃，比 $I_2(\\text{Mg})$ 高得多。",
+    "quickCheck": {
+      "q": "比较 $\\text{N}$、$\\text{O}$、$\\text{F}$ 三种元素的第一电离能 $I_1$ 和电负性 $\\chi$ 顺序。",
+      "a": "第一电离能 $I_1$：$\\text{F} > \\text{N} > \\text{O}$（N 半满反超 O）；电负性 $\\chi$：$\\text{F} > \\text{O} > \\text{N}$（无反常）。"
+    }
+  },
+  {
+    "id": "mn-chem-11",
+    "subject": "chemistry",
+    "module": "物质结构与周期律",
+    "lessonId": "chem-vsepr-hybrid",
+    "relatedLessonIds": ["chem-chemical-bond", "chem-polarity-intermol"],
+    "phrase": "孤对排斥压键角",
+    "shortTag": "VSEPR键角",
+    "formula": "\\text{排斥力：孤–孤} > \\text{孤–成} > \\text{成–成};\\quad \\text{CH}_4(109.5^\\circ) > \\text{NH}_3(107^\\circ) > \\text{H}_2\\text{O}(104.5^\\circ)",
+    "breakdown": [
+      "比较键角先看中心原子杂化类型：$sp(180^\\circ) > sp^2(120^\\circ) > sp^3(109.5^\\circ)$。",
+      "同杂化类型再看孤电子对数：孤电子对只受中心原子束缚、电子云更肥大，排斥力顺序为孤对–孤对 $>$ 孤对–成键对 $>$ 成键对–成键对；每增加一对孤对电子，键角约被压缩 $2^\\circ \\sim 2.5^\\circ$。",
+      "典型等电子与同族比较：$\\text{CH}_4$（0 孤对，正四面体）、$\\text{NH}_3$（1 孤对，三角锥）、$\\text{H}_2\\text{O}$（2 孤对，V 形）键角依次变小。"
+    ],
+    "pitfall": "若中心原子杂化类型和孤对数都相同，就要改用电负性判断，不要硬套孤对数！中心原子电负性越大（或配位原子电负性越小），成键电子对越偏向中心原子，排斥力越大、键角越大——例如 $\\text{NH}_3(107^\\circ) > \\text{PH}_3(93.6^\\circ)$、$\\text{H}_2\\text{O}(104.5^\\circ) > \\text{H}_2\\text{S}(92^\\circ)$，以及 $\\text{NH}_3(107^\\circ) > \\text{NF}_3(102^\\circ)$（F 吸电子强把电子云拉远）。此外 $\\text{SO}_3$ 无孤对 ($120^\\circ$) $> \\text{SO}_2$ 1 孤对 ($<120^\\circ$)。",
+    "quickCheck": {
+      "q": "$\\text{NH}_3$、$\\text{NH}_4^+$ 与 $\\text{NF}_3$ 的中心 N 均为 $sp^3$ 杂化，键角由大到小如何排列？理由是什么？",
+      "a": "$\\text{NH}_4^+ > \\text{NH}_3 > \\text{NF}_3$。$\\text{NH}_4^+$ 无孤电子对（$109.5^\\circ$）；$\\text{NH}_3$、$\\text{NF}_3$ 均有 1 孤对，但 F 电负性大于 H，将成键电子对拉离 N，排斥力减弱，键角被压得更小。"
+    }
+  },
+  {
+    "id": "mn-chem-12",
+    "subject": "chemistry",
+    "module": "物质结构与周期律",
+    "lessonId": "chem-polarity-intermol",
+    "relatedLessonIds": ["chem-vsepr-hybrid", "chem-substance-test"],
+    "phrase": "相似相溶",
+    "shortTag": "溶解度",
+    "formula": "\\text{极性分子}\\leftrightarrow\\text{极性溶剂 (}\\text{H}_2\\text{O, 乙醇)};\\quad \\text{非极性分子}\\leftrightarrow\\text{非极性溶剂 (}\\text{CCl}_4\\text{, 苯, }\\text{CS}_2\\text{)}",
+    "breakdown": [
+      "判分子极性看“键极性 + 空间对称性”：结构对称导致偶极矩矢量和为零的是非极性分子（如 $\\text{CO}_2$、$\\text{CH}_4$、$\\text{BF}_3$、$\\text{CCl}_4$、苯），否则为极性分子（如 $\\text{H}_2\\text{O}$、$\\text{NH}_3$、$\\text{SO}_2$、$\\text{HCl}$）。",
+      "非极性溶质易溶于非极性溶剂：如 $\\text{I}_2$、$\\text{S}_8$、$\\text{P}_4$、溴单质难溶于水，却极易溶于 $\\text{CCl}_4$、苯、$\\text{CS}_2$（用于萃取）。",
+      "若溶质与溶剂分子间还能形成氢键，溶解度会额外剧增：如 $\\text{NH}_3$、乙醇、甘油、低级羧酸能与水以任意比互溶或极大溶解。"
+    ],
+    "pitfall": "三大常见误判：一是“分子似水却不溶”的有机链长效应，如低级醇（乙醇）溶于水，但高级醇/烃基过大时非极性部分占主导，溶解度骤降；二是萃取误选互溶溶剂——乙醇与水互溶不能萃取碘水中的 $\\text{I}_2$，苯与 $\\text{Br}_2$/$\\text{CCl}_4$ 是互溶而非分层；三是极性弱但能发生化学反应导致表观溶解度大增（如 $\\text{CO}_2$、$\\text{Cl}_2$、$\\text{SO}_2$ 溶水部分反应，或 $\\text{I}_2$ 在 $\\text{KI}$ 溶液中因生成 $\\text{I}_3^-$ 而易溶）。",
+    "quickCheck": {
+      "q": "为什么 $\\text{I}_2$ 在水中溶解度很小，却易溶于 $\\text{CCl}_4$，且在 $\\text{KI}$ 水溶液中溶解度也显著增大？",
+      "a": "$\\text{I}_2$ 和 $\\text{CCl}_4$ 均为非极性分子，符合相似相溶；而在 $\\text{KI}$ 水溶液中发生可逆反应 $\\text{I}_2 + \\text{I}^- \\rightleftharpoons \\text{I}_3^-$，增加了表观溶解度。"
+    }
+  },
+  {
+    "id": "mn-chem-13",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-functional-groups",
+    "relatedLessonIds": ["chem-ionization", "chem-nonmetals-cl-s-n"],
+    "phrase": "强酸制弱酸，苯酚钠通 $\\text{CO}_2$ 只生 $\\text{HCO}_3^-$",
+    "shortTag": "酸性强弱",
+    "formula": "\\text{H}_2\\text{CO}_3 > \\text{C}_6\\text{H}_5\\text{OH} > \\text{HCO}_3^-;\\quad \\text{C}_6\\text{H}_5\\text{ONa} + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{C}_6\\text{H}_5\\text{OH} + \\text{NaHCO}_3",
+    "breakdown": [
+      "酸性排序常考链：$\\text{HCl} > \\text{HCOOH} > \\text{CH}_3\\text{COOH} > \\text{H}_2\\text{CO}_3 > \\text{C}_6\\text{H}_5\\text{OH} > \\text{HCO}_3^- > \\text{H}_2\\text{O} > \\text{C}_2\\text{H}_5\\text{OH}$。",
+      "苯酚钠通入 $\\text{CO}_2$ 时，不论 $\\text{CO}_2$ 少量还是过量，产物均只能是苯酚和 $\\text{NaHCO}_3$，不可能生成 $\\text{Na}_2\\text{CO}_3$（因为苯酚酸性强于 $\\text{HCO}_3^-$，若生成 $\\text{CO}_3^{2-}$ 会被苯酚继续反应掉）。",
+      "逆向反应也同理：苯酚能与 $\\text{Na}_2\\text{CO}_3$ 溶液反应生成 $\\text{C}_6\\text{H}_5\\text{ONa}$ 和 $\\text{NaHCO}_3$，却不能与 $\\text{NaHCO}_3$ 反应放出 $\\text{CO}_2$。"
+    ],
+    "pitfall": "强酸制弱酸有两个大例外不能死套！一是难溶物驱动：$\\text{H}_2\\text{S} + \\text{CuSO}_4 = \\text{CuS}\\downarrow + \\text{H}_2\\text{SO}_4$ 看似弱酸制强酸，实为极难溶 $\\text{CuS}$ 沉淀促使平衡正移；二是氧化还原替代：如 $\\text{NaClO}$ 溶液中通 $\\text{SO}_2$ 不是生成 $\\text{HClO}$ 和亚硫酸盐，而是发生氧化还原生成 $\\text{SO}_4^{2-}$ 与 $\\text{Cl}^-$。还要与偏铝酸钠（或四羟基合铝酸钠）通 $\\text{CO}_2$ 严格区分：偏铝酸钠通少量 $\\text{CO}_2$ 生成 $\\text{CO}_3^{2-}$，通足量/过量 $\\text{CO}_2$ 才生成 $\\text{HCO}_3^-$；而苯酚钠无论 $\\text{CO}_2$ 少量还是过量，一律只生成 $\\text{HCO}_3^-$。",
+    "quickCheck": {
+      "q": "将少量 $\\text{CO}_2$ 通入 $\\text{C}_6\\text{H}_5\\text{ONa}$ 溶液，写出离子方程式；苯酚能否与 $\\text{Na}_2\\text{CO}_3$ 溶液反应？",
+      "a": "$\\text{C}_6\\text{H}_5\\text{O}^- + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{C}_6\\text{H}_5\\text{OH} + \\text{HCO}_3^-$；苯酚能与 $\\text{Na}_2\\text{CO}_3$ 反应，生成 $\\text{C}_6\\text{H}_5\\text{ONa}$ 和 $\\text{NaHCO}_3$（无气体放出）。"
+    }
+  },
+  {
+    "id": "mn-chem-14",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-hydrocarbons",
+    "relatedLessonIds": ["chem-organic-synthesis", "chem-organic-info-rxn"],
+    "phrase": "马氏规则：氢多加氢",
+    "shortTag": "马氏规则",
+    "formula": "\\text{CH}_3\\text{CH}=\\text{CH}_2 + \\text{HBr} \\longrightarrow \\text{CH}_3\\text{CH(Br)CH}_3\\text{ (主产物)}",
+    "breakdown": [
+      "不对称烯烃或炔烃与 $\\text{HX}$、$\\text{H}_2\\text{O}$ 等不对称试剂发生亲电加成时，带正电性的 $\\text{H}$ 优先加到双键（或三键）含氢较多的碳原子上。",
+      "本质原因：$\\text{H}^+$ 先加上去后，形成更稳定的碳正离子中间体（叔 $>$ 仲 $>$ 伯碳正离子），再由负电性基团（如 $\\text{Br}^-$、$\\text{OH}^-$）进攻该碳。",
+      "因此丙烯与 $\\text{HBr}$ 加成主产物是 2-溴丙烷，丙烯水化主产物是 2-丙醇，而非 1-取代产物。"
+    ],
+    "pitfall": "三大边界题：一是过氧化物条件（反马氏加成）——丙烯与 $\\text{HBr}$ 在过氧化物 $\\text{ROOR}$ 存在下走自由基历程，主要生成 1-溴丙烷（氢少加氢）；注意 $\\text{HCl}$、$\\text{HI}$ 一般无此反马氏效应！二是强吸电子基邻位反转——如 $\\text{CF}_3\\text{CH}=\\text{CH}_2$ 加 $\\text{HCl}$ 时 $\\text{H}$ 反而加到氢少的碳上（吸电子基使中间碳正离子极不稳定）；三是高考常将“主产物”与“副产物”作为同分异构体设问，别把二者等同写漏。",
+    "quickCheck": {
+      "q": "2-甲基丙烯与 $\\text{H}_2\\text{O}$（酸催化）加成的主产物是什么？若与 $\\text{HBr}$ 在过氧化物存在下反应呢？",
+      "a": "水化遵循马氏规则，主产物为 2-甲基-2-丙醇；$\\text{HBr}$/过氧化物发生反马氏加成，主产物为 1-溴-2-甲基丙烷。"
+    }
+  },
+  {
+    "id": "mn-chem-15",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-hydrocarbons",
+    "relatedLessonIds": ["chem-functional-groups", "chem-isomers"],
+    "phrase": "扎伊采夫规则：氢少脱氢",
+    "shortTag": "消去规则",
+    "formula": "\\text{CH}_3\\text{CH}_2\\text{CH(Br)CH}_3 \\xrightarrow{\\text{NaOH/醇, }\\Delta} \\text{CH}_3\\text{CH}=\\text{CHCH}_3\\text{ (主产物)}",
+    "breakdown": [
+      "醇（浓硫酸加热）或卤代烃（$\\text{NaOH}$ 醇溶液加热）发生 $\\beta$-消去反应时，若存在多种不同的 $\\beta$-氢，优先从含氢较少的相邻 $\\beta$-碳上脱去一个 $\\text{H}$。",
+      "本质原因：生成的双键碳上连接烷基数目越多（取代度越高），超共轭越强、烯烃能量越低越稳定，因此主产物通常是内烯烃。",
+      "先检查能否发生消去：必须存在 $\\beta$-C 且其上至少有一个 $\\beta$-H；没有 $\\beta$-H 的底物（如甲醇、新戊醇、一氯甲烷、苯甲醇）不能发生分子内消去。"
+    ],
+    "pitfall": "别把“能消去”和“产率高/主产物唯一”混淆：2-溴丁烷消去实际得到 2-丁烯（主）和 1-丁烯（副）两种同分异构体，答题问“有机产物种数”时要计入两种（甚至顺反异构）；而 2,2-二甲基-1-丙醇虽然碳多，却因 $\\beta$-C 上无氢而无法直接消去。另外遇到卤代烃消去时，大位阻强碱（如叔丁醇钾）反而偏爱霍夫曼消去（氢多脱氢生成端烯），若题干信息给出特例须服从题干。",
+    "quickCheck": {
+      "q": "2-丁醇在浓硫酸加热下发生分子内消去反应，主产物和副产物分别是什么？为什么甲醇和新戊醇不能发生消去反应？",
+      "a": "主产物是 2-丁烯（氢少脱氢），副产物是 1-丁烯；甲醇无 $\\beta$-C，新戊醇（$(\\text{CH}_3)_3\\text{CCH}_2\\text{OH}$）的 $\\beta$-C 上没有 $\\beta$-H。"
+    }
+  },
+  {
+    "id": "mn-chem-16",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-arene-halide",
+    "relatedLessonIds": ["chem-hydrocarbons", "chem-organic-synthesis"],
+    "phrase": "醇水取代，醇碱消去",
+    "shortTag": "卤代烃条件",
+    "formula": "\\text{R–X}\\xrightarrow{\\text{NaOH 水溶液, }\\Delta}\\text{R–OH (取代)};\\quad \\text{R–X}\\xrightarrow{\\text{NaOH 乙醇溶液, }\\Delta}\\text{烯烃 (消去)}",
+    "breakdown": [
+      "“醇水取代”指卤代烃在 $\\text{NaOH}$ 水溶液中加热发生水解（取代反应）生成醇（产物含 $\\text{OH}$）；记法是水环境出“醇”。",
+      "“醇碱消去”指卤代烃在 $\\text{NaOH}$ 的乙醇溶液（醇+碱）中加热发生消去反应，脱去 $\\text{HX}$ 生成不饱和烯烃或炔烃。",
+      "条件辨析一步锁死：看清反应箭头上是“$\\text{NaOH}/\\text{H}_2\\text{O}$”还是“$\\text{NaOH}/\\text{乙醇}$”，两者产物、后续反应（能否使溴水/酸性 $\\text{KMnO}_4$ 褪色）完全不同。"
+    ],
+    "pitfall": "三大高频实验与结构陷阱：一是检验卤代烃中卤素原子（如 $\\text{Br}^-$）时，水解或消去后必须先加过量稀 $\\text{HNO}_3$ 酸化再加 $\\text{AgNO}_3$，否则剩余 $\\text{OH}^-$ 会生成棕黑色 $\\text{Ag}_2\\text{O}$ 沉淀干扰；二是检验消去产物（如乙烯）能否使酸性 $\\text{KMnO}_4$ 褪色时，必须先用水洗气除去挥发出的乙醇蒸气，否则乙醇也能使 $\\text{KMnO}_4$ 褪色；三是卤苯（如氯苯）常规条件下很难水解或消去，须高温高压。",
+    "quickCheck": {
+      "q": "验证溴乙烷发生消去反应生成乙烯时，将生成的气体直接通入酸性 $\\text{KMnO}_4$ 溶液能否证明？应如何改进？",
+      "a": "不能，因为挥发出的乙醇蒸气也能使酸性 $\\text{KMnO}_4$ 溶液褪色。应在中间加一个盛水的洗气瓶除乙醇，或直接改用溴水（乙醇不使溴水褪色）。"
+    }
+  },
+  {
+    "id": "mn-chem-17",
+    "subject": "chemistry",
+    "module": "有机化学基础",
+    "lessonId": "chem-functional-groups",
+    "relatedLessonIds": ["chem-carbonyl-polymer", "chem-substance-test"],
+    "phrase": "银镜水浴不振荡，羧酸碳酸氢钠冒泡",
+    "shortTag": "官能团鉴别",
+    "formula": "\\text{RCHO} + 2[\\text{Ag(NH}_3)_2]^+ + 2\\text{OH}^- \\xrightarrow{\\text{水浴加热}} \\text{RCOO}^- + \\text{NH}_4^+ + 2\\text{Ag}\\downarrow + 3\\text{NH}_3\\uparrow + \\text{H}_2\\text{O}",
+    "breakdown": [
+      "银镜反应三铁律：银氨溶液须现配现用（向 $\\text{AgNO}_3$ 溶液中滴加稀氨水至沉淀恰好溶解）；必须用热水浴加热（不可酒精灯直接煮沸）；反应过程中严禁振荡试管，否则析出黑色银粉而非光亮银镜。",
+      "羧酸特征鉴别：羧基酸性强于 $\\text{H}_2\\text{CO}_3$，能与 $\\text{NaHCO}_3$ 溶液反应放出 $\\text{CO}_2$ 气泡（而醇和苯酚都不与 $\\text{NaHCO}_3$ 反应）。",
+      "三把尺子快速分流：新制 $\\text{Cu(OH)}_2$ 或银氨溶液查醛基（$-\\text{CHO}$），$\\text{FeCl}_3$ 溶液查酚羟基（变紫），$\\text{NaHCO}_3$ 溶液查羧基（$-\\text{COOH}$）。"
+    ],
+    "pitfall": "别漏掉“隐形醛基”！甲酸（$\\text{HCOOH}$）、甲酸盐、甲酸酯以及葡萄糖、麦芽糖均含 $-\\text{CHO}$ 结构，也能发生银镜反应；而甲醛（$\\text{HCHO}$）每 $1\\text{ mol}$ 含两份等价醛基，可还原出 $4\\text{ mol Ag}$ 而非 $2\\text{ mol}$！此外，实验后清洗银镜不能用稀盐酸，必须用稀 $\\text{HNO}_3$；银氨溶液久置会生成易爆的叠氮化物/雷酸银，绝不可存放过夜。",
+    "quickCheck": {
+      "q": "仅用银镜反应能否鉴别乙醛与甲酸乙酯？$1\\text{ mol}$ 甲醛（$\\text{HCHO}$）足量银镜反应理论上生成多少 mol $\\text{Ag}$？",
+      "a": "不能，甲酸乙酯含甲酸酯基（等价含 $-\\text{CHO}$），同样能发生银镜反应（可用 $\\text{NaOH}$ 水解气味或分层溶解性辅助区分）；$1\\text{ mol HCHO}$ 可生成 $4\\text{ mol Ag}$。"
+    }
+  },
+  {
+    "id": "mn-chem-18",
+    "subject": "chemistry",
+    "module": "化学实验基础与探究",
+    "lessonId": "chem-apparatus-tg-gas",
+    "relatedLessonIds": ["chem-industrial-flow", "chem-experiment-design"],
+    "phrase": "热重失重看剩余摩尔质量比",
+    "shortTag": "热重TG",
+    "formula": "\\frac{m_{\\text{残}}}{m_0} = \\frac{M_{\\text{残}} \\cdot n_{\\text{残}}}{M_0 \\cdot n_0}\\quad\\Longrightarrow\\quad M_{\\text{残}}(\\text{折合 }1\\text{ mol 原物}) = M_0 \\times \\text{残留率}",
+    "breakdown": [
+      "把初始固体假设为 $1\\text{ mol}$，用“$M_0 \\times$ 某平台残留质量分数（$\\%$）”直接算出该阶段固体相对初始物料的折算摩尔质量 $M_{\\text{残}}$。",
+      "算质量差：$\\Delta M = M_{\\text{前}} - M_{\\text{后}}$，立即对照常见小分子摩尔质量定逸出物：$18$ 为 $\\text{H}_2\\text{O}$，$28$ 为 $\\text{CO}$ 或 $\\text{N}_2$，$32$ 为 $\\text{O}_2$，$44$ 为 $\\text{CO}_2$，$64$ 为 $\\text{SO}_2$，$80$ 为 $\\text{SO}_3$。",
+      "检验原子守恒：金属元素或非挥发中心元素全过程不流失，用“残留摩尔质量减去金属总质量”即得阴离子或配体的总质量，从而反推出化学式。"
+    ],
+    "pitfall": "三大算错重灾区：一是看清纵轴到底是“残留率（$m/m_0$）”还是“失重率（$\\Delta m/m_0$）”，二者相加为 $100\\%$；二是加热气氛——空气/氧气气氛下可能发生氧化增重或价态升高（如 $\\text{FeC}_2\\text{O}_4\\cdot 2\\text{H}_2\\text{O}$ 在空气中最终得 $\\text{Fe}_2\\text{O}_3$ 而非 $\\text{FeO}$，此时折算摩尔质量要按“$\\frac{1}{2}\\text{Fe}_2\\text{O}_3$”即 $79.8$ 来算，绝不是 $159.7$！）；三是结晶水合物分步失水时，别忘记每步减少都是 $18$ 的整数倍。",
+    "quickCheck": {
+      "q": "将 $1\\text{ mol}$ $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$（$M=250$）加热至某一平台时质量残留率为 $71.2\\%$，此时剩余固体的化学式是什么？",
+      "a": "折算剩余摩尔质量 $= 250 \\times 0.712 = 178$；失重 $\\Delta M = 250 - 178 = 72 = 4 \\times 18$，即失去 $4\\text{ mol H}_2\\text{O}$，剩余 $\\text{CuSO}_4\\cdot \\text{H}_2\\text{O}$。"
+    }
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "mn-math-1",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "addition",
+    "relatedLessonIds": ["trigDef", "wave"],
+    "phrase": "奇变偶不变，符号看象限",
+    "shortTag": "诱导公式",
+    "formula": "\\sin\\left(\\frac{k\\pi}{2}\\pm\\alpha\\right),\\ \\cos\\left(\\frac{k\\pi}{2}\\pm\\alpha\\right)\\quad (k\\in\\mathbb{Z})",
+    "breakdown": [
+      "奇变偶不变：看 $k$ 的奇偶性；$k$ 为奇数时正余弦互变（若涉及 $\\tan$ 需先排除终边落在 $y$ 轴即 $\\frac{\\pi}{2}+m\\pi$ 的无定义角，且新课标核心不要求 $\\cot$），$k$ 为偶数时函数名保持不变。",
+      "符号看象限：强制把 $\\alpha$ 当作锐角，判断原角 $\\frac{k\\pi}{2}+\\alpha$ 所在象限，再取原三角函数在该象限的正负号。",
+      "只看原函数：正负号永远由等号左边的原函数决定，而不是变名后的新函数。"
+    ],
+    "pitfall": "无论题目里的 $\\alpha$ 实际是钝角、负角还是任意角，“符号看象限”时都必须假想 $\\alpha$ 是第一象限锐角。若误用 $\\alpha$ 的真实象限，或者用变名后的新函数判号，符号必错。遇到 $\\sin\\left(\\alpha-\\frac{3\\pi}{2}\\right)$ 这类负常数项，先加 $2\\pi$ 化为 $\\sin\\left(\\frac{\\pi}{2}+\\alpha\\right)$ 再用口诀。",
+    "quickCheck": {
+      "q": "化简 $\\cos\\left(\\frac{3\\pi}{2}-\\alpha\\right)$（$\\alpha$ 为任意角）。",
+      "a": "$k=3$ 为奇数，余弦变正弦；把 $\\alpha$ 当锐角，$\\frac{3\\pi}{2}-\\alpha$ 在第三象限，原函数 $\\cos$ 为负，故结果为 $-\\sin\\alpha$。"
+    }
+  },
+  {
+    "id": "mn-math-2",
+    "subject": "math",
+    "module": "三角函数与解三角形",
+    "lessonId": "wave",
+    "relatedLessonIds": ["quad", "expMono"],
+    "phrase": "左加右减，上加下减",
+    "shortTag": "图像平移",
+    "formula": "y=f(x-h)+k,\\quad y=A\\sin\\bigl(\\omega(x-h)+\\varphi\\bigr)+k",
+    "breakdown": [
+      "左加右减（水平平移）：把表达式中所有的 $x$ 整体替换为 $x+h$（左移 $h>0$）或 $x-h$（右移 $h>0$）。",
+      "上加下减（竖直平移）：在函数值整体上加 $k$（上移 $k>0$）或减 $k$（下移 $k>0$）。",
+      "三角函数平移前先提 $\\omega$：写成 $\\omega\\left(x+\\frac{\\varphi}{\\omega}\\right)$，才能直接读出平移量 $\\left|\\frac{\\varphi}{\\omega}\\right|$。"
+    ],
+    "pitfall": "平移只替换自变量 $x$ 本身，不是替换 $\\omega x$！由 $y=\\sin 2x$ 变为 $y=\\sin\\left(2x+\\frac{\\pi}{3}\\right)=\\sin\\left[2\\left(x+\\frac{\\pi}{6}\\right)\\right]$ 是向左平移 $\\frac{\\pi}{6}$ 个单位，不是 $\\frac{\\pi}{3}$。同理，先平移再伸缩与先伸缩再平移，水平平移量相差 $\\omega$ 倍。",
+    "quickCheck": {
+      "q": "把 $y=\\cos\\left(2x-\\frac{\\pi}{4}\\right)$ 的图像向右平移 $\\frac{\\pi}{8}$ 个单位，得到的解析式是什么？",
+      "a": "将 $x$ 替换为 $x-\\frac{\\pi}{8}$，得 $y=\\cos\\left[2\\left(x-\\frac{\\pi}{8}\\right)-\\frac{\\pi}{4}\\right]=\\cos\\left(2x-\\frac{\\pi}{2}\\right)=\\sin 2x$。"
+    }
+  },
+  {
+    "id": "mn-math-3",
+    "subject": "math",
+    "module": "函数与不等式",
+    "lessonId": "expMono",
+    "relatedLessonIds": ["domain", "quad"],
+    "phrase": "同增异减",
+    "shortTag": "复合单调性",
+    "formula": "y=f(g(x))",
+    "breakdown": [
+      "第一步先求定义域：确保内层 $u=g(x)$ 有意义，且 $g(x)$ 落在外层 $f(u)$ 的定义域内（如对数真数大于 $0$）。",
+      "第二步拆内外层：分别写出内层 $u=g(x)$ 与外层 $y=f(u)$ 在对应区间上的单调性。",
+      "第三步定结论：内外层单调性相同则复合函数递增，相反则复合函数递减。"
+    ],
+    "pitfall": "三大易错点：一是忘了“定义域优先”，把无定义的区间并入单调区间；二是把多个不连续单调区间用并集符号 $\\cup$ 错连（只能写“和”或用逗号分隔）；三是内层函数值域跨越了外层函数的单调转折点，此时不能直接套“同增异减”，必须先分段。",
+    "quickCheck": {
+      "q": "求 $f(x)=\\log_{\\frac{1}{2}}(-x^2+2x+3)$ 的单调递增区间。",
+      "a": "先求定义域：$-x^2+2x+3>0$ 得 $-1<x<3$。外层 $\\log_{\\frac{1}{2}}u$ 递减，需内层 $u=-(x-1)^2+4$ 递减，故递增区间为 $[1,3)$（若写成 $[1,+\\infty)$ 则漏了真数大于 $0$）。"
+    }
+  },
+  {
+    "id": "mn-math-4",
+    "subject": "math",
+    "module": "函数与不等式",
+    "lessonId": "amgm",
+    "relatedLessonIds": ["area", "derivParam"],
+    "phrase": "一正二定三相等",
+    "shortTag": "基本不等式",
+    "formula": "a+b\\ge 2\\sqrt{ab}\\quad (a>0,\\ b>0)",
+    "breakdown": [
+      "一正：相加的两项必须同为正数；若均为负，先整体提负号再套公式。",
+      "二定：积为定值则和有最小值，和为定值则积有最大值，常需通过凑项或“$1$ 的代换”消去变量。",
+      "三相等：必须检验 $a=b$ 的解是否落在题目给定的定义域内，且连续两次放缩时取等条件必须同时成立。"
+    ],
+    "pitfall": "最隐蔽的失分是“等号取不到”：例如算出的取等点 $x=2$ 不在给定区间 $[3,5]$ 内，或连续两次用基本不等式时两次取等对应不同的 $x$ 值，此时求出的数只是宽松的界而非最值，必须退回对勾函数 $t+\\frac{c}{t}$ 的单调性在边界处取最值。",
+    "quickCheck": {
+      "q": "求 $f(x)=x+\\frac{4}{x}$ 在 $x\\in[3,5]$ 上的最小值。",
+      "a": "取等条件 $x=\\frac{4}{x}$ 即 $x=2\\notin[3,5]$，等号不成立。由对勾函数在 $[2,+\\infty)$ 上递增，最小值为 $f(3)=3+\\frac{4}{3}=\\frac{13}{3}$，不是 $4$。"
+    }
+  },
+  {
+    "id": "mn-math-5",
+    "subject": "math",
+    "module": "函数与不等式",
+    "lessonId": "quad",
+    "relatedLessonIds": ["domain", "sets"],
+    "phrase": "奇穿偶不穿",
+    "shortTag": "穿针引线法",
+    "formula": "\\prod_{i}(x-r_i)^{m_i}\\gtrless 0,\\quad \\frac{P(x)}{Q(x)}\\gtrless 0",
+    "breakdown": [
+      "化标准形：移项使右端为 $0$，因式分解后把每个因式的 $x$ 最高次项系数都化为正数（每提一个负号就变一次不等号方向）。",
+      "标根起笔：把所有实根按大小标在数轴上（分子根实心或空心看是否含等号，分母根永远空心），从右上方开始向左画曲线。",
+      "奇穿偶不穿：遇到重数 $m_i$ 为奇数的根直接穿过 $x$ 轴，遇到偶次重根触轴反弹不穿过，再按正负区域读解集。"
+    ],
+    "pitfall": "分式不等式 $\\frac{P(x)}{Q(x)}\\ge 0$ 必须等价于 $P(x)Q(x)\\ge 0$ 且 $Q(x)\\ne 0$，分母根永远不能取实心！同时最容易漏掉或误收“偶次重根”：含等号时它是孤立解必须补进解集，不含等号时即使在负区域内部也必须把它挖掉。",
+    "quickCheck": {
+      "q": "分别写出 $\\frac{(x-1)^2(x+2)}{x-3}\\le 0$ 与 $\\frac{(x-1)^2(x+2)}{x-3}<0$ 的解集。",
+      "a": "根为 $-2,1,3$（$1$ 为偶次重根，$3$ 空心）。从右上起笔，过 $3$ 穿下、在 $1$ 反弹、过 $-2$ 穿上。故 $\\le 0$ 的解集为 $[-2,3)$，而 $<0$ 的解集为 $(-2,1)\\cup(1,3)$。"
+    }
+  },
+  {
+    "id": "mn-math-6",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "logicUse",
+    "relatedLessonIds": ["subset", "sets"],
+    "phrase": "小范围推大范围",
+    "shortTag": "充要条件",
+    "formula": "P\\subseteq Q\\iff (p\\Rightarrow q),\\quad P\\subsetneq Q\\iff p\\text{ 是 }q\\text{ 的充分不必要条件}",
+    "breakdown": [
+      "转集合：把命题 $p,q$ 对应的解集分别记为 $P,Q$。",
+      "看包含：小集合（更强、更窄的条件）能推出大集合（更弱、更宽的条件），大集合不能推出小集合。",
+      "定身份：$p\\Rightarrow q$ 且 $q\\nRightarrow p$ 时，$p$ 是 $q$ 的充分不必要条件；$q\\Rightarrow p$ 且 $p\\nRightarrow q$ 时，$p$ 是 $q$ 的必要不充分条件。"
+    ],
+    "pitfall": "审题必防倒装句：“$p$ 是 $q$ 的充分不必要条件”对应 $P\\subsetneq Q$，而“$p$ 的充分不必要条件是 $q$”主语是 $q$，对应 $Q\\subsetneq P$！含参求边界时必须把端点值单独代回验证：即使两集合一开一闭或同开同闭，若恰为真子集仍可取等，不可机械套用“不能同时取等”。",
+    "quickCheck": {
+      "q": "已知 $p:-1<x<2$，$q:x<a$，若 $p$ 是 $q$ 的充分不必要条件，求 $a$ 的范围。",
+      "a": "即 $(-1,2)\\subsetneq(-\\infty,a)$。代入端点 $a=2$ 时 $(-1,2)\\subsetneq(-\\infty,2)$ 仍严格成立，故 $a\\ge 2$。"
+    }
+  },
+  {
+    "id": "mn-math-7",
+    "subject": "math",
+    "module": "导数及其应用",
+    "lessonId": "tangent",
+    "relatedLessonIds": ["derivMono", "commonTan"],
+    "phrase": "前导后不导，加前不导后导",
+    "shortTag": "乘法求导",
+    "formula": "[f(x)g(x)]'=f'(x)g(x)+f(x)g'(x),\\quad \\left[\\frac{f(x)}{g(x)}\\right]'=\\frac{f'(x)g(x)-f(x)g'(x)}{g^2(x)}",
+    "breakdown": [
+      "乘积求导：两项相加，轮流对其中一个因子求导、另一个保持原样，顺序可换。",
+      "商式求导：子导母不导减子不导母导，再整体除以分母平方，顺序不可颠倒。",
+      "复合联动：若某个因子自身是复合函数（如 $e^{2x}$ 或 $\\ln(3x+1)$），对其求导时别忘乘内层导数。"
+    ],
+    "pitfall": "高频错误集中在两处：一是把商式分子的减号写成反向（变成母导子不导减子导母不导），导致单调性完全反号；二是求导后不立刻检查定义域断点（如 $g(x)=0$ 处），直接写出跨越断点的单调区间。若分子能凑成 $e^x[h(x)+h'(x)]$ 结构，往往比通分硬算更快。",
+    "quickCheck": {
+      "q": "求 $f(x)=\\frac{e^x}{x}$ 的导函数，并写出单调递增与递减区间。",
+      "a": "$f'(x)=\\frac{e^x\\cdot x-e^x\\cdot 1}{x^2}=\\frac{e^x(x-1)}{x^2}$（$x\\ne 0$）。故在 $(-\\infty,0)$ 和 $(0,1)$ 上递减，在 $(1,+\\infty)$ 上递增，不可把两段递减区间合并。"
+    }
+  },
+  {
+    "id": "mn-math-8",
+    "subject": "math",
+    "module": "导数及其应用",
+    "lessonId": "funcZero",
+    "relatedLessonIds": ["derivFindPoint", "derivExt"],
+    "phrase": "隐零点整体代换，卡界精准放缩",
+    "shortTag": "隐零点",
+    "formula": "f'(x_0)=0\\implies e^{x_0}=g(x_0)\\text{ 或 }\\ln x_0=h(x_0),\\quad x_0\\in(a,b)",
+    "breakdown": [
+      "设而不求：当导函数零点方程混杂指对与多项式、无法显式解出时，先证明 $f'(x)$ 单调并利用零点存在性定理确定唯一零点 $x_0$ 所在区间 $(a,b)$。",
+      "整体代换：把 $f'(x_0)=0$ 变形为 $e^{x_0}=\\cdots$ 或 $\\ln x_0=\\cdots$，整体代入原函数 $f(x_0)$ 消去超越项。",
+      "卡界估值：把化简后只含 $x_0$ 的表达式结合 $x_0\\in(a,b)$ 求值域或证明不等式；若区间过宽导致误差过大，则用二分法或常用放缩继续收窄。"
+    ],
+    "pitfall": "隐零点最怕“卡界太松”和“漏证唯一性”：若不先证 $f'(x)$ 的单调性，就不能断言 $x_0$ 是唯一极值点；若区间 $(a,b)$ 选得过宽（例如直接取 $(0,1)$ 却要证最小值 $>\\frac{1}{2}$），代换后的函数范围会跨过目标阈值导致证不出。另外注意代换后若表达式单调，可直接利用端点估值。",
+    "quickCheck": {
+      "q": "已知 $g(x)=e^x+x-2$ 的唯一零点为 $x_0$，把 $x_0$ 夹到长度 $\\frac{1}{2}$ 的区间内并化简 $e^{x_0}+x_0^2$。",
+      "a": "$g$ 严格递增，$g(0)=-1<0$，$g\\left(\\frac{1}{2}\\right)=\\sqrt{e}-\\frac{3}{2}>0$（因 $e>\\frac{9}{4}$），故 $x_0\\in\\left(0,\\frac{1}{2}\\right)$。由 $e^{x_0}=2-x_0$ 得 $e^{x_0}+x_0^2=x_0^2-x_0+2$。"
+    }
+  },
+  {
+    "id": "mn-math-9",
+    "subject": "math",
+    "module": "函数与不等式",
+    "lessonId": "expBridge",
+    "relatedLessonIds": ["order", "transfer"],
+    "phrase": "指对同构",
+    "shortTag": "同构构造",
+    "formula": "x=e^{\\ln x}=\\ln(e^x),\\quad x e^x=e^{x+\\ln x},\\quad x\\ln x=(\\ln x)e^{\\ln x}",
+    "breakdown": [
+      "识别配对：观察不等式两端是否同时出现指数与对数、乘积与和差（如 $xe^x$ 配 $t\\ln t$，或 $e^x+x$ 配 $y+\\ln y$）。",
+      "恒等变身：利用 $x=e^{\\ln x}$（$x>0$）或 $x=\\ln(e^x)$（$x\\in\\mathbb{R}$），把两端改写成同一个母函数 $h(t)$ 在不同自变量处的取值 $h(u)$ 与 $h(v)$。",
+      "脱壳转化：证明母函数 $h(t)$ 单调后直接脱去外层 $h$，把复杂的指对混战降维为简单的 $u$ 与 $v$ 比较。"
+    ],
+    "pitfall": "母函数并非全局单调！例如 $h(t)=te^t$ 在 $(-\\infty,-1)$ 递减、在 $(-1,+\\infty)$ 递增；$h(t)=t-\\ln t$ 与 $h(t)=\\frac{e^t}{t}$ 都以 $t=1$ 为极值分界点。使用前必须确认代入的 $u$ 和 $v$ 落在同一个单调区间内，否则直接脱壳会把大小关系彻底搞反；同时别忘 $x=e^{\\ln x}$ 要求 $x>0$。",
+    "quickCheck": {
+      "q": "已知 $x\\in\\mathbb{R}$、$y>0$ 且 $e^x+x>\\ln y+y$，利用指对同构推导 $x$ 与 $y$ 的关系。",
+      "a": "把 $y$ 改写为 $e^{\\ln y}$，原式化为 $e^x+x>e^{\\ln y}+\\ln y$。构造函数 $h(t)=e^t+t$ 在 $\\mathbb{R}$ 上严格递增，故 $x>\\ln y$，即 $e^x>y$。"
+    }
+  },
+  {
+    "id": "mn-math-10",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "basis",
+    "relatedLessonIds": ["vector", "transfer"],
+    "phrase": "等和线定系数和",
+    "shortTag": "等和线",
+    "formula": "\\overrightarrow{OP}=\\lambda\\overrightarrow{OA}+\\mu\\overrightarrow{OB},\\quad A,B,P\\text{ 共线}\\iff \\lambda+\\mu=1",
+    "breakdown": [
+      "共线基准：当起点相同且基底 $\\overrightarrow{OA},\\overrightarrow{OB}$ 不共线时，直线 $AB$ 上所有点对应的系数和均为 $\\lambda+\\mu=1$。",
+      "平行放缩：过动点 $P$ 作平行于 $AB$ 的直线（等和线），该直线上所有点对应的系数和 $k=\\lambda+\\mu$ 处处相等。",
+      "距离读值：$|k|$ 等于 $O$ 到过 $P$ 的等和线的距离与 $O$ 到直线 $AB$ 的距离之比；$P$ 与 $AB$ 在 $O$ 同侧取正，异侧取负。"
+    ],
+    "pitfall": "两大翻车点：一是未先把基底还原成原图形顶点向量——若题中给的是 $\\overrightarrow{OP}=2\\lambda\\overrightarrow{OA}+3\\mu\\overrightarrow{OB}$，过 $AB$ 的等和线对应的是 $2\\lambda+3\\mu=1$ 而非 $\\lambda+\\mu=1$；二是忽视正负号，当等和线滑到起点 $O$ 另一侧时，$\\lambda+\\mu<0$，求最小值时千万别取成 $0$。",
+    "quickCheck": {
+      "q": "在 $\\triangle ABC$ 中，$D$ 为 $BC$ 中点，$P$ 为 $AD$ 中点，若 $\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AC}$，求 $\\lambda+\\mu$。",
+      "a": "直线 $BC$ 为 $\\lambda+\\mu=1$ 的等和线；过 $P$ 作平行于 $BC$ 的直线，因 $P$ 在 $A$ 与 $BC$ 同侧且 $\\frac{AP}{AD}=\\frac{1}{2}$，故 $\\lambda+\\mu=\\frac{1}{2}$。"
+    }
+  },
+  {
+    "id": "mn-math-11",
+    "subject": "math",
+    "module": "平面向量与复数",
+    "lessonId": "vector",
+    "relatedLessonIds": ["basis", "lineCircle"],
+    "phrase": "极化恒等式",
+    "shortTag": "向量数量积",
+    "formula": "\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=|\\overrightarrow{AM}|^2-|\\overrightarrow{MB}|^2\\quad (M\\text{ 为 }BC\\text{ 中点})",
+    "breakdown": [
+      "共起点配对：先把待求数量积整理成共起点的形式 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$（若首尾相接则先反向并添负号）。",
+      "取终点中点：令 $M$ 为终点连线 $AB$ 的中点，则数量积等于“中线长的平方减去半底边长的平方”。",
+      "化动为静：当线段 $AB$ 长度固定时，数量积的最值问题立即转化为动点 $P$ 到定点 $M$ 的距离最值问题。"
+    ],
+    "pitfall": "最易错三处：一是忘记共起点直接套用（漏负号）；二是把 $|\\overrightarrow{MB}|^2$ 误写成 $|AB|^2$（差了 $4$ 倍！）；三是题目中 $A,B$ 也在动导致 $|AB|$ 不是定值时，不能只盯 $|PM|$ 忽略 $|MB|^2$ 的变化。另外，若大题解答使用建议附一行平方法证明 $\\frac{1}{4}[(\\vec{a}+\\vec{b})^2-(\\vec{a}-\\vec{b})^2]$。",
+    "quickCheck": {
+      "q": "边长为 $2$ 的等边 $\\triangle ABC$ 中，动点 $P$ 满足 $|\\overrightarrow{PC}|=1$，求 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的最小值。",
+      "a": "取 $AB$ 中点 $M$，则 $|MB|=1$、$|CM|=\\sqrt{3}$。由极化恒等式 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=|PM|^2-1$，又 $|PM|_{\\min}=|CM|-1=\\sqrt{3}-1$，故最小值为 $(\\sqrt{3}-1)^2-1=3-2\\sqrt{3}$。"
+    }
+  },
+  {
+    "id": "mn-math-12",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "focus26",
+    "relatedLessonIds": ["ellipse", "hyper"],
+    "phrase": "焦点三角形面积公式",
+    "shortTag": "焦点三角形",
+    "formula": "S_{\\text{椭圆}}=b^2\\tan\\frac{\\theta}{2},\\quad S_{\\text{双曲线}}=\\frac{b^2}{\\tan\\frac{\\theta}{2}}\\quad (\\theta=\\angle F_1PF_2)",
+    "breakdown": [
+      "椭圆结论：点 $P$ 在椭圆上（非长轴顶点）时，$\\triangle PF_1F_2$ 面积为 $b^2\\tan\\frac{\\theta}{2}$，且可结合 $|PF_1|+|PF_2|=2a$ 与余弦定理快速推得。",
+      "双曲线结论：点 $P$ 在双曲线上（非实轴顶点）时，$\\triangle PF_1F_2$ 面积为 $\\frac{b^2}{\\tan\\frac{\\theta}{2}}=b^2\\cot\\frac{\\theta}{2}$。",
+      "角最值边界：椭圆中 $P$ 在短轴端点时 $\\theta$ 最大（面积也最大为 $bc$），双曲线中越远离实轴顶点 $\\theta$ 越小（面积越大）。"
+    ],
+    "pitfall": "选填必防记反正切与余切：记住极限检验法——椭圆上点趋近长轴顶点时 $\\theta\\to 0$ 且面积趋近 $0$，对应 $\\tan\\frac{\\theta}{2}\\to 0$；双曲线上点趋近实轴顶点时 $\\theta\\to\\pi$ 且面积趋近 $0$，对应 $\\cot\\frac{\\theta}{2}\\to 0$。且解答题严禁无推导直接套结论，须写完第一定义与余弦定理两步后再给出面积。",
+    "quickCheck": {
+      "q": "椭圆 $\\frac{x^2}{25}+\\frac{y^2}{9}=1$ 上一点 $P$ 满足 $\\angle F_1PF_2=90^\\circ$，求 $\\triangle PF_1F_2$ 的面积。",
+      "a": "由 $b^2=9$、$\\theta=90^\\circ$，直接得 $S=b^2\\tan 45^\\circ=9$。"
+    }
+  },
+  {
+    "id": "mn-math-13",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "conicHomog",
+    "relatedLessonIds": ["lineConic", "vietaChord"],
+    "phrase": "点差法求中点弦斜率，必验点在曲线内",
+    "shortTag": "点差法",
+    "formula": "k_{AB}\\cdot k_{OM}=-\\frac{b^2}{a^2}\\ (\\text{焦点在 }x\\text{ 轴椭圆}),\\quad k_{AB}\\cdot k_{OM}=\\frac{b^2}{a^2}\\ (\\text{焦点在 }x\\text{ 轴双曲线}),\\quad k_{AB}\\cdot y_0=p\\ (y^2=2px)",
+    "breakdown": [
+      "设点作差：设弦两端点 $A(x_1,y_1),B(x_2,y_2)$，分别代入圆锥曲线方程后两式相减，利用平方差分解出 $x_1-x_2$ 与 $y_1-y_2$。",
+      "代中点得斜率：用 $x_1+x_2=2x_0$、$y_1+y_2=2y_0$ 和 $k_{AB}=\\frac{y_1-y_2}{x_1-x_2}$ 一步锁定弦斜率与中点斜率的定积关系。",
+      "回头必验存在性：求出弦所在直线方程后，必须联立曲线方程验证判别式 $\\Delta>0$，确认弦真实存在。"
+    ],
+    "pitfall": "点差法只是“两点都在曲线上”的必要条件，不是充分条件！高考最狠的坑就是给一个无法形成中点弦的定点 $M$（如椭圆外、双曲线实轴两侧与渐近线所夹的无弦区 $0\\le\\frac{x_0^2}{a^2}-\\frac{y_0^2}{b^2}\\le 1$ 且非原点），点差法照样能算出一条直线，但联立后 $\\Delta\\le 0$，实际上根本不存在这样的弦！此外别漏讨论 $x_1=x_2$（斜率不存在）、焦点在 $y$ 轴时 $\\frac{b^2}{a^2}$ 互换为 $\\frac{a^2}{b^2}$，以及 $M$ 在原点或坐标轴上的情形。",
+    "quickCheck": {
+      "q": "双曲线 $x^2-\\frac{y^2}{2}=1$ 是否存在以 $M(1,1)$ 为中点的弦？",
+      "a": "点差法得 $k_{AB}=\\frac{b^2}{a^2}\\cdot\\frac{x_0}{y_0}=2$，即直线 $y=2x-1$。联立消 $y$ 得 $-2x^2+4x-3=0$，判别式 $\\Delta=16-24=-8<0$，故不存在。"
+    }
+  },
+  {
+    "id": "mn-math-14",
+    "subject": "math",
+    "module": "圆锥曲线",
+    "lessonId": "vietaChord",
+    "relatedLessonIds": ["lineConic", "conicHomog"],
+    "phrase": "硬解定理与韦达弦长，必验 Δ > 0",
+    "shortTag": "联立弦长",
+    "formula": "|AB|=\\sqrt{1+k^2}\\,|x_1-x_2|=\\sqrt{1+k^2}\\,\\frac{\\sqrt{\\Delta}}{|A|}",
+    "breakdown": [
+      "设线消元：直线斜率确定存在且非零时，设 $y=kx+m$（或为避开分类讨论改设 $x=my+t$），代入圆锥曲线整理成关于单变量的一元二次方程 $Ax^2+Bx+C=0$。",
+      "双检验闸门：先确认二次项系数 $A\\ne 0$，再写 $\\Delta=B^2-4AC>0$，把参数范围锁住。",
+      "设而不求：用韦达定理写出 $x_1+x_2$ 与 $x_1x_2$，再套弦长公式 $\\sqrt{1+k^2}\\frac{\\sqrt{\\Delta}}{|A|}$ 或反斜式 $\\sqrt{1+m^2}\\frac{\\sqrt{\\Delta}}{|A|}$。"
+    ],
+    "pitfall": "三大失分黑洞：一是忘了检验 $A\\ne 0$——双曲线与平行渐近线的直线联立、抛物线与平行对称轴的直线联立都会退化为一次方程（只有一个交点），此时套韦达定理全盘皆输；二是算参数最值时忘了 $\\Delta>0$ 这个隐形约束；三是设 $x=my+t$ 时却仍乘 $\\sqrt{1+k^2}$ 或代 $x_1-x_2$，系数与变量必须严格配对。",
+    "quickCheck": {
+      "q": "直线 $y=kx+1$ 与抛物线 $y^2=4x$ 联立，若 $k=0$ 能否套用韦达定理算弦长？",
+      "a": "不能。消 $y$ 得 $k^2x^2+(2k-4)x+1=0$，当 $k=0$ 时二次项系数为 $0$，方程退化为 $-4x+1=0$，只有一个交点 $\\left(\\frac{1}{4},1\\right)$，韦达定理与弦长公式均不适用。"
+    }
+  },
+  {
+    "id": "mn-math-15",
+    "subject": "math",
+    "module": "数列",
+    "lessonId": "ratio",
+    "relatedLessonIds": ["sequence", "sumDiff"],
+    "phrase": "不动点求线性递推",
+    "shortTag": "线性递推",
+    "formula": "a_{n+1}-t=p(a_n-t),\\quad t=\\frac{q}{1-p}\\quad (p\\ne 1)",
+    "breakdown": [
+      "求不动点：把递推式 $a_{n+1}=pa_n+q$ 中的 $a_{n+1}$ 与 $a_n$ 均替换为 $t$，解出不动点 $t=\\frac{q}{1-p}$。",
+      "平移成等比：两边同减 $t$ 得 $a_{n+1}-t=p(a_n-t)$，展开后常数项必然完全匹配原递推式。",
+      "验首项写通项：确认 $a_1-t\\ne 0$ 且 $p\\ne 0$ 后，写出 $a_n-t=(a_1-t)p^{n-1}$，再移项得 $a_n$。"
+    ],
+    "pitfall": "两处边界绝不能漏：一是 $p=1$ 时无不动点，原式直接就是公差为 $q$ 的等差数列；二是必须检验 $a_1-t\\ne 0$——若 $a_1=t$，则 $a_n\\equiv t$ 是常数列，不能写成“以 $0$ 为首项的等比数列”（更不能做分母或对数变换）。遇到 $p\\ne 1$ 且 $a_{n+1}=pa_n+q$ 变式（如含 $n$ 或 $r^n$），则改用待定系数法。",
+    "quickCheck": {
+      "q": "已知 $a_1=1$，$a_{n+1}=2a_n+3$，用不动点法求数列通项 $a_n$。",
+      "a": "解 $t=2t+3$ 得 $t=-3$，故 $a_{n+1}+3=2(a_n+3)$。检验首项 $a_1+3=4\\ne 0$，得 $a_n+3=4\\cdot 2^{n-1}=2^{n+1}$，即 $a_n=2^{n+1}-3$。"
+    }
+  },
+  {
+    "id": "mn-math-16",
+    "subject": "math",
+    "module": "数列",
+    "lessonId": "seqSplit",
+    "relatedLessonIds": ["sequence", "mathInduction"],
+    "phrase": "裂项相消看系数差",
+    "shortTag": "裂项相消",
+    "formula": "\\frac{1}{a_n a_{n+k}}=\\frac{1}{kd}\\left(\\frac{1}{a_n}-\\frac{1}{a_{n+k}}\\right)\\quad (a_{n+k}-a_n=kd)",
+    "breakdown": [
+      "裂完即通分：把通项拆成两项之差后，立刻心算通分比较分子，缺什么常数倍数就在前面补 $\\frac{1}{kd}$。",
+      "数跨度定留项：若正项下标为 $n$、负项下标为 $n+k$，展开抵消后首尾严格对称，各剩下 $k$ 项（前留 $k$ 个正项，后留 $k$ 个负项）。",
+      "小值代回验算：最后务必代 $n=1$ 或 $n=2$ 核对前两项实际之和与公式结果是否一致。"
+    ],
+    "pitfall": "高考裂项最常丢两分：一是忘记提公差系数的倒数 $\\frac{1}{kd}$（如 $\\frac{1}{(2n-1)(2n+1)}$ 漏提 $\\frac{1}{2}$）；二是跨度 $k\\ge 2$ 时机械地“只留第一项和最后一项”，把中间漏消的第二项和倒数第二项丢掉。遇到 $(-1)^n$ 交错符号裂项时，则要改成相加抵消而非相减。",
+    "quickCheck": {
+      "q": "求前 $n$ 项和 $S_n=\\sum_{j=1}^{n}\\frac{1}{j(j+2)}$（$n\\ge 2$）。",
+      "a": "系数差为 $2$，故 $S_n=\\frac{1}{2}\\sum_{j=1}^{n}\\left(\\frac{1}{j}-\\frac{1}{j+2}\\right)$。跨度 $k=2$ 对称留首尾各 $2$ 项，得 $S_n=\\frac{1}{2}\\left(1+\\frac{1}{2}-\\frac{1}{n+1}-\\frac{1}{n+2}\\right)=\\frac{3}{4}-\\frac{1}{2(n+1)}-\\frac{1}{2(n+2)}$。"
+    }
+  },
+  {
+    "id": "mn-math-17",
+    "subject": "math",
+    "module": "概率与统计",
+    "lessonId": "normalDist",
+    "relatedLessonIds": ["expectVal", "dataTable"],
+    "phrase": "正态分布 3σ 原则",
+    "shortTag": "3σ 原则",
+    "formula": "P(\\mu-\\sigma\\le X\\le\\mu+\\sigma)\\approx 0.6827,\\quad P(\\mu-2\\sigma\\le X\\le\\mu+2\\sigma)\\approx 0.9545,\\quad P(\\mu-3\\sigma\\le X\\le\\mu+3\\sigma)\\approx 0.9973",
+    "breakdown": [
+      "认清标准差：正态记号 $N(\\mu,\\sigma^2)$ 中第二个位置是方差，必须先开平方才能拿到标准差 $\\sigma$。",
+      "牢记三档概率：以均值 $\\mu$ 为对称轴，左右各 $1\\sigma,2\\sigma,3\\sigma$ 的面积分别约占 $68.27\\%$、$95.45\\%$、$99.73\\%$。",
+      "善用对称劈半：单侧尾概率等于 $\\frac{1-p}{2}$，环带区间概率等于两档之差的一半。"
+    ],
+    "pitfall": "第一大坑是直接把 $N(\\mu,\\sigma^2)$ 的第二个数当成 $\\sigma$ 而不是 $\\sigma^2$（比如 $N(100,25)$ 的 $\\sigma$ 是 $5$ 不是 $25$）！第二大坑是算单侧区域时忘了除以 $2$，例如把 $P(X>\\mu+2\\sigma)$ 误写成 $1-0.9545=0.0455$（正解应为 $0.02275$）。连续型随机变量单点概率为 $0$，区间端点开闭不影响结果。",
+    "quickCheck": {
+      "q": "设 $X\\sim N(100,25)$，利用 $3\\sigma$ 原则求 $P(105<X\\le 110)$。",
+      "a": "由 $\\sigma^2=25$ 得 $\\sigma=5$，区间即为 $(\\mu+\\sigma,\\mu+2\\sigma]$。由对称性得 $P=\\frac{0.9545-0.6827}{2}=0.1359$。"
+    }
+  },
+  {
+    "id": "mn-math-18",
+    "subject": "math",
+    "module": "集合与常用逻辑",
+    "lessonId": "subset",
+    "relatedLessonIds": ["sets", "logicUse"],
+    "phrase": "空集是任何集合的子集",
+    "shortTag": "空集陷阱",
+    "formula": "\\varnothing\\subseteq A,\\quad B\\subseteq A\\text{ 或 }A\\cap B=\\varnothing\\implies \\text{先讨论 }B=\\varnothing",
+    "breakdown": [
+      "见子必分空：只要题目出现 $B\\subseteq A$、$A\\cup B=A$、$A\\cap B=B$ 或 $A\\cap B=\\varnothing$，第一行必须单独写“当 $B=\\varnothing$ 时”。",
+      "写空集条件：含参区间 $\\{x\\mid L\\le x\\le R\\}=\\varnothing$ 等价于 $L>R$；含参一次方程 $\\{x\\mid ax=b\\}=\\varnothing$ 等价于 $a=0$ 且 $b\\ne 0$。",
+      "非空再定界：在 $B\\ne\\varnothing$ 的前提下（如 $L\\le R$），再列两端点的包含不等式，最后取两类结果的并集。"
+    ],
+    "pitfall": "高考集合题丢分一半栽在漏掉空集！尤其是 $B=\\{x\\mid mx=1\\}\\subseteq\\{-1,1\\}$ 这种题，$m=0$ 时 $B=\\varnothing$ 同样合法，常漏掉 $m=0$ 这个解。反之，若题目写的是真子集 $\\varnothing\\subsetneq A$，则必须额外要求 $A\\ne\\varnothing$；若 $A$ 为闭区间而 $B$ 为开区间，端点能否取等必须逐一单独代入检验。",
+    "quickCheck": {
+      "q": "已知 $A=\\{x\\mid -2\\le x\\le 5\\}$，$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$，若 $B\\subseteq A$，求 $m$ 的取值范围。",
+      "a": "当 $B=\\varnothing$ 时，$m+1>2m-1$ 得 $m<2$；当 $B\\ne\\varnothing$ 时，$m\\ge 2$、$m+1\\ge -2$ 且 $2m-1\\le 5$ 得 $2\\le m\\le 3$。合并得 $m\\le 3$。"
+    }
+  }
+]

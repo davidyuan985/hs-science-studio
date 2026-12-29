@@ -1,6 +1,7 @@
 import type {ReactNode} from 'react'
 import {Formula, Text} from '../ui'
 import type {KnowledgeCard, LessonSection} from '../platform/schema'
+import {LessonMnemonics} from './LessonMnemonics'
 import './lesson-article.css'
 
 /** 一条公式的可选小标题列表渲染 */
@@ -103,6 +104,7 @@ export function LessonArticle({card,renderLab}:{card:KnowledgeCard;renderLab:()=
    <h2><Text text={card.title}/></h2>
    {formulas.length>0&&<Formulas items={formulas.slice(0,3)}/>}
   </header>
+  <LessonMnemonics subject={card.subject} lessonId={card.lessonId}/>
   {sections.map((s,i)=><Block key={i} subject={card.subject} section={s} renderLab={renderLab}/>)}
   {card.intuition&&<p className="la-note"><b>看穿它</b><Text text={card.intuition}/></p>}
   {boundaries.length>0&&<section className="la-block la-edge">

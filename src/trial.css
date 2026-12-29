@@ -114,6 +114,32 @@
   flex-shrink: 0;
 }
 
+@media (max-width: 640px) {
+  .trial > header.site-header .top {
+    height: auto;
+    min-height: 56px;
+    padding: 8px 0;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .trial .header-actions {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    flex-shrink: 1;
+  }
+
+  .trial .header-btn,
+  .trial .outline-open {
+    min-height: 34px;
+    padding: 0 9px;
+    font-size: 12.5px;
+    gap: 4px;
+  }
+}
+
 .trial .header-btn {
   display: inline-flex;
   align-items: center;

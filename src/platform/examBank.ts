@@ -11,6 +11,7 @@ export type BankMeta = {
 export type LoadedBankItem = ExamItem & {
   topic: string
   sourceRepo?: string
+  lessonId?: string
 }
 
 export type LoadedSubjectBank = {

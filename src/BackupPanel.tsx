@@ -1,7 +1,7 @@
-import {useState} from 'react'
+import {useEffect,useState} from 'react'
 import {exportBackup,restoreBackup,parseBackup,maxBytes} from './backup'
 import {scope} from './storage'
-import {clearSavedSyncCode,generateSyncCode,isValidSyncCode,pullCloudSync,pushCloudSync,readSavedSyncCode,saveSyncCode} from './syncClient'
+import {clearSavedSyncCode,generateSyncCode,isValidSyncCode,pullCloudSync,pushCloudSync,readAutoSyncEnabled,readSavedSyncCode,saveAutoSyncEnabled,saveSyncCode,type SyncStatusEventDetail} from './syncClient'
 
 function formatTime(ts:number){
  try{return new Date(ts).toLocaleString('zh-CN',{hour12:false})}catch{return ''}
@@ -11,9 +11,18 @@ export function BackupPanel(){
  const [message,show]=useState('')
  const [pending,set]=useState('')
  const [syncCode,setSyncCode]=useState<string>(()=>readSavedSyncCode())
+ const [autoSync,setAutoSync]=useState<boolean>(()=>readAutoSyncEnabled())
  const [syncBusy,setSyncBusy]=useState(false)
  const [syncMsg,setSyncMsg]=useState('')
  const [cloudPending,setCloudPending]=useState<{raw:string;count:number;updatedAt:number}|null>(null)
+ useEffect(()=>{
+  const onStatus=(ev:Event)=>{
+   const d=(ev as CustomEvent<SyncStatusEventDetail>).detail
+   if(d?.message)setSyncMsg(d.message)
+  }
+  window.addEventListener('shijie-sync-status',onStatus)
+  return ()=>window.removeEventListener('shijie-sync-status',onStatus)
+ },[])
  function failure(e:unknown){
   show(e instanceof SyntaxError?'无法读取 JSON，请检查文件。':e instanceof DOMException?'本机存储不可用或空间不足。':e instanceof Error?e.message:'操作失败')
  }
@@ -89,6 +98,14 @@ export function BackupPanel(){
    <button type="button" disabled={syncBusy} onClick={()=>void doPull()}>拉取云端</button>
    {syncCode&&<button type="button" disabled={syncBusy} onClick={()=>{clearSavedSyncCode();setSyncCode('');setCloudPending(null);setSyncMsg('已清除本机记住的同步码（云端存档未删除）。')}}>清空</button>}
   </div>
+  <label style={{display:'inline-flex',alignItems:'center',gap:'6px',fontSize:'0.86rem',cursor:'pointer'}}>
+   <input
+    type="checkbox"
+    checked={autoSync}
+    onChange={e=>{const next=e.target.checked;setAutoSync(next);saveAutoSyncEnabled(next);setSyncMsg(next?'已开启自动静默云同步（做题后 4 秒自动上传）。':'已关闭自动静默云同步。')}}
+   />
+   <span>开启自动静默云同步（绑定同步码后，做题/自评自动备份至云端）</span>
+  </label>
   {syncMsg&&<p role="status" style={{margin:0,fontSize:'0.88rem'}}>{syncMsg}</p>}
   {cloudPending&&<div style={{display:'flex',gap:'8px',flexWrap:'wrap'}}>
    <button type="button" onClick={async()=>{

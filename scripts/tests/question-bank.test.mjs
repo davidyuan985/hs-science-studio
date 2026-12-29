@@ -7,6 +7,7 @@ import {
   mergeUnifiedQuestions,
   pickQuizSet,
 } from '../../src/platform/questionBank.ts'
+import { parseTheoremTokens } from '../../src/platform/freeResponseBank.ts'
 
 function mkExam(id, level, answer, prompt = `Prompt ${id}`) {
   return {
@@ -113,4 +114,13 @@ test('questionBank: filterBankQuestions, computeTierStats & pickQuizSet', () => 
   assert.equal(mix.filter(q => q.level === 'L1').length, 3)
   assert.equal(mix.filter(q => q.level === 'L2').length, 5)
   assert.equal(mix.filter(q => q.level === 'L3').length, 2)
+})
+
+test('freeResponseBank: parseTheoremTokens parses inline theorem links cleanly', () => {
+  const segs = parseTheoremTokens('由[[thm:derivMono|导数与单调性判定]]得 $f\'(x)>0$，再由[[thm:vietaChord|韦达定理]]收尾。')
+  assert.equal(segs.length, 5)
+  assert.deepEqual(segs[1], { kind: 'theorem', lessonId: 'derivMono', label: '导数与单调性判定' })
+  assert.deepEqual(segs[3], { kind: 'theorem', lessonId: 'vietaChord', label: '韦达定理' })
+  assert.equal(segs[0].kind, 'text')
+  assert.equal(segs[4].kind, 'text')
 })

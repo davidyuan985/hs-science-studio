@@ -53,7 +53,8 @@
         "故选: C.",
         "【点晴】本题主要考查集合的交集运算, 考查学生对交集定义的理解, 是一道容易题."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathi-2020-155",
@@ -80,7 +81,8 @@
         "故选: D.",
         "【点晴】本题主要考查复数的除法运算, 涉及到复数的虚部的定义, 是一道基础题."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "divideI"
     },
     {
       "id": "gkb-mathi-2020-156",
@@ -113,7 +115,8 @@
         "因此，B 选项这一组的标准差最大.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathi-2020-157",
@@ -139,7 +142,8 @@
         "所以, $0.23\\left(t^{*}-53\\right)=\\ln 19 \\approx 3$, 解得 $t^{\\star} \\approx \\frac{3}{0.23}+53 \\approx 66$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathi-2020-158",
@@ -163,7 +167,8 @@
       "steps": [
         "【详解】因为直线 $x=2$ 与抛物线 $y^{2}=2 p x(p>0)$ 交于 $C, D$ 两点, 且 $O D \\perp O E$, 根据抛物线的对称性可以确定 $\\angle D O x=\\angle C O x=\\frac{\\pi}{4}$, 所以 $C(2,2)$ ， 代人抛物线方程 $4=4 p$, 求得 $p=1$, 所以其焦点坐标为 $\\left(\\frac{1}{2}, 0\\right)$, 故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathi-2020-159",
@@ -190,7 +195,8 @@
         "因此, $\\cos \\langle\\vec{a}, \\vec{a}+\\vec{b}\\rangle=\\frac{\\vec{a} \\cdot(\\vec{a}+\\vec{b})}{|\\vec{a}| \\cdot|\\vec{a}+\\vec{b}|}=\\frac{19}{5 \\times 7}=\\frac{19}{35}$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "area"
     },
     {
       "id": "gkb-mathi-2020-160",
@@ -219,7 +225,8 @@
         "故 $\\cos B=\\frac{1}{9}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "cosine"
     },
     {
       "id": "gkb-mathi-2020-161",
@@ -245,7 +252,8 @@
         "令 $t=\\tan \\theta, t \\neq 1$, 则 $2 t-\\frac{1+t}{1-t}=7$, 整理得 $t^{2}-4 t+4=0$, 解得 $t=2$, 即 $\\tan \\theta=2$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "addition"
     },
     {
       "id": "gkb-mathi-2020-162",
@@ -275,7 +283,8 @@
         "则直线 $l$ 的方程为 $x-2 y+1=0$, 即 $y=\\frac{1}{2} x+\\frac{1}{2}$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathi-2020-163",
@@ -302,7 +311,8 @@
         "$\\because F_{1} P \\perp F_{2} P, \\quad \\therefore\\left|P F_{1}\\right|^{2}+\\left|P F_{2}\\right|^{2}=(2 c)^{2}$",
         "$\\therefore\\left(\\left|P F_{1}\\right|-\\left|P F_{2}\\right|\\right)^{2}+2\\left|P F_{1}\\right| \\cdot\\left|P F_{2}\\right|=4 c^{2}$, 即 $a^{2}-5 a^{2}+4=0$, 解得 $a=1$, 故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "hyper"
     },
     {
       "id": "gkb-mathi-2020-164",
@@ -327,7 +337,8 @@
         "【详 解 】 由 题 意 可 知 $a$ 、 $b$ 、 $c \\in(0,1)$, $\\frac{a}{b}=\\frac{\\log _{5} 3}{\\log _{8} 5}=\\frac{\\lg 3}{\\lg 5} \\cdot \\frac{\\lg 8}{\\lg 5}<\\frac{1}{(\\lg 5)^{2}} \\cdot\\left(\\frac{\\lg 3+\\lg 8}{2}\\right)^{2}=\\left(\\frac{\\lg 3+\\lg 8}{2 \\lg 5}\\right)^{2}=\\left(\\frac{\\lg 24}{\\lg 25}\\right)^{2}<1, \\quad \\therefore a<b ;$ 由 $b=\\log _{8} 5$, 得 $8^{b}=5$, 由 $5^{5}<8^{4}$, 得 $8^{5 b}<8^{4}, \\therefore 5 b<4$, 可得 $b<\\frac{4}{5}$; 由 $c=\\log _{13} 8$, 得 $13^{c}=8$, 由 $13^{4}<8^{5}$, 得 $13^{4}<13^{5 c}, \\therefore 5 c>4$, 可得 $c>\\frac{4}{5}$. 综上所述, $a<b<c$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathi-2020-165",
@@ -353,7 +364,8 @@
         "故 $\\left|z^{2}-2 z\\right|=|-2|=2$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "amgm"
     },
     {
       "id": "gkb-mathi-2020-166",
@@ -380,7 +392,8 @@
         "由于 $A \\cap B=\\{x \\mid-2 \\leq x \\leq 1\\}$, 故: $-\\frac{a}{2}=1$, 解得: $a=-2$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathi-2020-167",
@@ -406,7 +419,8 @@
         "故选: C.",
         "【点晴】本题主要考查利用抛物线的定义计算焦半径, 考查学生转化与化归思想, 是一道容易题."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "parabola"
     },
     {
       "id": "gkb-mathi-2020-168",
@@ -432,7 +446,8 @@
         "因此, 所求切线的方程为 $y+1=-2(x-1)$, 即 $y=-2 x+1$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "order"
     },
     {
       "id": "gkb-mathi-2020-169",
@@ -462,7 +477,8 @@
         "所以 $x^{3} y^{3}$ 的系数为 $10+5=15$",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "logOps"
     },
     {
       "id": "gkb-mathi-2020-170",
@@ -488,7 +504,8 @@
         "即 $3 \\cos ^{2} \\alpha-4 \\cos \\alpha-4=0$, 解得 $\\cos \\alpha=-\\frac{2}{3}$ 或 $\\cos \\alpha=2$ （舍去）, 又 $\\because \\alpha \\in(0, \\pi), \\therefore \\sin \\alpha=\\sqrt{1-\\cos ^{2} \\alpha}=\\frac{\\sqrt{5}}{3}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "addition"
     },
     {
       "id": "gkb-mathi-2020-171",
@@ -519,7 +536,8 @@
         "两圆的方程相减可得: $2 x+y+1=0$, 即为直线 $A B$ 的方程.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathi-2020-172",
@@ -550,7 +568,8 @@
         "故选: B.",
         "【点晴】本题主要考查函数与方程的综合应用, 涉及到构造函数, 利用函数的单调性比较大小, 是一道中 档题."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expMono"
     },
     {
       "id": "gkb-mathi-2020-173",
@@ -575,7 +594,8 @@
         "【详解】由题意可得： $A \\cup B=\\{-1,0,1,2\\}$ ，则 $ð_{U}(A \\cup B)=\\{-2,3\\}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathi-2020-174",
@@ -602,7 +622,8 @@
         "由 $\\alpha$ 在第四象限可得： $\\sin \\alpha<0, \\cos \\alpha>0$, 则 $\\sin 2 \\alpha=2 \\sin \\alpha \\cos \\alpha<0$, 选项C错误，选项D正确;",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "addition"
     },
     {
       "id": "gkb-mathi-2020-175",
@@ -629,7 +650,8 @@
         "故选: B",
         "【点晴】本题主要考查函数模型的简单应用, 属于基础题."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "classicProb"
     },
     {
       "id": "gkb-mathi-2020-176",
@@ -661,7 +683,8 @@
         "所以，圆心到直线 $2 x-y-3=0$ 的距离为 $\\frac{2 \\sqrt{5}}{5}$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathi-2020-177",
@@ -689,7 +712,8 @@
         "$\\therefore 2^{k+1}=2^{5}$, 则 $k+1=5$, 解得 $k=4$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathi-2020-178",
@@ -727,7 +751,8 @@
         "$\\therefore C$ 的焦距的最小值： 8",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathi-2020-179",
@@ -759,7 +784,8 @@
         "$\\because \\mu=1+\\frac{2}{2 x-1}$ 在 $\\left(-\\infty,-\\frac{1}{2}\\right)$ 上单调递减, $f(\\mu)=\\ln \\mu$ 在定义域内单调递增,",
         "根据复合函数单调性可知: $f(x)$ 在 $\\left(-\\infty,-\\frac{1}{2}\\right)$ 上单调递减, D正确. 故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expMono"
     },
     {
       "id": "gkb-mathi-2020-180",
@@ -788,7 +814,8 @@
         "$\\therefore$ 球心 $O$ 到平面 $A B C$ 的距离 $d=\\sqrt{R^{2}-r^{2}}=\\sqrt{4-3}=1$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "area"
     },
     {
       "id": "gkb-mathi-2020-181",
@@ -818,7 +845,8 @@
         "$\\mathrm{Q}|x-y|$ 与 1 的大小不确定，故 $\\mathrm{CD}$ 无法确定.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expBridge"
     },
     {
       "id": "gkb-mathi-2020-182",
@@ -851,7 +879,8 @@
         "故选: C",
         "【点晴】本题考查数列的新定义问题, 涉及到周期数列, 考查学生对新定义的理解能力以及数学运算能力 , 是一道中档题."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathi-2021-183",
@@ -876,7 +905,8 @@
         "【详解】因为 $M=\\{x \\mid 0<x<4\\}, N=\\left\\{x \\mid \\frac{1}{3} \\leq x \\leq 5\\right\\}$, 所以 $M \\cap N=\\left\\{x \\mid \\frac{1}{3} \\leq x<4\\right\\}$,",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathi-2021-184",
@@ -902,7 +932,8 @@
         "$z=\\frac{3+2 i}{-2 i}=\\frac{(3+2 i) \\cdot i}{-2 i \\cdot i}=\\frac{-2+3 i}{2}=-1+\\frac{3}{2} i$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "powerZero"
     },
     {
       "id": "gkb-mathi-2021-185",
@@ -927,7 +958,8 @@
         "【详解】由 $L=5+\\lg V$, 当 $L=4.9$ 时, $\\lg V=-0.1$, 则 $V=10^{-0.1}=10^{-\\frac{1}{10}}=\\frac{1}{\\sqrt[10]{10}} \\approx \\frac{1}{1.259} \\approx 0.8$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expBridge"
     },
     {
       "id": "gkb-mathi-2021-186",
@@ -955,7 +987,8 @@
         "整理可得 $4 c^{2}=7 a^{2}$, 所以 $e^{2}=\\frac{c^{2}}{a^{2}}=\\frac{7}{4}$, 即 $e=\\frac{\\sqrt{7}}{2}$.",
         "故选: A"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "solidUnfold"
     },
     {
       "id": "gkb-mathi-2021-187",
@@ -982,7 +1015,8 @@
         "若 $\\left\\{S_{n}\\right\\}$ 是递增数列, 则必有 $a_{n}>0$ 成立, 若 $q>0$ 不成立, 则会出现一正一负的情况，是矛盾的, 则 $q>0$ 成立, 所以甲是乙的必要条件.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathi-2021-188",
@@ -1010,7 +1044,8 @@
         "$\\therefore \\cos a=\\sqrt{1-\\sin ^{2} a}=\\frac{\\sqrt{15}}{4}, \\quad \\therefore \\tan a=\\frac{\\sin a}{\\cos a}=\\frac{\\sqrt{15}}{15}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathi-2021-189",
@@ -1037,7 +1072,8 @@
         "所以 2 个 0 不相邻的概率为 $\\frac{10}{5+10}=\\frac{2}{3}$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "normalDist"
     },
     {
       "id": "gkb-mathi-2021-190",
@@ -1066,7 +1102,8 @@
         "所以 $V_{O-A B C}=\\frac{1}{3} S_{\\triangle A B C} \\cdot d=\\frac{1}{3} \\times \\frac{1}{2} \\times 1 \\times 1 \\times \\frac{\\sqrt{2}}{2}=\\frac{\\sqrt{2}}{12}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "circumSphere"
     },
     {
       "id": "gkb-mathi-2021-191",
@@ -1103,7 +1140,8 @@
         "所以 $f\\left(\\frac{9}{2}\\right)=f\\left(\\frac{1}{2}\\right)=-f\\left(\\frac{3}{2}\\right)=\\frac{5}{2}$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "funcSymmetry"
     },
     {
       "id": "gkb-mathi-2021-192",
@@ -1129,7 +1167,8 @@
         "设 $z=a+b i$, 则 $\\bar{z}=a-b i, 2(z+\\bar{z})+3(z-\\bar{z})=4 a+6 b i=4+6 i$, 所以 $a=1, b=1$,",
         "所以 $z=1+i$."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathi-2021-193",
@@ -1156,7 +1195,8 @@
         "当 $n=2 k, k \\in Z$ 时, $S=\\{s \\mid s=4 k+1, k \\in Z\\}$ ； 当 $n=2 k+1, k \\in Z$ 时,",
         "$S=\\{s \\mid s=4 k+3, k \\in Z\\}$.所以 $T \\ddot{U} S, S \\cap T=T$. 故选 C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "subset"
     },
     {
       "id": "gkb-mathi-2021-194",
@@ -1181,7 +1221,8 @@
         "解析:",
         "根据正弦函数的值域 $\\sin x \\in[-1,1]$, 故 $\\exists x \\in R, \\sin x<1, p$ 为真命题, 而函数 $y=y=e^{|x|}$ 为偶函数, 且 $x \\geq 0$ 时, $y=e^{|x|} \\geq 1$, 故 $\\forall x \\in R, y=e^{|x|} \\geq 1$ 恒成立., 则 $q$ 也为真命题, 所 以 $p \\wedge q$ 为真, 选 $\\mathrm{A}$."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "logicUse"
     },
     {
       "id": "gkb-mathi-2021-195",
@@ -1206,7 +1247,8 @@
         "解析:",
         "$f(x)=\\frac{1-x}{1+x}=-1+\\frac{2}{1+x}, f(x)$ 向右平移一个单位, 向上平移一个单位得到 $g(x)=\\frac{2}{x}$ 为奇 函数."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathi-2021-196",
@@ -1231,7 +1273,8 @@
         "解析:",
         "所求分配方案数为 $C_{5}^{2} A_{4}^{4}=240$."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "vecCoord"
     },
     {
       "id": "gkb-mathi-2021-198",
@@ -1260,7 +1303,8 @@
         "由题意, 当 $y_{0}=-b$ 时, $|P B|^{2}$ 最大, 则 $-\\frac{b^{3}}{c^{2}} \\leq-b, b^{2} \\geq c^{2}, a^{2}-c^{2} \\geq c^{2}, c=\\frac{c}{a} \\leq \\frac{\\sqrt{2}}{2}$,",
         "$c \\in\\left(0, \\frac{\\sqrt{2}}{2}\\right]$"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "focus26"
     },
     {
       "id": "gkb-mathi-2021-199",
@@ -1292,7 +1336,8 @@
         "故 $g(x)$ 在 $[0.2)$ 上单调递增, 所以 $g(0.01)>g(0)=0$, 故 $a>c$.",
         "综上, $a>c>b$."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expMono"
     },
     {
       "id": "gkb-mathi-2022-200",
@@ -1317,7 +1362,8 @@
         "【详解】由题知 $M=\\{2,4,5\\}$, 对比选项知, A 正确, $\\mathrm{BCD}$ 错误",
         "故选: A"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "complement"
     },
     {
       "id": "gkb-mathi-2022-201",
@@ -1344,7 +1390,8 @@
         "由 $z+a \\bar{z}+b=0$, 得 $\\left\\{\\begin{array}{l}1+a+b=0 \\\\ 2 a-2=0\\end{array}\\right.$,即 $\\left\\{\\begin{array}{l}a=1 \\\\ b=-2\\end{array}\\right.$",
         "故选: A"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathi-2022-202",
@@ -1372,7 +1419,8 @@
         "$\\therefore \\vec{a} \\cdot \\vec{b}=1$",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "vector"
     },
     {
       "id": "gkb-mathi-2022-203",
@@ -1403,7 +1451,8 @@
         "$b_{1}>b_{7}>b_{8}$, 故 B 错误; $\\begin{aligned} & \\frac{1}{a_{2}}>\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\cdots \\frac{1}{a_{6}}}} \\text {, 得 } b_{2}<b_{6} \\text {, 故 C 错误; } \\\\ & a_{1}+\\frac{1}{a_{2}+\\frac{1}{a_{3}+\\frac{1}{a_{4}}}}>a_{1}+\\frac{1}{a_{2}+\\cdots \\frac{1}{a_{6}+\\frac{1}{a_{7}}}} \\text {, 得 } b_{4}<b_{7} \\text {, 故 D 正确. } \\end{aligned}$",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sumDiff"
     },
     {
       "id": "gkb-mathi-2022-204",
@@ -1431,7 +1480,8 @@
         "所以 $|A B|=\\sqrt{(3-1)^{2}+(0-2)^{2}}=2 \\sqrt{2}$.",
         "故选: B"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "parabola"
     },
     {
       "id": "gkb-mathi-2022-205",
@@ -1460,7 +1510,8 @@
         "所以 $a_{6}=a_{1} q^{5}=3$.",
         "故选：D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathi-2022-206",
@@ -1492,7 +1543,8 @@
         "当且仅当 $r^{2}=2 h^{2}$ 即 $h=\\frac{\\sqrt{3}}{3}$ 时等号成立,",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "distance"
     },
     {
       "id": "gkb-mathi-2022-207",
@@ -1527,7 +1579,8 @@
         "$p$ 与该棋手与甲、乙、丙的比赛次序有关.选项 $\\mathrm{A}$ 判断错误.",
         "故选: D"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "classicProb"
     },
     {
       "id": "gkb-mathi-2022-208",
@@ -1565,7 +1618,8 @@
         "所以 $\\sum_{k=1}^{22} f(k)=f(1)+f(2)+[f(3)+f(5)+\\ldots+f(21)]+[f(4)+f(6)+\\ldots+f(22)]=-1-3-10-10=-24$",
         "故选: D"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "period"
     },
     {
       "id": "gkb-mathi-2022-209",
@@ -1591,7 +1645,8 @@
         "$\\frac{z}{z \\bar{z}-1}=\\frac{-1+\\sqrt{3} \\mathrm{i}}{3}=-\\frac{1}{3}+\\frac{\\sqrt{3}}{3} \\mathrm{i}$",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathi-2022-210",
@@ -1617,7 +1672,8 @@
         "所以 $\\complement_U(A \\cup B)=\\{-2,0\\}$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "complement"
     },
     {
       "id": "gkb-mathi-2022-211",
@@ -1642,7 +1698,8 @@
         "【详解】因为函数 $f(x)$ 定义域为 $(0,+\\infty)$, 所以依题可知, $f(1)=-2, f^{\\prime}(1)=0$, 而 $f^{\\prime}(x)=\\frac{a}{x}-\\frac{b}{x^{2}}$, 所以 $b=-2, a-b=0$, 即 $a=-2, b=-2$, 所以 $f^{\\prime}(x)=-\\frac{2}{x}+\\frac{2}{x^{2}}$, 因 此函数 $f(x)$ 在 $(0,1)$ 上递增, 在 $(1,+\\infty)$ 上递减, $x=1$ 时取最大值, 满足题意, 即有 $f^{\\prime}(2)=-1+\\frac{1}{2}=-\\frac{1}{2}$",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathi-2022-212",
@@ -1673,7 +1730,8 @@
         "所以椭圆 $C$ 的离心率 $e=\\frac{c}{a}=\\sqrt{1-\\frac{b^{2}}{a^{2}}}=\\frac{\\sqrt{3}}{2}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "focus26"
     },
     {
       "id": "gkb-mathi-2022-213",
@@ -1702,7 +1760,8 @@
         "所以 $b>a$, 所以 $c>b>a$,",
         "故选: A"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2020-159",
@@ -1728,7 +1787,8 @@
         "故选: B",
         "【点晴】本题主要考查集合的交集运算, 考查学生对交集定义的理解, 是一道容易题."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathii-2020-160",
@@ -1753,7 +1813,8 @@
         "【详解】 因为 $\\bar{z}=\\frac{1-i}{1+i}=\\frac{(1-i)^{2}}{(1+i)(1-i)}=\\frac{-2 i}{2}=-i$, 所以 $z=i$.",
         "故选: D 【点晴】本题主要考查复数的除法运算, 涉及到共轭复数的概念, 是一道基础题."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "logOps"
     },
     {
       "id": "gkb-mathii-2020-161",
@@ -1779,7 +1840,8 @@
         "所以所求数据方差为 $10^{2} \\times 0.01=1$",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "dataTable"
     },
     {
       "id": "gkb-mathii-2020-162",
@@ -1805,7 +1867,8 @@
         "所以, $0.23\\left(t^{*}-53\\right)=\\ln 19 \\approx 3$, 解得 $t^{*} \\approx \\frac{3}{0.23}+53 \\approx 66$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2020-163",
@@ -1833,7 +1896,8 @@
         "即 $\\sin \\left(\\theta+\\frac{\\pi}{6}\\right)=\\frac{\\sqrt{3}}{3}$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "addition"
     },
     {
       "id": "gkb-mathii-2020-164",
@@ -1857,7 +1921,8 @@
       "steps": [
         "【详解】因为直线 $x=2$ 与抛物线 $y^{2}=2 p x(p>0)$ 交于 $C, D$ 两点, 且 $O D \\perp O E$, 根据抛物线的对称性可以确定 $\\angle D O x=\\angle C O x=\\frac{\\pi}{4}$, 所以 $C(2,2)$, 代人抛物线方程 $4=4 p$, 求得 $p=1$, 所以其焦点坐标为 $\\left(\\frac{1}{2}, 0\\right)$, 故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2020-165",
@@ -1884,7 +1949,8 @@
         "即为 $|A P|=\\sqrt{2}$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2020-166",
@@ -1911,7 +1977,8 @@
         "故选: A",
         "【点晴】本题考查对数式大小的比较, 考查学生转化与回归的思想, 是一道中档题."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expBridge"
     },
     {
       "id": "gkb-mathii-2020-167",
@@ -1938,7 +2005,8 @@
         "$\\cos B=\\frac{a^{2}+c^{2}-b^{2}}{2 a c}=\\frac{1}{9} \\therefore \\sin B=\\sqrt{1-\\left(\\frac{1}{9}\\right)^{2}}=\\frac{4 \\sqrt{5}}{9} \\therefore \\tan B=4 \\sqrt{5}$",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2020-168",
@@ -1966,7 +2034,8 @@
         "$\\therefore f(x)$ 关于直线 $x=\\frac{\\pi}{2}$ 对称, 故 $\\mathrm{C}$ 错, $\\mathrm{D}$ 对",
         "故选: D"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2020-169",
@@ -1993,7 +2062,8 @@
         "又因为 $B=\\{-4,1,3,5\\}$, 所以 $A \\cap B=\\{1,3\\}$,",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "complement"
     },
     {
       "id": "gkb-mathii-2020-170",
@@ -2018,7 +2088,8 @@
         "【详解】因为 $z=1+2 i+i^{3}=1+2 i-i=1+i$, 所以 $|z|=\\sqrt{1^{2}+1^{2}}=\\sqrt{2}$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2020-171",
@@ -2045,7 +2116,8 @@
         "根据弦长公式最小值为 $2 \\sqrt{9-|C P|^{2}}=2 \\sqrt{9-8}=2$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2020-172",
@@ -2071,7 +2143,8 @@
         "所以有 $4^{-a}=\\frac{1}{9}$,",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2020-173",
@@ -2097,7 +2170,8 @@
         "$a_{2}+a_{3}+a_{4}=a_{1} q+a_{1} q^{2}+a_{1} q^{3}=a_{1} q\\left(1+q+q^{2}\\right)=q=2$ 因此, $a_{6}+a_{7}+a_{8}=a_{1} q^{5}+a_{1} q^{6}+a_{1} q^{7}=a_{1} q^{5}\\left(1+q+q^{2}\\right)=q^{5}=32$.",
         "故选：D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathii-2020-174",
@@ -2130,7 +2204,8 @@
         "故选：B",
         "【点晴】本题考查双曲线中焦点三角面积的计算问题, 涉及到双曲线的定义, 考查学生的数学运算能力, 是一道中档题."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "area"
     },
     {
       "id": "gkb-mathii-2020-175",
@@ -2156,7 +2231,8 @@
         "所以 $A \\cap B=\\{2,-2\\}$.",
         "故选：D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "subset"
     },
     {
       "id": "gkb-mathii-2020-176",
@@ -2181,7 +2257,8 @@
         "【详解】 $(1-i)^{4}\\left([=1-i)^{2}\\right]^{2}\\left(=1-2 i+i^{2}\\right)^{2}-(=2 i)^{2}-=4$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2020-177",
@@ -2208,7 +2285,8 @@
         "故选: B",
         "【点晴】本题主要考查函数模型的简单应用, 属于基础题."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "classicProb"
     },
     {
       "id": "gkb-mathii-2020-178",
@@ -2237,7 +2315,8 @@
         "D: 因为 $(2 \\vec{a}-\\vec{b}) \\cdot \\vec{b}=2 \\vec{a} \\cdot \\vec{b}-\\vec{b}^{2}=2 \\times \\frac{1}{2}-1=0$, 所以本选项符合题意.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "trigDef"
     },
     {
       "id": "gkb-mathii-2020-179",
@@ -2265,7 +2344,8 @@
         "因此 $\\frac{S_{n}}{a_{n}}=\\frac{2^{n}-1}{2^{n-1}}=2-2^{1-n}$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathii-2020-180",
@@ -2297,7 +2377,8 @@
         "所以，圆心到直线 $2 x-y-3=0$ 的距离为 $\\frac{2 \\sqrt{5}}{5}$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2020-181",
@@ -2334,7 +2415,8 @@
         "$\\therefore C$ 的焦距的最小值： 8",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2020-182",
@@ -2363,7 +2445,8 @@
         "所以函数 $f(x)=x^{3}-\\frac{1}{x^{3}}$ 在 $(0,+¥)$ 上单调递增，在 $(-\\neq, 0)$ 上单调递增.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathii-2020-183",
@@ -2392,7 +2475,8 @@
         "$\\therefore$ 球心 $O$ 到平面 $A B C$ 的距离 $d=\\sqrt{R^{2}-r^{2}}=\\sqrt{4-3}=1$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "area"
     },
     {
       "id": "gkb-mathii-2020-184",
@@ -2421,7 +2505,8 @@
         "$\\mathrm{Q}|x-y|$ 与 1 的大小不确定, 故CD无法确定.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expBridge"
     },
     {
       "id": "gkb-mathii-2021-185",
@@ -2446,7 +2531,8 @@
         "【详解】 $N=\\left(\\frac{7}{2},+\\infty\\right)$, 故 $M \\cap N=\\{5,7,9\\}$,",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathii-2021-186",
@@ -2472,7 +2558,8 @@
         "$z=\\frac{3+2 i}{-2 i}=\\frac{(3+2 i) \\cdot i}{-2 i \\cdot i}=\\frac{-2+3 i}{2}=-1+\\frac{3}{2} i$",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "powerZero"
     },
     {
       "id": "gkb-mathii-2021-187",
@@ -2499,7 +2586,8 @@
         "对于 $\\mathrm{C}, f(x)=x^{2}$ 在 $(-\\infty, 0)$ 为减函数, 不合题意, 舍.",
         "对于 $\\mathrm{D}, f(x)=\\sqrt[3]{x}$ 为 $R$ 上的增函数, 符合题意, 故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathii-2021-188",
@@ -2525,7 +2613,8 @@
         "结合对称性，不妨考虑点 $(3,0)$ 到直线 $3 x+4 y=0$ 的距离: $d=\\frac{9+0}{\\sqrt{9+16}}=\\frac{9}{5}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gkb-mathii-2021-189",
@@ -2551,7 +2640,8 @@
         "则 $V=10^{-0.1}=10^{-\\frac{1}{10}}=\\frac{1}{\\sqrt[10]{10}} \\approx \\frac{1}{1.259} \\approx 0.8$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "expBridge"
     },
     {
       "id": "gkb-mathii-2021-190",
@@ -2578,7 +2668,8 @@
         "故 $B C=3$.",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "powerZero"
     },
     {
       "id": "gkb-mathii-2021-191",
@@ -2607,7 +2698,8 @@
         "$\\therefore S_{6}=1+S_{4}=1+6=7$",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathii-2021-192",
@@ -2637,7 +2729,8 @@
         "故 2 个 0 不相邻的概率为 $\\frac{6}{10}=0.6$,",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "counting"
     },
     {
       "id": "gkb-mathii-2021-193",
@@ -2665,7 +2758,8 @@
         "$\\therefore \\cos a=\\sqrt{1-\\sin ^{2} a}=\\frac{\\sqrt{15}}{4}, \\therefore \\tan a=\\frac{\\sin a}{\\cos a}=\\frac{\\sqrt{15}}{15}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2021-194",
@@ -2692,7 +2786,8 @@
         "故 $f\\left(\\frac{5}{3}\\right)=\\frac{1}{3}$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathii-2021-195",
@@ -2717,7 +2812,8 @@
         "解析:",
         "根据正弦函数的值域 $\\sin x \\in[-1,1], \\sin x<1$, 故 $\\exists x \\in R, p$ 为真命题, 而函数 $y=e^{|x|}$ 为 偶函数, 且 $x \\geq 0$ 时, $y=e^{x} \\geq 1$, 故 $\\forall x \\in R, y=e^{|x|} \\geq 1$ 恒成立. 则 $q$ 也为真命题. 所以 $p \\wedge q$ 为真, 选 $A$."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "logicUse"
     },
     {
       "id": "gkb-mathii-2021-196",
@@ -2744,7 +2840,8 @@
         "$f(x)_{\\max }=\\sqrt{2}, \\quad T=\\frac{2 \\pi}{\\frac{1}{3}}=6 \\pi$.",
         "故选 C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2021-197",
@@ -2769,7 +2866,8 @@
         "解析:",
         "$\\cos ^{2} \\frac{\\pi}{12}-\\cos ^{2} \\frac{5 \\pi}{12}=\\cos ^{2} \\frac{\\pi}{12}-\\cos ^{2}\\left(\\frac{\\pi}{2}-\\frac{\\pi}{12}\\right)=\\cos ^{2} \\frac{\\pi}{12}-\\sin ^{2} \\frac{\\pi}{12}=\\cos \\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2} \\therefore$ 选 D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2021-198",
@@ -2794,7 +2892,8 @@
         "解析:",
         "在区间 $\\left(0, \\frac{1}{2}\\right)$ 随机取 1 个数, 可知总长度 $d=\\frac{1}{2}$, 取到的数小于 $\\frac{1}{3}$, 可知取到的长度范围 $d^{\\prime}=\\frac{1}{3}$, 根据几何概型公式 $p=\\frac{d^{\\prime}}{d}=\\frac{\\frac{1}{3}}{\\frac{1}{2}}=\\frac{2}{3}, \\therefore$ 选 B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "classicProb"
     },
     {
       "id": "gkb-mathii-2021-199",
@@ -2826,7 +2925,8 @@
         "对于 D, $y=\\ln x+\\frac{4}{\\ln x}$, 令 $t=\\ln x \\in R, \\quad y=t+\\frac{4}{t}$.",
         "根据对勾函数 $y \\in(-\\infty,-4] \\cup[4,+\\infty)$, 不符合."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "powerZero"
     },
     {
       "id": "gkb-mathii-2021-200",
@@ -2853,7 +2953,8 @@
         "$f(x)$ 向右平移一个单位, 向上平移一个单位得到 $g(x)=\\frac{2}{x}$ 为奇函数.",
         "所以选 B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "logOps"
     },
     {
       "id": "gkb-mathii-2021-201",
@@ -2886,7 +2987,8 @@
         "因此 $|P B|^{2}=x_{0}^{2}+\\left(y_{0}-1\\right)^{2}(2)$",
         "将(1)式代人(2)式化简得: $|P B|^{2}=-4\\left(y_{0}+\\frac{1}{4}\\right)^{2}+\\frac{25}{4} \\geq \\frac{25}{4}$, 当且仅当 $y_{0}=-\\frac{1}{4}$ 时 $|P B|$ 的最大值为 $\\frac{5}{2}$, 故选 $\\mathrm{A}$."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "point24"
     },
     {
       "id": "gkb-mathii-2021-202",
@@ -2917,7 +3019,8 @@
         "原函数在 $f^{\\prime}(x)=0$ 的较大零点时取得极大值.",
         "即 $a>\\frac{a+2 b}{3}, a>b, a^{2}<a b$, 故选 D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "powerZero"
     },
     {
       "id": "gkb-mathii-2022-203",
@@ -2942,7 +3045,8 @@
         "【详解】因为 $M=\\{2,4,6,8,10\\}, N=\\{x \\mid-1<x<6\\}$, 所以 $M \\cap N=\\{2,4\\}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathii-2022-204",
@@ -2966,7 +3070,8 @@
       "steps": [
         "【详解】因为 $a, b \\hat{\\mathbf{|}} \\mathbf{R},(a+b)+2 a \\mathrm{i}=2 \\mathrm{i}$, 所以 $a+b=0,2 a=2$, 解得: $a=1, b=-1$. 故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2022-205",
@@ -2991,7 +3096,8 @@
         "【详解】因为 $\\vec{a}-\\vec{b}=(2,1)-(-2,4)=(4,-3)$, 所以 $|\\vec{a}-\\vec{b}|=\\sqrt{4^{2}+(-3)^{2}}=5$.",
         "故选: D"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "vector"
     },
     {
       "id": "gkb-mathii-2022-206",
@@ -3021,7 +3127,8 @@
         "$\\mathrm{D}$ 选项结论正确.",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "dataTable"
     },
     {
       "id": "gkb-mathii-2022-207",
@@ -3049,7 +3156,8 @@
         "所以 $|A B|=\\sqrt{(3-1)^{2}+(0-2)^{2}}=2 \\sqrt{2}$.",
         "故选: B"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "parabola"
     },
     {
       "id": "gkb-mathii-2022-208",
@@ -3078,7 +3186,8 @@
         "所以 $a_{6}=a_{1} q^{5}=3$.",
         "故选：D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sequence"
     },
     {
       "id": "gkb-mathii-2022-209",
@@ -3103,7 +3212,8 @@
         "【详解】 $f^{\\prime}(x)=-\\sin x+\\sin x+(x+1) \\cos x=(x+1) \\cos x$, 所以 $f(x)$ 在区间 $\\left(0, \\frac{\\pi}{2}\\right)$ 和 $\\left(\\frac{3 \\pi}{2}, 2 \\pi\\right)$ 上 $f^{\\prime}(x)>0$, 即 $f(x)$ 单调递增; 在区间 $\\left(\\frac{\\pi}{2}, \\frac{3 \\pi}{2}\\right)$ 上 $f^{\\prime}(x)<0$, 即 $f(x)$ 单调递减, 又 $f(0)=f(2 \\pi)=2, f\\left(\\frac{\\pi}{2}\\right)=\\frac{\\pi}{2}+2, f\\left(\\frac{3 \\pi}{2}\\right)=-\\left(\\frac{3 \\pi}{2}+1\\right)+1=-\\frac{3 \\pi}{2}$ ， 所以 $f(x)$ 在区间 $[0,2 \\pi]$ 上的最小值为 $-\\frac{3 \\pi}{2}$, 最大值为 $\\frac{\\pi}{2}+2$.",
         "故选: D"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2022-210",
@@ -3132,7 +3242,8 @@
         "当且仅当 $r^{2}=2 h^{2}$ 即 $h=\\frac{\\sqrt{3}}{3}$ 时等号成立,",
         "故选: C"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "distance"
     },
     {
       "id": "gkb-mathii-2022-211",
@@ -3157,7 +3268,8 @@
         "【详解】因为 $A=\\{-2,-1,0,1,2\\}, B=\\left\\{x \\mid 0 \\leq x<\\frac{5}{2}\\right\\}$, 所以 $A \\cap B=\\{0,1,2\\}$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "sets"
     },
     {
       "id": "gkb-mathii-2022-212",
@@ -3183,7 +3295,8 @@
         "$|i z+3 \\bar{z}|=\\sqrt{4+4}=2 \\sqrt{2}$",
         "故选: D."
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "gkb-mathii-2022-213",
@@ -3209,7 +3322,8 @@
         "解得 $\\omega=\\frac{1}{3}+2 k, k \\in \\mathbf{Z}$, 又 $\\omega>0$, 故当 $k=0$ 时, $\\omega$ 的最小值为 $\\frac{1}{3}$.",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "wave"
     },
     {
       "id": "gkb-mathii-2022-214",
@@ -3237,7 +3351,8 @@
         "其中数字之积为 4 的倍数的有 $(1,4),(2,4),(2,6),(3,4),(4,5),(4,6) 6$ 种情况, 故概率为 $\\frac{6}{15}=\\frac{2}{5}$",
         "故选: C."
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "classicProb"
     },
     {
       "id": "gkb-mathii-2022-215",
@@ -3262,7 +3377,8 @@
         "【详解】因为函数 $f(x)$ 定义域为 $(0,+\\infty)$, 所以依题可知, $f(1)=-2, f^{\\prime}(1)=0$, 而 $f^{\\prime}(x)=\\frac{a}{x}-\\frac{b}{x^{2}}$, 所以 $b=-2, a-b=0$, 即 $a=-2, b=-2$, 所以 $f^{\\prime}(x)=-\\frac{2}{x}+\\frac{2}{x^{2}}$, 因 此函数 $f(x)$ 在 $(0,1)$ 上递增, 在 $(1,+\\infty)$ 上递减, $x=1$ 时取最大值, 满足题意, 即有 $f^{\\prime}(2)=-1+\\frac{1}{2}=-\\frac{1}{2}$",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "domain"
     },
     {
       "id": "gkb-mathii-2022-216",
@@ -3292,7 +3408,8 @@
         "故椭圆的方程为 $\\frac{x^{2}}{9}+\\frac{y^{2}}{8}=1$.",
         "故选: B."
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "focus26"
     },
     {
       "id": "gkb-mathii-2022-217",
@@ -3321,7 +3438,8 @@
         "所以 $b=8^{m}-9<8^{\\log _{8} 9}-9=0$. 综上, $a>0>b$.",
         "故选: A."
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "quad"
     },
     {
       "id": "supp-math-basics-01",
@@ -3346,7 +3464,8 @@
         "因为 $2 > \\sqrt{3}$，所以 $\\sqrt{7 - 4\\sqrt{3}} = 2 - \\sqrt{3}$，$\\sqrt{7 + 4\\sqrt{3}} = 2 + \\sqrt{3}$。",
         "两式相加得 $(2 - \\sqrt{3}) + (2 + \\sqrt{3}) = 4$。"
       ],
-      "conclusion": "选 D。双重根号化简优先配方成完全平方式，开方时注意判断底数正负。"
+      "conclusion": "选 D。双重根号化简优先配方成完全平方式，开方时注意判断底数正负。",
+      "lessonId": "complement"
     },
     {
       "id": "supp-math-basics-02",
@@ -3370,7 +3489,8 @@
         "利用立方和恒等变形：$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$。",
         "代入 $x + \\frac{1}{x} = 3$，得 $3^3 - 3\\times 3 = 27 - 9 = 18$。"
       ],
-      "conclusion": "选 C。熟记 $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$ 可避免解出无理根。"
+      "conclusion": "选 C。熟记 $a^3 + b^3 = (a+b)^3 - 3ab(a+b)$ 可避免解出无理根。",
+      "lessonId": "sets"
     },
     {
       "id": "supp-math-basics-03",
@@ -3394,7 +3514,8 @@
         "十字相乘因式分解：$(x - 2)(x - k) = 0$，故两实根为 $2$ 与 $k$（对任意实数 $k$ 判别式均非负）。",
         "由 $x_1^2 + x_2^2 = 2^2 + k^2 = 13$，解得 $k^2 = 9$，即 $k = \\pm 3$。"
       ],
-      "conclusion": "选 B。能直接因式分解的含参二次方程，优先分解出根再代入条件。"
+      "conclusion": "选 B。能直接因式分解的含参二次方程，优先分解出根再代入条件。",
+      "lessonId": "logicUse"
     },
     {
       "id": "supp-math-basics-04",
@@ -3418,7 +3539,8 @@
         "分式不等式 $\\frac{x - 3}{x + 1} \\le 0$ 等价于 $(x - 3)(x + 1) \\le 0$ 且分母 $x + 1 \\ne 0$。",
         "解得 $-1 < x \\le 3$，即区间 $(-1, 3]$。"
       ],
-      "conclusion": "选 A。分式不等式含等号时，分子可为零但分母严禁为零。"
+      "conclusion": "选 A。分式不等式含等号时，分子可为零但分母严禁为零。",
+      "lessonId": "sets"
     },
     {
       "id": "supp-math-deriv-01",
@@ -3443,7 +3565,8 @@
         "求导得 $y' = 3x^2 - 2$，切线斜率 $k = y'|_{x=1} = 3 - 2 = 1$。",
         "由点斜式得 $y - 0 = 1\\cdot(x - 1)$，即 $y = x - 1$。"
       ],
-      "conclusion": "选 B。“在某点处”直接求该点导数作斜率，再用点斜式写出切线方程。"
+      "conclusion": "选 B。“在某点处”直接求该点导数作斜率，再用点斜式写出切线方程。",
+      "lessonId": "tangent"
     },
     {
       "id": "supp-math-deriv-02",
@@ -3468,7 +3591,8 @@
         "因为 $\\mathrm{e}^x > 0$ 恒成立，令 $f'(x) < 0$ 得 $x < -1$。",
         "故函数单调递减区间为 $(-\\infty, -1)$。"
       ],
-      "conclusion": "选 D。含 $\\mathrm{e}^x$ 的乘积求导后先提取正因式 $\\mathrm{e}^x$，再判断剩余因式符号。"
+      "conclusion": "选 D。含 $\\mathrm{e}^x$ 的乘积求导后先提取正因式 $\\mathrm{e}^x$，再判断剩余因式符号。",
+      "lessonId": "derivMono"
     },
     {
       "id": "supp-math-deriv-03",
@@ -3493,7 +3617,8 @@
         "令 $f'(x) = 0$ 得 $x = \\mathrm{e}$；当 $0 < x < \\mathrm{e}$ 时 $f'(x) > 0$，当 $x > \\mathrm{e}$ 时 $f'(x) < 0$。",
         "故 $f(x)$ 在 $x = \\mathrm{e}$ 处取极大值 $f(\\mathrm{e}) = \\frac{1}{\\mathrm{e}}$。"
       ],
-      "conclusion": "选 C。$f(x) = \\frac{\\ln x}{x}$ 是高频指对同构模型，在 $x = \\mathrm{e}$ 处取得极大值 $\\frac{1}{\\mathrm{e}}$。"
+      "conclusion": "选 C。$f(x) = \\frac{\\ln x}{x}$ 是高频指对同构模型，在 $x = \\mathrm{e}$ 处取得极大值 $\\frac{1}{\\mathrm{e}}$。",
+      "lessonId": "derivExt"
     },
     {
       "id": "supp-math-deriv-04",
@@ -3518,7 +3643,8 @@
         "参变分离得 $a \\le 3x^2$ 对所有 $x \\ge 1$ 恒成立。",
         "当 $x \\ge 1$ 时 $(3x^2)_{\\min} = 3$，且 $a = 3$ 时 $f'(x) = 0$ 仅在孤立点 $x = 1$ 成立，故 $a \\le 3$。"
       ],
-      "conclusion": "选 A。区间单调递增对应 $f'(x) \\ge 0$ 恒成立且不在任何子区间恒为零，端点等号可以取到。"
+      "conclusion": "选 A。区间单调递增对应 $f'(x) \\ge 0$ 恒成立且不在任何子区间恒为零，端点等号可以取到。",
+      "lessonId": "derivParam"
     },
     {
       "id": "supp-math-deriv-05",
@@ -3543,7 +3669,8 @@
         "计算端点与极值点函数值：$f(-1) = -2$，$f(0) = 2$，$f(2) = -2$，$f(3) = 2$。",
         "故最大值为 $2$，最小值为 $-2$，二者之差为 $2 - (-2) = 4$。"
       ],
-      "conclusion": "选 D。闭区间最值只需把区间内所有驻点与两个端点的函数值一并比较。"
+      "conclusion": "选 D。闭区间最值只需把区间内所有驻点与两个端点的函数值一并比较。",
+      "lessonId": "derivExt"
     },
     {
       "id": "supp-math-deriv-06",
@@ -3568,7 +3695,8 @@
         "将原点 $(0, 0)$ 代入切线方程：$-\\mathrm{e}^{x_0} = -x_0\\mathrm{e}^{x_0}$。",
         "因为 $\\mathrm{e}^{x_0} > 0$，解得 $x_0 = 1$，故切点坐标为 $(1, \\mathrm{e})$。"
       ],
-      "conclusion": "选 C。“过某点作切线”必须先设切点坐标，再将已知点代入切线方程求解切点。"
+      "conclusion": "选 C。“过某点作切线”必须先设切点坐标，再将已知点代入切线方程求解切点。",
+      "lessonId": "tangent"
     },
     {
       "id": "supp-math-deriv-07",
@@ -3593,7 +3721,8 @@
         "令 $g(x) = \\frac{\\mathrm{e}^x}{x}$，求导得 $g'(x) = \\frac{(x - 1)\\mathrm{e}^x}{x^2}$。",
         "当 $0 < x < 1$ 时 $g'(x) < 0$，当 $x > 1$ 时 $g'(x) > 0$，故 $g(x)_{\\min} = g(1) = \\mathrm{e}$，即 $a_{\\max} = \\mathrm{e}$。"
       ],
-      "conclusion": "选 B。经典切线放缩 $\\mathrm{e}^x \\ge \\mathrm{e}x$（当且仅当 $x = 1$ 时取等号）可直接秒杀。"
+      "conclusion": "选 B。经典切线放缩 $\\mathrm{e}^x \\ge \\mathrm{e}x$（当且仅当 $x = 1$ 时取等号）可直接秒杀。",
+      "lessonId": "derivParam"
     },
     {
       "id": "supp-math-deriv-08",
@@ -3618,7 +3747,8 @@
         "计算 $g(2) = 2f(2) = 2$，原不等式等价于 $g(x) > g(2)$。",
         "由单调递增性得 $x > 2$，解集为 $(2, +\\infty)$。"
       ],
-      "conclusion": "选 A。看到 $xf'(x) + f(x)$ 立刻联想到 $[xf(x)]'$，将抽象导数条件转化为单调性。"
+      "conclusion": "选 A。看到 $xf'(x) + f(x)$ 立刻联想到 $[xf(x)]'$，将抽象导数条件转化为单调性。",
+      "lessonId": "derivMono"
     },
     {
       "id": "supp-math-topics-01",
@@ -3643,7 +3773,8 @@
         "代入原式得 $f(t) = (t - 1)^2 + 2(t - 1) = t^2 - 2t + 1 + 2t - 2 = t^2 - 1$。",
         "将变量 $t$ 换回 $x$，即 $f(x) = x^2 - 1$。"
       ],
-      "conclusion": "选 C。配凑法也可直接看出 $x^2 + 2x = (x + 1)^2 - 1$。"
+      "conclusion": "选 C。配凑法也可直接看出 $x^2 + 2x = (x + 1)^2 - 1$。",
+      "lessonId": "main"
     },
     {
       "id": "supp-math-topics-02",
@@ -3668,7 +3799,8 @@
         "原函数转化为 $y = t^2 - 2t + 3 = (t - 1)^2 + 2$。",
         "对称轴 $t = 1 \\in \\left[\\frac{1}{2}, 4\\right]$，故当 $t = 1$（即 $x = 0$）时取得最小值 $2$。"
       ],
-      "conclusion": "选 D。换元必先定新元范围，再按闭区间二次函数求最值。"
+      "conclusion": "选 D。换元必先定新元范围，再按闭区间二次函数求最值。",
+      "lessonId": "main"
     },
     {
       "id": "supp-math-topics-03",
@@ -3693,7 +3825,8 @@
         "代入得 $y = \\frac{1 - t^2}{2} + t = -\\frac{1}{2}t^2 + t + \\frac{1}{2} = -\\frac{1}{2}(t - 1)^2 + 1$。",
         "因为 $t = 1 \\ge 0$，故当 $t = 1$（即 $x = 0$）时取得最大值 $1$。"
       ],
-      "conclusion": "选 B。形如 $ax + b\\sqrt{cx + d}$ 的函数用根式整体换元可化为二次函数。"
+      "conclusion": "选 B。形如 $ax + b\\sqrt{cx + d}$ 的函数用根式整体换元可化为二次函数。",
+      "lessonId": "main"
     },
     {
       "id": "supp-math-topics-04",
@@ -3718,7 +3851,8 @@
         "记 $g(x) = \\frac{x^3 + \\sin x}{x^2 + 1}$，易知 $g(-x) = -g(x)$ 为奇函数，故 $f(x) + f(-x) = 4$。",
         "由 $f(a) = 5$ 得 $f(-a) = 4 - 5 = -1$。"
       ],
-      "conclusion": "选 A。遇到复杂分式对称求值，先分离常数转化为“奇函数 + 常数”结构。"
+      "conclusion": "选 A。遇到复杂分式对称求值，先分离常数转化为“奇函数 + 常数”结构。",
+      "lessonId": "transfer"
     },
     {
       "id": "supp-math-topics-05",
@@ -3743,7 +3877,8 @@
         "则 $x + \\sqrt{3}y = 2\\cos\\theta + 2\\sqrt{3}\\sin\\theta = 4\\sin\\left(\\theta + \\frac{\\pi}{6}\\right)$。",
         "当 $\\sin\\left(\\theta + \\frac{\\pi}{6}\\right) = 1$ 时，取得最大值 $4$。"
       ],
-      "conclusion": "选 D。也可用柯西不等式：$(x + \\sqrt{3}y)^2 \\le (1^2 + (\\sqrt{3})^2)(x^2 + y^2) = 16$，最大值为 $4$。"
+      "conclusion": "选 D。也可用柯西不等式：$(x + \\sqrt{3}y)^2 \\le (1^2 + (\\sqrt{3})^2)(x^2 + y^2) = 16$，最大值为 $4$。",
+      "lessonId": "main"
     },
     {
       "id": "supp-math-topics-06",
@@ -3768,7 +3903,8 @@
         "$1+1=2$，$1+2=3$，$1+4=5$，$1+8=9$；$2+2=4$，$2+4=6$，$2+8=10$；$4+4=8$，$4+8=12$；$8+8=16$。",
         "由于 $A$ 中元素为 $2$ 的幂次，由二进制唯一性可知全部 $10$ 个和互不相等，故 $|A + A| = 10$。"
       ],
-      "conclusion": "选 C。新定义题紧扣定义按序枚举，并善用二进制唯一性检验是否重复。"
+      "conclusion": "选 C。新定义题紧扣定义按序枚举，并善用二进制唯一性检验是否重复。",
+      "lessonId": "newDefProbe"
     },
     {
       "id": "gk-math-2024-nk1-q2",
@@ -3794,7 +3930,8 @@
         "移项整理得 $\\mathrm{i}z=1+\\mathrm{i}$。",
         "两边同除以 $\\mathrm{i}$（即同乘 $-\\mathrm{i}$）得 $z=\\frac{1+\\mathrm{i}}{\\mathrm{i}}=1-\\mathrm{i}$。"
       ],
-      "conclusion": "正确答案为 C（$1-\\mathrm{i}$）。"
+      "conclusion": "正确答案为 C（$1-\\mathrm{i}$）。",
+      "lessonId": "divideI"
     },
     {
       "id": "gk-math-2024-nk1-q3",
@@ -3820,7 +3957,8 @@
         "由 $\\boldsymbol{b}\\perp(\\boldsymbol{b}-4\\boldsymbol{a})$ 得数量积为零：$2\\times 2 + x(x-4)=0$。",
         "化简得 $x^2-4x+4=(x-2)^2=0$，解得 $x=2$。"
       ],
-      "conclusion": "正确答案为 D（$2$）。"
+      "conclusion": "正确答案为 D（$2$）。",
+      "lessonId": "vector"
     },
     {
       "id": "gk-math-2024-nk2-q1",
@@ -3845,7 +3983,8 @@
         "复数 $z=-1-\\mathrm{i}$ 的实部为 $-1$，虚部为 $-1$。",
         "由复数模的公式得 $|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$。"
       ],
-      "conclusion": "正确答案为 C（$\\sqrt{2}$）。"
+      "conclusion": "正确答案为 C（$\\sqrt{2}$）。",
+      "lessonId": "complex"
     },
     {
       "id": "gk-math-2024-nk2-q3",
@@ -3871,7 +4010,8 @@
         "将 $|\\boldsymbol{a}+2\\boldsymbol{b}|=2$ 两边平方得 $|\\boldsymbol{a}|^2+4\\boldsymbol{a}\\cdot\\boldsymbol{b}+4|\\boldsymbol{b}|^2=4$。",
         "代入 $|\\boldsymbol{a}|=1$ 及 $4\\boldsymbol{a}\\cdot\\boldsymbol{b}=2|\\boldsymbol{b}|^2$，得 $1+6|\\boldsymbol{b}|^2=4$，故 $|\\boldsymbol{b}|^2=\\frac{1}{2}$，即 $|\\boldsymbol{b}|=\\frac{\\sqrt{2}}{2}$。"
       ],
-      "conclusion": "正确答案为 B（$\\frac{\\sqrt{2}}{2}$）。"
+      "conclusion": "正确答案为 B（$\\frac{\\sqrt{2}}{2}$）。",
+      "lessonId": "vector"
     },
     {
       "id": "gk-math-2025-nk2-q2",
@@ -3896,7 +4036,8 @@
         "将 $z=1+\\mathrm{i}$ 代入分母得 $z-1=\\mathrm{i}$。",
         "因此 $\\frac{1}{z-1}=\\frac{1}{\\mathrm{i}}=\\frac{-\\mathrm{i}}{\\mathrm{i}(-\\mathrm{i})}=-\\mathrm{i}$。"
       ],
-      "conclusion": "正确答案为 A（$-\\mathrm{i}$）。"
+      "conclusion": "正确答案为 A（$-\\mathrm{i}$）。",
+      "lessonId": "divideI"
     },
     {
       "id": "gk-math-2024-nk1-q5",
@@ -3922,7 +4063,8 @@
         "由侧面积相等得 $2\\sqrt{3}=\\sqrt{r^2+3}$，平方得 $r^2+3=12$，解得 $r^2=9$（即 $r=3$）。",
         "圆锥体积 $V=\\frac{1}{3}\\pi r^2 h=\\frac{1}{3}\\pi\\times 9\\times\\sqrt{3}=3\\sqrt{3}\\pi$。"
       ],
-      "conclusion": "正确答案为 B（$3\\sqrt{3}\\pi$）。"
+      "conclusion": "正确答案为 B（$3\\sqrt{3}\\pi$）。",
+      "lessonId": "solidSection"
     },
     {
       "id": "gk-math-2024-nk2-q7",
@@ -3949,7 +4091,8 @@
         "侧棱 $A_1A$ 在底面 $ABC$ 上的射影长等于下、上底面外接圆半径之差：$d=\\frac{6}{\\sqrt{3}}-\\frac{2}{\\sqrt{3}}=\\frac{4}{\\sqrt{3}}$。",
         "故线面角 $\\theta$ 满足 $\\tan\\theta=\\frac{h}{d}=1$。"
       ],
-      "conclusion": "正确答案为 B（$1$）。"
+      "conclusion": "正确答案为 B（$1$）。",
+      "lessonId": "angle"
     },
     {
       "id": "mock-math-2025-8prov-q6",
@@ -3975,7 +4118,8 @@
         "由勾股定理得圆锥的高 $h=\\sqrt{l^2-r^2}=\\sqrt{2^2-1^2}=\\sqrt{3}$。",
         "圆锥体积 $V=\\frac{1}{3}\\pi r^2 h=\\frac{1}{3}\\pi\\times 1^2\\times\\sqrt{3}=\\frac{\\sqrt{3}}{3}\\pi$。"
       ],
-      "conclusion": "正确答案为 A（$\\frac{\\sqrt{3}}{3}\\pi$）。"
+      "conclusion": "正确答案为 A（$\\frac{\\sqrt{3}}{3}\\pi$）。",
+      "lessonId": "solidUnfold"
     },
     {
       "id": "mock-math-2025-gdcat-q7",
@@ -4002,7 +4146,8 @@
         "过直线 $MN$ 的平面到球心 $O$ 的距离 $d\\le OT$，当且仅当该平面与 $OT$ 垂直时 $d$ 取最大值 $\\frac{\\sqrt{2}}{2}$，此时截面圆半径最小为 $r=\\sqrt{R^2-d_{\\max}^2}=\\sqrt{1-\\frac{1}{2}}=\\frac{\\sqrt{2}}{2}$。",
         "因此最小截面圆面积为 $S=\\pi r^2=\\frac{\\pi}{2}$。"
       ],
-      "conclusion": "正确答案为 A（$\\frac{\\pi}{2}$）。"
+      "conclusion": "正确答案为 A（$\\frac{\\pi}{2}$）。",
+      "lessonId": "circumSphere"
     },
     {
       "id": "gk-math-p10-1",
@@ -4031,7 +4176,8 @@
         "因为 $B = (1, 3) \\subsetneq [1, 3] = A$，所以“$x \\in B$”能推出“$x \\in A$”，但反之不成立，故 C 正确。",
         "全称量词命题的否定需改变量词并否定结论，“$< 0$”的否定应为“$\\ge 0$”而非“$> 0$”，故 D 错误。"
       ],
-      "conclusion": "正确选项为 A、C。"
+      "conclusion": "正确选项为 A、C。",
+      "lessonId": "logicUse"
     },
     {
       "id": "gk-math-p10-2",
@@ -4061,7 +4207,8 @@
         "C 正确：$|z| = \\sqrt{(-1)^2 + (-3)^2} = \\sqrt{10}$。",
         "D 错误：方程 $x^2 - 2x + 10 = 0$ 的根为 $x = 1 \\pm 3\\mathrm{i}$，而 $z = -1 - 3\\mathrm{i}$ 是 $x^2 + 2x + 10 = 0$ 的根。"
       ],
-      "conclusion": "正确选项为 A、B、C。"
+      "conclusion": "正确选项为 A、B、C。",
+      "lessonId": "divideI"
     },
     {
       "id": "gk-math-p10-3",
@@ -4090,7 +4237,8 @@
         "利用对称性与周期性求解析式：当 $x \\in [1, 2]$ 时，$2 - x \\in [0, 1]$，故 $f(x) = f(2 - x) = 2^{2-x} - 1$，单调递减；当 $x \\in [2, 3]$ 时，$x - 2 \\in [0, 1]$，故 $f(x) = -f(x - 2) = 1 - 2^{x-2}$，也单调递减。因 $f(2) = 0$，两段连续衔接，所以 $f(x)$ 在 $[1, 3]$ 上单调递减，A 错误。",
         "利用周期性 $T = 4$ 与对称轴 $x = 1$：$f\\left(\\dfrac{11}{2}\\right) = f\\left(\\dfrac{11}{2} - 4\\right) = f\\left(\\dfrac{3}{2}\\right) = f\\left(2 - \\dfrac{3}{2}\\right) = f\\left(\\dfrac{1}{2}\\right) = 2^{1/2} - 1 = \\sqrt{2} - 1$，D 正确。"
       ],
-      "conclusion": "正确选项为 B、C、D。"
+      "conclusion": "正确选项为 B、C、D。",
+      "lessonId": "funcSymmetry"
     },
     {
       "id": "gk-math-p10-4",
@@ -4118,7 +4266,8 @@
         "C 错误：将 $y = 2\\sin 2x$ 向左平移 $\\dfrac{\\pi}{6}$ 个单位得到 $y = 2\\sin\\left[2\\left(x + \\dfrac{\\pi}{6}\\right)\\right] = 2\\sin\\left(2x + \\dfrac{\\pi}{3}\\right) \\ne f(x)$，正确平移量应为向左平移 $\\dfrac{\\pi}{12}$ 个单位。",
         "D 正确：当 $x = \\dfrac{5\\pi}{12}$ 时，$2x + \\dfrac{\\pi}{6} = \\pi$，$f\\left(\\dfrac{5\\pi}{12}\\right) = 0$，故点 $\\left(\\dfrac{5\\pi}{12}, 0\\right)$ 是对称中心。"
       ],
-      "conclusion": "正确选项为 B、D。"
+      "conclusion": "正确选项为 B、D。",
+      "lessonId": "wave"
     },
     {
       "id": "gk-math-p10-5",
@@ -4148,7 +4297,8 @@
         "C 错误：由 $S_n = n(12 - n) > 0$（$n \\in \\mathbb{N}^*$）得 $1 \\le n \\le 11$；当 $n = 12$ 时 $S_{12} = 0$，故最大值为 $11$。",
         "D 正确：$\\dfrac{S_n}{n} = 12 - n$，满足 $\\dfrac{S_{n+1}}{n+1} - \\dfrac{S_n}{n} = -1$，故是公差为 $-1$ 的等差数列。"
       ],
-      "conclusion": "正确选项为 A、B、D。"
+      "conclusion": "正确选项为 A、B、D。",
+      "lessonId": "sequence"
     },
     {
       "id": "gk-math-p10-6",
@@ -4178,7 +4328,8 @@
         "C 正确：点 $P$ 在右支上，故 $|PF_1| - |PF_2| = 2a = 4$。又 $|PF_2| \\ge c - a = 1$（当 $P$ 为右顶点 $(2, 0)$ 时取等号），所以 $|PF_1| = |PF_2| + 4 \\ge 5$。",
         "D 正确：当 $\\angle F_1PF_2 = 90^\\circ$ 时，$|PF_1|^2 + |PF_2|^2 = |F_1F_2|^2 = (2c)^2 = 36$。由 $(|PF_1| - |PF_2|)^2 = 16$ 相减得 $2|PF_1||PF_2| = 20$，故 $S_{\\triangle PF_1F_2} = \\dfrac{1}{2}|PF_1||PF_2| = 5$。"
       ],
-      "conclusion": "正确选项为 A、C、D。"
+      "conclusion": "正确选项为 A、C、D。",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gk-math-p10-7",
@@ -4208,7 +4359,8 @@
         "C 错误：$\\overrightarrow{A_1C} = (2, 2, -2)$，$\\overrightarrow{EF} = (0, 2, 0)$，设所成角为 $\\theta$，则 $\\cos\\theta = \\dfrac{|\\overrightarrow{A_1C}\\cdot\\overrightarrow{EF}|}{|\\overrightarrow{A_1C}||\\overrightarrow{EF}|} = \\dfrac{4}{2\\sqrt{3}\\times 2} = \\dfrac{\\sqrt{3}}{3} \\ne \\dfrac{\\sqrt{2}}{2}$，故 $\\theta \\ne 45^\\circ$。",
         "D 正确：$\\overrightarrow{A_1D_1} = (0, 2, 0)$，$\\overrightarrow{A_1E} = (2, 0, -1)$，可求平面 $A_1D_1FE$ 的一个法向量为 $\\boldsymbol{n} = (1, 0, 2)$。平面 $ABCD$ 的法向量为 $\\boldsymbol{m} = (0, 0, 1)$，故锐二面角的余弦值为 $\\dfrac{|\\boldsymbol{n}\\cdot\\boldsymbol{m}|}{|\\boldsymbol{n}||\\boldsymbol{m}|} = \\dfrac{2}{\\sqrt{5}} = \\dfrac{2\\sqrt{5}}{5}$。"
       ],
-      "conclusion": "正确选项为 A、B、D。"
+      "conclusion": "正确选项为 A、B、D。",
+      "lessonId": "angle"
     },
     {
       "id": "gk-math-p10-8",
@@ -4238,7 +4390,8 @@
         "D 正确：$E(2Y - 1) = 2E(Y) - 1 = 2 \\times 2.4 - 1 = 3.8$。",
         "B 错误：$D(2Y - 1) = 2^2 D(Y) = 4 \\times 0.96 = 3.84$，而非 $2 \\times 0.96 = 1.92$。"
       ],
-      "conclusion": "正确选项为 C、D。"
+      "conclusion": "正确选项为 C、D。",
+      "lessonId": "normalDist"
     },
     {
       "id": "gk-math-p10-9",
@@ -4266,7 +4419,8 @@
         "证明 C：对任意 $t > 0$，考察 $h(t) = f(\\ln a + t) - f(\\ln a - t) = a(\\mathrm{e}^t - \\mathrm{e}^{-t}) - 2at$。求导得 $h'(t) = a(\\mathrm{e}^t + \\mathrm{e}^{-t} - 2) = a(\\mathrm{e}^{t/2} - \\mathrm{e}^{-t/2})^2 > 0$，故 $h(t) > h(0) = 0$。取 $t = \\ln a - x_1 > 0$，得 $f(2\\ln a - x_1) > f(x_1) = 0 = f(x_2)$。由于 $2\\ln a - x_1 > \\ln a$，$x_2 > \\ln a$，且 $f(x)$ 在 $(\\ln a, +\\infty)$ 上单调递增，故 $2\\ln a - x_1 > x_2$，即 $x_1 + x_2 < 2\\ln a$，C 正确。",
         "判断 D：当 $a > 1$ 时，$f(-1) = \\mathrm{e}^{-1} > 0$，$f(0) = 1 - a < 0$，而 $f(x)$ 在 $(-\\infty, \\ln a)$ 上单调递减且 $-1 < 0 < \\ln a$，故由零点存在定理得 $-1 < x_1 < 0$，D 错误。"
       ],
-      "conclusion": "正确选项为 B、C。"
+      "conclusion": "正确选项为 B、C。",
+      "lessonId": "derivMono"
     },
     {
       "id": "gk-math-p10-10",
@@ -4297,7 +4451,8 @@
         "B 正确：因 $f'(x) \\ge 1 > 0$，所以 $g(x)$ 在 $\\mathbb{R}$ 上严格递增。由 $f(x_1) + f(x_2) > 2$ 得 $g(x_1) > -g(x_2) = g(-x_2)$，从而 $x_1 > -x_2$，即 $x_1 + x_2 > 0$。",
         "D 错误：由 B 知 $f(x^2) + f(2x - 3) > 2 \\iff x^2 + 2x - 3 > 0 \\iff (x + 3)(x - 1) > 0$，解集应为 $(-\\infty, -3) \\cup (1, +\\infty)$。"
       ],
-      "conclusion": "正确选项为 A、B、C。"
+      "conclusion": "正确选项为 A、B、C。",
+      "lessonId": "domain"
     },
     {
       "id": "gk-math-p10-11",
@@ -4326,7 +4481,8 @@
         "D 正确：利用裂项 $\\dfrac{2^k}{a_k a_{k+1}} = \\dfrac{(2^{k+1} - 1) - (2^k - 1)}{(2^k - 1)(2^{k+1} - 1)} = \\dfrac{1}{a_k} - \\dfrac{1}{a_{k+1}}$，累加得 $T_n = \\dfrac{1}{a_1} - \\dfrac{1}{a_{n+1}} = 1 - \\dfrac{1}{2^{n+1} - 1} < 1$。",
         "B 错误：当 $k \\ge 2$ 时，$a_k = 2^k - 1 = 2^k(1 - 2^{-k}) \\ge \\dfrac{3}{4} \\cdot 2^k$，故 $\\dfrac{1}{a_k} \\le \\dfrac{4}{3} \\cdot \\dfrac{1}{2^k}$。于是 $M_1 = 1 < \\dfrac{5}{3}$；当 $n \\ge 2$ 时，$M_n \\le 1 + \\dfrac{4}{3}\\sum_{k=2}^{n} \\dfrac{1}{2^k} = 1 + \\dfrac{4}{3} \\cdot \\dfrac{\\frac{1}{4}(1 - 2^{1-n})}{1 - \\frac{1}{2}} = \\dfrac{5}{3} - \\dfrac{2}{3} \\cdot 2^{1-n} < \\dfrac{5}{3}$，故不存在这样的 $n$。"
       ],
-      "conclusion": "正确选项为 A、C、D。"
+      "conclusion": "正确选项为 A、C、D。",
+      "lessonId": "mathInduction"
     },
     {
       "id": "gk-math-p10-12",
@@ -4355,7 +4511,8 @@
         "C 错误：以 $AB$ 为直径的圆的圆心横坐标为 $\\dfrac{x_1 + x_2}{2}$，半径为 $R = \\dfrac{|AB|}{2} = \\dfrac{x_1 + x_2 + 2}{2} = \\dfrac{x_1 + x_2}{2} + 1$，正好等于圆心到准线 $x = -1$ 的距离，故该圆与准线相切，而与 $y$ 轴相交。",
         "D 错误：$\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = x_1 x_2 + y_1 y_2 = 1 + (-4) = -3 < 0$，故 $\\angle AOB$ 恒为钝角，不可能为 $90^\\circ$。"
       ],
-      "conclusion": "正确选项为 A、B。"
+      "conclusion": "正确选项为 A、B。",
+      "lessonId": "lineCircle"
     },
     {
       "id": "gk-math-p10-13",
@@ -4384,7 +4541,8 @@
         "因此 $g'(x) > 0$ 在 $(0, 0.1]$ 上恒成立，所以 $g(0.1) > g(0) = 0$，即 $0.1\\mathrm{e}^{0.1} + \\ln 0.9 > 0$，故 $c = -\\ln 0.9 < 0.1\\mathrm{e}^{0.1} = a$。",
         "综上可得 $c < a < b$。"
       ],
-      "conclusion": "正确选项为 C。"
+      "conclusion": "正确选项为 C。",
+      "lessonId": "derivParam"
     },
     {
       "id": "gk-math-p10-14",
@@ -4413,7 +4571,8 @@
         "若包含于 $\\left[\\dfrac{5\\pi}{2}, \\dfrac{7\\pi}{2}\\right]$，则 $\\dfrac{3\\omega}{4} + \\dfrac{1}{3} \\ge \\dfrac{5}{2}$ 且 $\\omega + \\dfrac{1}{3} \\le \\dfrac{7}{2}$，解得 $\\dfrac{26}{9} \\le \\omega \\le \\dfrac{19}{6}$（均在 $\\left[\\dfrac{8}{3}, \\dfrac{11}{3}\\right)$ 内）。注意由于 $\\left(\\dfrac{3\\pi}{4}, \\pi\\right)$ 是开区间，边界处恰在极值点时函数在开区间内仍严格单调，故两端均为闭区间。",
         "若包含于 $\\left[\\dfrac{7\\pi}{2}, \\dfrac{9\\pi}{2}\\right]$，则需 $\\dfrac{3\\omega}{4} + \\dfrac{1}{3} \\ge \\dfrac{7}{2}$，得 $\\omega \\ge \\dfrac{38}{9} > \\dfrac{11}{3}$，与前一步矛盾，舍去。综上 $\\omega \\in \\left[\\dfrac{26}{9}, \\dfrac{19}{6}\\right]$。"
       ],
-      "conclusion": "正确选项为 B。"
+      "conclusion": "正确选项为 B。",
+      "lessonId": "wave"
     },
     {
       "id": "gk-math-p10-15",
@@ -4442,7 +4601,8 @@
         "计算圆心 $N$ 到定点 $D$ 的距离：$|ND| = \\sqrt{\\left(2 - \\dfrac{3}{2}\\right)^2 + \\left(\\dfrac{2\\sqrt{3}}{3} - \\dfrac{\\sqrt{3}}{2}\\right)^2} = \\sqrt{\\dfrac{1}{4} + \\dfrac{1}{12}} = \\dfrac{\\sqrt{3}}{3}$。",
         "因为点 $P$ 在以 $N$ 为圆心、$R = 1$ 为半径的圆上运动，所以 $|\\overrightarrow{PD}|_{\\max} = |ND| + R = 1 + \\dfrac{\\sqrt{3}}{3}$。"
       ],
-      "conclusion": "正确选项为 D。"
+      "conclusion": "正确选项为 D。",
+      "lessonId": "complex"
     },
     {
       "id": "gk-math-p10-16",
@@ -4471,7 +4631,8 @@
         "由 $|OA|^2 = |OP|^2$ 得 $2^2 + z^2 = \\left(1 + \\dfrac{3}{2}\\right)^2 + \\left(z - \\dfrac{3\\sqrt{3}}{2}\\right)^2$，展开得 $4 + z^2 = \\dfrac{25}{4} + z^2 - 3\\sqrt{3}z + \\dfrac{27}{4}$，即 $3\\sqrt{3}z = 9$，解得 $z = \\sqrt{3}$。",
         "从而外接球半径满足 $R^2 = |OA|^2 = 4 + (\\sqrt{3})^2 = 7$，故表面积 $S = 4\\pi R^2 = 28\\pi$。"
       ],
-      "conclusion": "正确选项为 A。"
+      "conclusion": "正确选项为 A。",
+      "lessonId": "circumSphere"
     }
   ]
 }

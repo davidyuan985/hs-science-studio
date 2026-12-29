@@ -34,6 +34,12 @@ const FALLBACK_MODELS = (process.env.DEEPSEEK_FALLBACK_MODELS || process.env.OPE
   .map(s => s.trim())
   .filter(Boolean)
 const MODEL_CHAIN = [MODEL, ...new Set(FALLBACK_MODELS.filter(m => m !== MODEL))]
+const BACKUP_BASE_URL = (process.env.BACKUP_BASE_URL || process.env.DASHSCOPE_BASE_URL || '').replace(/\/+$/, '')
+const BACKUP_API_KEY = process.env.BACKUP_API_KEY || process.env.DASHSCOPE_API_KEY || ''
+const BACKUP_MODELS = (process.env.BACKUP_MODELS || 'qwen-flash,qwen-plus')
+  .split(',')
+  .map(s => s.trim())
+  .filter(Boolean)
 const MAX_BODY_BYTES = 64 * 1024
 const MAX_SYNC_BACKUP_BYTES = 512 * 1024
 const MAX_SYNC_BODY_BYTES = 640 * 1024
@@ -74,8 +80,12 @@ function checkSyncRate(req) {
   return true
 }
 
+function hasBackup() {
+  return Boolean(BACKUP_API_KEY && BACKUP_BASE_URL && BACKUP_MODELS.length > 0)
+}
+
 function isConfigured() {
-  return Boolean(API_KEY)
+  return Boolean(API_KEY || hasBackup())
 }
 
 function loadKnowledgeCards() {
@@ -271,15 +281,15 @@ function buildSystemPrompt(context) {
 
 let activeRequests = 0
 
-async function callUpstreamOnce(modelName, messages, jsonOutput = false) {
+async function callUpstreamOnce(baseUrl, apiKey, modelName, messages, jsonOutput = false, timeoutMs = 25000) {
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), 45000)
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
   try {
-    const res = await fetch(`${BASE_URL}/v1/chat/completions`, {
+    const res = await fetch(`${baseUrl}/v1/chat/completions`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        Authorization: `Bearer ${API_KEY}`,
+        Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
         model: modelName,
@@ -306,15 +316,40 @@ async function callUpstreamOnce(modelName, messages, jsonOutput = false) {
 
 async function callUpstream(messages, jsonOutput = false) {
   let lastErr = null
-  for (let i = 0; i < MODEL_CHAIN.length; i++) {
-    const modelName = MODEL_CHAIN[i]
-    try {
-      return await callUpstreamOnce(modelName, messages, jsonOutput)
-    } catch (err) {
-      lastErr = err
-      const msg = err instanceof Error ? err.message : String(err)
-      if (i < MODEL_CHAIN.length - 1) {
-        console.warn(`[ai-server] model ${modelName} failed (${msg.slice(0, 120)}), falling back to ${MODEL_CHAIN[i + 1]}`)
+  if (API_KEY) {
+    for (let i = 0; i < MODEL_CHAIN.length; i++) {
+      const modelName = MODEL_CHAIN[i]
+      try {
+        const out = await callUpstreamOnce(BASE_URL, API_KEY, modelName, messages, jsonOutput, 20000)
+        return { ...out, provider: 'primary' }
+      } catch (err) {
+        lastErr = err
+        const msg = err instanceof Error ? err.message : String(err)
+        const connRefused = /ECONNREFUSED|fetch failed/i.test(msg)
+        if (connRefused) {
+          console.warn(`[ai-server] primary endpoint unreachable (${msg.slice(0, 120)}), skipping remaining primary models`)
+          break
+        }
+        if (i < MODEL_CHAIN.length - 1) {
+          console.warn(`[ai-server] model ${modelName} failed (${msg.slice(0, 120)}), falling back to ${MODEL_CHAIN[i + 1]}`)
+        }
+      }
+    }
+  }
+  if (hasBackup()) {
+    // Support both .../compatible-mode/v1 and .../v1 base URLs without doubling /v1
+    const normalizedBase = /\/v1$/.test(BACKUP_BASE_URL)
+      ? BACKUP_BASE_URL.replace(/\/v1$/, '')
+      : BACKUP_BASE_URL
+    for (let i = 0; i < BACKUP_MODELS.length; i++) {
+      const modelName = BACKUP_MODELS[i]
+      try {
+        const out = await callUpstreamOnce(normalizedBase, BACKUP_API_KEY, modelName, messages, jsonOutput, 35000)
+        return { ...out, provider: 'backup' }
+      } catch (err) {
+        lastErr = err
+        const msg = err instanceof Error ? err.message : String(err)
+        console.warn(`[ai-server] backup model ${modelName} failed (${msg.slice(0, 120)})`)
       }
     }
   }
@@ -377,8 +412,10 @@ const server = http.createServer(async (req, res) => {
     const subjects = [...new Set(knowledgeCards.map(c => c.subject || 'math'))]
     sendJson(res, 200, {
       configured: isConfigured(),
-      model: isConfigured() ? MODEL : null,
-      fallbackCount: isConfigured() ? Math.max(0, MODEL_CHAIN.length - 1) : 0,
+      model: API_KEY ? MODEL : hasBackup() ? BACKUP_MODELS[0] : null,
+      fallbackCount: (API_KEY ? Math.max(0, MODEL_CHAIN.length - 1) : 0) + (hasBackup() ? BACKUP_MODELS.length : 0),
+      backupConfigured: hasBackup(),
+      backupModelCount: hasBackup() ? BACKUP_MODELS.length : 0,
       knowledgeCards: knowledgeCards.length,
       subjects: subjects.length ? subjects : ['math'],
     })

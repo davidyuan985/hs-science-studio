@@ -21,6 +21,7 @@ import {
   resetExamItem,
   type ExamProgressMap,
 } from '../adaptive/examProgress'
+import { FreeResponseView } from './FreeResponseView'
 import './question-bank.css'
 
 export type QuestionBankViewProps = {
@@ -78,6 +79,7 @@ export function QuestionBankView({
   onJumpLesson,
   onBack,
 }: QuestionBankViewProps) {
+  const [bankMode, setBankMode] = useState<'objective' | 'subjective'>('objective')
   const [questions, setQuestions] = useState<BankQuestion[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
@@ -307,7 +309,32 @@ export function QuestionBankView({
         ))}
       </nav>
 
-      {error ? (
+      <div className="qb-subjects" role="tablist" aria-label="题库类型" style={{ marginTop: 0 }}>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={bankMode === 'objective'}
+          aria-pressed={bankMode === 'objective'}
+          className="qb-subject-tab"
+          onClick={() => setBankMode('objective')}
+        >
+          客观题库（单选 / 多选）
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={bankMode === 'subjective'}
+          aria-pressed={bankMode === 'subjective'}
+          className="qb-subject-tab"
+          onClick={() => setBankMode('subjective')}
+        >
+          主观解答大题（含定理边栏注释）
+        </button>
+      </div>
+
+      {bankMode === 'subjective' ? (
+        <FreeResponseView subject={subject} onJumpLesson={onJumpLesson} />
+      ) : error ? (
         <div className="qb-state qb-state-error" role="alert">
           <p>{error}</p>
           <button type="button" className="qb-btn-primary" onClick={() => setReloadTick(t => t + 1)}>

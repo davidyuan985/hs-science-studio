@@ -128,10 +128,10 @@ const MODULE_META: Array<{ id: string; title: string; subtitle: string; descript
   },
 ]
 
-const labIds = new Set<string>([
-  ...Object.keys(mods),
-  ...knowledgeCards.filter(card => !!card.labMode).map(card => card.lessonId),
-])
+const staticLabIds = new Set<string>(Object.keys(mods))
+function hasLabForLesson(id: string): boolean {
+  return staticLabIds.has(id) || !!getKnowledgeByLesson(id)?.labMode
+}
 
 function levelFromStage(stage: number): KnowledgeLevel {
   if (stage <= 1) return 'L1'
@@ -182,7 +182,7 @@ export function buildModules(): KnowledgeModule[] {
       stage,
       level: primaryLevel,
       levels: lvlList,
-      lab: labIds.has(id),
+      lab: hasLabForLesson(id),
       article: (card?.sections?.length ?? 0) > 0,
       examTotal: exam.total,
       examMastered: exam.mastered,

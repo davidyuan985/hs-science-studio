@@ -5,7 +5,7 @@ import {foundations} from '../foundations'
 import {units} from '../units'
 import {courses} from '../content'
 import {parts} from '../courseParts'
-import {knowledgeCards,getKnowledgeByLesson} from '../platform/knowledge'
+import {knowledgeCards,getKnowledgeByLesson,isSubjectKnowledgeLoaded,loadSubjectKnowledge,subscribeKnowledge} from '../platform/knowledge'
 import {SUBJECTS} from '../platform/subjects'
 import {BRAND} from '../platform/brand'
 import {badge,title as lessonTitle} from '../Foundation'
@@ -19,17 +19,8 @@ import './outline.css'
 export const bandLabel=(stage:number)=>stage<=1?'L1':stage<=3?'L2':'L3'
 
 /** 有可视化实验室的课时：互动模型（mods）或圆锥曲线三联动实验（labMode）。 */
-const labIds=new Set<string>([
- ...Object.keys(mods),
- ...knowledgeCards.filter(card=>!!card.labMode).map(card=>card.lessonId),
-])
-
-/** 有结构化教材正文的课时 ID */
-const articleIds=new Set<string>(knowledgeCards.filter(card=>(card.sections?.length??0)>0).map(card=>card.lessonId))
-
-/** 每个课时的深度层级（L1 / L2 / L3）与真题数 */
-const levelsByLesson=new Map<string,KnowledgeLevel[]>(knowledgeCards.map(card=>[card.lessonId,card.levels??['L1','L2']]))
-const examCountByLesson=new Map<string,number>(knowledgeCards.map(card=>[card.lessonId,card.examItems?.length??0]))
+const staticLabIds=new Set<string>(Object.keys(mods))
+const hasLab=(id:string)=>staticLabIds.has(id)||!!getKnowledgeByLesson(id)?.labMode
 
 /** 已经登记进 groups 的课时 ID */
 const grouped=new Set<string>(groups.flatMap(secList=>secList.flatMap(([,ids])=>ids)))
@@ -59,7 +50,7 @@ function nameOf(id:string){
  * 按学科汇总课时目录：数学保持原分组顺序，跳过非数学卡片；物理按 PHYSICS_MODULES 组织。
  */
 export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
- if(cacheBySubject[subject])return cacheBySubject[subject]!
+ if(cacheBySubject[subject]&&isSubjectKnowledgeLoaded(subject))return cacheBySubject[subject]!
  if(subject!=='math'){
   const metaList=subject==='physics'?PHYSICS_MODULES:subject==='chemistry'?CHEMISTRY_MODULES:subject==='biology'?BIOLOGY_MODULES:[]
   const result=metaList.map(meta=>({
@@ -77,7 +68,7 @@ export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
      examCount:card.examItems?.length??0,
     })),
   })).filter(g=>g.entries.length>0)
-  cacheBySubject[subject]=result
+  if(isSubjectKnowledgeLoaded(subject))cacheBySubject[subject]=result
   return result
  }
  const entries=new Map<string,OutlineEntry>()
@@ -85,12 +76,13 @@ export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
   if(entries.has(id))return
   const name=nameOf(id)
   const level=mods[id]?stage:foundations[id]?.stage??units[id]?.stage??stage
+  const card=getKnowledgeByLesson(id)
   entries.set(id,{
    id,name,module,stage:level,
-   lab:labIds.has(id),
-   article:articleIds.has(id),
-   levels:levelsByLesson.get(id)??[],
-   examCount:examCountByLesson.get(id)??0,
+   lab:hasLab(id),
+   article:(card?.sections?.length??0)>0,
+   levels:card?(card.levels??['L1','L2']):[],
+   examCount:card?.examItems?.length??0,
   })
  }
  // 目录里已有的模块顺序与档位
@@ -110,7 +102,7 @@ export function buildOutline(subject:SubjectId='math'):OutlineGroup[]{
   else{merged.set(entry.module,[entry]);order.push(entry.module)}
  }
  const result=order.map(module=>({module,entries:merged.get(module)!}))
- cacheBySubject[subject]=result
+ if(isSubjectKnowledgeLoaded('math'))cacheBySubject[subject]=result
  return result
 }
 
@@ -131,8 +123,16 @@ export function OutlineDrawer({open,subject,onSubjectChange,onClose,onJump}:Prop
  const [chip,setChip]=useState<'all'|'lab'|'l3'|'exam'>('all')
  const closeRef=useRef<HTMLButtonElement>(null)
  const lastFocus=useRef<Element|null>(null)
- const outline=useMemo(()=>buildOutline(subject),[subject])
+ const [kRev,setKRev]=useState(0)
+ const outline=useMemo(()=>buildOutline(subject),[subject,kRev])
  const examMap=useMemo(()=>open?readExamProgress():{},[open])
+
+ useEffect(()=>{
+  if(!open)return
+  const unsub=subscribeKnowledge(()=>setKRev(v=>v+1))
+  void loadSubjectKnowledge(subject).then(()=>setKRev(v=>v+1)).catch(()=>{})
+  return unsub
+ },[open,subject])
 
  useEffect(()=>{
   if(!open)return

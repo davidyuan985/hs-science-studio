@@ -58,7 +58,8 @@
         "D、内质网膜与高尔基体膜与细胞膜的结构相似，都具有流动性， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2010-1",
@@ -89,7 +90,8 @@
         "能量多， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2010-2",
@@ -119,7 +121,8 @@
         "错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2010-3",
@@ -151,7 +154,8 @@
         "降低，故D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2010-4",
@@ -181,7 +185,8 @@
         "D、细胞中的 RNA含量与细胞蛋白质合成功能强弱有关， D错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-evolution"
     },
     {
       "id": "gkb-biology-2011-5",
@@ -211,7 +216,8 @@
         "D、温度降低时，细胞膜的流动性减弱， 故D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-organelles"
     },
     {
       "id": "gkb-biology-2011-6",
@@ -238,7 +244,8 @@
         "响暗反应，使暗反应强度降低。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2011-7",
@@ -269,7 +276,8 @@
         "。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2011-8",
@@ -299,7 +307,8 @@
         "D、反射弧是神经调节的结构基础， 故D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2011-9",
@@ -331,7 +340,8 @@
         "麝香草酚蓝水溶液由蓝变绿再变黄， D错误。",
         "故选： BD。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gkb-biology-2012-10",
@@ -361,7 +371,8 @@
         "D、一种密码子只能决定一种氨基酸， D错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2012-11",
@@ -391,7 +402,8 @@
         "D、原癌基因主要负责调节细胞周期，控制细胞生长和分裂的进程， D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2012-12",
@@ -421,7 +433,8 @@
         "集合管对水分的重吸收， D错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-osmotic-immune-app"
     },
     {
       "id": "gkb-biology-2012-13",
@@ -451,7 +464,8 @@
         "“电﹣﹣化学 ﹣﹣电”信号的转化是必然的， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2013-14",
@@ -479,7 +493,8 @@
         "D、线粒体中含有少量的 DNA，也能控制某些蛋白质的合成， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2013-15",
@@ -512,7 +527,8 @@
         "D、两者末期染色体行为和数目不同， DNA分子数目相同， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2013-16",
@@ -543,7 +559,8 @@
         "D、叶肉细胞也是活细胞，它吸收矿质元素离子的方式也是主动运输， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2013-17",
@@ -574,7 +591,8 @@
         "三营养级含能量少， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-population"
     },
     {
       "id": "gkb-biology-2013-18",
@@ -604,7 +622,8 @@
         "D、不遵守操作流程和统计方法，实验结果很难说准确， D错误。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2013-19",
@@ -635,7 +654,8 @@
         "D、叶绿体、 线粒体都含有 DNA，核糖体不含有 DNA，而含 RNA，D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2013-20",
@@ -664,7 +684,8 @@
         "呈现绿色， D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2013-21",
@@ -694,7 +715,8 @@
         "，D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-fermentation"
     },
     {
       "id": "gkb-biology-2013-22",
@@ -723,7 +745,8 @@
         "外的方式是胞吐， D正确。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gkb-biology-2013-23",
@@ -756,7 +779,8 @@
         "错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2013-24",
@@ -787,7 +811,8 @@
         "解， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2014-25",
@@ -817,7 +842,8 @@
         "的信息传递， 故D选项正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-hormone"
     },
     {
       "id": "gkb-biology-2014-26",
@@ -849,7 +875,8 @@
         "此 比值下降， 故D选项正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2014-27",
@@ -881,7 +908,8 @@
         "D、丙酮酸氧化分解发生在线粒体内，不发生在内环境中， 故D选项错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2014-28",
@@ -913,7 +941,8 @@
         "确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2014-29",
@@ -942,7 +971,8 @@
         "D、水稻和病毒 V之间是寄生的关系， 故D选项错误。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2014-30",
@@ -974,7 +1004,8 @@
         "物的乳汁， 故D选项错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2014-31",
@@ -1005,7 +1036,8 @@
         "D、核DNA的复制方式相同，都是半保留复制， 故D选项错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-diff-aging"
     },
     {
       "id": "gkb-biology-2014-32",
@@ -1037,7 +1069,8 @@
         "，D正确。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gkb-biology-2014-33",
@@ -1068,7 +1101,8 @@
         "基绿和吡罗红染色体可观察 DNA和RNA在细胞中的分布， 故D选项正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-replication"
     },
     {
       "id": "gkb-biology-2014-34",
@@ -1100,7 +1134,8 @@
         "要宿主细胞的呼吸作用提供能量， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2015-35",
@@ -1129,7 +1164,8 @@
         "D、细菌是原核生物 ，没有线粒体 ，此外细菌的基因也可以位于质粒上 ，D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2015-36",
@@ -1157,7 +1193,8 @@
         "D、豌豆幼苗切段中乙烯的合成受生长素浓度的影响， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-hormone"
     },
     {
       "id": "gkb-biology-2015-37",
@@ -1187,7 +1224,8 @@
         "D、输入的 Na+中大多数进入细胞外液， D错误。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2015-38",
@@ -1216,7 +1254,8 @@
         "适宜环境， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-community"
     },
     {
       "id": "gkb-biology-2015-39",
@@ -1247,7 +1286,8 @@
         "mRNA模板，不属于翻译过程， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2015-40",
@@ -1278,7 +1318,8 @@
         "，D错误。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gkb-biology-2015-41",
@@ -1309,7 +1350,8 @@
         "错误。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2015-42",
@@ -1342,7 +1384,8 @@
         "以至细胞终止其功能不再分裂， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2015-43",
@@ -1370,7 +1413,8 @@
         "D、突触小泡中的神经递质释放到突触间隙的过程是胞吐作用， D错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2015-44",
@@ -1399,7 +1443,8 @@
         "D、生态系统的稳态主要是通过负反馈调节方式进行的， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-info-stability"
     },
     {
       "id": "gkb-biology-2015-45",
@@ -1427,7 +1472,8 @@
         "D、人感染 HIV后的症状与体内该病毒浓度和 T细胞数量有关， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gkb-biology-2015-46",
@@ -1452,7 +1498,8 @@
         "解：人类猫叫综合征是人类的第 5号染色体片段缺失导致。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2016-47",
@@ -1483,7 +1530,8 @@
         "错误。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-genetic-ext-signal"
     },
     {
       "id": "gkb-biology-2016-48",
@@ -1514,7 +1562,8 @@
         "输离子的速率， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2016-49",
@@ -1541,7 +1590,8 @@
         "然后立即混匀保温，并开始计时， 故C选项正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2016-50",
@@ -1572,7 +1622,8 @@
         "ATP，D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2016-51",
@@ -1600,7 +1651,8 @@
         "D、人类应以保持生态系统相对稳定为原则，确定自己的消耗标准， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-ecosystem"
     },
     {
       "id": "gkb-biology-2016-52",
@@ -1632,7 +1684,8 @@
         "确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gkb-biology-2016-53",
@@ -1662,7 +1715,8 @@
         "肉细胞培育成新的植株， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-diff-aging"
     },
     {
       "id": "gkb-biology-2016-54",
@@ -1691,7 +1745,8 @@
         "D、癌细胞具有无限增殖的特点，加入该物质能抑制其增殖， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2016-55",
@@ -1722,7 +1777,8 @@
         "D、血液中胰岛素增加可抑制胰岛 A细胞分泌胰高血糖素， D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2016-56",
@@ -1753,7 +1809,8 @@
         "受阻引起的， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2016-57",
@@ -1780,7 +1837,8 @@
         "蒲公英的种群密度， C正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-ecology-calc"
     },
     {
       "id": "gkb-biology-2016-58",
@@ -1812,7 +1870,8 @@
         "C错误， D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gkb-biology-2016-59",
@@ -1840,7 +1899,8 @@
         "D、磷脂、胆固醇属于脂质，磷脂不含有胆固醇，D错误。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gkb-biology-2016-60",
@@ -1869,7 +1929,8 @@
         "所以，①③采用的都是同位素标记法。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2016-61",
@@ -1900,7 +1961,8 @@
         "压相对恒定，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-osmotic-immune-app"
     },
     {
       "id": "gkb-biology-2016-62",
@@ -1931,7 +1993,8 @@
         "D、鹰的迁入不改变该生态系统能量流动的方向，能量依然按照食物链由低营养",
         "级流向高营养级，D错误。故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-ecosystem"
     },
     {
       "id": "gkb-biology-2016-63",
@@ -1962,7 +2025,8 @@
         "D、F2中白花植株的基因型种类有5种，而红花植株的基因型只有4种，D正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2017-64",
@@ -1990,7 +2054,8 @@
         "胞传递给另一个细胞，进行细胞间信息交流。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2017-65",
@@ -2026,7 +2091,8 @@
         "D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2017-66",
@@ -2059,7 +2125,8 @@
         "小鼠出现明显的异常表现， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2017-67",
@@ -2089,7 +2156,8 @@
         "型都为 bXr，D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2017-68",
@@ -2122,7 +2190,8 @@
         "病毒，后者是 DNA病毒， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-protein-eng"
     },
     {
       "id": "gkb-biology-2017-69",
@@ -2156,7 +2225,8 @@
         "酶应该在低温条件下保存， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2017-70",
@@ -2189,7 +2259,8 @@
         "腺也受促胰液素调节， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2017-71",
@@ -2219,7 +2290,8 @@
         "符合子二代黑色个体的比例， 说明子一代基因型为 AaBbDd。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2017-72",
@@ -2251,7 +2323,8 @@
         "则，所以转录出的RNA链与模板链的相应区域碱基互补，D正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2017-73",
@@ -2283,7 +2356,8 @@
         "正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-env-reg"
     },
     {
       "id": "gkb-biology-2017-74",
@@ -2314,7 +2388,8 @@
         "合作用引起的，D正确。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2017-75",
@@ -2341,7 +2416,8 @@
         "进多少出多少，所以一段时间内会发生的生理现象是机体血浆量增加，排出",
         "相应量的NaCl和水后恢复到注射前水平。故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2017-76",
@@ -2372,7 +2448,8 @@
         "D、采用五点取样法，样方的面积大小要适中，D错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-population"
     },
     {
       "id": "gkb-biology-2017-77",
@@ -2405,7 +2482,8 @@
         "性状分离，不能说明相对性状是由环境决定的，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2018-78",
@@ -2436,7 +2514,8 @@
         "D、线粒体 DNA位于线粒体内，可以编码部分参与呼吸作用的酶， D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2018-79",
@@ -2468,7 +2547,8 @@
         "正在进行 RNA的合成， 则该复合物中含有 RNA聚合酶， D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-replication"
     },
     {
       "id": "gkb-biology-2018-80",
@@ -2500,7 +2580,8 @@
         "系水分外流引起 “烧苗 ”现象， D正确。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-cell-engineering"
     },
     {
       "id": "gkb-biology-2018-81",
@@ -2529,7 +2610,8 @@
         "D、种群数量越接近 K值，密度对其增长的制约越强， D错误。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-population"
     },
     {
       "id": "gkb-biology-2018-82",
@@ -2563,7 +2645,8 @@
         "D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-fermentation"
     },
     {
       "id": "gkb-biology-2018-83",
@@ -2594,7 +2677,8 @@
         "成分， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-homeostasis"
     },
     {
       "id": "gkb-biology-2018-84",
@@ -2623,7 +2707,8 @@
         "D、护肤品中的甘油进入皮肤细胞的过程属于自由扩散， D错误。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-hormone"
     },
     {
       "id": "gkb-biology-2018-85",
@@ -2652,7 +2737,8 @@
         "D、性激素水平升高 ，随体液到达靶细胞 ，与受体结合可促进机体发育 ，D正确。",
         "故选： D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2018-86",
@@ -2680,7 +2766,8 @@
         "D、风干种子自由水的含量下降，细胞中结合水与自由水的比值大， D正确。",
         "故选： C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-fermentation"
     },
     {
       "id": "gkb-biology-2018-87",
@@ -2709,7 +2796,8 @@
         "D、阻断病毒的传播即切断传播途径 ，因而可降低其所致疾病的发病率 ，D正确。",
         "故选： B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gkb-biology-2018-88",
@@ -2740,7 +2828,8 @@
         "胞表面的糖蛋白减少， D正确。",
         "故选： A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2018-89",
@@ -2770,7 +2859,8 @@
         "D、首例具有生物活性的结晶牛胰岛素的人工合成是我国科学家，D正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2018-91",
@@ -2796,7 +2886,8 @@
         "Na+正好相反，膜外Na+明显高于膜内。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2018-92",
@@ -2827,7 +2918,8 @@
         "正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2018-93",
@@ -2858,7 +2950,8 @@
         "D、植物光合作用的光反应和呼吸作用过程中都可以合成ATP，D正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-ecosystem"
     },
     {
       "id": "gkb-biology-2018-94",
@@ -2888,7 +2981,8 @@
         "光性诱捕昆虫，统计昆虫的种群数量，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-info-stability"
     },
     {
       "id": "gkb-biology-2019-95",
@@ -2918,7 +3012,8 @@
         "影响下导致的细胞非正常死亡，D错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-diff-aging"
     },
     {
       "id": "gkb-biology-2019-96",
@@ -2949,7 +3044,8 @@
         "④要合成同位素标记的多肽链，需要人工合成的多聚尿嘧啶核苷酸作为模板，④正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2019-97",
@@ -2978,7 +3074,8 @@
         "题意。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2019-98",
@@ -3006,7 +3103,8 @@
         "D、肾上腺素分泌增加会使动物警觉性提高、心跳加快、呼吸加快，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2019-99",
@@ -3039,7 +3137,8 @@
         "故该母本为宽叶纯合子，D正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gkb-biology-2019-100",
@@ -3067,7 +3166,8 @@
         "D、内质网中不能合成DNA，蛋白质的合成场所是核糖体，D错误。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gkb-biology-2019-101",
@@ -3096,7 +3196,8 @@
         "D、马铃薯块茎储存时，氧气浓度增加会抑制其无氧呼吸，酸味会减少，D错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2019-102",
@@ -3126,7 +3227,8 @@
         "D、溶液中的H+不能通过自由扩散进入保卫细胞，D正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2019-103",
@@ -3156,7 +3258,8 @@
         "水分的重吸收，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-osmotic-immune-app"
     },
     {
       "id": "gkb-biology-2019-105",
@@ -3186,7 +3289,8 @@
         "多，绘制的数量金字塔为倒金字塔形。综上分析，前者为金字塔形，后者为倒金字塔形。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-info-stability"
     },
     {
       "id": "gkb-biology-2019-106",
@@ -3217,7 +3321,8 @@
         "质和磷脂还有少量的糖类组成，D正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2019-107",
@@ -3248,7 +3353,8 @@
         "和控制细胞中物质和能量变化的一系列指令，而DNA的复制需要消耗能量，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2019-108",
@@ -3277,7 +3383,8 @@
         "D、用酒精擦拭皮肤，酒精挥发带走热量利于人体散热，D正确。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2019-109",
@@ -3303,7 +3410,8 @@
         "重量减轻。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gkb-biology-2019-110",
@@ -3333,7 +3441,8 @@
         "错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2019-111",
@@ -3359,7 +3468,8 @@
         "为bb的受精卵全部死亡，故群体中基因型均为Bb的动物相互交配，子代的基因型比例为BB：Bb：bb＝1：2：1，但是基因型为bb的受精卵全部死亡，故子代BB：Bb＝1：2。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2020-112",
@@ -3389,7 +3499,8 @@
         "风险，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-protein-eng"
     },
     {
       "id": "gkb-biology-2020-113",
@@ -3421,7 +3532,8 @@
         "吸，则释放CO2的分子数等于吸收O2的分子数，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2020-114",
@@ -3452,7 +3564,8 @@
         "不能恢复正常，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gkb-biology-2020-115",
@@ -3482,7 +3595,8 @@
         "D、人的口腔上皮细胞可以用作观察DNA和RNA在细胞中的分布这一实验的材料，D",
         "正确。故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2020-116",
@@ -3511,7 +3625,8 @@
         "成对存在，D错误。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gkb-biology-2020-117",
@@ -3541,7 +3656,8 @@
         "D、土壤小动物呼吸作用产生的CO2参与生态系统中的碳循环，D正确。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-niche-season"
     },
     {
       "id": "gkb-biology-2020-118",
@@ -3570,7 +3686,8 @@
         "D、新冠病毒或肺炎双球菌的某些蛋白质可作为抗原引起机体免疫反应，D正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gkb-biology-2020-119",
@@ -3601,7 +3718,8 @@
         "D、抗维生素D佝偻病是由显性致病基因控制的单基因遗传病，D错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-osmotic-immune-app"
     },
     {
       "id": "gkb-biology-2020-120",
@@ -3631,7 +3749,8 @@
         "D、由于细胞膜上的蛋白质是可以运动的，因此可以用用红、绿荧光染料标记膜蛋白研究细胞膜的流动性，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2020-121",
@@ -3660,7 +3779,8 @@
         "D、每个染色体组中各染色体互为非同源染色体，其DNA的碱基序列不同，D正确。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2020-123",
@@ -3686,7 +3806,8 @@
         "洲”可知，无机环境的演化顺序为：“海水、淡水、陆地”，因此植物类型演替的顺序为：",
         "②以赤碱蓬为主的植物群落、①以芦苇为主的植物群落、③草甸植物群落。故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-community"
     },
     {
       "id": "gkb-biology-2020-124",
@@ -3719,7 +3840,8 @@
         "子中的一条单链可以转录出不同的RNA分子，D正确。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gkb-biology-2020-125",
@@ -3748,7 +3870,8 @@
         "D、病原体经吞噬细胞处理后暴露出的抗原可刺激人体产生抗体，D正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gkb-biology-2020-126",
@@ -3777,7 +3900,8 @@
         "性，D错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-protein-eng"
     },
     {
       "id": "gkb-biology-2020-127",
@@ -3808,7 +3932,8 @@
         "环境，说明碳在无机环境与生物群落之间主要以CO2形式循环，D正确。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-ecosystem"
     },
     {
       "id": "gkb-biology-2021-128",
@@ -3838,7 +3963,8 @@
         "D、人体主要的能源物质是糖类，核酸是生物的遗传物质，脂肪是机体主要的储能物质，D错误。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gkb-biology-2021-129",
@@ -3867,7 +3993,8 @@
         "D、酵母菌有氧呼吸和无氧呼吸都在第二阶段生成CO2，D不符合题意。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gkb-biology-2021-130",
@@ -3897,7 +4024,8 @@
         "D、根、茎两种器官对生长素的反应敏感程度有明显差异，其中根对生长素最敏感，D错误。",
         "故选D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-hormone"
     },
     {
       "id": "gkb-biology-2021-131",
@@ -3925,7 +4053,8 @@
         "D、下丘脑内有是维持体温相对恒定的体温调节中枢，能感受体温变化，能调节产热和散热，D正确。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-osmotic-immune-app"
     },
     {
       "id": "gkb-biology-2021-132",
@@ -3954,7 +4083,8 @@
         "高，恢复力稳定性越来越低，D正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-info-stability"
     },
     {
       "id": "gkb-biology-2021-133",
@@ -3986,7 +4116,8 @@
         "同源染色体不分离，D错误。",
         "故选D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2021-135",
@@ -4016,7 +4147,8 @@
         "水与结合水比值越高，细胞代谢越旺盛，反之亦然，D正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2021-136",
@@ -4047,7 +4179,8 @@
         "正确。",
         "故选A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2021-137",
@@ -4078,7 +4211,8 @@
         "D、将S型菌的DNA经DNA酶处理后，DNA被水解为小分子物质，故与R型菌混合，不",
         "能得到S型菌，D错误。故选D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2021-138",
@@ -4111,7 +4245,8 @@
         "故杂合子的个体数多于纯合子的个体数，D正确。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2022-139",
@@ -4142,7 +4277,8 @@
         "正确。",
         "故选D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gkb-biology-2022-140",
@@ -4171,7 +4307,8 @@
         "CD、初期光合速率大于呼吸速率，之后光合速率等于呼吸速率，C错误，D正确。",
         "故选D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gkb-biology-2022-141",
@@ -4205,7 +4342,8 @@
         "性受体结合增多，会导致兴奋传递过度引起肌肉痉挛，达不到治疗目的，D不符合题意。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gkb-biology-2022-142",
@@ -4237,7 +4375,8 @@
         "Mg2+条件下RNA组分具有催化活性，C正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2022-143",
@@ -4269,7 +4408,8 @@
         "A正确，BCD错误。",
         "故选A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-niche-season"
     },
     {
       "id": "gkb-biology-2022-144",
@@ -4299,7 +4439,8 @@
         "D、正交子代为ZAZa（芦花雄鸡）、ZaW（非芦花雌鸡），D正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gkb-biology-2022-145",
@@ -4330,7 +4471,8 @@
         "确。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2022-146",
@@ -4364,7 +4506,8 @@
         "于外界蔗糖溶液的浓度，D正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gkb-biology-2022-147",
@@ -4393,7 +4536,8 @@
         "CD、脱落酸抑制植物细胞的分裂和种子的萌发，与植物矮化无直接关系，CD错误。",
         "故选A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-plant-hormone"
     },
     {
       "id": "gkb-biology-2022-148",
@@ -4425,7 +4569,8 @@
         "成，D正确。",
         "故选C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-dna-evidence"
     },
     {
       "id": "gkb-biology-2022-149",
@@ -4459,7 +4604,8 @@
         "相等，D正确。",
         "故选B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "supp-bio-basis-01",
@@ -4485,7 +4631,8 @@
         "C：胆固醇是构成动物细胞膜的重要成分，C 错。",
         "D：纤维素、脱氧核糖等属于结构糖类，一般不作为能源物质，D 错。"
       ],
-      "conclusion": "选 B。注意区分二糖与多糖、动物膜与植物膜脂质差异。"
+      "conclusion": "选 B。注意区分二糖与多糖、动物膜与植物膜脂质差异。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "supp-bio-basis-02",
@@ -4509,7 +4656,8 @@
         "肽键数 $=$ 氨基酸数 $-$ 肽链数 $= 51 - 2 = 49$。",
         "每条肽链至少在末端含 $1$ 个游离氨基（不计 $\\mathrm{R}$ 基上的氨基），故 $2$ 条肽链至少含 $2$ 个游离氨基。"
       ],
-      "conclusion": "选 D。链状多肽牢记“肽键数 = 氨基酸数 - 肽链数”，“至少游离氨基/羧基数 = 肽链数”。"
+      "conclusion": "选 D。链状多肽牢记“肽键数 = 氨基酸数 - 肽链数”，“至少游离氨基/羧基数 = 肽链数”。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "supp-bio-basis-03",
@@ -4533,7 +4681,8 @@
         "酶降低活化能、低温保活不失活、$\\mathrm{ATP}$ 含量少转化快，A、B、D 均正确。",
         "$\\mathrm{ATP}$ 结构简式为 $\\mathrm{A-P\\sim P\\sim P}$，含有 $3$ 个磷酸基团，但只含有 $2$ 个特殊化学键（高能磷酸键），故 C 错误。"
       ],
-      "conclusion": "选 C。切忌把“$3$ 个磷酸基团”与“$2$ 个特殊化学键”混淆。"
+      "conclusion": "选 C。切忌把“$3$ 个磷酸基团”与“$2$ 个特殊化学键”混淆。",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "supp-bio-basis-04",
@@ -4557,7 +4706,8 @@
         "间期完成 $\\mathrm{DNA}$ 复制，核 $\\mathrm{DNA}$ 数目加倍，但着丝粒未分裂，染色体数目不变。",
         "后期着丝粒分裂，姐妹染色单体分开成为两条染色体，染色体数目加倍。"
       ],
-      "conclusion": "选 A。核 $\\mathrm{DNA}$ 加倍在间期（复制），染色体加倍在后期（着丝粒分裂）。"
+      "conclusion": "选 A。核 $\\mathrm{DNA}$ 加倍在间期（复制），染色体加倍在后期（着丝粒分裂）。",
+      "lessonId": "bio-mitosis-cycle"
     },
     {
       "id": "supp-bio-basis-05",
@@ -4583,7 +4733,8 @@
         "C：外界不利因素导致的被动死亡是细胞坏死，细胞凋亡是基因控制的程序性死亡，C 错。",
         "D：被病原体感染的靶细胞被效应细胞诱导清除属于细胞凋亡，D 对。"
       ],
-      "conclusion": "选 D。细胞衰老注意“细胞体积变小、细胞核体积变大”这一反向特征。"
+      "conclusion": "选 D。细胞衰老注意“细胞体积变小、细胞核体积变大”这一反向特征。",
+      "lessonId": "bio-diff-aging"
     },
     {
       "id": "supp-bio-basis-06",
@@ -4608,7 +4759,8 @@
         "姐妹染色单体分离后不再称为染色单体，故染色单体数为 $0$。",
         "每条染色体含 $1$ 个 $\\mathrm{DNA}$ 分子，故核 $\\mathrm{DNA}$ 分子数为 $16$。"
       ],
-      "conclusion": "选 C。着丝粒一分裂，染色单体数立刻归零，染色体数与核 $\\mathrm{DNA}$ 数相等。"
+      "conclusion": "选 C。着丝粒一分裂，染色单体数立刻归零，染色体数与核 $\\mathrm{DNA}$ 数相等。",
+      "lessonId": "bio-mitosis-cycle"
     },
     {
       "id": "supp-bio-basis-07",
@@ -4632,7 +4784,8 @@
         "竞争性抑制剂与底物结构相似，可逆地竞争酶的活性中心。",
         "在低底物浓度时抑制作用明显，但大幅提高底物浓度后，底物占绝对优势可将抑制剂“挤出”，因此最大反应速率 $V_{\\max}$ 基本不变，只是达到 $V_{\\max}$ 所需底物浓度更高。"
       ],
-      "conclusion": "选 B。竞争性抑制可通过增加底物浓度缓解（$V_{\\max}$ 不变）；非竞争性抑制则降低 $V_{\\max}$。"
+      "conclusion": "选 B。竞争性抑制可通过增加底物浓度缓解（$V_{\\max}$ 不变）；非竞争性抑制则降低 $V_{\\max}$。",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "supp-bio-basis-08",
@@ -4657,7 +4810,8 @@
         "由查哥夫规律，双链 $\\mathrm{DNA}$ 中 $\\mathrm{A} = \\mathrm{T}$、$\\mathrm{G} = \\mathrm{C}$，且 $\\mathrm{A} + \\mathrm{C} = 50\\%$。",
         "因此 $\\mathrm{C} = 50\\% - 22\\% = 28\\%$。"
       ],
-      "conclusion": "选 A。双链 $\\mathrm{DNA}$ 中任意两种不互补碱基之和恒占 $50\\%$。"
+      "conclusion": "选 A。双链 $\\mathrm{DNA}$ 中任意两种不互补碱基之和恒占 $50\\%$。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "supp-bio-exp-01",
@@ -4682,7 +4836,8 @@
         "$\\mathrm{CaCO_3}$ 可中和细胞液中的有机酸，防止叶绿素在研磨中被破坏。",
         "$\\mathrm{SiO_2}$ 硬度大，有助于研磨充分。"
       ],
-      "conclusion": "选 C。记清三试剂分工：无水乙醇（溶解）、$\\mathrm{SiO_2}$（研磨充分）、$\\mathrm{CaCO_3}$（保护色素）。"
+      "conclusion": "选 C。记清三试剂分工：无水乙醇（溶解）、$\\mathrm{SiO_2}$（研磨充分）、$\\mathrm{CaCO_3}$（保护色素）。",
+      "lessonId": "bio-microscopy-staining"
     },
     {
       "id": "supp-bio-exp-02",
@@ -4706,7 +4861,8 @@
         "洋葱外表皮液泡呈紫色且体积大，低倍镜即可观察，实验采用自然状态→分离→复原自身对照，A、B、C 均正确。",
         "$0.5\\ \\mathrm{g/mL}$ 蔗糖溶液浓度过高，细胞会因过度失水而死亡，原生质层丧失选择透过性，滴加清水后无法复原，D 错误。"
       ],
-      "conclusion": "选 D。质壁分离实验常用 $0.3\\ \\mathrm{g/mL}$ 蔗糖溶液，浓度过高会杀死细胞。"
+      "conclusion": "选 D。质壁分离实验常用 $0.3\\ \\mathrm{g/mL}$ 蔗糖溶液，浓度过高会杀死细胞。",
+      "lessonId": "bio-microscopy-staining"
     },
     {
       "id": "supp-bio-exp-03",
@@ -4732,7 +4888,8 @@
         "C：基因突变具有不定向性，诱变育种不能定向产生优良性状，C 错。",
         "D：秋水仙素抑制纺锤体形成而非抑制着丝粒分裂，D 错。"
       ],
-      "conclusion": "选 B。秋水仙素作用时期是有丝分裂前期（抑制纺锤体形成），不影响着丝粒分裂。"
+      "conclusion": "选 B。秋水仙素作用时期是有丝分裂前期（抑制纺锤体形成），不影响着丝粒分裂。",
+      "lessonId": "bio-mutation-breeding"
     },
     {
       "id": "supp-bio-exp-04",
@@ -4758,7 +4915,8 @@
         "C：脂肪遇苏丹Ⅲ染液呈橘黄色，遇苏丹Ⅳ染液才呈红色，C 错。",
         "D：酒精使酸性重铬酸钾溶液由橙色变为灰绿色，D 错。"
       ],
-      "conclusion": "选 A。注意区分斐林试剂（现配混合、需水浴）与双缩脲试剂（先 A 后 B、常温）。"
+      "conclusion": "选 A。注意区分斐林试剂（现配混合、需水浴）与双缩脲试剂（先 A 后 B、常温）。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "supp-bio-exp-05",
@@ -4783,7 +4941,8 @@
         "随后用清水漂洗，洗去解离液，防止残留盐酸中和碱性染料（甲紫或醋酸洋红）影响染色。",
         "再染色、盖片压片制成装片观察。"
       ],
-      "conclusion": "选 C。流程固定为“解离 → 漂洗 → 染色 → 制片”，漂洗必须在染色之前。"
+      "conclusion": "选 C。流程固定为“解离 → 漂洗 → 染色 → 制片”，漂洗必须在染色之前。",
+      "lessonId": "bio-microscopy-staining"
     },
     {
       "id": "supp-bio-exp-06",
@@ -4808,7 +4967,8 @@
         "夫妇基因型均为 $\\mathrm{Aa}$，子代基因型及比例为 $\\mathrm{AA}:\\mathrm{Aa}:\\mathrm{aa} = 1:2:1$。",
         "再生一个孩子表现正常（$\\mathrm{AA}$ 或 $\\mathrm{Aa}$）的概率为 $3/4$。"
       ],
-      "conclusion": "选 D。先由系谱特征定遗传方式，再按分离定律算表型概率。"
+      "conclusion": "选 D。先由系谱特征定遗传方式，再按分离定律算表型概率。",
+      "lessonId": "bio-pedigree-probability"
     },
     {
       "id": "supp-bio-exp-07",
@@ -4833,7 +4993,8 @@
         "若为常染色体遗传，儿子应同时继承父亲的条带 $1$ 和母亲的条带 $2$；但儿子只有条带 $2$，说明父亲未把该基因位点传给儿子，只传给了女儿。",
         "因此该基因位于 $\\mathrm{X}$ 染色体上，属于伴 $\\mathrm{X}$ 染色体隐性遗传。"
       ],
-      "conclusion": "选 B。电泳图谱中“父亲基因只传女儿不传儿子”是伴 $\\mathrm{X}$ 遗传的直接证据。"
+      "conclusion": "选 B。电泳图谱中“父亲基因只传女儿不传儿子”是伴 $\\mathrm{X}$ 遗传的直接证据。",
+      "lessonId": "bio-pedigree-probability"
     },
     {
       "id": "supp-bio-exp-08",
@@ -4858,7 +5019,8 @@
         "实验须遵循单一变量与等量原则，不同浓度组应使用同种且长势、芽数一致的枝条，排除 C。",
         "正式实验仍须设置重复实验取平均值以减小偶然误差，排除 D。"
       ],
-      "conclusion": "选 A。验证激素作用两重性时，空白对照组是判定促进或抑制的唯一基准。"
+      "conclusion": "选 A。验证激素作用两重性时，空白对照组是判定促进或抑制的唯一基准。",
+      "lessonId": "bio-exp-design"
     },
     {
       "id": "gk-bio-p10-1",
@@ -4885,7 +5047,8 @@
         "C 项：酵母菌是真核生物，大肠杆菌是原核生物，二者都属于细胞生物，均含有核糖体，且遗传物质均为 DNA，C 正确。",
         "D 项：哺乳动物成熟红细胞在发育成熟过程中失去了细胞核和众多细胞器，但仍属于真核细胞，D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gk-bio-p10-2",
@@ -4912,7 +5075,8 @@
         "C 项：ATP 分子中含有的五碳糖是核糖，DNA 分子中含有的五碳糖是脱氧核糖，C 错误。",
         "D 项：高温破坏蛋白质的空间结构使其变性失活，但肽键并未断裂，仍能与双缩脲试剂发生紫色反应，D 错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gk-bio-p10-3",
@@ -4938,7 +5102,8 @@
         "$n$ 个氨基酸形成 1 条直链肽链时，脱去水分子数为 $n - 1$，水的相对分子质量为 $18$。",
         "故该多肽的相对分子质量为 $na - 18(n - 1)$，对应 A 项。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gk-bio-p10-4",
@@ -4966,7 +5131,8 @@
         "C 项：葡萄糖在细胞质基质中被分解为丙酮酸后才能进入线粒体继续氧化分解，线粒体基质不能直接利用葡萄糖，且产生大量 ATP 的过程在线粒体内膜上进行，C 错误。",
         "D 项：分泌蛋白依次经核糖体、内质网、高尔基体加工并通过囊泡运输至细胞膜外分泌，体现了生物膜在结构和功能上的紧密联系，D 正确。"
       ],
-      "conclusion": "正确答案为 BD。"
+      "conclusion": "正确答案为 BD。",
+      "lessonId": "bio-organelles"
     },
     {
       "id": "gk-bio-p10-5",
@@ -4993,7 +5159,8 @@
         "C 项：协助扩散可依赖载体蛋白或通道蛋白完成（如水分子经水通道蛋白快速进出细胞），C 错误。",
         "D 项：胞吞和胞吐过程涉及囊泡的形成与融合，需要消耗细胞代谢提供的能量，且依赖生物膜具有一定的流动性，D 正确。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "bio-transport"
     },
     {
       "id": "gk-bio-p10-6",
@@ -5020,7 +5187,8 @@
         "C 项：ATP 中“A”代表腺苷（腺嘌呤加核糖），脱去两个磷酸基团后变为腺嘌呤核糖核苷酸（AMP），是合成 RNA 的原料之一，C 正确。",
         "D 项：细胞内 ATP 的含量很少，但 ATP 与 ADP 的相互转化十分迅速，不能长期大量储存能量，D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "bio-enzyme-atp"
     },
     {
       "id": "gk-bio-p10-7",
@@ -5047,7 +5215,8 @@
         "C 项：有氧呼吸第三阶段在线粒体内膜上进行，是 NADH 与 $\\text{O}_2$ 结合生成水，而非与 $\\text{CO}_2$ 结合，C 错误。",
         "D 项：无氧呼吸中葡萄糖分解不彻底，大部分能量仍存留在乳酸或酒精中，释放的能量远少于有氧呼吸，D 错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "bio-respiration"
     },
     {
       "id": "gk-bio-p10-8",
@@ -5076,7 +5245,8 @@
         "C 项：随着 $\\text{C}_3$ 减少，暗反应消耗的 NADPH 与 ATP 减少，而光反应短时间仍在继续产生二者，故 NADPH 与 ATP 含量暂时升高，C 正确。",
         "D 项：NADPH 与 ATP 积累导致光反应原料 $\\text{NADP}^+$ 和 ADP 不足，光反应会受到抑制，$\\text{O}_2$ 释放速率随之下降而非升高，D 错误。"
       ],
-      "conclusion": "正确答案为 AC。"
+      "conclusion": "正确答案为 AC。",
+      "lessonId": "bio-photosynthesis"
     },
     {
       "id": "gk-bio-p10-9",
@@ -5102,7 +5272,8 @@
         "因此后代中紫花矮茎（A_bb）所占比例为 $\\frac{3}{4} \\times \\frac{1}{4} = \\frac{3}{16}$。",
         "在紫花矮茎个体中，纯合子 AAbb 占全部后代的 $\\frac{1}{4} \\times \\frac{1}{4} = \\frac{1}{16}$，故紫花矮茎中纯合子所占比例为 $\\frac{1/16}{3/16} = \\frac{1}{3}$。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "bio-mendel"
     },
     {
       "id": "gk-bio-p10-10",
@@ -5129,7 +5300,8 @@
         "C 项：真核细胞有核膜分隔，核基因的转录主要在细胞核中进行，翻译在细胞质的核糖体上进行，两者不能同时进行，C 错误。",
         "D 项：除了个别情况外，绝大多数氨基酸有多种密码子对应，这一现象称为密码子的简并性，有利于增强容错率和提高翻译效率，D 正确。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "bio-central-dogma"
     },
     {
       "id": "gk-bio-p10-11",
@@ -5157,7 +5329,8 @@
         "C 项：减数分裂 I 结束后染色体数减半为 $n = 4$，故减数分裂 II 前期细胞中有 4 条染色体、8 条染色单体和 8 个核 DNA 分子，C 错误。",
         "D 项：减数分裂 II 后期着丝粒分裂，染色体数暂时恢复为 $2n = 8$，染色单体数为 0，核 DNA 数为 8，D 正确。"
       ],
-      "conclusion": "正确答案为 AD。"
+      "conclusion": "正确答案为 AD。",
+      "lessonId": "bio-meiosis"
     },
     {
       "id": "gk-bio-p10-12",
@@ -5186,7 +5359,8 @@
         "C 项：丈夫产生含 Y 配子的概率为 $\\frac{1}{2}$，妻子产生含 $\\text{X}^{\\text{b}}$ 配子的概率为 $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$，故生育患红绿色盲男孩（$\\text{X}^{\\text{b}}\\text{Y}$）的概率为 $\\frac{1}{2} \\times \\frac{1}{4} = \\frac{1}{8}$，C 正确。",
         "D 项：父亲必将 $\\text{X}^{\\text{B}}$ 传给女儿，因此所生女孩均不会患红绿色盲，概率为 $0$，D 错误。"
       ],
-      "conclusion": "正确答案为 BC。"
+      "conclusion": "正确答案为 BC。",
+      "lessonId": "bio-sex-linked"
     },
     {
       "id": "gk-bio-p10-13",
@@ -5213,7 +5387,8 @@
         "C 项：神经递质只存在于突触小泡中，只能由突触前膜释放，然后作用于突触后膜上的受体，因此兴奋在神经元之间的传递是单向的，C 正确。",
         "D 项：神经递质分为兴奋性递质和抑制性递质，与受体结合后可能引起突触后神经元兴奋，也可能引起其抑制，D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "bio-nerve"
     },
     {
       "id": "gk-bio-p10-14",
@@ -5240,7 +5415,8 @@
         "C 项：抗利尿激素由下丘脑合成和分泌，经垂体（神经垂体）释放，垂体不能合成抗利尿激素，C 错误。",
         "D 项：激素作为信号分子不直接参与细胞代谢，而是传递信息调节代谢，且激素一经靶细胞接受并起作用后就会失活，不能重复利用，D 错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "bio-blood-glucose-thermo"
     },
     {
       "id": "gk-bio-p10-15",
@@ -5268,7 +5444,8 @@
         "C 项：二次免疫中，记忆 B 细胞迅速增殖分化产生大量新的浆细胞，并由这些浆细胞分泌大量抗体，而非全部来自初次免疫遗留的浆细胞，C 错误。",
         "D 项：胞内寄生病原体需经细胞免疫清除，活化的细胞毒性 T 细胞能够识别并接触、裂解被该病原体感染的靶细胞，D 正确。"
       ],
-      "conclusion": "正确答案为 BD。"
+      "conclusion": "正确答案为 BD。",
+      "lessonId": "bio-immune-hormone"
     },
     {
       "id": "gk-bio-p10-16",
@@ -5295,7 +5472,8 @@
         "C 项：为持续获得最大捕捞量，应将捕捞后的鱼群剩余量维持在 $\\frac{K}{2}$ 附近，以保持最大的种群增长速率，C 错误。",
         "D 项：若等到害虫达到 $\\frac{K}{2}$ 时才防治，此时其增长速率最大，容易暴发成灾，故应在 $\\frac{K}{2}$ 之前尽早防治，D 错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "bio-population"
     },
     {
       "id": "gk-bio-p10-17",
@@ -5321,7 +5499,8 @@
         "求“至少需要”消耗牧草时，按最高传递效率 $20\\%$ 计算：$\\frac{100}{20\\% \\times 20\\%} = \\frac{100}{0.04} = 2500\\ \\text{kJ}$。",
         "求“最多需要”消耗牧草时，按最低传递效率 $10\\%$ 计算：$\\frac{100}{10\\% \\times 10\\%} = \\frac{100}{0.01} = 10000\\ \\text{kJ}$。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "bio-ecosystem"
     },
     {
       "id": "gk-bio-p10-18",
@@ -5349,7 +5528,8 @@
         "C 项：生态系统的物理、化学、行为信息可以在同种生物间、异种生物间以及生物与非生物环境之间进行传递，C 正确。",
         "D 项：营养结构越复杂、物种丰富度越高的生态系统，自我调节能力越强，抵抗力稳定性越高，而恢复力稳定性通常越低，D 错误。"
       ],
-      "conclusion": "正确答案为 AC。"
+      "conclusion": "正确答案为 AC。",
+      "lessonId": "bio-info-stability"
     },
     {
       "id": "gk-bio-p10-19",
@@ -5376,7 +5556,8 @@
         "C 项：大肠杆菌 DNA 连接酶只能连接黏性末端；T4 DNA 连接酶既能连接黏性末端，也能连接平末端（效率相对较低），C 错误。",
         "D 项：基因表达载体（重组质粒）需含有启动子、终止子、标记基因和目的基因等；作为载体的原始质粒本身并不包含目的基因，D 错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "bio-gene-engineering"
     },
     {
       "id": "gk-bio-p10-20",
@@ -5403,7 +5584,8 @@
         "由于初始模板长度远大于目的片段，前两个循环无法产生完全等长的目标 DNA 分子；从第 3 个循环起产生完全等长的双链目标分子，第 $n$ 个循环（$n \\ge 2$）结束后其数目为 $2^n - 2n$。",
         "代入 $n = 4$，完全等长的目标 DNA 分子数目为 $2^4 - 2 \\times 4 = 16 - 8 = 8$ 个。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "bio-gene-engineering"
     },
     {
       "id": "gk-bio-p10-21",
@@ -5430,7 +5612,8 @@
         "C 项：因 DNA 向正极迁移，点样时应将加样孔置于靠近负极的一端，C 错误。",
         "D 项：高温变性步骤使双链 DNA 解开为单链；降温复性步骤则是使引物与单链模板通过碱基互补配对结合，D 错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "bio-fusion-pcr-crispr"
     },
     {
       "id": "gk-bio-p10-22",
@@ -5457,7 +5640,8 @@
         "C 项：用苏丹 III 染液染色后，需用体积分数为 50% 的酒精洗去浮色，而不是用清水，C 错误。",
         "D 项：马铃薯匀浆富含淀粉，在常温下滴加碘液即可发生反应呈现蓝色，无需水浴加热，D 正确。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "bio-biomolecules"
     },
     {
       "id": "gk-bio-p10-23",
@@ -5484,7 +5668,8 @@
         "C 项：蔗糖分子不易进入植物细胞，在 $0.3\\ \\text{g/mL}$ 蔗糖溶液中持续处理细胞不会发生自动复原（如适宜浓度的 $\\text{KNO}_3$ 溶液才可引发自动复原），C 错误。",
         "D 项：该实验中紫色中央液泡较大且颜色明显，在低倍显微镜下即可清晰观察到质壁分离及复原的动态过程，D 错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "bio-microscopy-staining"
     },
     {
       "id": "gk-bio-p10-24",
@@ -5511,7 +5696,8 @@
         "C 项：纸层析法中，胡萝卜素在层析液中的溶解度最大，随层析液在滤纸上扩散得最快，位于滤纸条最顶端，C 正确。",
         "D 项：画滤液细线时，必须待前一次画的滤液细线干燥后再重复画 1～2 次，以免线条过粗影响分离效果，D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "bio-microscopy-staining"
     }
   ]
 }

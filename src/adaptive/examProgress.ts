@@ -1,4 +1,5 @@
 import { storage } from '../storage'
+import { scheduleAutoCloudPush } from '../syncClient'
 import type { ExamItem } from '../platform/schema'
 
 const KEY = 'exam-v1'
@@ -29,6 +30,7 @@ export function readExamProgress(): ExamProgressMap {
 function writeExamProgress(map: ExamProgressMap) {
   try {
     storage.setItem(KEY, JSON.stringify(map))
+    scheduleAutoCloudPush()
   } catch {
     // 浏览器禁用本地存储时静默降级
   }

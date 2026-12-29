@@ -56,7 +56,8 @@
         "应用质量数与电荷数的守恒得: $A+2=4+1, Z+1=2+1$, 解得 $A=3, Z=2$, 故 $A B C$ 错误, D 正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gkb-physics-2010-1",
@@ -86,7 +87,8 @@
         "$\\mathrm{q}=\\frac{\\mathrm{mg}}{\\mathrm{E}}=\\frac{\\rho \\frac{4}{3} \\times \\pi^{3} \\mathrm{~g}}{\\mathrm{E}}=\\frac{10^{3} \\times \\frac{4}{3} \\times 3.14 \\times 10^{-9} \\times 10}{10^{4}} \\mathrm{C} \\approx 4 \\times 10^{-9} \\mathrm{C}$",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-charge-in-field"
     },
     {
       "id": "gkb-physics-2010-2",
@@ -116,7 +118,8 @@
         "两式化简解得: $\\mathrm{T}_{2}=\\frac{\\mathrm{T}_{1}}{2}=12$ 小时。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2010-4",
@@ -145,7 +148,8 @@
         "联立方程组可以解得 $\\mathrm{k}=\\frac{\\mathrm{F}_{2}+\\mathrm{F}_{1}}{1_{2}-1_{1}}$, 所以 $\\mathrm{C}$ 项正确。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-lab-mechanics-force"
     },
     {
       "id": "gkb-physics-2011-7",
@@ -170,7 +174,8 @@
         "解：根据万有引力提供向心力 $\\mathrm{G} \\frac{\\mathrm{Mm}}{\\mathrm{r}^{2}}=\\mathrm{mr} \\frac{4 \\pi^{2} \\mathrm{r}}{\\mathrm{T}^{2}}$, 解得: $\\mathrm{r}=\\sqrt[3]{\\frac{\\mathrm{GMT}^{2}}{4 \\pi^{2}}}$, 已知 月球和同步卫星的周期比为 $27: 1$, 则月球和同步卫星的轨道半径比为 9: 1 . 同步卫星的轨道半径 $r^{\\prime}=\\frac{1}{9} \\times 3.8 \\times 10^{5}=4.2 \\times 10^{4} \\mathrm{~km}$. 所以接收到信号的最短时 间 $\\mathrm{t}=\\frac{2\\left(\\mathrm{r}^{\\prime}-\\mathrm{R}\\right)}{\\mathrm{v}} \\approx 0.25 \\mathrm{~s}$ 。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2012-9",
@@ -199,7 +204,8 @@
         "所以有 $\\frac{\\mathrm{g}^{\\prime}}{\\mathrm{g}}=\\frac{\\frac{4}{3} \\mathrm{G} \\rho \\pi(\\mathrm{R}-\\mathrm{d})}{\\frac{4}{3} \\mathrm{G} \\rho \\pi \\mathrm{R}}=\\frac{\\mathrm{R}-\\mathrm{d}}{\\mathrm{R}}=1-\\frac{\\mathrm{d}}{\\mathrm{R}}$",
         "故选: $A$ 。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gkb-physics-2014-14",
@@ -227,7 +233,8 @@
         "D、绕在同一铁环上的两个线圈, 分别接电源和电流表, 在给线圈通电或断电的 瞬间, 回路中的磁通量发生变化, 能观察电流表的变化, 故 D 正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "gkb-physics-2014-15",
@@ -254,7 +261,8 @@
         "D、根据安培力的特点可知, 电流的方向与磁场垂直时, $\\mathrm{F}=\\mathrm{BIL}$, 当电流方向与 磁场的方向平行, 所受安培力为 0 ; 若开始时电流与磁场垂直, 将直导线从中 折成直角, 让其中的一半与磁场的方向平行, 安培力的大小将变为原来的一 半; 将直导线在垂直于磁场的方向的平面内从中折成直角, 两部分都与从的 方向垂直, 安培力的大小一定变为原来的 $\\frac{\\sqrt{2}}{2}$; 根据不同的空间位置关系, 可 能还有其余的情况, 故 D 错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-ampere-force"
     },
     {
       "id": "gkb-physics-2014-16",
@@ -284,7 +292,8 @@
         "得： $\\alpha=\\frac{\\pi}{4}$ 。",
         "故选: $\\mathrm{B}$ 。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-lab-mechanics-energy"
     },
     {
       "id": "gkb-physics-2014-17",
@@ -315,7 +324,8 @@
         "由上两式可解得: $W_{F 2}=4 W_{F 1}-2 W_{f 1}$, 故 C 正确, $A B D$ 错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-kinetic-theorem"
     },
     {
       "id": "gkb-physics-2014-18",
@@ -344,7 +354,8 @@
         "$\\rho=\\frac{\\frac{g_{0} R^{2}}{G}}{\\frac{4}{3} \\pi R^{3}}=\\frac{3 \\pi g_{0}}{G T^{2}\\left(g_{0}-g\\right)}$, 故 B 正确, ACD 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2015-20",
@@ -374,7 +385,8 @@
         "因为洛伦兹力不做功, 故线速度 $\\mathrm{v}$ 的大小不变, 半径 $\\mathrm{R}$ 增大, 所以角速度减小, 故 B 正确, ACD 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-lorentz"
     },
     {
       "id": "gkb-physics-2016-24",
@@ -403,7 +415,8 @@
         "所以 $A B C$ 错误, $D$ 正确;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-capacitor"
     },
     {
       "id": "gkb-physics-2016-27",
@@ -428,7 +441,8 @@
         "【解答】解：开普勒在他的导师第谷天文观测数据的基础上, 总结出了行星运动 的规律, 但并末找出了行星按照这些规律运动的原因; 牛顿在开普勒行星运 动定律的基础上推导出万有引力定律, 故 $A C D$ 错误, $B$ 正确。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2016-28",
@@ -456,7 +470,8 @@
         "D、负电荷在电势高的位置的电势能小, 所以将一负的试探电荷从电势较高的等 势面移至电势较低的等势面, 电势能增大, 电场力做负功, 故 D 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-potential"
     },
     {
       "id": "gkb-physics-2016-29",
@@ -485,7 +500,8 @@
         "根据加速度定义可知 $a=\\frac{\\Delta v}{t}=\\frac{3 v-v}{t}=\\frac{2 \\times \\frac{s}{2 t}}{t}=\\frac{s}{t^{2}}$, 故 $B$ 正确, ACD 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "gkb-physics-2017-30",
@@ -511,7 +527,8 @@
         "解得火箭的动量 $P=-\\mathrm{m}_{1} \\mathrm{v}_{1}=-0.05 \\times 600 \\mathrm{~kg} \\cdot \\mathrm{m} / \\mathrm{s}=-30 \\mathrm{~kg} \\cdot \\mathrm{m} / \\mathrm{s}$, 负号表示方向, 故 A 正确, B、C、D 错误。",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-momentum-conservation"
     },
     {
       "id": "gkb-physics-2017-31",
@@ -536,7 +553,8 @@
         "解: 发球机发出的球, 速度较大的球越过球网, 速度度较小的球没有越 过球网, 原因是发球机到网的水平距离一定, 速度大, 则所用的时间较少, 球下降的高度较小, 容易越过球网, 故 C 正确, ABD 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-free-fall"
     },
     {
       "id": "gkb-physics-2017-33",
@@ -562,7 +580,8 @@
         "核反应过程中的质量亏损为 $\\triangle \\mathrm{m}=2 \\mathrm{~m}_{\\mathrm{H}^{-}} \\quad\\left(\\mathrm{m}_{\\mathrm{He}}+\\mathrm{m}_{\\mathrm{n}}\\right)=0.0035 \\mathrm{u}$",
         "释放的核能为 $\\triangle \\mathrm{E}=\\triangle \\mathrm{mc}^{2}=0.0035 \\mathrm{uc}^{2}=3.3 \\mathrm{MeV}$, 故 B 正确, $A C D$ 错误; 故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gkb-physics-2017-34",
@@ -589,7 +608,8 @@
         "D、衰变的过程中有质量亏损, 即衰变后 $\\alpha$ 粒子与针核的质量之和小于衰变前铀 核的质量, 故 D 错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gkb-physics-2017-35",
@@ -617,7 +637,8 @@
         "但是和对接前相比, 质量变大, 所以动能变大。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2018-37",
@@ -645,7 +666,8 @@
         "D、依据动能与动量关系式, $E_{k}=\\frac{P^{2}}{2 \\mathrm{~m}}$, 可知, 动能与它的动量平方成正比, 故 $D$ 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-kinetic-theorem"
     },
     {
       "id": "gkb-physics-2018-39",
@@ -674,7 +696,8 @@
         "解得冲击力 $\\mathrm{F}=950 \\mathrm{~N} \\approx 10^{3} \\mathrm{~N}$, 故 $\\mathrm{C}$ 正确。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-momentum-theorem"
     },
     {
       "id": "gkb-physics-2018-40",
@@ -703,7 +726,8 @@
         "错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2018-41",
@@ -732,7 +756,8 @@
         "故其原子序数为 15 , 质量数为 30 ; 故 B 正确, $\\mathrm{ACD}$ 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gkb-physics-2018-42",
@@ -764,7 +789,8 @@
         "故 C 正确, ABD 错误。",
         "故选:C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2019-43",
@@ -792,7 +818,8 @@
         "解得: $\\mathrm{m}=\\frac{\\mathrm{Ft}}{\\mathrm{v}}=\\frac{4.8 \\times 10^{6} \\times 1}{3000} \\mathrm{~kg}=1.6 \\times 10^{3} \\mathrm{~kg}$, 故 B 正确, $\\mathrm{ACD}$ 错误。",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "gkb-physics-2019-44",
@@ -820,7 +847,8 @@
         "根据爱因斯坦质能方程可得： $\\triangle \\mathrm{E}=\\triangle \\mathrm{mc}^{2}=26 \\mathrm{MeV}$ ，故 C 正确, $\\mathrm{ABD}$ 错误。",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gkb-physics-2019-45",
@@ -847,7 +875,8 @@
         "当拉力最大时质量最大, 解得: $\\mathrm{m}=150 \\mathrm{~kg}$, 故 A 正确, $\\mathrm{BCD}$ 错误。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-ampere-force"
     },
     {
       "id": "gkb-physics-2019-47",
@@ -872,7 +901,8 @@
         "【解答】解：当线圈与磁体间有相对运动时, 根据 “来拒去留” 可知，磁场力都是阻碍 线圈与磁体间的相对运动, 有外力对系统做了功, 导致其他形式的能转化为线圈的电能; 当导体做切割磁感线运动时, 安培力总是阻碍导体的运动, 导体克服安培力做, 把其他 形式的能转化为电能, 所以楞次定律是能量守恒定律在电磁感应现象中的体现, 故 D 正 确， $\\mathrm{ABC}$ 错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "gkb-physics-2019-48",
@@ -899,7 +929,8 @@
         "可得向心加速度为 $a=G \\frac{M}{r^{2}}$, 线速度为 $v=\\sqrt{\\frac{G M}{r}}$, 由题意有 $R_{\\text {金 }}<R_{\\text {地 }}<R_{\\text {火 }}$, 所以有 $a \\hat{a}_{\\text {金 }}>a$ 地 $>\\mathrm{a}_{\\text {火 }}, \\mathrm{v}_{\\text {金 }}>\\mathrm{v}_{\\text {地 }}>\\mathrm{v}_{\\text {火 }}$, 故 A 正确, BCD 错误。",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2020-49",
@@ -925,7 +956,8 @@
         "$\\mathrm{C} 、$ 安全气囊只是延长了作用时间, 减小了司机的受力, 将司机的动能转换成气囊的弹性 势能，故 $\\mathrm{C}$ 错误。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-momentum-theorem"
     },
     {
       "id": "gkb-physics-2020-51",
@@ -952,7 +984,8 @@
         "联立(1)(2)解得 $\\mathrm{T}=\\sqrt{\\frac{3 \\pi}{G \\rho}}$, 故 A 正确, BCD 错误;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2020-52",
@@ -976,7 +1009,8 @@
       "steps": [
         "【解答】解：根据反应式 ${ }_{1}^{2} \\mathrm{H} \\rightarrow 2{ }_{2}^{4} \\mathrm{He}+2 \\underset{1}{1} \\mathrm{H}+2 \\underset{0}{1} \\mathrm{n}+43.15 \\mathrm{MeV}$ 可知, 6 个氚核发生聚变反 应可放出 $43.15 \\mathrm{MeV}$ 的能量, 则平均每个氖核可放出 $7.19 \\mathrm{MeV}$ 的能量, 若 $1 \\mathrm{~kg}$ 海水中含 有的 $1.0 \\times 10^{22}$ 个㲴核全都发生聚变反应, 其释放的能量为 $7.19 \\times 10^{22} \\mathrm{MeV}$; 则质量为 $\\mathrm{M}$ 的标准煤燃绕时释放的热量 $\\mathrm{Q}=7.19 \\times 10^{22} \\times 1.6 \\times 10^{-13} \\mathrm{~J}=11.5 \\times 10^{9} \\mathrm{~J}$, 而 $1 \\mathrm{~kg}$ 标准煤燃 烧释放的热量约为 $2.9 \\times 10^{7} \\mathrm{~J}$, 则 $\\mathrm{M}=\\frac{11.5 \\times 10^{9}}{2.9 \\times 10^{7}} \\mathrm{~kg} \\approx 400 \\mathrm{~kg}$; 故 ABD 错误, $\\mathrm{C}$ 正确; 故选: $\\mathrm{C}^{\\circ}$"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gkb-physics-2020-55",
@@ -1004,7 +1038,8 @@
         "所以嫦娥四号” 绕月球做圆周运动的速率为: $v=\\sqrt{\\frac{\\mathrm{RPg}}{\\mathrm{QK}}}$, 故 $\\mathrm{ABC}$ 错误, $\\mathrm{D}$ 正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2021-57",
@@ -1035,7 +1070,8 @@
         "由以上分析可得 $d_{2} \\approx 6 \\times 10^{7} \\mathrm{~m}$",
         "故选 $\\mathrm{C}$ 。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gkb-physics-2022-60",
@@ -1062,7 +1098,8 @@
         "可知在地球表面上所受引力的大小大于在飞船所受的万有引力大小, 因此地球表面引力大于其随飞船运动 所需向心力的大小, 故 D 错误。",
         "故选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-circular"
     },
     {
       "id": "gkb-physics-2022-61",
@@ -1092,7 +1129,8 @@
         "联立以上各式解得 $R \\approx 3 \\times 10^{2} \\mathrm{~m}$",
         "故选 B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-photoelectric"
     },
     {
       "id": "gkb-physics-2022-62",
@@ -1122,7 +1160,8 @@
         "则列车从减速开始至回到正常行驶速率 $v_{0}$ 所用时间至少为 $t=\\frac{3\\left(v_{0}-v\\right)}{2 a}+\\frac{L+l}{v}$",
         "故选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-curve-cond"
     },
     {
       "id": "gkb-physics-2022-63",
@@ -1150,7 +1189,8 @@
         "在 $t=4 t_{0}$ 时, 原子核数为 $x$ 的元素经历了 4 个半衰期, 原子核数为 $y$ 的元素经历了 2 个半衰 期, 则此时末衰变的原子核总数为 $n=\\frac{1}{2^{4}} x+\\frac{1}{2^{2}} y=\\frac{N}{8}$",
         "故选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "supp-phy-waves-01",
@@ -1174,7 +1214,8 @@
         "单摆周期公式为 $T = 2\\pi\\sqrt{\\frac{L}{g}}$，周期与摆球质量无关，与摆长的平方根成正比。",
         "当摆长 $L$ 增大为原来的 $4$ 倍时，$T' = 2\\pi\\sqrt{\\frac{4L}{g}} = 2T$。"
       ],
-      "conclusion": "选 B。单摆周期只取决于摆长 $L$ 与当地重力加速度 $g$，与摆球质量和振幅（小角度）无关。"
+      "conclusion": "选 B。单摆周期只取决于摆长 $L$ 与当地重力加速度 $g$，与摆球质量和振幅（小角度）无关。",
+      "lessonId": "phy-shm"
     },
     {
       "id": "supp-phy-waves-02",
@@ -1198,7 +1239,8 @@
         "机械波中质点振动频率等于波的频率。",
         "由 $v = \\lambda f$ 得 $f = \\frac{v}{\\lambda} = \\frac{4}{2} = 2\\ \\mathrm{Hz}$。"
       ],
-      "conclusion": "选 D。牢记基本关系 $v = \\frac{\\lambda}{T} = \\lambda f$。"
+      "conclusion": "选 D。牢记基本关系 $v = \\frac{\\lambda}{T} = \\lambda f$。",
+      "lessonId": "phy-wave"
     },
     {
       "id": "supp-phy-waves-03",
@@ -1224,7 +1266,8 @@
         "$0.5\\ \\mathrm{s} = \\frac{T}{2}$，简谐运动任意半个周期内质点通过的路程恒为 $2A = 20\\ \\mathrm{cm}$，C 对。",
         "$t = 0.25\\ \\mathrm{s}$ 时 $x = 10\\sin\\pi = 0$，质点过平衡位置，回复力与加速度均为零，D 错。"
       ],
-      "conclusion": "选 C。任意起点经 $\\frac{T}{2}$ 路程恒为 $2A$，经 $T$ 路程恒为 $4A$。"
+      "conclusion": "选 C。任意起点经 $\\frac{T}{2}$ 路程恒为 $2A$，经 $T$ 路程恒为 $4A$。",
+      "lessonId": "phy-shm"
     },
     {
       "id": "supp-phy-waves-04",
@@ -1248,7 +1291,8 @@
         "光从光密介质射向光疏介质（空气）时，全反射临界角满足 $\\sin C = \\frac{1}{n}$。",
         "代入 $n = \\sqrt{2}$ 得 $\\sin C = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$，故 $C = 45^\\circ$。"
       ],
-      "conclusion": "选 A。全反射需同时满足“光密到光疏”和“入射角大于等于临界角”两个条件。"
+      "conclusion": "选 A。全反射需同时满足“光密到光疏”和“入射角大于等于临界角”两个条件。",
+      "lessonId": "phy-prism-fiber"
     },
     {
       "id": "supp-phy-waves-05",
@@ -1272,7 +1316,8 @@
         "由双缝干涉条纹间距公式 $\\Delta x = \\frac{L}{d}\\lambda$，变形得 $\\lambda = \\frac{d\\Delta x}{L}$。",
         "统一换算为国际单位：$\\lambda = \\frac{0.2\\times 10^{-3}\\times 3.0\\times 10^{-3}}{1.0} = 6.0\\times 10^{-7}\\ \\mathrm{m} = 600\\ \\mathrm{nm}$。"
       ],
-      "conclusion": "选 D。代入公式时务必将 $\\mathrm{mm}$ 换算为 $\\mathrm{m}$，最后再转为 $\\mathrm{nm}$。"
+      "conclusion": "选 D。代入公式时务必将 $\\mathrm{mm}$ 换算为 $\\mathrm{m}$，最后再转为 $\\mathrm{nm}$。",
+      "lessonId": "phy-light-wave"
     },
     {
       "id": "supp-phy-waves-06",
@@ -1297,7 +1342,8 @@
         "题中 $\\Delta r = 1.5\\lambda = 3\\times\\frac{\\lambda}{2}$，故 $P$ 点为振动减弱点。",
         "因两列波振幅相等，合振幅 $A_{\\text{合}} = |A - A| = 0$，所以 $P$ 点始终静止在平衡位置。"
       ],
-      "conclusion": "选 C。两列波振幅相等时，振动减弱点的合振幅为零、始终静止。"
+      "conclusion": "选 C。两列波振幅相等时，振动减弱点的合振幅为零、始终静止。",
+      "lessonId": "phy-wave-interference"
     },
     {
       "id": "supp-phy-waves-07",
@@ -1322,7 +1368,8 @@
         "代入 $\\Delta x = 6\\ \\mathrm{m}$，得 $\\lambda = \\frac{12}{2k + 1}\\ \\mathrm{m}$。",
         "当 $k = 0$ 时 $\\lambda = 12\\ \\mathrm{m}$；$k = 1$ 时 $\\lambda = 4\\ \\mathrm{m}$；$k = 2$ 时 $\\lambda = 2.4\\ \\mathrm{m} < 3\\ \\mathrm{m}$（舍去）。"
       ],
-      "conclusion": "选 B。空间周期性多解写出通式 $\\Delta x = \\left(k + \\frac{1}{2}\\right)\\lambda$ 后，按 $k = 0, 1, 2, \\dots$ 逐一筛选。"
+      "conclusion": "选 B。空间周期性多解写出通式 $\\Delta x = \\left(k + \\frac{1}{2}\\right)\\lambda$ 后，按 $k = 0, 1, 2, \\dots$ 逐一筛选。",
+      "lessonId": "phy-wave"
     },
     {
       "id": "supp-phy-waves-08",
@@ -1347,7 +1394,8 @@
         "由等腰直角三角形几何关系（$\\angle A = 45^\\circ$），光线在 $AB$ 界面上的入射角为 $i = 45^\\circ$。",
         "发生全反射要求 $i \\ge C$，即 $\\sin 45^\\circ \\ge \\sin C = \\frac{1}{n}$，解得 $n \\ge \\sqrt{2}$。"
       ],
-      "conclusion": "选 A。几何光学解题先画光路求界面入射角，再与临界角条件 $\\sin C = \\frac{1}{n}$ 联立。"
+      "conclusion": "选 A。几何光学解题先画光路求界面入射角，再与临界角条件 $\\sin C = \\frac{1}{n}$ 联立。",
+      "lessonId": "phy-prism-fiber"
     },
     {
       "id": "gk-phy-2024-hb-q8",
@@ -1375,7 +1423,8 @@
         "C 项正确：点电荷仅在电场力作用下由静止开始运动，初始运动方向与电场力方向一致，电场力做正功，电势能一定减小。",
         "D 项错误：若点电荷带负电，则受力方向与场强方向相反，会从低电势向高电势运动。"
       ],
-      "conclusion": "正确答案为 AC。"
+      "conclusion": "正确答案为 AC。",
+      "lessonId": "phy-potential"
     },
     {
       "id": "gk-phy-2024-bj-q11",
@@ -1402,7 +1451,8 @@
         "由点电荷场强公式 $E=k\\frac{Q}{r^2}$ 及电场叠加原理，当两点电荷电量均加倍时，空间各点场强均变为原来的 $2$ 倍，C 正确。",
         "场强处处加倍，则 $P$、$Q$ 两点间电势差 $U_{PQ}$ 也变为原来的 $2$ 倍，D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-coulomb-field"
     },
     {
       "id": "mock-phy-2024-ritan-q3",
@@ -1429,7 +1479,8 @@
         "C 错误：带电体能否看作点电荷取决于其线度与研究距离的相对大小，而非绝对体积。",
         "D 正确：检验电荷（试探电荷）需电量足够小（不显著改变原电场）且体积足够小（能代表空间某点）。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "phy-charge-in-field"
     },
     {
       "id": "mock-phy-2024-ritan-q4",
@@ -1456,7 +1507,8 @@
         "C 错误：$F=qE$，同一位置处电场力与试探电荷电量 $q$ 成正比。",
         "D 错误：$Q=CU$，电量由电容 $C$ 和两极板间电压 $U$ 共同决定。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "phy-capacitor"
     },
     {
       "id": "mock-phy-2024-ritan-q11",
@@ -1484,7 +1536,8 @@
         "C 正确：静电场是保守场，静电力做功与路径无关，故电势差仅由始末两点位置决定。",
         "D 正确：$U_{AB}=\\varphi_A-\\varphi_B=-(\\varphi_B-\\varphi_A)=-U_{BA}$。"
       ],
-      "conclusion": "正确答案为 CD。"
+      "conclusion": "正确答案为 CD。",
+      "lessonId": "phy-potential"
     },
     {
       "id": "gk-phy-2024-cq-q2",
@@ -1511,7 +1564,8 @@
         "C 正确：月球表面为真空，自由下落阶段仅受月球引力作用，机械能守恒。",
         "D 错误：月球表面重力加速度约为地球的 $\\frac{1}{6}$（约 $1.63\\ \\mathrm{m/s^2}$），而非 $9.8\\ \\mathrm{m/s^2}$。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-lab-mechanics-energy"
     },
     {
       "id": "gk-phy-2024-bj-q4",
@@ -1536,7 +1590,8 @@
         "以飞船和空间站整体为研究对象，加速度 $a=\\frac{F}{M+m}$。",
         "隔离空间站（质量为 $M$），它仅受飞船的推力 $F_{\\text{内}}$ 作用，故 $F_{\\text{内}}=Ma=\\frac{M}{M+m}F$。"
       ],
-      "conclusion": "正确答案为 A（$\\frac{M}{M+m}F$）。"
+      "conclusion": "正确答案为 A（$\\frac{M}{M+m}F$）。",
+      "lessonId": "phy-connected"
     },
     {
       "id": "gk-phy-2024-bj-q10",
@@ -1563,7 +1618,8 @@
         "C 错误：加速阶段滑动摩擦力方向与物体运动方向相同，做正功。",
         "D 正确：加速阶段加速度 $a=\\mu g$ 恒定，加速时间 $t=\\frac{v}{\\mu g}$，传送带速度 $v$ 越大，加速时间越长。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "phy-plank-block"
     },
     {
       "id": "mock-phy-2024-bj5-q1",
@@ -1588,7 +1644,8 @@
         "惯性大小仅由质量决定，与受力无关，故 A、B 错误。",
         "$16\\ \\mathrm{N}$ 推力大于阻力，合力不为零使物体由静止加速；改用 $12\\ \\mathrm{N}$ 时推力与滑动摩擦力平衡，合力为零而匀速，说明力是改变物体运动状态的原因，不是维持运动的原因，故 C 正确、D 错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-forces"
     },
     {
       "id": "mock-phy-2024-bj5-q2",
@@ -1615,7 +1672,8 @@
         "C 正确：弹力由施力物体发生弹性形变产生，地面对运动员的支持力源于地面形变。",
         "D 错误：作用力与反作用力发生在同一对相互作用的物体之间，题述两力涉及三个物体。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-forces"
     },
     {
       "id": "gk-phy-2024-hb-q1",
@@ -1640,7 +1698,8 @@
         "雷击瞬间产生极强的变化电流与快速变化的磁场。",
         "金属导体在剧烈变化的磁场中产生很强的感应涡流，由焦耳定律产生大量热量而熔化；漆器、刀鞘等非金属绝缘体不产生涡流，因而保持完好。"
       ],
-      "conclusion": "正确答案为 C（涡流）。"
+      "conclusion": "正确答案为 C（涡流）。",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "gk-phy-2025-bj-q10",
@@ -1667,7 +1726,8 @@
         "C 错误：磁铁离线圈最近（最低点）时瞬时速度为 $0$，磁通量变化率为 $0$，感应电流与安培力均为 $0$。",
         "D 正确：两种情况的初态（弹簧原长静止）和末态（平衡位置静止）完全相同，故系统初末机械能之差（损失的总机械能）相同。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "mock-phy-2024-nls-q1",
@@ -1692,7 +1752,8 @@
         "由法拉第电磁感应定律 $E=n\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$，感应电动势的大小取决于磁通量的变化率 $\\frac{\\Delta\\Phi}{\\Delta t}$。",
         "磁通量 $\\Phi$ 大或变化量 $\\Delta\\Phi$ 大，若变化很慢则感应电动势仍小；$\\Phi=0$ 时变化率也可达到最大。只有变化越快，感应电动势才越大。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "mock-phy-2024-nls-q4",
@@ -1718,7 +1779,8 @@
         "根据楞次定律“来拒去留”，涡流磁场总是阻碍永磁体相对铜管向下运动，因此涡流对磁体的作用力方向始终竖直向上。",
         "因受向上阻力，磁体不做自由落体运动，且部分机械能转化为铜管焦耳热，机械能不守恒。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "mock-phy-2024-nls-q6",
@@ -1744,7 +1806,8 @@
         "粒子回旋周期 $T=\\frac{2\\pi m}{qB}$ 与比荷有关，质子与氚核比荷不同，不能用同一频率同时同步加速，C 错。",
         "增大加速电压会减少加速次数，而每半周时间不变，故总运动时间减小，D 错。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "phy-composite-field"
     },
     {
       "id": "gk-phy-2024-bj-q2",
@@ -1769,7 +1832,8 @@
         "匀减速直线运动至静止，平均速度 $\\bar{v}=\\frac{v_0+0}{2}=\\frac{10}{2}=5\\ \\mathrm{m/s}$。",
         "制动距离 $x=\\bar{v}t=5\\times 2=10\\ \\mathrm{m}$。"
       ],
-      "conclusion": "正确答案为 B（$10\\ \\mathrm{m}$）。"
+      "conclusion": "正确答案为 B（$10\\ \\mathrm{m}$）。",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "mock-phy-2024-bj11-q2",
@@ -1796,7 +1860,8 @@
         "从抛出点到落地点位移为 $-15\\ \\mathrm{m}$，平均速度为 $\\frac{-15}{3}=-5\\ \\mathrm{m/s}$，C 错。",
         "初速度 $v_0=+10\\ \\mathrm{m/s}$，末速度 $v=-20\\ \\mathrm{m/s}$，速度变化量 $\\Delta v=v-v_0=-20-10=-30\\ \\mathrm{m/s}$，D 对。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "mock-phy-2024-bj11-q9",
@@ -1821,7 +1886,8 @@
         "因匀加速与匀减速加速度大小相等、初末速度均为 $0$，两阶段对称，各用时 $t_1=\\frac{4}{2}=2\\ \\mathrm{s}$，各移动位移 $x_1=\\frac{2}{2}=1\\ \\mathrm{m}$。",
         "由 $x_1=\\frac{1}{2}a t_1^2$ 得 $1=\\frac{1}{2}a\\times 2^2$，解得 $a=0.5\\ \\mathrm{m/s^2}$。"
       ],
-      "conclusion": "正确答案为 C（$0.5\\ \\mathrm{m/s^2}$）。"
+      "conclusion": "正确答案为 C（$0.5\\ \\mathrm{m/s^2}$）。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "mock-phy-2024-bj11-q10",
@@ -1848,7 +1914,8 @@
         "隧道内匀速阶段位移为 $L+l$，用时 $t_2=\\frac{L+l}{v}$。",
         "总最短时间 $t=\\frac{3(v_0-v)}{2a}+\\frac{L+l}{v}$。"
       ],
-      "conclusion": "正确答案为 C（$\\frac{3(v_0-v)}{2a}+\\frac{L+l}{v}$）。"
+      "conclusion": "正确答案为 C（$\\frac{3(v_0-v)}{2a}+\\frac{L+l}{v}$）。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gk-phy-2024-hb-q10",
@@ -1877,7 +1944,8 @@
         "损失的总动能 $\\Delta E_k=fL=kv_0 L=\\frac{2k^2 L^2(m+M)}{mM}$，C 错误。",
         "木块加速位移 $x_M=\\frac{v}{2}t=\\frac{m}{2(m+M)}\\cdot v_0\\cdot\\frac{mM}{k(m+M)}$，代入 $v_0$ 化简得 $x_M=\\frac{mL}{m+M}$，D 正确。"
       ],
-      "conclusion": "正确答案为 AD。"
+      "conclusion": "正确答案为 AD。",
+      "lessonId": "phy-momentum-conservation"
     },
     {
       "id": "gk-phy-2024-cq-q4",
@@ -1904,7 +1972,8 @@
         "运动 $d_2$ 过程中仅受阻力 $F_2$，阻力做功为 $-F_2 d_2$，C 错误。",
         "到达目标组织表面时速度 $v_1=\\sqrt{\\frac{2F_2 d_2}{m}}$，动量变化量大小为 $mv_1=\\sqrt{2mF_2 d_2}$，D 错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "phy-kinetic-theorem"
     },
     {
       "id": "gk-phy-2024-bj-q8",
@@ -1931,7 +2000,8 @@
         "同一高度处上升阻力大于下落阻力，故上升克服阻力做功多、损失机械能多，B 错。",
         "由动量定理，上升过程合力冲量大小为 $mv_0$，下落过程合力冲量大小为 $mv_{\\text{落}}$；因机械能损失 $v_0>v_{\\text{落}}$，故上升过程合力冲量大于下落过程，C 对。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "phy-energy-conservation"
     },
     {
       "id": "gk-phy-2025-bj-q13",
@@ -1958,7 +2028,8 @@
         "C 错误：等速率对撞系统总动量为零，而单个光子动量不为零，违背动量守恒，至少产生两个光子。",
         "D 错误：反氘核聚变与普通氘核聚变对称，同样存在质量亏损并释放能量。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gk-phy-p9-kin-1",
@@ -1984,7 +2055,8 @@
         "由于 $4\\ \\mathrm{s} < 6\\ \\mathrm{s}$，汽车在 $4\\ \\mathrm{s}$ 末已停止，不会反向运动。",
         "因此 $6\\ \\mathrm{s}$ 内的位移等于前 $4\\ \\mathrm{s}$ 的刹车位移：$x = \\frac{v_0^2}{2a} = \\frac{20^2}{2 \\times 5}\\ \\mathrm{m} = 40\\ \\mathrm{m}$。"
       ],
-      "conclusion": "选 B。汽车在 $4\\ \\mathrm{s}$ 末停下，$6\\ \\mathrm{s}$ 内位移大小为 $40\\ \\mathrm{m}$。"
+      "conclusion": "选 B。汽车在 $4\\ \\mathrm{s}$ 末停下，$6\\ \\mathrm{s}$ 内位移大小为 $40\\ \\mathrm{m}$。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gk-phy-p9-kin-2",
@@ -2010,7 +2082,8 @@
         "前 $2\\ \\mathrm{s}$ 内下落位移为 $h_2 = \\frac{1}{2} \\times 10 \\times 2^2\\ \\mathrm{m} = 20\\ \\mathrm{m}$。",
         "最后 $1\\ \\mathrm{s}$ 内位移为 $\\Delta h = h - h_2 = 45\\ \\mathrm{m} - 20\\ \\mathrm{m} = 25\\ \\mathrm{m}$。"
       ],
-      "conclusion": "选 C。落地前最后 $1\\ \\mathrm{s}$ 内的位移大小为 $25\\ \\mathrm{m}$。"
+      "conclusion": "选 C。落地前最后 $1\\ \\mathrm{s}$ 内的位移大小为 $25\\ \\mathrm{m}$。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gk-phy-p9-kin-3",
@@ -2036,7 +2109,8 @@
         "由 $x = \\frac{1}{2}aT^2$ 得 $T_1 : T_2 : T_3 = 1 : \\sqrt{2} : \\sqrt{3}$。",
         "各段所用时间 $t_1 = T_1$、$t_2 = T_2 - T_1$、$t_3 = T_3 - T_2$，故 $t_1 : t_2 : t_3 = 1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$。"
       ],
-      "conclusion": "选 A。初速度为零的匀加速直线运动通过连续相等位移的时间比为 $1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$。"
+      "conclusion": "选 A。初速度为零的匀加速直线运动通过连续相等位移的时间比为 $1 : (\\sqrt{2}-1) : (\\sqrt{3}-\\sqrt{2})$。",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "gk-phy-p9-kin-4",
@@ -2062,7 +2136,8 @@
         "中点位置的瞬时速度满足 $v_{x/2} = \\sqrt{\\frac{v_A^2 + v_B^2}{2}} = \\sqrt{\\frac{2^2 + 8^2}{2}}\\ \\mathrm{m/s} = \\sqrt{34}\\ \\mathrm{m/s}$。",
         "验证：$v_{x/2} = \\sqrt{34}\\ \\mathrm{m/s} > 5\\ \\mathrm{m/s} = v_{t/2}$，符合匀变速运动中 $v_{x/2} > v_{t/2}$ 的结论。"
       ],
-      "conclusion": "选 D。中间时刻速度为 $5\\ \\mathrm{m/s}$，中点位置速度为 $\\sqrt{34}\\ \\mathrm{m/s}$。"
+      "conclusion": "选 D。中间时刻速度为 $5\\ \\mathrm{m/s}$，中点位置速度为 $\\sqrt{34}\\ \\mathrm{m/s}$。",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "gk-phy-p9-kin-5",
@@ -2090,7 +2165,8 @@
         "在 $0 < t < 2\\ \\mathrm{s}$ 内，两质点间距 $d(t) = (4t - t^2) - 2t = 2t - t^2 = 1 - (t - 1)^2$，当 $t = 1\\ \\mathrm{s}$（共速时刻）时取得最大值 $1\\ \\mathrm{m}$，C 正确。",
         "甲在 $t = 2\\ \\mathrm{s}$ 时到达最远点 $x = 4\\ \\mathrm{m}$ 后反向，$t = 3\\ \\mathrm{s}$ 时 $x = 3\\ \\mathrm{m}$，故前 $3\\ \\mathrm{s}$ 内路程为 $4 + (4 - 3) = 5\\ \\mathrm{m}$，D 错误。"
       ],
-      "conclusion": "选 AC。两质点在 $t = 2\\ \\mathrm{s}$、$x = 4\\ \\mathrm{m}$ 处相遇，相遇前在 $t = 1\\ \\mathrm{s}$ 时相距最远为 $1\\ \\mathrm{m}$。"
+      "conclusion": "选 AC。两质点在 $t = 2\\ \\mathrm{s}$、$x = 4\\ \\mathrm{m}$ 处相遇，相遇前在 $t = 1\\ \\mathrm{s}$ 时相距最远为 $1\\ \\mathrm{m}$。",
+      "lessonId": "phy-chase"
     },
     {
       "id": "gk-phy-p9-kin-6",
@@ -2116,7 +2192,8 @@
         "相邻相等时间位移差 $\\Delta x = 0.80\\ \\mathrm{cm} = 0.008\\ \\mathrm{m}$，由 $\\Delta x = aT^2$ 得 $a = \\frac{0.008}{0.1^2}\\ \\mathrm{m/s^2} = 0.80\\ \\mathrm{m/s^2}$。",
         "第 $2$ 个计数点是前两段的中间时刻，故 $v_2 = \\frac{x_1 + x_2}{2T} = \\frac{0.0240 + 0.0320}{2 \\times 0.1}\\ \\mathrm{m/s} = 0.28\\ \\mathrm{m/s}$。"
       ],
-      "conclusion": "选 B。加速度大小为 $0.80\\ \\mathrm{m/s^2}$，第 $2$ 个计数点的瞬时速度为 $0.28\\ \\mathrm{m/s}$。"
+      "conclusion": "选 B。加速度大小为 $0.80\\ \\mathrm{m/s^2}$，第 $2$ 个计数点的瞬时速度为 $0.28\\ \\mathrm{m/s}$。",
+      "lessonId": "phy-ticker-tape"
     },
     {
       "id": "gk-phy-p9-kin-7",
@@ -2142,7 +2219,8 @@
         "设达到共速所用时间为 $t = \\frac{v_{\\text{甲}} - v_{\\text{乙}}}{a}$，相对位移 $\\Delta x = \\frac{v_{\\text{甲}} + v_{\\text{乙}}}{2}t - v_{\\text{乙}}t = \\frac{(v_{\\text{甲}} - v_{\\text{乙}})^2}{2a}$。",
         "令 $\\Delta x = d_0 = 25\\ \\mathrm{m}$，解得 $a = \\frac{(18 - 6)^2}{2 \\times 25}\\ \\mathrm{m/s^2} = \\frac{144}{50}\\ \\mathrm{m/s^2} = 2.88\\ \\mathrm{m/s^2}$。"
       ],
-      "conclusion": "选 C。甲车刹车的最小加速度大小为 $2.88\\ \\mathrm{m/s^2}$。"
+      "conclusion": "选 C。甲车刹车的最小加速度大小为 $2.88\\ \\mathrm{m/s^2}$。",
+      "lessonId": "phy-chase"
     },
     {
       "id": "gk-phy-p9-kin-8",
@@ -2169,7 +2247,8 @@
         "各段与时间轴围成的面积：$x_{0\\sim 2} = \\frac{1}{2} \\times 2 \\times 6 = 6\\ \\mathrm{m}$，$x_{2\\sim 5} = 3 \\times 6 = 18\\ \\mathrm{m}$，$x_{5\\sim 7} = \\frac{1}{2} \\times 2 \\times 6 = 6\\ \\mathrm{m}$，$x_{7\\sim 9} = \\frac{1}{2} \\times 2 \\times (-6) = -6\\ \\mathrm{m}$。",
         "最大高度为 $6 + 18 + 6 = 30\\ \\mathrm{m}$，B 正确。总位移为 $30 - 6 = 24\\ \\mathrm{m}$，平均速度为 $\\frac{24}{9} = \\frac{8}{3}\\ \\mathrm{m/s}$；总路程为 $30 + 6 = 36\\ \\mathrm{m}$，D 正确。"
       ],
-      "conclusion": "选 BD。无人机在 $t = 7\\ \\mathrm{s}$ 时达到最大高度 $30\\ \\mathrm{m}$，全程平均速度大小为 $\\frac{8}{3}\\ \\mathrm{m/s}$，路程为 $36\\ \\mathrm{m}$。"
+      "conclusion": "选 BD。无人机在 $t = 7\\ \\mathrm{s}$ 时达到最大高度 $30\\ \\mathrm{m}$，全程平均速度大小为 $\\frac{8}{3}\\ \\mathrm{m/s}$，路程为 $36\\ \\mathrm{m}$。",
+      "lessonId": "phy-motion-desc"
     },
     {
       "id": "gk-phy-p9-dyn-1",
@@ -2195,7 +2274,8 @@
         "取竖直向下为正方向，由牛顿第二定律得 $mg - N = ma$。",
         "解得支持力 $N = m(g - a) = 50 \\times (10 - 2)\\ \\mathrm{N} = 400\\ \\mathrm{N}$，由牛顿第三定律知体重计示数为 $400\\ \\mathrm{N}$。"
       ],
-      "conclusion": "选 A。体重计示数为 $400\\ \\mathrm{N}$。"
+      "conclusion": "选 A。体重计示数为 $400\\ \\mathrm{N}$。",
+      "lessonId": "phy-overweight"
     },
     {
       "id": "gk-phy-p9-dyn-2",
@@ -2221,7 +2301,8 @@
         "剪断水平轻绳瞬间，轻绳拉力立即突变为 $0$，而轻弹簧的形变来不及改变，弹力 $F_s$ 保持不变。",
         "此时小球受到的合外力与原绳拉力等大反向，即 $F_{\\text{合}} = mg$ 水平向右，故瞬间加速度为 $a = g$，方向水平向右。"
       ],
-      "conclusion": "选 D。剪断水平轻绳瞬间小球加速度大小为 $g$，方向水平向右。"
+      "conclusion": "选 D。剪断水平轻绳瞬间小球加速度大小为 $g$，方向水平向右。",
+      "lessonId": "phy-forces"
     },
     {
       "id": "gk-phy-p9-dyn-3",
@@ -2247,7 +2328,8 @@
         "支持力 $N = mg\\cos 37^\\circ = 16\\ \\mathrm{N}$，最大静摩擦力 $f_{\\max} = \\mu N = 0.5 \\times 16\\ \\mathrm{N} = 8\\ \\mathrm{N}$。",
         "因 $G_x - F = 12\\ \\mathrm{N} - 10\\ \\mathrm{N} = 2\\ \\mathrm{N} < f_{\\max} = 8\\ \\mathrm{N}$，物块保持静止，由平衡条件知静摩擦力大小为 $2\\ \\mathrm{N}$，方向沿斜面向上。"
       ],
-      "conclusion": "选 B。物块处于静止状态，所受静摩擦力为 $2\\ \\mathrm{N}$，方向沿斜面向上。"
+      "conclusion": "选 B。物块处于静止状态，所受静摩擦力为 $2\\ \\mathrm{N}$，方向沿斜面向上。",
+      "lessonId": "phy-statics-advanced"
     },
     {
       "id": "gk-phy-p9-dyn-4",
@@ -2273,7 +2355,8 @@
         "当 $\\theta$ 从 $0^\\circ$ 增大到 $60^\\circ$ 时，$\\sin\\theta$ 不断增大，$\\cos\\theta$ 不断减小，故 $F$ 不断增大、$T$ 不断减小。",
         "在末态 $\\theta = 60^\\circ$ 时，$F = mg\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}mg$，$T = mg\\cos 60^\\circ = \\frac{1}{2}mg$。"
       ],
-      "conclusion": "选 C。$F$ 增大至 $\\frac{\\sqrt{3}}{2}mg$，$T$ 减小至 $\\frac{1}{2}mg$。"
+      "conclusion": "选 C。$F$ 增大至 $\\frac{\\sqrt{3}}{2}mg$，$T$ 减小至 $\\frac{1}{2}mg$。",
+      "lessonId": "phy-force-compose"
     },
     {
       "id": "gk-phy-p9-dyn-5",
@@ -2299,7 +2382,8 @@
         "联立解得系统加速度 $a = \\frac{mg}{M+m}$，细绳实际拉力 $T = \\frac{M}{M+m}mg < mg$。",
         "当以钩码重力 $mg$ 作为横轴作 $a\\text{-}mg$ 图像时，斜率随 $m$ 增大而减小，图线明显向下弯曲，只有 $m \\ll M$ 时才近似满足 $T \\approx mg$。"
       ],
-      "conclusion": "选 A。未满足 $m \\ll M$ 时，实际拉力 $T = \\frac{M}{M+m}mg < mg$，图线向下弯曲。"
+      "conclusion": "选 A。未满足 $m \\ll M$ 时，实际拉力 $T = \\frac{M}{M+m}mg < mg$，图线向下弯曲。",
+      "lessonId": "phy-lab-mechanics-force"
     },
     {
       "id": "gk-phy-p9-dyn-6",
@@ -2328,7 +2412,8 @@
         "当 $F = 11\\ \\mathrm{N} > 8\\ \\mathrm{N}$ 拉 $B$ 时发生相对滑动，$a_A = 2\\ \\mathrm{m/s^2}$，$a_B = \\frac{11 - 2}{3}\\ \\mathrm{m/s^2} = 3\\ \\mathrm{m/s^2}$，C 正确。",
         "当 $F = 6\\ \\mathrm{N} < 8\\ \\mathrm{N}$ 拉 $B$ 时二者一起加速，$a = \\frac{6}{4}\\ \\mathrm{m/s^2} = 1.5\\ \\mathrm{m/s^2}$，静摩擦力 $f = m_A a = 1.5\\ \\mathrm{N}$，D 错误。"
       ],
-      "conclusion": "选 AC。拉 $B$ 的临界力为 $8\\ \\mathrm{N}$，以 $11\\ \\mathrm{N}$ 拉 $B$ 时两物块加速度分别为 $2\\ \\mathrm{m/s^2}$ 和 $3\\ \\mathrm{m/s^2}$。"
+      "conclusion": "选 AC。拉 $B$ 的临界力为 $8\\ \\mathrm{N}$，以 $11\\ \\mathrm{N}$ 拉 $B$ 时两物块加速度分别为 $2\\ \\mathrm{m/s^2}$ 和 $3\\ \\mathrm{m/s^2}$。",
+      "lessonId": "phy-forces"
     },
     {
       "id": "gk-phy-p9-dyn-7",
@@ -2354,7 +2439,8 @@
         "加速阶段物块位移 $x_1 = \\frac{1}{2}at_1^2 = 4\\ \\mathrm{m} < L = 10\\ \\mathrm{m}$，此后物块随传送带匀速运动剩余位移 $x_2 = 6\\ \\mathrm{m}$，用时 $t_2 = \\frac{6}{4}\\ \\mathrm{s} = 1.5\\ \\mathrm{s}$，总时间 $t = 3.5\\ \\mathrm{s}$。",
         "共速过程中传送带位移 $x_{\\text{带}} = vt_1 = 8\\ \\mathrm{m}$，故划痕长度 $\\Delta s = x_{\\text{带}} - x_1 = 8\\ \\mathrm{m} - 4\\ \\mathrm{m} = 4\\ \\mathrm{m}$。"
       ],
-      "conclusion": "选 B。总时间为 $3.5\\ \\mathrm{s}$，划痕长度为 $4\\ \\mathrm{m}$。"
+      "conclusion": "选 B。总时间为 $3.5\\ \\mathrm{s}$，划痕长度为 $4\\ \\mathrm{m}$。",
+      "lessonId": "phy-plank-block"
     },
     {
       "id": "gk-phy-p9-dyn-8",
@@ -2382,7 +2468,8 @@
         "因 $\\mu = 0.5 < \\tan 37^\\circ = 0.75$（即 $mg\\sin 37^\\circ > \\mu mg\\cos 37^\\circ$），共速后物块继续沿斜面向下加速，摩擦力反向为沿斜面向上，加速度 $a_2 = g(\\sin 37^\\circ - \\mu\\cos 37^\\circ) = 2\\ \\mathrm{m/s^2}$，C 错误。",
         "在 $t = 1.6\\ \\mathrm{s}$ 时（共速后又加速了 $1.0\\ \\mathrm{s}$），速率 $v' = 6 + 2 \\times 1.0\\ \\mathrm{m/s} = 8\\ \\mathrm{m/s}$，摩擦力方向沿斜面向上，D 正确。"
       ],
-      "conclusion": "选 BD。物块在 $0.6\\ \\mathrm{s}$ 时共速（位移 $1.8\\ \\mathrm{m}$），之后以 $2\\ \\mathrm{m/s^2}$ 继续加速，$1.6\\ \\mathrm{s}$ 时速率达 $8\\ \\mathrm{m/s}$。"
+      "conclusion": "选 BD。物块在 $0.6\\ \\mathrm{s}$ 时共速（位移 $1.8\\ \\mathrm{m}$），之后以 $2\\ \\mathrm{m/s^2}$ 继续加速，$1.6\\ \\mathrm{s}$ 时速率达 $8\\ \\mathrm{m/s}$。",
+      "lessonId": "phy-plank-block"
     },
     {
       "id": "gk-phy-p9-curv-1",
@@ -2408,7 +2495,8 @@
         "由于 $v_{\\text{船}} > v_{\\text{水}}$，合速度可垂直河岸，最短位移等于河宽 $120\\ \\mathrm{m}$，此时垂直河岸的合速度 $v_{\\perp} = \\sqrt{v_{\\text{船}}^2 - v_{\\text{水}}^2} = \\sqrt{5^2 - 3^2}\\ \\mathrm{m/s} = 4\\ \\mathrm{m/s}$。",
         "最短位移渡河时间为 $t_2 = \\frac{d}{v_{\\perp}} = \\frac{120}{4}\\ \\mathrm{s} = 30\\ \\mathrm{s}$。"
       ],
-      "conclusion": "选 C。最短时间为 $24\\ \\mathrm{s}$，最短位移渡河时间为 $30\\ \\mathrm{s}$。"
+      "conclusion": "选 C。最短时间为 $24\\ \\mathrm{s}$，最短位移渡河时间为 $30\\ \\mathrm{s}$。",
+      "lessonId": "phy-curve-cond"
     },
     {
       "id": "gk-phy-p9-curv-2",
@@ -2434,7 +2522,8 @@
         "代入数据解得飞行时间：$t = \\frac{2v_0 \\tan\\theta}{g} = \\frac{2 \\times 15 \\times 0.75}{10}\\ \\mathrm{s} = 2.25\\ \\mathrm{s}$。",
         "由平抛运动结论 $\\tan\\alpha = 2\\tan\\theta$，得 $\\tan\\alpha = \\frac{gt}{v_0} = 2 \\times 0.75 = 1.5$。"
       ],
-      "conclusion": "选 A。飞行时间为 $2.25\\ \\mathrm{s}$，$\\tan\\alpha = 1.5$。"
+      "conclusion": "选 A。飞行时间为 $2.25\\ \\mathrm{s}$，$\\tan\\alpha = 1.5$。",
+      "lessonId": "phy-projectile"
     },
     {
       "id": "gk-phy-p9-curv-3",
@@ -2460,7 +2549,8 @@
         "由牛顿第二定律 $mg\\tan\\theta = m\\frac{v_0^2}{R}$，得 $v_0 = \\sqrt{gR\\tan\\theta}$。",
         "代入数值：$v_0 = \\sqrt{10 \\times 400 \\times 0.1}\\ \\mathrm{m/s} = \\sqrt{400}\\ \\mathrm{m/s} = 20\\ \\mathrm{m/s}$。"
       ],
-      "conclusion": "选 D。火车转弯的规定速率为 $20\\ \\mathrm{m/s}$。"
+      "conclusion": "选 D。火车转弯的规定速率为 $20\\ \\mathrm{m/s}$。",
+      "lessonId": "phy-circular"
     },
     {
       "id": "gk-phy-p9-curv-4",
@@ -2486,7 +2576,8 @@
         "轻杆可提供支持力，小球以 $v = 1\\ \\mathrm{m/s} < 2\\ \\mathrm{m/s}$ 通过最高点时，杆提供竖直向上的支持力 $N$。",
         "由 $mg - N = m\\frac{v^2}{L}$ 得 $N = 0.5 \\times 10 - \\frac{0.5 \\times 1^2}{0.4}\\ \\mathrm{N} = 5 - 1.25\\ \\mathrm{N} = 3.75\\ \\mathrm{N}$。"
       ],
-      "conclusion": "选 B。轻绳临界速度为 $2\\ \\mathrm{m/s}$，轻杆小球在 $1\\ \\mathrm{m/s}$ 时受到 $3.75\\ \\mathrm{N}$ 向上的支持力。"
+      "conclusion": "选 B。轻绳临界速度为 $2\\ \\mathrm{m/s}$，轻杆小球在 $1\\ \\mathrm{m/s}$ 时受到 $3.75\\ \\mathrm{N}$ 向上的支持力。",
+      "lessonId": "phy-vertical-circle"
     },
     {
       "id": "gk-phy-p9-curv-5",
@@ -2512,7 +2603,8 @@
         "由此得 $v = \\sqrt{\\frac{GM}{r}} \\propto r^{-1/2}$，$a = \\frac{GM}{r^2} \\propto r^{-2}$，$T = 2\\pi\\sqrt{\\frac{r^3}{GM}} \\propto r^{3/2}$。",
         "已知 $r_{\\text{同}} : r_{\\text{近}} = n : 1$，故 $v_{\\text{同}} : v_{\\text{近}} = 1 : \\sqrt{n}$，$a_{\\text{同}} : a_{\\text{近}} = 1 : n^2$，$T_{\\text{同}} : T_{\\text{近}} = n^{3/2} : 1 = n\\sqrt{n} : 1$。"
       ],
-      "conclusion": "选 C。满足“高轨低速大周期”，三个比值依次为 $1 : \\sqrt{n}$、$1 : n^2$、$n\\sqrt{n} : 1$。"
+      "conclusion": "选 C。满足“高轨低速大周期”，三个比值依次为 $1 : \\sqrt{n}$、$1 : n^2$、$n\\sqrt{n} : 1$。",
+      "lessonId": "phy-satellite"
     },
     {
       "id": "gk-phy-p9-curv-6",
@@ -2540,7 +2632,8 @@
         "由开普勒第三定律 $\\frac{a^3}{T^2} = k$，三条轨道的半长轴满足 $r_1 < a_2 < r_3$，故 $T_1 < T_2 < T_3$，C 正确。",
         "对圆轨道由 $v = \\sqrt{\\frac{GM}{r}}$ 知 $r_3 > r_1 \\implies v_3 < v_1$，D 错误。"
       ],
-      "conclusion": "选 AC。变轨点加速度由万有引力唯一决定，轨道周期满足 $T_1 < T_2 < T_3$。"
+      "conclusion": "选 AC。变轨点加速度由万有引力唯一决定，轨道周期满足 $T_1 < T_2 < T_3$。",
+      "lessonId": "phy-gravitation"
     },
     {
       "id": "gk-phy-p9-curv-7",
@@ -2566,7 +2659,8 @@
         "此时竖直初速度 $v_{0y} = v_0 \\sin 45^\\circ = 10\\sqrt{2}\\ \\mathrm{m/s}$。",
         "最大高度 $H = \\frac{v_{0y}^2}{2g} = \\frac{(10\\sqrt{2})^2}{2 \\times 10}\\ \\mathrm{m} = \\frac{200}{20}\\ \\mathrm{m} = 10\\ \\mathrm{m}$。"
       ],
-      "conclusion": "选 D。抛射角为 $45^\\circ$ 时射程最大为 $40\\ \\mathrm{m}$，对应最大高度为 $10\\ \\mathrm{m}$。"
+      "conclusion": "选 D。抛射角为 $45^\\circ$ 时射程最大为 $40\\ \\mathrm{m}$，对应最大高度为 $10\\ \\mathrm{m}$。",
+      "lessonId": "phy-vertical-circle"
     },
     {
       "id": "gk-phy-p9-curv-8",
@@ -2594,7 +2688,8 @@
         "轻绳拉力 $F_T = \\frac{mg}{\\cos\\theta}$，因 $\\theta_A > \\theta_B$ 有 $\\cos\\theta_A < \\cos\\theta_B$，故 $F_{TA} > F_{TB}$，C 正确。",
         "向心加速度 $a_n = g\\tan\\theta$，故 $a_A > a_B$，D 错误。"
       ],
-      "conclusion": "选 BC。高度相同的圆锥摆等角速度、等周期，摆角越大的球线速度、绳拉力及向心加速度均越大。"
+      "conclusion": "选 BC。高度相同的圆锥摆等角速度、等周期，摆角越大的球线速度、绳拉力及向心加速度均越大。",
+      "lessonId": "phy-circular"
     },
     {
       "id": "gk-phy-p9-cons-1",
@@ -2620,7 +2715,8 @@
         "由动量定理 $\\bar{F}\\Delta t = m(v - v_0)$，得冲量 $\\Delta p = 0.2 \\times [15 - (-20)]\\ \\mathrm{N\\cdot s} = 7\\ \\mathrm{N\\cdot s}$。",
         "解得平均作用力 $\\bar{F} = \\frac{7}{0.05}\\ \\mathrm{N} = 140\\ \\mathrm{N}$。"
       ],
-      "conclusion": "选 B。注意速度反向时动量变化量大小相加，平均作用力大小为 $140\\ \\mathrm{N}$。"
+      "conclusion": "选 B。注意速度反向时动量变化量大小相加，平均作用力大小为 $140\\ \\mathrm{N}$。",
+      "lessonId": "phy-momentum-theorem"
     },
     {
       "id": "gk-phy-p9-cons-2",
@@ -2646,7 +2742,8 @@
         "由动量定理，墙面对水柱的平均冲力满足 $F\\Delta t = \\Delta m \\cdot v = \\rho S v^2 \\Delta t$，故 $F = \\rho S v^2$。",
         "代入数值：$F = 1.0 \\times 10^3 \\times 2 \\times 10^{-4} \\times 20^2\\ \\mathrm{N} = 80\\ \\mathrm{N}$，由牛顿第三定律知水流对墙面的冲击力为 $80\\ \\mathrm{N}$。"
       ],
-      "conclusion": "选 A。水流对墙面的平均冲击力大小为 $80\\ \\mathrm{N}$。"
+      "conclusion": "选 A。水流对墙面的平均冲击力大小为 $80\\ \\mathrm{N}$。",
+      "lessonId": "phy-momentum-theorem"
     },
     {
       "id": "gk-phy-p9-cons-3",
@@ -2672,7 +2769,8 @@
         "代入数值：$v_1 = \\frac{2 - 4}{2 + 4} \\times 6\\ \\mathrm{m/s} = -2\\ \\mathrm{m/s}$，$v_2 = \\frac{2 \\times 2}{2 + 4} \\times 6\\ \\mathrm{m/s} = 4\\ \\mathrm{m/s}$。",
         "检验：碰前总动量 $12\\ \\mathrm{kg\\cdot m/s}$，碰后 $2(-2)+4(4)=12\\ \\mathrm{kg\\cdot m/s}$；碰前总动能 $36\\ \\mathrm{J}$，碰后 $4+32=36\\ \\mathrm{J}$，完全守恒。"
       ],
-      "conclusion": "选 D。小质量球以 $2\\ \\mathrm{m/s}$ 反弹，大质量球以 $4\\ \\mathrm{m/s}$ 向右运动。"
+      "conclusion": "选 D。小质量球以 $2\\ \\mathrm{m/s}$ 反弹，大质量球以 $4\\ \\mathrm{m/s}$ 向右运动。",
+      "lessonId": "phy-lab-mechanics-energy"
     },
     {
       "id": "gk-phy-p9-cons-4",
@@ -2698,7 +2796,8 @@
         "初动能 $E_0 = \\frac{1}{2}mv_0^2 = 0.5 \\times 0.02 \\times 500^2\\ \\mathrm{J} = 2500\\ \\mathrm{J}$。",
         "末动能 $E = \\frac{1}{2}(m+M)v^2 = 0.5 \\times 1.00 \\times 10^2\\ \\mathrm{J} = 50\\ \\mathrm{J}$，损失机械能 $\\Delta E = E_0 - E = 2450\\ \\mathrm{J}$。"
       ],
-      "conclusion": "选 C。共同速度为 $10\\ \\mathrm{m/s}$，系统损失的机械能为 $2450\\ \\mathrm{J}$。"
+      "conclusion": "选 C。共同速度为 $10\\ \\mathrm{m/s}$，系统损失的机械能为 $2450\\ \\mathrm{J}$。",
+      "lessonId": "phy-lab-mechanics-energy"
     },
     {
       "id": "gk-phy-p9-cons-5",
@@ -2724,7 +2823,8 @@
         "人相对船移动的距离为船长，即两相对地面的位移大小之和满足 $x_{\\text{人}} + x_{\\text{船}} = L = 4\\ \\mathrm{m}$。",
         "联立解得 $x_{\\text{船}} = \\frac{m}{m + M}L = \\frac{60}{60 + 180} \\times 4\\ \\mathrm{m} = 1\\ \\mathrm{m}$。"
       ],
-      "conclusion": "选 A。小船相对地面移动了 $1\\ \\mathrm{m}$。"
+      "conclusion": "选 A。小船相对地面移动了 $1\\ \\mathrm{m}$。",
+      "lessonId": "phy-momentum-conservation"
     },
     {
       "id": "gk-phy-p9-cons-6",
@@ -2752,7 +2852,8 @@
         "恒功率加速阶段，$F = \\frac{P}{v}$ 随速度增大而减小，加速度逐渐减小直至零，速度非均匀增大，C 错误。",
         "当 $v = 20\\ \\mathrm{m/s}$ 时，汽车已进入恒功率阶段，$F' = \\frac{6 \\times 10^4}{20}\\ \\mathrm{N} = 3000\\ \\mathrm{N}$，故 $a' = \\frac{F' - f}{m} = \\frac{3000 - 2000}{2000}\\ \\mathrm{m/s^2} = 0.5\\ \\mathrm{m/s^2}$，D 正确。"
       ],
-      "conclusion": "选 BD。匀加速启动持续 $15\\ \\mathrm{s}$，速度达 $20\\ \\mathrm{m/s}$ 时加速度为 $0.5\\ \\mathrm{m/s^2}$。"
+      "conclusion": "选 BD。匀加速启动持续 $15\\ \\mathrm{s}$，速度达 $20\\ \\mathrm{m/s}$ 时加速度为 $0.5\\ \\mathrm{m/s^2}$。",
+      "lessonId": "phy-work-power"
     },
     {
       "id": "gk-phy-p9-cons-7",
@@ -2778,7 +2879,8 @@
         "对圆弧下滑段应用动能定理：$mgR - W_f = \\frac{1}{2}mv^2$。",
         "代入 $mgR = 2 \\times 10 \\times 2\\ \\mathrm{J} = 40\\ \\mathrm{J}$，解得 $W_f = 40\\ \\mathrm{J} - 25\\ \\mathrm{J} = 15\\ \\mathrm{J}$。"
       ],
-      "conclusion": "选 C。圆弧底端速度为 $5\\ \\mathrm{m/s}$，滑块在圆弧上克服摩擦力做功 $15\\ \\mathrm{J}$。"
+      "conclusion": "选 C。圆弧底端速度为 $5\\ \\mathrm{m/s}$，滑块在圆弧上克服摩擦力做功 $15\\ \\mathrm{J}$。",
+      "lessonId": "phy-kinetic-theorem"
     },
     {
       "id": "gk-phy-p9-cons-8",
@@ -2806,7 +2908,8 @@
         "分离后动能分别为 $E_{kA} = \\frac{1}{2} \\times 1 \\times 6^2 = 18\\ \\mathrm{J}$，$E_{kB} = \\frac{1}{2} \\times 3 \\times 2^2 = 6\\ \\mathrm{J}$，弹簧做功不相等，B、D 错误。",
         "由动量定理，弹簧对 $A$、$B$ 的冲量大小分别为 $I_A = m_A v_A = 6\\ \\mathrm{N\\cdot s}$、$I_B = m_B v_B = 6\\ \\mathrm{N\\cdot s}$，C 正确。"
       ],
-      "conclusion": "选 AC。分离后 $A$、$B$ 速率为 $6\\ \\mathrm{m/s}$ 与 $2\\ \\mathrm{m/s}$，弹簧对两者冲量大小均为 $6\\ \\mathrm{N\\cdot s}$。"
+      "conclusion": "选 AC。分离后 $A$、$B$ 速率为 $6\\ \\mathrm{m/s}$ 与 $2\\ \\mathrm{m/s}$，弹簧对两者冲量大小均为 $6\\ \\mathrm{N\\cdot s}$。",
+      "lessonId": "phy-energy-conservation"
     },
     {
       "id": "gk-phy-p9-wav-1",
@@ -2834,7 +2937,8 @@
         "在 $t = 0.2\\ \\mathrm{s}$ 时，$x = -0.04\\ \\mathrm{m}$，回复力 $F = -kx > 0$，方向沿 $x$ 轴正方向，选项 C 错误。",
         "简谐运动中一个周期内振子通过的路程为 $4A = 0.16\\ \\mathrm{m}$，选项 D 错误。"
       ],
-      "conclusion": "利用振动方程读出 $A$ 与 $\\omega$，结合 $v$、$F=-kx$ 的相位关系判断，只有选项 B 正确。"
+      "conclusion": "利用振动方程读出 $A$ 与 $\\omega$，结合 $v$、$F=-kx$ 的相位关系判断，只有选项 B 正确。",
+      "lessonId": "phy-shm"
     },
     {
       "id": "gk-phy-p9-wav-2",
@@ -2860,7 +2964,8 @@
         "在同一地点重力加速度 $g$ 相同，由单摆周期公式 $T = 2\\pi\\sqrt{\\frac{L}{g}}$ 可得 $\\frac{L_2}{L_1} = \\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25}$。",
         "代入 $L_1 = 1.0\\ \\mathrm{m}$，解得 $L_2 = 0.36\\ \\mathrm{m}$。"
       ],
-      "conclusion": "由周期与摆长平方根成正比得到 $L_2 = 0.36\\ \\mathrm{m}$，选 A。"
+      "conclusion": "由周期与摆长平方根成正比得到 $L_2 = 0.36\\ \\mathrm{m}$，选 A。",
+      "lessonId": "phy-shm"
     },
     {
       "id": "gk-phy-p9-wav-3",
@@ -2889,7 +2994,8 @@
         "若波沿 $x$ 轴负方向传播，同理有 $\\Delta x = \\left(n + \\frac{3}{4}\\right)\\lambda$（$n = 0, 1, 2, \\dots$），解得 $\\lambda = \\frac{24}{4n+3}\\ \\mathrm{m}$，波速 $v = \\frac{60}{4n+3}\\ \\mathrm{m/s}$。",
         "当 $n = 0$ 时，$v = 20\\ \\mathrm{m/s}$，选项 C 正确；而 $\\frac{60}{4n+3} = 15$ 得 $4n + 3 = 4$，无整数解，选项 D 错误。"
       ],
-      "conclusion": "分正向和负向传播两种情况写出周期性通解，只有选项 A、C 满足整数 $n$ 条件。"
+      "conclusion": "分正向和负向传播两种情况写出周期性通解，只有选项 A、C 满足整数 $n$ 条件。",
+      "lessonId": "phy-shm"
     },
     {
       "id": "gk-phy-p9-wav-4",
@@ -2917,7 +3023,8 @@
         "$k = 0$ 对应中点，有 $1$ 个加强点；$k = 1$（$\\Delta r = 0.8\\ \\mathrm{m}$）和 $k = 2$（$\\Delta r = 1.6\\ \\mathrm{m}$）在中点两侧各对称分布 $2$ 个加强点。",
         "合计加强点个数为 $1 + 2 + 2 = 5$ 个。"
       ],
-      "conclusion": "中点 $k=0$ 加两侧各 $2$ 个对称加强点，共 $5$ 个，选 C。"
+      "conclusion": "中点 $k=0$ 加两侧各 $2$ 个对称加强点，共 $5$ 个，选 C。",
+      "lessonId": "phy-wave-interference"
     },
     {
       "id": "gk-phy-p9-wav-5",
@@ -2943,7 +3050,8 @@
         "代入数值计算：$h' = \\frac{1.6}{4/3}\\ \\mathrm{m} = 1.2\\ \\mathrm{m}$。",
         "光在介质中的传播速度为 $v = \\frac{c}{n} = \\frac{3.0\\times 10^8}{4/3}\\ \\mathrm{m/s} = 2.25\\times 10^8\\ \\mathrm{m/s}$。"
       ],
-      "conclusion": "视深变浅为 $1.2\\ \\mathrm{m}$，光速减小为 $2.25\\times 10^8\\ \\mathrm{m/s}$，选 A。"
+      "conclusion": "视深变浅为 $1.2\\ \\mathrm{m}$，光速减小为 $2.25\\times 10^8\\ \\mathrm{m/s}$，选 A。",
+      "lessonId": "phy-prism-fiber"
     },
     {
       "id": "gk-phy-p9-wav-6",
@@ -2972,7 +3080,8 @@
         "以临界角 $C$ 发生全反射时，总路程为 $s_{\\max} = \\frac{L}{\\sin C} = \\frac{1.0\\times 10^3}{0.8}\\ \\mathrm{m} = 1.25\\times 10^3\\ \\mathrm{m}$，最长时间 $t_{\\max} = \\frac{s_{\\max}}{v} = 6.25\\times 10^{-6}\\ \\mathrm{s}$。",
         "时间差 $\\Delta t = t_{\\max} - t_{\\min} = 1.25\\times 10^{-6}\\ \\mathrm{s}$。"
       ],
-      "conclusion": "数值孔径 $\\sin i_{\\max} = 0.9$，最长与最短传播时间差为 $1.25\\times 10^{-6}\\ \\mathrm{s}$，选 D。"
+      "conclusion": "数值孔径 $\\sin i_{\\max} = 0.9$，最长与最短传播时间差为 $1.25\\times 10^{-6}\\ \\mathrm{s}$，选 D。",
+      "lessonId": "phy-prism-fiber"
     },
     {
       "id": "gk-phy-p9-wav-7",
@@ -3000,7 +3109,8 @@
         "仅将 $d$ 增大为原来的 $2$ 倍（$0.50\\ \\mathrm{mm}$），$\\Delta x$ 变为原来的一半，即 $1.2\\ \\mathrm{mm}$，选项 C 正确。",
         "仅将光屏向双缝靠近，$L$ 减小，$\\Delta x$ 减小，选项 D 错误。"
       ],
-      "conclusion": "依据 $\\Delta x = \\frac{L\\lambda}{d}$ 直接计算和判断比例关系，选项 A、C 正确。"
+      "conclusion": "依据 $\\Delta x = \\frac{L\\lambda}{d}$ 直接计算和判断比例关系，选项 A、C 正确。",
+      "lessonId": "phy-light-wave"
     },
     {
       "id": "gk-phy-p9-wav-8",
@@ -3027,7 +3137,8 @@
         "只有当障碍物或孔的尺寸与波长相差不多或比波长更小时，才能观察到明显的衍射现象，选项 C 错误。",
         "泊松亮斑是光绕过小圆盘发生衍射并在阴影中心形成的亮斑，而非干涉现象，选项 A 错误。"
       ],
-      "conclusion": "偏振是横波独有特性，泊松亮斑属于圆盘衍射，选 D。"
+      "conclusion": "偏振是横波独有特性，泊松亮斑属于圆盘衍射，选 D。",
+      "lessonId": "phy-light-wave"
     },
     {
       "id": "gk-phy-p9-ele-1",
@@ -3054,7 +3165,8 @@
         "再对 $B$ 列平衡方程：$\\frac{k(9Q)Q}{L^2} = \\frac{kQ|q_C|}{(L/4)^2}$，解得 $|q_C| = \\frac{9}{16}Q$，考虑到电性为负，故 $q_C = -\\frac{9}{16}Q$。",
         "检验 $A$ 的受力：斥力 $\\frac{9kQ^2}{L^2}$，引力 $\\frac{k(9Q)(9Q/16)}{(3L/4)^2} = \\frac{9kQ^2}{L^2}$，合力为零。"
       ],
-      "conclusion": "点电荷 $C$ 位于 $A$、$B$ 之间距 $B$ 为 $\\frac{L}{4}$ 处，电荷量为 $-\\frac{9}{16}Q$，选 A。"
+      "conclusion": "点电荷 $C$ 位于 $A$、$B$ 之间距 $B$ 为 $\\frac{L}{4}$ 处，电荷量为 $-\\frac{9}{16}Q$，选 A。",
+      "lessonId": "phy-coulomb-field"
     },
     {
       "id": "gk-phy-p9-ele-2",
@@ -3080,7 +3192,8 @@
         "电场力做功 $W_{AB} = qU_{AB} = 2.0\\times 10^{-6} \\times 20\\ \\mathrm{J} = +4.0\\times 10^{-5}\\ \\mathrm{J}$。",
         "电场力做正功，电势能减少，变化量 $\\Delta E_p = -W_{AB} = -4.0\\times 10^{-5}\\ \\mathrm{J}$，即电势能减少 $4.0\\times 10^{-5}\\ \\mathrm{J}$。"
       ],
-      "conclusion": "注意 $U_{AB}$ 中负电势的符号运算以及 $W_{AB} = -\\Delta E_p$，选 C。"
+      "conclusion": "注意 $U_{AB}$ 中负电势的符号运算以及 $W_{AB} = -\\Delta E_p$，选 C。",
+      "lessonId": "phy-potential"
     },
     {
       "id": "gk-phy-p9-ele-3",
@@ -3106,7 +3219,8 @@
         "$N(2a, 0)$ 到 $+Q$ 的距离为 $3a$，到 $-Q$ 的距离为 $a$，故 $\\varphi_N = \\frac{kQ}{3a} + \\frac{k(-Q)}{a} = -\\frac{2kQ}{3a}$，因此选项 A 正确、B 和 D 错误。",
         "在 $M$ 点，两电荷产生的场强 $y$ 分量相互抵消，$x$ 分量均沿 $x$ 轴正方向，合场强不为零，故选项 C 错误。"
       ],
-      "conclusion": "等量异种电荷中垂面上电势处处为零但场强不为零，$N$ 点电势叠加得 $-\\frac{2kQ}{3a}$，选 A。"
+      "conclusion": "等量异种电荷中垂面上电势处处为零但场强不为零，$N$ 点电势叠加得 $-\\frac{2kQ}{3a}$，选 A。",
+      "lessonId": "phy-coulomb-field"
     },
     {
       "id": "gk-phy-p9-ele-4",
@@ -3135,7 +3249,8 @@
         "下极板接地且电场方向竖直向下，则 $\\varphi_P = Eh$，因 $E$ 与 $h$ 均不变，故 $\\varphi_P$ 保持不变，选项 C 正确。",
         "电容器储存的电场能 $W = \\frac{Q^2}{2C}$，因 $Q$ 不变、$C$ 减小，电场能增大（外力克服极板引力做正功），选项 D 错误。"
       ],
-      "conclusion": "断开电源后 $Q$ 恒定，改变板间距 $d$ 不改变场强 $E$，故选项 A、C 正确。"
+      "conclusion": "断开电源后 $Q$ 恒定，改变板间距 $d$ 不改变场强 $E$，故选项 A、C 正确。",
+      "lessonId": "phy-capacitor"
     },
     {
       "id": "gk-phy-p9-ele-5",
@@ -3163,7 +3278,8 @@
         "速度偏转角正切值 $\\tan\\theta = \\frac{v_y}{v_0} = \\frac{at}{v_0} = \\frac{U_2 L}{2U_1 d} = \\frac{2y}{L} = \\frac{2 \\times 0.008}{0.08} = 0.2$。",
         "出射动能 $E_k = eU_1 + e\\frac{U_2}{d}y = 1000\\ \\mathrm{eV} + 200 \\times \\frac{0.008}{0.04}\\ \\mathrm{eV} = 1040\\ \\mathrm{eV}$。"
       ],
-      "conclusion": "结合偏移量公式、$\\tan\\theta = \\frac{2y}{L}$ 与动能定理，得出选 D。"
+      "conclusion": "结合偏移量公式、$\\tan\\theta = \\frac{2y}{L}$ 与动能定理，得出选 D。",
+      "lessonId": "phy-charge-in-field"
     },
     {
       "id": "gk-phy-p9-ele-6",
@@ -3190,7 +3306,8 @@
         "定值电阻 $R_2$ 两端电压增大，故通过 $R_2$ 的电流 $I_2 = \\frac{U_{\\text{par}}}{R_2}$ 增大，即电流表示数增大。",
         "通过 $R_3$ 的电流 $I_3 = I_{\\text{tot}} - I_2$，因 $I_{\\text{tot}}$ 减小而 $I_2$ 增大，故 $I_3$ 必然减小。"
       ],
-      "conclusion": "按“局部分支—整体—其他分支”推导，电压表、电流表示数均增大，而 $I_3$ 减小，选 B。"
+      "conclusion": "按“局部分支—整体—其他分支”推导，电压表、电流表示数均增大，而 $I_3$ 减小，选 B。",
+      "lessonId": "phy-closed-circuit"
     },
     {
       "id": "gk-phy-p9-ele-7",
@@ -3216,7 +3333,8 @@
         "由于 $R_x \\approx 50\\ \\Omega > \\sqrt{R_V R_A}$（即相对误差方面，内接法 $\\frac{R_A}{R_x} = 1\\%$ 小于外接法 $\\frac{R_x}{R_V + R_x} \\approx 1.64\\%$），$R_x$ 相对属于“大电阻”，应采用电流表内接法。",
         "内接法中电压表测的是 $R_x$ 与电流表两端的总电压，因此 $R_{\\text{meas}} = \\frac{U}{I} = R_x + R_A > R_x$，测量值偏大。"
       ],
-      "conclusion": "因 $R_x > \\sqrt{R_V R_A}$，应选用电流表内接法且测量值大于真实值，选 C。"
+      "conclusion": "因 $R_x > \\sqrt{R_V R_A}$，应选用电流表内接法且测量值大于真实值，选 C。",
+      "lessonId": "phy-meter-experiments"
     },
     {
       "id": "gk-phy-p9-ele-8",
@@ -3245,7 +3363,8 @@
         "电动机的效率 $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} = \\frac{32}{40} = 80\\%$，选项 C 正确。",
         "若电动机被卡住不转，则成为纯电阻电路，电流 $I_{\\text{stall}} = \\frac{E}{r + R_0 + R_M} = \\frac{24}{1 + 1 + 2}\\ \\mathrm{A} = 6\\ \\mathrm{A}$，选项 D 错误。"
       ],
-      "conclusion": "区分非纯电阻与纯电阻电路公式，得输出功率 $32\\ \\mathrm{W}$、效率 $80\\%$，选项 B、C 正确。"
+      "conclusion": "区分非纯电阻与纯电阻电路公式，得输出功率 $32\\ \\mathrm{W}$、效率 $80\\%$，选项 B、C 正确。",
+      "lessonId": "phy-closed-circuit"
     },
     {
       "id": "gk-phy-p9-mag-1",
@@ -3272,7 +3391,8 @@
         "解得 $F_A = mg\\tan\\theta = 0.2 \\times 10 \\times \\frac{0.6}{0.8}\\ \\mathrm{N} = 1.5\\ \\mathrm{N}$，从而 $I = \\frac{F_A}{BL} = \\frac{1.5}{1.0 \\times 0.5}\\ \\mathrm{A} = 3.0\\ \\mathrm{A}$。",
         "支持力 $N = 2.0 \\times 0.8 + 1.5 \\times 0.6\\ \\mathrm{N} = 1.6 + 0.9\\ \\mathrm{N} = 2.5\\ \\mathrm{N}$（也可由 $N = \\frac{mg}{\\cos\\theta} = 2.5\\ \\mathrm{N}$ 直接求得）。"
       ],
-      "conclusion": "水平安培力在垂直斜面方向有分力，因此 $I = 3.0\\ \\mathrm{A}$、$N = 2.5\\ \\mathrm{N}$，选 B。"
+      "conclusion": "水平安培力在垂直斜面方向有分力，因此 $I = 3.0\\ \\mathrm{A}$、$N = 2.5\\ \\mathrm{N}$，选 B。",
+      "lessonId": "phy-ampere-force"
     },
     {
       "id": "gk-phy-p9-mag-2",
@@ -3299,7 +3419,8 @@
         "圆轨迹与 $x$ 轴的另一交点与原点关于 $x = -\\frac{R}{2}$ 对称，故出射点坐标为 $x = -R = -\\frac{mv}{qB}$。",
         "弦切角为 $180^\\circ - 30^\\circ = 150^\\circ$（粒子走优弧），对应的圆心角为 $\\alpha = 300^\\circ = \\frac{5\\pi}{3}$，运动时间 $t = \\frac{\\alpha}{2\\pi}T = \\frac{5}{6} \\times \\frac{2\\pi m}{qB} = \\frac{5\\pi m}{3qB}$。"
       ],
-      "conclusion": "粒子逆时针沿优弧运动，$x = -\\frac{mv}{qB}$ 且 $t = \\frac{5\\pi m}{3qB}$，选 A。"
+      "conclusion": "粒子逆时针沿优弧运动，$x = -\\frac{mv}{qB}$ 且 $t = \\frac{5\\pi m}{3qB}$，选 A。",
+      "lessonId": "phy-lorentz"
     },
     {
       "id": "gk-phy-p9-mag-3",
@@ -3326,7 +3447,8 @@
         "在直角三角形 $OAC$ 中，$\\angle ACO = \\frac{\\angle ACB}{2} = 30^\\circ$，故 $r = \\frac{R_0}{\\tan 30^\\circ} = \\sqrt{3}R_0$。",
         "运动时间 $t = \\frac{\\angle ACB}{2\\pi}T = \\frac{60^\\circ}{360^\\circ} \\cdot \\frac{2\\pi m}{qB} = \\frac{\\pi m}{3qB}$。"
       ],
-      "conclusion": "径向入射圆心角等于速度偏转角 $60^\\circ$，轨道半径为 $\\sqrt{3}R_0$，选 B。"
+      "conclusion": "径向入射圆心角等于速度偏转角 $60^\\circ$，轨道半径为 $\\sqrt{3}R_0$，选 B。",
+      "lessonId": "phy-charge-in-field"
     },
     {
       "id": "gk-phy-p9-mag-4",
@@ -3352,7 +3474,8 @@
         "离子在偏转磁场中做半圆运动，落点与狭缝的距离等于轨道直径，故轨道半径 $R = \\frac{D}{2} = 0.20\\ \\mathrm{m}$。",
         "由 $qvB_2 = m\\frac{v^2}{R}$ 得比荷 $\\frac{q}{m} = \\frac{v}{B_2 R} = \\frac{4.0\\times 10^5}{0.20 \\times 0.20}\\ \\mathrm{C/kg} = 1.0\\times 10^7\\ \\mathrm{C/kg}$。"
       ],
-      "conclusion": "注意 $D$ 为半圆直径（$R = 0.20\\ \\mathrm{m}$），计算得选 D。"
+      "conclusion": "注意 $D$ 为半圆直径（$R = 0.20\\ \\mathrm{m}$），计算得选 D。",
+      "lessonId": "phy-composite-field"
     },
     {
       "id": "gk-phy-p9-mag-5",
@@ -3380,7 +3503,8 @@
         "因此合运动为摆线，粒子最高点在圆周运动顶端：$y_{\\max} = 2R = \\frac{2mE}{qB^2}$。此时 $\\vec{v}_2$ 反向至 $-x$ 方向，与 $\\vec{v}_1$ 同向叠加，最大速率 $v_{\\max} = v_1 + v_2 = \\frac{2E}{B}$。",
         "用动能定理验算：$qEy_{\\max} = \\frac{2mE^2}{B^2} = \\frac{1}{2}mv_{\\max}^2$，完全一致。"
       ],
-      "conclusion": "由配速法得摆线最高点 $y_{\\max} = \\frac{2mE}{qB^2}$ 及最大速率 $v_{\\max} = \\frac{2E}{B}$，选 C。"
+      "conclusion": "由配速法得摆线最高点 $y_{\\max} = \\frac{2mE}{qB^2}$ 及最大速率 $v_{\\max} = \\frac{2E}{B}$，选 C。",
+      "lessonId": "phy-vel-match-cycloid"
     },
     {
       "id": "gk-phy-p9-mag-6",
@@ -3408,7 +3532,8 @@
         "回路总电阻 $R_{\\text{tot}} = R + R_0 = 10\\ \\Omega$，感应电流 $I = \\frac{E}{R_{\\text{tot}}} = 1.0\\ \\mathrm{A}$，通过 $R_0$ 的电荷量 $q = I\\Delta t = 1.0 \\times 0.2\\ \\mathrm{C} = 0.20\\ \\mathrm{C}$，选项 C 正确。",
         "电阻 $R_0$ 产生的焦耳热为 $Q_0 = I^2 R_0 \\Delta t = 1.0^2 \\times 6 \\times 0.2\\ \\mathrm{J} = 1.2\\ \\mathrm{J}$（$2.0\\ \\mathrm{J}$ 为回路总热量），选项 D 错误。"
       ],
-      "conclusion": "注意磁场反向时 $|\\Delta B|$ 为绝对值之和，以及区分总热量与 $R_0$ 的热量，选项 B、C 正确。"
+      "conclusion": "注意磁场反向时 $|\\Delta B|$ 为绝对值之和，以及区分总热量与 $R_0$ 的热量，选项 B、C 正确。",
+      "lessonId": "phy-induction-law"
     },
     {
       "id": "gk-phy-p9-mag-7",
@@ -3435,7 +3560,8 @@
         "计算得 $Fx = 2.0 \\times 3.0\\ \\mathrm{J} = 6.0\\ \\mathrm{J}$，$\\frac{1}{2}mv_m^2 = \\frac{1}{2} \\times 0.5 \\times 2.0^2\\ \\mathrm{J} = 1.0\\ \\mathrm{J}$，故 $Q_{\\text{tot}} = 5.0\\ \\mathrm{J}$。",
         "因 $R$ 与 $r$ 串联，按电阻分配热量得 $Q_R = \\frac{R}{R + r}Q_{\\text{tot}} = \\frac{2}{4} \\times 5.0\\ \\mathrm{J} = 2.5\\ \\mathrm{J}$。"
       ],
-      "conclusion": "导体棒收尾速度为 $2.0\\ \\mathrm{m/s}$，定值电阻 $R$ 分得总热量的一半即 $2.5\\ \\mathrm{J}$，选 C。"
+      "conclusion": "导体棒收尾速度为 $2.0\\ \\mathrm{m/s}$，定值电阻 $R$ 分得总热量的一半即 $2.5\\ \\mathrm{J}$，选 C。",
+      "lessonId": "phy-induction-rod"
     },
     {
       "id": "gk-phy-p9-mag-8",
@@ -3464,7 +3590,8 @@
         "原线圈无串联电阻，故 $U_1$ 与 $U_2$ 由电源和匝数比决定，闭合 $S$ 后 $U_2$ 保持 $22\\ \\mathrm{V}$ 不变，选项 C 错误。",
         "闭合 $S$ 后，并联总电阻 $R_{\\text{load}} = \\frac{11 \\times 11}{11 + 11}\\ \\Omega = 5.5\\ \\Omega$，输出功率 $P_2 = \\frac{U_2^2}{R_{\\text{load}}} = \\frac{22^2}{5.5}\\ \\mathrm{W} = 88\\ \\mathrm{W}$，理想变压器输入功率 $P_1 = P_2 = 88\\ \\mathrm{W}$，选项 D 正确。"
       ],
-      "conclusion": "理想变压器副线圈电压 $U_2$ 不随负载改变，闭合 $S$ 后功率加倍至 $88\\ \\mathrm{W}$，选项 B、D 正确。"
+      "conclusion": "理想变压器副线圈电压 $U_2$ 不随负载改变，闭合 $S$ 后功率加倍至 $88\\ \\mathrm{W}$，选项 B、D 正确。",
+      "lessonId": "phy-ac-transformer"
     },
     {
       "id": "gk-phy-p9-mod-1",
@@ -3491,7 +3618,8 @@
         "整个循环为顺时针三角形，气体对外净做功 $W_{\\text{by}} = 400 - 300\\ \\mathrm{J} = 100\\ \\mathrm{J}$，即在 $\\Delta U = Q + W$ 约定下 $W = -100\\ \\mathrm{J}$。",
         "因循环回到初态，$\\Delta U = 0$，由热力学第一定律得 $Q = -W = +100\\ \\mathrm{J}$，即气体从外界净吸收热量 $100\\ \\mathrm{J}$。"
       ],
-      "conclusion": "顺时针循环净对外做功等于三角形面积 $100\\ \\mathrm{J}$，故净吸热 $100\\ \\mathrm{J}$，选 A。"
+      "conclusion": "顺时针循环净对外做功等于三角形面积 $100\\ \\mathrm{J}$，故净吸热 $100\\ \\mathrm{J}$，选 A。",
+      "lessonId": "phy-thermo-laws"
     },
     {
       "id": "gk-phy-p9-mod-2",
@@ -3517,7 +3645,8 @@
         "开口向下竖直放置时，封闭气体压强 $p_2 = p_0 - h = 75 - 15\\ \\mathrm{cmHg} = 60\\ \\mathrm{cmHg}$。",
         "气体发生等温变化，由玻意耳定律 $p_1 L_1 S = p_2 L_2 S$ 得 $L_2 = \\frac{p_1 L_1}{p_2} = \\frac{90 \\times 20}{60}\\ \\mathrm{cm} = 30\\ \\mathrm{cm}$。"
       ],
-      "conclusion": "由等温玻意耳定律得倒置后气柱长度为 $30\\ \\mathrm{cm}$，选 C。"
+      "conclusion": "由等温玻意耳定律得倒置后气柱长度为 $30\\ \\mathrm{cm}$，选 C。",
+      "lessonId": "phy-gas-laws"
     },
     {
       "id": "gk-phy-p9-mod-3",
@@ -3545,7 +3674,8 @@
         "当 $r > r_0$ 时分子力表现为引力，其大小先从零增大到极大值再随距离趋近零，且距离增大过程中引力做负功，故分子势能一直增大，选项 C 正确。",
         "第二类永动机不违背能量守恒定律（热力学第一定律），它违背的是热力学第二定律，选项 D 错误。"
       ],
-      "conclusion": "区分统计平均量、分子势能单调性与热力学第二定律表述，选项 B、C 正确。"
+      "conclusion": "区分统计平均量、分子势能单调性与热力学第二定律表述，选项 B、C 正确。",
+      "lessonId": "phy-molecular"
     },
     {
       "id": "gk-phy-p9-mod-4",
@@ -3572,7 +3702,8 @@
         "在入射光频率不变时仅将光强加倍，单位时间照射的光子数加倍，饱和光电流随之加倍，故选项 B 正确、A 和 C 错误。",
         "光子能量 $2.2\\ \\mathrm{eV} < W_0 = 2.5\\ \\mathrm{eV}$，低于截止频率，无论光强多大或照射多久均不能发生光电效应，选项 D 错误。"
       ],
-      "conclusion": "频率决定遏止电压，光强决定饱和光电流，选 B。"
+      "conclusion": "频率决定遏止电压，光强决定饱和光电流，选 B。",
+      "lessonId": "phy-photoelectric"
     },
     {
       "id": "gk-phy-p9-mod-5",
@@ -3598,7 +3729,8 @@
         "由德布罗意波长公式 $\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mqU}}$，可得波长与 $\\sqrt{mq}$ 成反比。",
         "代入数值：$\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{4m \\cdot 2e}{m \\cdot e}} = \\sqrt{8} = 2\\sqrt{2}$。"
       ],
-      "conclusion": "$\\alpha$ 粒子动量更大，故德布罗意波长更短，$\\lambda_p : \\lambda_\\alpha = 2\\sqrt{2} : 1$，选 D。"
+      "conclusion": "$\\alpha$ 粒子动量更大，故德布罗意波长更短，$\\lambda_p : \\lambda_\\alpha = 2\\sqrt{2} : 1$，选 D。",
+      "lessonId": "phy-photoelectric"
     },
     {
       "id": "gk-phy-p9-mod-6",
@@ -3624,7 +3756,8 @@
         "逐一计算 6 种跃迁的光子能量：$4\\to 1$ 为 $12.75\\ \\mathrm{eV}$，$3\\to 1$ 为 $12.09\\ \\mathrm{eV}$，$2\\to 1$ 为 $10.20\\ \\mathrm{eV}$，$4\\to 2$ 为 $(-0.85)-(-3.4) = 2.55\\ \\mathrm{eV}$，$3\\to 2$ 为 $1.89\\ \\mathrm{eV}$，$4\\to 3$ 为 $0.66\\ \\mathrm{eV}$。",
         "能量大于 $W_0 = 2.5\\ \\mathrm{eV}$ 的光子有 $4\\to 1$、$3\\to 1$、$2\\to 1$、$4\\to 2$，共 $4$ 种；能量最小的光子为 $4\\to 3$ 的 $0.66\\ \\mathrm{eV}$。"
       ],
-      "conclusion": "特别注意 $4\\to 2$ 的光子能量 $2.55\\ \\mathrm{eV}$ 略大于 $2.5\\ \\mathrm{eV}$，共 $4$ 种能产生光电效应，选 B。"
+      "conclusion": "特别注意 $4\\to 2$ 的光子能量 $2.55\\ \\mathrm{eV}$ 略大于 $2.5\\ \\mathrm{eV}$，共 $4$ 种能产生光电效应，选 B。",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gk-phy-p9-mod-7",
@@ -3652,7 +3785,8 @@
         "$12\\ \\mathrm{d}$ 等于 $3$ 个半衰期，剩余未衰变原子核占比为 $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$，因此已衰变比例为 $1 - \\frac{1}{8} = \\frac{7}{8}$，选项 C 正确。",
         "半衰期仅由原子核内部结构决定，不受温度、压强等外部物理化学条件影响，选项 D 错误。"
       ],
-      "conclusion": "质量数定 $\\alpha$、电荷数定 $\\beta^-$，并牢记半衰期不随环境变化，选项 A、C 正确。"
+      "conclusion": "质量数定 $\\alpha$、电荷数定 $\\beta^-$，并牢记半衰期不随环境变化，选项 A、C 正确。",
+      "lessonId": "phy-atom-nucleus"
     },
     {
       "id": "gk-phy-p9-mod-8",
@@ -3680,7 +3814,8 @@
         "反应前总动量近似为零，由动量守恒 $m_{\\mathrm{He}}v_{\\mathrm{He}} = m_{\\mathrm{n}}v_{\\mathrm{n}}$ 得动能与质量成反比：$\\frac{E_{k,\\mathrm{n}}}{E_{k,\\mathrm{He}}} = \\frac{m_{\\mathrm{He}}}{m_{\\mathrm{n}}} \\approx \\frac{4}{1}$。",
         "因此中子获得约 $\\frac{4}{5} \\times 17.5\\ \\mathrm{MeV} = 14.0\\ \\mathrm{MeV}$ 的动能，氦核获得约 $3.5\\ \\mathrm{MeV}$ 的动能，选项 D 正确、C 错误。"
       ],
-      "conclusion": "质量亏损 $0.0188\\ \\mathrm{u}$ 释放约 $17.5\\ \\mathrm{MeV}$ 核能，轻产物中子分得约 $14.0\\ \\mathrm{MeV}$，选 D。"
+      "conclusion": "质量亏损 $0.0188\\ \\mathrm{u}$ 释放约 $17.5\\ \\mathrm{MeV}$ 核能，轻产物中子分得约 $14.0\\ \\mathrm{MeV}$，选 D。",
+      "lessonId": "phy-atom-nucleus"
     }
   ]
 }

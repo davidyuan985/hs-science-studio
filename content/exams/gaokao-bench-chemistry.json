@@ -58,7 +58,8 @@
         "D. $\\mathrm{NaOH}+\\mathrm{HNO}_{3}=\\mathrm{NaNO}_{3}+\\mathrm{H}_{2} \\mathrm{O}$ 为稀的强酸与稀的强碱反应生成可溶性盐和水的 离子反应, 可用 $\\mathrm{H}^{+}+\\mathrm{OH}^{-}=\\mathrm{H}_{2} \\mathrm{O}$ 表示,",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2010-1",
@@ -82,7 +83,8 @@
       "steps": [
         "解 正丁烷的燃烧热是指 $1 \\mathrm{~mol}$ 正丁烷完全燃烧生成气态 $\\mathrm{CO}_{2}$, 液态 $\\mathrm{H}_{2} \\mathrm{O}$ 放出的热量, 所以表示燃烧热的热化学方程式为: $\\mathrm{C}_{4} \\mathrm{H}_{10}(\\mathrm{~g})+\\frac{13}{2} \\mathrm{O}_{2}(\\mathrm{~g})=$ $4 \\mathrm{CO}_{2}(\\mathrm{~g})+5 \\mathrm{H}_{2} \\mathrm{O}$ (1) $\\triangle \\mathrm{H}=-2878 \\mathrm{~kJ} / \\mathrm{mol}$, 正丁烷的燃烧热为 $-2878 \\mathrm{~kJ} / \\mathrm{mol}$ 。 故选: $\\mathrm{A}$ 。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2010-2",
@@ -110,7 +112,8 @@
         "D、工业生成硫酸存在平衡: $2 \\mathrm{SO}_{2}+\\mathrm{O}_{2} \\rightleftharpoons 2 \\mathrm{SO}_{3}$, 增大氧气的浓度, 平衡向正反应 移动, 可以提高二氧化硫的转化率, 故 D 正确;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2010-3",
@@ -135,7 +138,8 @@
         "解: 该反应中, $\\mathrm{NH}_{4}{ }^{+} \\rightarrow \\mathrm{N}_{2}$ 氮元素的化合价由 -3 价 $\\rightarrow 0$ 价, 生成一个氮 气分子需要铵根离子失去 6 个电子, 生成一个二氧化硫分子需要硫酸根离子 得到 2 个电子, 所以其最小公倍数是 6 , 然后其它元素根据原子守恒进行配平 方程式, 所以该方程式为 $3\\left(\\mathrm{NH}_{4}\\right){ }_{2} \\mathrm{SO}_{4} \\stackrel{\\text { 强热 }}{=} 3 \\mathrm{SO}_{2} \\uparrow+\\mathrm{N}_{2} \\uparrow+4 \\mathrm{NH}_{3} \\uparrow+6 \\mathrm{H}_{2} \\mathrm{O}$, 该 方程式中铵根离子和氨气分子中氮原子的化合价都是- 3 价, 化合价不变, 所 以则该反应中化合价发生变化和末发生变化的 $\\mathrm{N}$ 原子数之比为 $1 \\times 2: 4 \\times 1=1$ $: 2$",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-atom-electron"
     },
     {
       "id": "gkb-chemistry-2010-4",
@@ -167,7 +171,8 @@
         "所以: $\\mathrm{n}\\left(\\mathrm{CH}_{4}\\right): \\mathrm{n}(\\mathrm{Ar})=\\mathrm{V}\\left(\\mathrm{CH}_{4}\\right): \\mathrm{v}(\\mathrm{Ar})=20 \\mathrm{ml}: 80 \\mathrm{ml}=1: 4$,",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2010-5",
@@ -196,7 +201,8 @@
         "D. $\\mathrm{S}$ 与 $\\mathrm{Na}$ 可形成二元化合物 $\\mathrm{Na}_{2} \\mathrm{~S}$, 其水溶液呈碱性, 故 $\\mathrm{D}$ 错误;",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2011-6",
@@ -224,7 +230,8 @@
         "D、 $\\mathrm{NaCl}$ 的物质的量为 $\\frac{58.5 \\mathrm{~g}}{58.5 \\mathrm{~g} / \\mathrm{mol}}=1 \\mathrm{~mol}$, 则电解 $58.5 \\mathrm{~g}$ 熔融的 $\\mathrm{NaCl}, 1 \\mathrm{molNaCl}$ 生成 $0.5 \\mathrm{~mol}$ 氯气, 能产生 $0.5 \\mathrm{~mol} \\times 22.4 \\mathrm{~L} / \\mathrm{mol}=11.2 \\mathrm{~L}$ 氯气（标准状况）, 而不 是 $22.4 \\mathrm{~L}$ 氯气，故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2011-7",
@@ -253,7 +260,8 @@
         "共有 8 种情况。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2011-8",
@@ -281,7 +289,8 @@
         "D、(2)属于消去反应; (4)属于苯的硝化反应, 也属于取代反应, 故 D 错。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-arene-halide"
     },
     {
       "id": "gkb-chemistry-2011-9",
@@ -309,7 +318,8 @@
         "D、充电时，阴极发生 $\\mathrm{Fe}(\\mathrm{OH})_{2}+2 \\mathrm{e}^{-}=\\mathrm{Fe}+2 \\mathrm{OH}^{-}$, 阳极发生 $2 \\mathrm{Ni}(\\mathrm{OH})$ ${ }_{2}+2 \\mathrm{OH}^{-}-2 \\mathrm{e}^{-}=\\mathrm{Ni}_{2} \\mathrm{O}_{3}+3 \\mathrm{H}_{2} \\mathrm{O}$, 故 D 正确。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gkb-chemistry-2011-10",
@@ -337,7 +347,8 @@
         "D. 碳酸铂和醋酸在离子反应中应保留化学式, 大理石溶于醋酸中的离子反应为 $\\mathrm{CaCO}_{3}+2 \\mathrm{CH}_{3} \\mathrm{COOH}=\\mathrm{Ca}^{2+}+2 \\mathrm{CH}_{3} \\mathrm{COO}^{-}+\\mathrm{CO}_{2} \\uparrow+\\mathrm{H}_{2} \\mathrm{O}$ ， 故 D 正确;",
         "故选: $D$ 。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2011-11",
@@ -366,7 +377,8 @@
         "D、硫和碳可形成共价化合物 $\\mathrm{CS}_{2}$, 故 D 正确;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2012-12",
@@ -393,7 +405,8 @@
         "C. $\\mathrm{CCl}_{4}$ 层显紫色, 证明原溶液中存在 $\\mathrm{I}_{2}, \\mathrm{I}^{-}$无色, 故 $\\mathrm{C}$ 错误;",
         "D. 溶液中加入 $\\mathrm{BaCl}_{2}$ 溶液, 产生不溶于稀硝酸的白色沉淀, 可能为 $\\mathrm{AgCl}$ 或 $\\mathrm{BaSO}_{4}$, 不一定含有 $\\mathrm{Ag}^{+}$, 故 D 错误。 故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-info-rxn"
     },
     {
       "id": "gkb-chemistry-2012-13",
@@ -420,7 +433,8 @@
         "C、淀粉、纤维素都属于天然高分子化合物, 油脂不是高分子化合物; 故 C 错误",
         "D、合成纤维是有机非金属材料, 光导纤维是新型无机非金属材料; 故 D 错误; 故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2012-14",
@@ -448,7 +462,8 @@
         "D、常温常压下, $22.4 \\mathrm{~L}$ 氯气物质的量不是 $1 \\mathrm{~mol}$, 故 D 错误;",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2012-15",
@@ -477,7 +492,8 @@
         "所以该有机物的可能结构有 8 种,",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2012-16",
@@ -505,7 +521,8 @@
         "D. 任何溶液都存在电荷守恒, 即 $\\mathrm{c}\\left(\\mathrm{H}^{+}\\right)+\\mathrm{c}\\left(\\mathrm{B}^{+}\\right)=\\mathrm{c}\\left(\\mathrm{OH}^{-}\\right)+\\mathrm{c}\\left(\\mathrm{A}^{-}\\right)$, 不能 确定溶液的酸碱性, 故 D 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2012-17",
@@ -529,7 +546,8 @@
       "steps": [
         "解: 根据表中的化学式规律采用分组分类法推出: 每 4 个化学式为一组 , 依次是烯烃、烷烃、饱和一元醇、饱和二元醇。把表中化学式分为 4 循环, $26=4 \\times 6+2$, 即第 26 项应在第 7 组第二位的烷烃, 相邻组碳原子数相差 1 , 该组中碳原子数为 $2+(7-1) \\times 1=8$, 故第 26 项则为 $\\mathrm{C}_{8} \\mathrm{H}_{18}$ 。 故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-atom-electron"
     },
     {
       "id": "gkb-chemistry-2012-18",
@@ -557,7 +575,8 @@
         "D. $\\mathrm{W}$ 为 $\\mathrm{H}$ 元素, $\\mathrm{X}$ 为 $\\mathrm{C}$ 元素, $\\mathrm{Y}$ 为 $\\mathrm{N}$ 元素, $\\mathrm{C}$ 和 $\\mathrm{H}$ 可形成多种烃类化合物, 当相对分子质量较大时, 形成的烃在常温下为液体或固体, 沸点较高, 故 D 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-polarity-intermol"
     },
     {
       "id": "gkb-chemistry-2013-19",
@@ -584,7 +603,8 @@
         "C. 碘是人体必需元素, 补碘常在食盐中加入 $\\mathrm{KIO}_{3}$ 固体而不是高碘酸, 高碘酸 为强酸性, 具有强烈刺激性和腐蚀性，故 $\\mathrm{C}$ 错误;",
         "D. 制备黑火药的原料为 $\\mathrm{S} 、 \\mathrm{KNO}_{3} 、 \\mathrm{C}$, 三者比例为 $1: 2: 3$, 故 D 正确。 故选: $\\mathrm{C}$ 。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-chemical-bond"
     },
     {
       "id": "gkb-chemistry-2013-20",
@@ -609,7 +629,8 @@
         "解：根据 短周期元素 $\\mathrm{W} 、 \\mathrm{X} 、 \\mathrm{Y} 、 \\mathrm{Z}$ 的原子序数依次增大及各选项可以 推出, $\\mathrm{W}$ 为 $\\mathrm{O}^{2-} 、 \\mathrm{X}$ 为 $\\mathrm{Na}^{+} 、 \\mathrm{Y}$ 为 $\\mathrm{Al}^{3+} 、 \\mathrm{Z}$ 为 $\\mathrm{S}^{2-}, \\mathrm{Al}^{3+}$ 和 $\\mathrm{S}^{2-}$ 均能发生水解, 水解打破了水的电离平衡; $\\mathrm{O}^{2-}$ 不能在水溶液存在, 而 $\\mathrm{Na}^{+}$不水解, 故正确的 是 $\\mathrm{C}$;",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2013-21",
@@ -638,7 +659,8 @@
         "D. 黑色褪去是 $\\mathrm{Ag}_{2} \\mathrm{~S}$ 转化为 $\\mathrm{Ag}$ 而不是 $\\mathrm{AgCl}$, 故 $\\mathrm{D}$ 错误;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-galvanic-cell"
     },
     {
       "id": "gkb-chemistry-2013-22",
@@ -666,7 +688,8 @@
         "D. 丁醇和乙醚混溶, 但二者的沸点不同, 且相差较大, 可用蒸馏的方法分离, 故 D 正确。",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-naming-spec"
     },
     {
       "id": "gkb-chemistry-2013-23",
@@ -694,7 +717,8 @@
         "D. 甲苯与氯气在光照下反应主要发生的是侧链上的氢原子被取代, 不能得到苯 环上氢原子被取代的产物 $2,4-$ 二氯甲苯，故 D 错误;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-arene-halide"
     },
     {
       "id": "gkb-chemistry-2013-24",
@@ -722,7 +746,8 @@
         "$\\mathrm{D} 、 1 \\mathrm{~mol}$ 的羟基 $-\\mathrm{OH}$ 含有电子数 $9 \\mathrm{~N}_{\\mathrm{A}} \\square, 1 \\mathrm{~mol}$ 的氢氧根离子 $\\mathrm{OH}^{-}$所含电子数 均为 $10 \\mathrm{~N}_{\\mathrm{A}} \\square$, 故 $\\mathrm{D}$ 错误;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2013-25",
@@ -747,7 +772,8 @@
         "解: 根据目标方程, 把方程 3 反写, 计量数乘以 2 ; 把方程 2 乘以 $\\frac{2}{3}$; 把方程 1 乘以 $\\frac{2}{3}$; 然后三者相加; 即 $-\\triangle \\mathrm{H}_{3} \\times 2+\\triangle \\mathrm{H}_{2} \\times \\frac{2}{3}+\\triangle \\mathrm{H}_{1} \\times \\frac{2}{3}=\\frac{2}{3}\\left(\\triangle \\mathrm{H}_{1}+\\right.$ $\\left.\\triangle \\mathrm{H}_{2}-3 \\triangle \\mathrm{H}_{3}\\right)$",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-chemical-bond"
     },
     {
       "id": "gkb-chemistry-2013-26",
@@ -771,7 +797,8 @@
       "steps": [
         "解：室温时, $\\mathrm{M}(\\mathrm{OH})_{2}(\\mathrm{~s}) \\rightleftharpoons \\mathrm{M}^{2+}(\\mathrm{aq})+2 \\mathrm{OH}^{-}(\\mathrm{aq})$, 已知 $\\mathrm{K}_{\\mathrm{sp}}=\\mathrm{a}$, $\\mathrm{c}\\left(\\mathrm{M}^{2+}\\right)=\\mathrm{b} \\mathrm{mol} \\cdot \\mathrm{L}^{-1}$, 则 $\\mathrm{c}\\left(\\mathrm{OH}^{-}\\right)=\\sqrt{\\frac{\\mathrm{Ksp}}{\\mathrm{c}\\left(\\mathrm{M}^{2+}\\right)}}=\\sqrt{\\frac{\\mathrm{a}}{\\mathrm{b}}} \\mathrm{mol} \\cdot \\mathrm{L}^{-1}$, 所以 $c\\left(\\mathrm{H}^{+}\\right)=\\frac{\\mathrm{KW}}{\\mathrm{c}\\left(\\mathrm{OH}^{-}\\right)}=\\frac{10^{-14}}{\\sqrt{\\frac{\\mathrm{a}}{\\mathrm{b}}}} \\mathrm{mol} \\cdot \\mathrm{L}^{-1}$, 则 $\\mathrm{pH}=-\\operatorname{lgc}\\left(\\mathrm{H}^{+}\\right)=14+\\frac{1}{2} \\lg \\left(\\frac{\\mathrm{a}}{\\mathrm{b}}\\right)$; 故选: $\\mathrm{C}$ 。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-water-ph"
     },
     {
       "id": "gkb-chemistry-2014-27",
@@ -796,7 +823,8 @@
         "解: 戊烷只存在碳链异构, 同分异构体为 3 种, 而戊醇和戊烯存在碳链 异构、位置异构, 乙酸乙酯存在碳链异构、官能团异构、位置异构, 异构类 型越多, 同分异构体的数目越多, 因此戊醇、戊烯和乙酸乙酯的同分异构体 的数目均大于 3 种",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2014-28",
@@ -824,7 +852,8 @@
         "D. 氯化铁能够与铜反应生成氯化亚铁和氯化铜, 铜不能置换铁, 故 D 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2014-29",
@@ -851,7 +880,8 @@
         "C、 $1 \\mathrm{~mol}$ 过氧化氢分解的 $\\triangle \\mathrm{H}=-98 \\mathrm{KJ} / \\mathrm{mol}, \\triangle \\mathrm{H}$ 不是反应的活化能，是生成物 与反应物的能量差, 故 $\\mathrm{C}$ 错误;",
         "D、因为反应是在含少量 $\\mathrm{I}-$ 的溶液中进行的, 溶液中水的浓度是常数, 不能用 其浓度变化表示反应速率, 故 D 错误。故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-reaction-rate"
     },
     {
       "id": "gkb-chemistry-2014-30",
@@ -879,7 +909,8 @@
         "C. $\\mathrm{Na}^{+} 、 \\mathrm{~F}^{-}$具有相同的核外电子排布, 离子的核电荷数越大, 半径越小, 应为 $\\mathrm{F}^{-}$ $>\\mathrm{Na}^{+}$, 故 $\\mathrm{C}$ 错误;",
         "D. $\\mathrm{X} 、 \\mathrm{Y} 、 \\mathrm{Z}$ 原子序数分别为 $16 、 11 、 9$, 原子序数： $\\mathrm{X}>\\mathrm{Y}>\\mathrm{Z}$, 故 $\\mathrm{D}$ 正确。 故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2014-31",
@@ -906,7 +937,8 @@
         "C. 滴定过程中, 雉形瓶不能润洗, 否则会导致雉形瓶中待测液的溶质的物质的 量偏大，测定结果偏高，故 $\\mathrm{C}$ 错误; D. 用容量瓶配溶液时, 若加水超过刻度线, 此次配制失败, 即使立即用滴管吸 出多余液体, 也不会使配制的溶液浓度恢复正常, 故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2014-32",
@@ -934,7 +966,8 @@
         "D. 硅胶具有吸水性, 可以做干燥剂, 吸收水分, 属于物理变化; 铁粉具有还原 性, 防止食物被氧化, 发生氧化还原反应, 属于化学变化,,故 D 错误;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2014-33",
@@ -959,7 +992,8 @@
         "解: ${ }_{6}^{5} \\underbrace{5}_{8}$ 据轴对称可知, $1 、 9 、 10 、 18$ 等效, $2,8,11,17$ 等效, $3,7,12,16$ 等效 , 4, 6, 13, 15 等效, $5 、 14$ 等效, 因此四联苯的等效氢原子有 5 种, 因此 四联苯的一氯代物的种类为 5 种，",
         "故选: $\\mathrm{C}$ 。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2014-34",
@@ -987,7 +1021,8 @@
         "D. 发生 $\\mathrm{Zn}$ 与 $\\mathrm{Cu}\\left(\\mathrm{NO}_{3}\\right)_{2}$ 反应生成 $\\mathrm{Zn}\\left(\\mathrm{NO}_{3}\\right)_{2}$ 和 $\\mathrm{Cu}$, 反应前固体为 $\\mathrm{Zn}$, 反 应后固体为 $\\mathrm{Cu}$, 二者物质的量相同, 则固体质量减小, 故 $\\mathrm{D}$ 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2014-35",
@@ -1015,7 +1050,8 @@
         "D. $\\mathrm{pH}$ 相同的(1) $\\mathrm{CH}_{3} \\mathrm{COONa}^{2}\\left(\\mathrm{NaHCO}_{3}(3) \\mathrm{NaClO}\\right.$ 三种溶液, 酸根离子水解程度越 小, 其浓度越大, 酸根离子水解程度 (1)<(2)<(3), 所以盐浓度 (1)>(2)>(3), 钠离子不水解, 所以 $\\mathrm{c}\\left(\\mathrm{Na}^{+}\\right)$: (1)>(2)>(3), 故 $\\mathrm{D}$ 正确;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2014-36",
@@ -1047,7 +1083,8 @@
         "D、 $\\triangle \\mathrm{H}_{2}<0, \\triangle \\mathrm{H}_{1}>0 、 \\triangle \\mathrm{H}_{3}>\\triangle \\mathrm{H}_{1}+\\triangle \\mathrm{H}_{2}$, 故 D 错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2015-37",
@@ -1075,7 +1112,8 @@
         "D. 卤水其主要成份为氯化镁、氯化钠和一些金属阳离子, 和大多数金属不反应 ，不符合条件, 故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2015-38",
@@ -1101,7 +1139,8 @@
         "C. 过氧化钠和水反应方程式为 $2 \\mathrm{Na}_{2} \\mathrm{O}_{2}+2 \\mathrm{H}_{2} \\mathrm{O}=4 \\mathrm{NaOH}+\\mathrm{O}_{2} \\uparrow, \\mathrm{Na}_{2} \\mathrm{O}_{2}$ 中 $\\mathrm{O}$ 元素的 化合价为 -1 价, 每生成 $1 \\mathrm{~mol}$ 氧气转移电子物质的量 $=1 \\mathrm{~mol} \\times 2 \\times[0-(-1)$ ]$=2 \\mathrm{~mol}$, 则生成 $0.1 \\mathrm{~mol}$ 氧气转移的电子 $0.2 \\mathrm{~mol}$, 电子数为 $0.2 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{C}$ 正确",
         "D. $\\mathrm{NO}$ 和 $\\mathrm{O}_{2}$ 反应方程式为 $2 \\mathrm{NO}_{+} \\mathrm{O}_{2}=2 \\mathrm{NO}_{2}$, 根据方程式知, $2 \\mathrm{molNO}$ 与 $1 \\mathrm{molO}_{2}$ 恰好完全反应生成 $2 \\mathrm{molNO}_{2}$, 但 $\\mathrm{NO}_{2}$ 和 $\\mathrm{N}_{2} \\mathrm{O}_{4}$ 之间存在转化, 方程式 $2 \\mathrm{NO}_{2} \\rightleftharpoons$ $\\mathrm{N}_{2} \\mathrm{O}_{4}$, 所以产物分子数小于 $2 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{D}$ 错误; 故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2015-39",
@@ -1129,7 +1168,8 @@
         "D. 由操作和现象可知, 发生沉淀的转化, 则 $\\mathrm{Cu}(\\mathrm{OH})_{2}$ 的溶度积比 $\\mathrm{Mg}(\\mathrm{OH})$ 2 的小, 故 D 正确;",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-redox-ionic"
     },
     {
       "id": "gkb-chemistry-2015-40",
@@ -1159,7 +1199,8 @@
         "D. $X 、 Y$ 分别是 N、P 元素, 可能存在磷酸铵、磷酸一氢铵、磷酸二氢铵中, 磷酸铵、磷酸一氢铵、磷酸二氢铵都是铵盐, 属于离子化合物, 故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2015-41",
@@ -1187,7 +1228,8 @@
         "D. 具有吸水性的植物纤维无毒，则可用作食品干燥剂，故 D 正确;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2015-42",
@@ -1214,7 +1256,8 @@
         "由质量守恒可知 $\\mathrm{M}$ 的分子式为 $\\mathrm{C}_{14} \\mathrm{H}_{18} \\mathrm{O}_{5}$,",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2015-43",
@@ -1242,7 +1285,8 @@
         "C. $\\mathrm{K}$ 元素与其它元素可以形成 $\\mathrm{KH} 、 \\mathrm{~K}_{2} \\mathrm{~S} 、 \\mathrm{KCl}$, 均属于离子化合物, 故 $\\mathrm{C}$ 正确",
         "D. $\\mathrm{H}$ 元素最高正化合价为 +1 、最低负化合价为 $-1, \\mathrm{~S}$ 元素最高正化合价为+6、 最低负化合价为 $-2, \\mathrm{Cl}$ 元素最高正化合价为+7、最低负化合价为 -1 , 最高 和最低化合价的代数和分别为 $0 、 4 、 6$, 故 $\\mathrm{D}$ 正确, 故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2015-44",
@@ -1270,7 +1314,8 @@
         "D. ${ }_{92}^{235} \\mathrm{U}+{ }_{0}{ }^{1} \\mathrm{n} \\stackrel{\\text { 裂变 }}{\\longrightarrow}{ }^{90}{ }^{9} \\mathrm{Sr}{ }_{54}{ }^{136} \\mathrm{Xe}+10_{0}{ }^{1} \\mathrm{n}$ 净产生的中子为 $10-1=9$ 个, 则 $235 \\mathrm{~g}$ 核素 $92^{235} \\mathrm{U}$ 发生裂变反应净产生的中子 $\\left({ }_{0}{ }^{1} \\mathrm{n}\\right)$ 数为 $9 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{D}$ 错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2015-45",
@@ -1294,7 +1339,8 @@
       "steps": [
         "解: 分子式为 $\\mathrm{C}_{5} \\mathrm{H}_{10} \\mathrm{O}_{2}$ 且可与碳酸氢钠溶液反应放出气体, 则该有机物 中含有 $-\\mathrm{COOH}$, 所以为戊酸, 戊酸的种类等于丁基的种类, 丁基 $\\left(-\\mathrm{C}_{4} \\mathrm{H}_{9}\\right)$ 的异构体有: $-\\mathrm{CH}_{2} \\mathrm{CH}_{2} \\mathrm{CH}_{2} \\mathrm{CH}_{3}$, $-\\mathrm{CH}\\left(\\mathrm{CH}_{3}\\right) \\mathrm{CH}_{2} \\mathrm{CH}_{3}$, $-\\mathrm{CH}_{2} \\mathrm{CH}\\left(\\mathrm{CH}_{3}\\right) \\mathrm{CH}_{3}$ , $-\\mathrm{C}\\left(\\mathrm{CH}_{3}\\right)_{3}$, 故戊酸的有机物的异构体数目为 4, 故选 $\\mathrm{B}$ 。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-naming-spec"
     },
     {
       "id": "gkb-chemistry-2016-46",
@@ -1322,7 +1368,8 @@
         "D. 医用消毒酒精中乙醇的浓度为 $75 \\%$, 故 D 错误。",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-arene-halide"
     },
     {
       "id": "gkb-chemistry-2016-47",
@@ -1350,7 +1397,8 @@
         "D. 标准状况下, 四氯化碳不是气体, $2.24 \\mathrm{~L} \\mathrm{CCl}_{4}$ 含物质的量不是 $0.1 \\mathrm{~mol}$, 故 $\\mathrm{D}$ 错 误；",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2016-48",
@@ -1378,7 +1426,8 @@
         "D. 油脂不是高分子化合物, 故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2016-49",
@@ -1406,7 +1455,8 @@
         "D. 将 $\\mathrm{Cl}_{2}$ 与 $\\mathrm{HCl}$ 混合气体通过饱和食盐水会带出部分水蒸气, 所以得不到纯净的 氯气, 应该将饱和食盐水出来的气体再用浓硫酸干燥, 故 D 错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2016-50",
@@ -1434,7 +1484,8 @@
         "D. 燃料不完全燃烧排放的 CO 有毒, 是大气污染物之一, 故 D 正确;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2016-51",
@@ -1462,7 +1513,8 @@
         "D. 丙烯分子中含碳碳双键, 能发生加成反应, 丙烷为饱和烷烃不能发生加成反 应, 故 D 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2016-52",
@@ -1491,7 +1543,8 @@
         "D. $\\mathrm{d}$ 与 $\\mathrm{a}$ 形成的化合物为 $\\mathrm{H}_{2} \\mathrm{~S}, \\mathrm{H}_{2} \\mathrm{~S}$ 的溶液呈弱酸性, 故 D 正确。",
         "故选: $A$ 。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2016-53",
@@ -1518,7 +1571,8 @@
         "故共有 9 种,",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2016-54",
@@ -1545,7 +1599,8 @@
         "C. 原电池放电时, 阴离子向负极移动, 则 $\\mathrm{Cl}^{-}$在正极产生由正极向负极迁移, 故 C 正确;",
         "D. 镁是活泼金属与水反应, 即 $\\mathrm{Mg}+2 \\mathrm{H}_{2} \\mathrm{O}=\\mathrm{Mg}(\\mathrm{OH}){ }_{2}+\\mathrm{H}_{2} \\uparrow$, 故 D 正确; 故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gkb-chemistry-2016-55",
@@ -1573,7 +1628,8 @@
         "D. 加入过量硫酸, 生成二氧化碳气体, 但没有固体剩余, 故 D 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2016-56",
@@ -1601,7 +1657,8 @@
         "D. 分别将少量钠投入到盛有水和乙醇的烧杯中, 可根据反应的剧烈程度比较氢 的活泼性，故 D 正确。",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2016-57",
@@ -1628,7 +1685,8 @@
         "D. 氢氧化铝分解吸收热量, 可用于阻燃剂, 故 D 正确。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2016-58",
@@ -1656,7 +1714,8 @@
         "D. 乙酸和甲酸甲酯的分子式相同, 结构不同, 二者互为同分异构体, 故 D 正确;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2016-59",
@@ -1684,7 +1743,8 @@
         "D. 稀硫酸与 $\\mathrm{NaOH}$ 溶液的反应没有明显现象, 需要滴人指示剂, 否则无法完成 实验, 故 D 错误;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2016-60",
@@ -1712,7 +1772,8 @@
         "D. 放电时, 每消耗标况下 $22.4 \\mathrm{~L}$ 氧气, 转移电子 $4 \\mathrm{~mol}$, 故 $\\mathrm{D}$ 错误。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-galvanic-cell"
     },
     {
       "id": "gkb-chemistry-2016-61",
@@ -1740,7 +1801,8 @@
         "C. W 与 $Y$ 处于同于主族, 从上到下非金属性逐渐减弱, 气态氢化物的热稳定性: $W>Y$, 故 C 错误;",
         "D. $Y$ 与 Z 处于同同期, 从左到右非金属性逐渐增强, 最高价氧化物的水化物的 酸性: Z > Y, 故 D 错误。 故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2017-62",
@@ -1768,7 +1830,8 @@
         "D. 棉衬衣的主要成分为天然纤维素, 不是合成纤维, 故 D 错误;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2017-63",
@@ -1793,7 +1856,8 @@
         "解: “取砒之法, 将生砒就置火上, 以器覆之, 令砒烟上飞着覆器, 遂 凝结累然下垂如乳”, 涉及用到加热的方法, 将被提纯物质气化、冷凝为固体 的过程, 为升华操作, 没有隔绝空气强热, 不是干馏, 萃取无需加热。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2017-64",
@@ -1820,7 +1884,8 @@
         "D. $d 、 p$ 都含有饱和碳原子, 具有甲烷的结构特点, 则 $\\mathrm{d}, \\mathrm{p}$ 所有原子不可能处 于同一平面, 只有 $\\mathrm{b}$ 为平面形结构, 故 $\\mathrm{D}$ 正确。",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2017-65",
@@ -1849,7 +1914,8 @@
         "D. $\\mathrm{Z}$ 为 $\\mathrm{S}$ 元素, 与 $\\mathrm{O}$ 同主族, 与 $\\mathrm{Na}$ 同周期, 故 $\\mathrm{D}$ 正确。",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2017-66",
@@ -1876,7 +1942,8 @@
         "C. 蛋白质的基本组成元素是 $\\mathrm{C} 、 \\mathrm{H} 、 \\mathrm{O} 、 \\mathrm{~N}$ 四中元素, 故仅由碳、氢、氧元素不 正确, 故 C 错误;",
         "D. 硒是人体必需的微量元素, 但不宜摄入过多, 故 D 正确, 故选: $\\mathrm{C}$ 。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-naming-spec"
     },
     {
       "id": "gkb-chemistry-2017-67",
@@ -1903,7 +1970,8 @@
         "C. 标准状况下, $22.4 \\mathrm{~L}$ 任何气体所含的分子数为 $1 \\mathrm{~mol}$, 故 $2.24 \\mathrm{LN}_{2}$ 和 $\\mathrm{O}_{2}$ 的混合 气体中分子数为 $0.1 \\mathrm{~mol}$, 即 $0.1 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{C}$ 错误;",
         "D. $\\mathrm{H}_{2}+\\mathrm{I}_{2} \\rightleftharpoons 2 \\mathrm{HI}$ 是可逆反应, 不过是 $1+1=2$ 的反应, 即这是一个反应前后分子物 质的量不变的反应, 故反应后分子总数仍为 $0.2 \\mathrm{NA}$, 故选 $\\mathrm{D}$ 。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2017-68",
@@ -1932,7 +2000,8 @@
         "D. 一般来说, 元素的非金属性越强, 对应的单质的氧化性越强, 应为 a 的单质 的氧化性强, 故 D 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2017-69",
@@ -1960,7 +2029,8 @@
         "D. 甲烷与氯气在光照条件下反应生成的气体有一氯甲烷和氯化氢, 使湿润的石 芯试纸变红的气体为氯化氢, 一氯甲烷为非电解质, 不能电离, 故 D 错误。",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2017-71",
@@ -1987,7 +2057,8 @@
         "C. 加人氧化钘可与煤燃烧生成的二氧化硫在氧气中发生反应生成硫酸铂, 二氧 化硫排放量减少, 但在高温下反应仍然生成二氧化碳, 即燃煤中加人 $\\mathrm{CaO}$ 后 可减少酸雨的发生, 但不能减少温室气体的排放量, 故 $\\mathrm{C}$ 错误;",
         "D. 天然气 $(\\mathrm{CNG})$ 主要成分是甲烷, 液化石油气 $(\\mathrm{LPG})$ 的成分是丙烷、丁烷 等，这些碳氢化合物完全燃烧生成二氧化碳和水，则这两类燃料是清洁燃料, 故 D 正确; 故选:C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2017-72",
@@ -2015,7 +2086,8 @@
         "D. 溴苯和苯混溶, 且二者都不溶于水, 不能用水分离, 故 D 错误。",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2017-73",
@@ -2043,7 +2115,8 @@
         "D. 容量瓶只能用于配制一定浓度的溶液, 且只能在常温下使用, 不能在容量瓶 中溶解固体, 故 D 错误。",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-colloid-solution-prep"
     },
     {
       "id": "gkb-chemistry-2017-74",
@@ -2071,7 +2144,8 @@
         "D. $\\mathrm{PCl}_{3}$ 与 $\\mathrm{Cl}_{2}$ 生成 $\\mathrm{PCl}_{5}$ 的反应为可逆反应，则生成 $\\mathrm{PCl}_{5}$ 的物质的量小于 $1 \\mathrm{~mol}$, 增加的 $\\mathrm{P}-\\mathrm{Cl}$ 键小于 $2 \\mathrm{~N}_{\\mathrm{A}}$ ， 故 $\\mathrm{D}$ 错误;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2017-75",
@@ -2100,7 +2174,8 @@
         "D. $\\mathrm{X}$ 为 $\\mathrm{O} 、 \\mathrm{Y}$ 为 $\\mathrm{Al}$, 对应的离子具有相同的核外电子排布, 核电荷数越大离子 半径越小，故 D 正确。",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2018-76",
@@ -2128,7 +2203,8 @@
         "D. 加入硫酸钠, 不能生成含 Li 沉淀, 故 D 错误。",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2018-77",
@@ -2155,7 +2231,8 @@
         "C. 植物油为液态油脂, 分子的烃基中含不饱和碳碳双键, 这种脂肪酸酯, 能使 $\\mathrm{Br}_{2} / \\mathrm{CCl}_{4}$ 褪色, 发生加成反应, 故 C 正确;",
         "D. 淀粉和纤维素为多糖, 一定条件下水解的最终产物均为葡萄糖, 故 D 正确; 故选： $A B$ 。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2018-79",
@@ -2183,7 +2260,8 @@
         "D. $\\mathrm{CH}_{4}$ 与 $\\mathrm{Cl}_{2}$ 的在光照下发生的取代反应产物是混合物, 不是完全生成 $\\mathrm{CH}_{3} \\mathrm{Cl}^{\\text {, }}$, 所以生成 $\\mathrm{CH}_{3} \\mathrm{Cl}$ 的分子数不是 $1.0 \\mathrm{~N}_{\\mathrm{A}}$, 故 D 错误,",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2018-80",
@@ -2211,7 +2289,8 @@
         "D. 每个 $\\mathrm{C}_{5} \\mathrm{H}_{12}$ 比螺 $(2,2)$ 戊烷多 4 个氢原子, 相当于 2 个 $\\mathrm{H}_{2}$, 所以生成 $1 \\mathrm{molC}_{5} \\mathrm{H}_{12}$ ，至少需要 $2 \\mathrm{molH}_{2}$ ，故 D 正确;",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gkb-chemistry-2018-81",
@@ -2240,7 +2319,8 @@
         "D. $W 、 Y$ 的最高价分别是 $0 、+7$ 价, $F$ 元素非金属性最强, 没有正化合价, 故 $D$ 错误;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2018-82",
@@ -2268,7 +2348,8 @@
         "D. $\\mathrm{SO}_{2}$ 和 $\\mathrm{O}_{2}$ 的催化反应为可逆反应, 反应不可能完全进行, 存在一个化学平衡 , 所以密闭容器中, $2 \\mathrm{~mol} \\mathrm{SO}_{2}$ 和 $1 \\mathrm{molO}_{2}$ 催化反应后分子总数不一定为 $2 \\mathrm{~mol}$, 即不一定为 $2 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{D}$ 错误，",
         "故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2018-83",
@@ -2296,7 +2377,8 @@
         "D. 充电时, 原来的正极 $\\mathrm{Ni}$ 作电解池的阳极, $\\mathrm{Na}$ 作电解池阴极, 则正极发生的 反应为原来正极反应式的逆反应, 即 $2 \\mathrm{CO}_{3}^{2-}+\\mathrm{C}^{-}-4 \\mathrm{e}^{--}=3 \\mathrm{CO}_{2}$, 负极发生的反 应为 $\\mathrm{Na}^{+}+\\mathrm{e}^{-}=\\mathrm{Na}$, 故 $\\mathrm{D}$ 错误;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gkb-chemistry-2018-84",
@@ -2324,7 +2406,8 @@
         "D. 要探究浓度对化学反应速率影响实验时, 应该只有浓度不同其它条件必须完 全相同, 该实验没有明确说明温度是否相同, 并且实验现象也不明显, 所以 不能实现实验目的，故 D 不选，",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-colloid-solution-prep"
     },
     {
       "id": "gkb-chemistry-2018-85",
@@ -2352,7 +2435,8 @@
         "D. $\\mathrm{Mg}$ 比 $\\mathrm{Fe}$ 活泼, 当发生化学腐蚀时 $\\mathrm{Mg}$ 作负极而被腐蚀,从而阻止 $\\mathrm{Fe}$ 被腐 蚀，属于牺牲阳极的阴极保护法，故 D 正确;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2018-86",
@@ -2380,7 +2464,8 @@
         "D. $1 \\mathrm{~mol}$ 乙烷含有 $7 \\mathrm{~mol}$ 共价键, $1 \\mathrm{~mol}$ 乙烯含有 $6 \\mathrm{~mol}$ 共价键, 二者化学键数不相 同，故 D 错误,",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-info-rxn"
     },
     {
       "id": "gkb-chemistry-2018-87",
@@ -2408,7 +2493,8 @@
         "D. 超过容积的 $\\frac{2}{3}$ 时液体沸腾后, 可能会有液体从支管口处溅出, 易产生安全事 故，故 D 不选;",
         "故选: B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2018-88",
@@ -2437,7 +2523,8 @@
         "D. 标况下, 氟气、氧气都是气态, 所以标况下 $\\mathrm{W}$ 和 $\\mathrm{X}$ 的单质状态相同, 故 $\\mathrm{D}$ 正确;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2019-89",
@@ -2464,7 +2551,8 @@
         "C. 以含硅元素物质为原料通过高温加热发生复杂的物理、化学变化制得硅酸盐产品, 传 统硅酸盐产品包括：普通玻璃、陶瓷、水泥，陶瓷，是用物理化学方法制造出来的最早 的人造材料, 一万多年以前, 它的诞生使人类由旧石器时代进人了新石器时代, 故 C 正 确;",
         "D. 陶瓷有：日用陶瓷、卫生陶瓷、建筑陶瓷、化工陶瓷和电瓷、压电陶瓷等, 共性为具 有抗氧化、抗酸碱腐蚀、耐高温、绝缘、易成型等优点，故 D 正确; 故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2019-90",
@@ -2491,7 +2579,8 @@
         "C. 苯分子中所有原子共平面、乙烯分子中所有原子共平面, 甲烷分子为正四面体结构, 有 3 个原子共平面, 该分子中甲基具有甲烷结构特点, 所以该分子中所有原子不能共平 面，故 C 错误；",
         "D. 该物质为有机物，没有亲水基，不易溶于水，易溶于甲苯，故 D 错误; 故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2019-91",
@@ -2519,7 +2608,8 @@
         "D. 古代的蜡是高级脂肪酸脂, 是一种酯类物质, 不属于高分子聚合物, 故 D 错误;",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2019-92",
@@ -2547,7 +2637,8 @@
         "D、正丁烷和异丁烷只是碳架不同, 含有的共价键数均为 13 条, 所以 $48 \\mathrm{~g}$ 正丁烷和 $10 \\mathrm{~g}$ 异丁烷, 即混合物的物质的量为 $\\frac{48 \\mathrm{~g}+10 \\mathrm{~g}}{58 \\mathrm{~g} / \\mathrm{mol}}=1 \\mathrm{~mol}$, 所以 $48 \\mathrm{~g}$ 正丁烷和 $10 \\mathrm{~g}$ 异丁烷的混合 物中共价键数目为 $13 \\mathrm{~N}_{\\mathrm{A}}$ ，故 D 正确;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2019-93",
@@ -2575,7 +2666,8 @@
         "D. 反应生成氯化亚铁, 铁离子消失, 则黄色逐渐消失, 且加 $\\mathrm{KSCN}$ 后溶液颜色不变, 故 D 正确;",
         "故选: A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-info-rxn"
     },
     {
       "id": "gkb-chemistry-2019-94",
@@ -2603,7 +2695,8 @@
         "D. 向 $\\mathrm{Mg}(\\mathrm{OH})_{2}$ 悬浊液中滴加足量 $\\mathrm{FeCl}_{3}$ 溶液, 氢氧化锌转化成更难溶的氢氧化铁沉 淀，发生反应为: $3 \\mathrm{Mg}(\\mathrm{OH})_{2}+2 \\mathrm{FeCl}_{3}=2 \\mathrm{Fe}(\\mathrm{OH})_{3}+3 \\mathrm{MgCl}_{2}$ ，故 D 正确;",
         "故选：C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2019-95",
@@ -2631,7 +2724,8 @@
         "D. 碘酒能使蛋白质变性而杀菌消毒，所以碘酒可用于皮肤外用消毒，故 D 正确；",
         "故选: $C_{0}$"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-galvanic-cell"
     },
     {
       "id": "gkb-chemistry-2019-96",
@@ -2655,7 +2749,8 @@
       "steps": [
         "【解答】解： A. 甲苯甲基上的 C 原子采用 $\\mathrm{sp}^{3}$ 杂化，则该分子中所有原子一定不共平面， 故 A 错误; B. 乙烷中两个 $\\mathrm{C}$ 原子都采用 $\\mathrm{sp}^{3}$ 杂化, 所以该分子中所有原子一定不共平面, 故 $\\mathrm{B}$ 错误; C. 丙炔中甲基上的 $\\mathrm{C}$ 原子采用 $\\mathrm{sp}^{3}$ 杂化, 则该分子中所有原子一定不共平面, 故 $\\mathrm{C}$ 错误; D.1，3 - 丁二烯结构简式为 $\\mathrm{CH}_{2}=\\mathrm{CHCH}=\\mathrm{CH}_{2}$, 所有原子都采用 $\\mathrm{sp}^{2}$ 杂化, $\\mathrm{CH}_{2}=\\mathrm{CH}-$ 具有乙烯结构特点且共价单键可以旋转, 所以该分子中所有原子可能共平面, 故 D 正确; 故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-naming-spec"
     },
     {
       "id": "gkb-chemistry-2019-97",
@@ -2684,7 +2779,8 @@
         "D. $\\mathrm{Z}$ 的单质为 $\\mathrm{Si}, \\mathrm{Si}$ 和浓硝酸不反应，但是能溶于强碱溶液，故 D 错误;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2019-98",
@@ -2711,7 +2807,8 @@
         "D. 加人 $\\mathrm{NaH}_{2} \\mathrm{PO}_{4}$ 固体后, 抑制了 $\\mathrm{H}_{3} \\mathrm{PO}_{4}$ 的电离, 溶液中氢离子浓度减小, 溶液酸性减 弱，故 D 错误;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2019-99",
@@ -2739,7 +2836,8 @@
         "D. 向饱和亚硫酸钠溶液中滴加浓硫酸可生成 $\\mathrm{SO}_{2}$, 且浓硫酸溶于水放热, 降低了 $\\mathrm{SO}_{2}$ 的溶解度，能够达到实验目的，故 D 正确;",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2020-100",
@@ -2767,7 +2865,8 @@
         "D. 氯仿的化学名称是三氯甲烷，不是四氯化碳，故 D 错误;",
         "故选: D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-organic-info-rxn"
     },
     {
       "id": "gkb-chemistry-2020-101",
@@ -2795,7 +2894,8 @@
         "$\\mathrm{D}$ 、与 $-\\mathrm{OH}$ 相连的 $\\mathrm{C}$ 的邻位 $\\mathrm{C}$ 上有一种 $\\mathrm{H}$ 可发生消去反应，生成双键，故 D 正确;",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gkb-chemistry-2020-102",
@@ -2824,7 +2924,8 @@
         "故 D 正确;",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2020-103",
@@ -2853,7 +2954,8 @@
         "D. $\\mathrm{Y}$ 的含氧酸有磷酸、偏磷酸等，故 D 错误；",
         "故选：B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2020-104",
@@ -2882,7 +2984,8 @@
         "故选: A。",
         "【点评 本题为信息题, 明确题目中所给的信息以及 $\\mathrm{Cu}$ 及其化合物的性质是解本题关键, 试题侧重基础知识的考查, 有利于提高学生获取信息利用信息解答问题能力。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-chemical-bond"
     },
     {
       "id": "gkb-chemistry-2020-105",
@@ -2910,7 +3013,8 @@
         "(4)根据白色固体混合物由两种物质组成, 则无 $\\mathrm{NaCl}$;",
         "综上: 白色固体混合物由 $\\mathrm{KCl} 、 \\mathrm{MgSO}_{4}$ 两种物质组成, 不含有 $\\mathrm{NaCl} 、 \\mathrm{CaCO}_{3}$, 故 B 正确; 故选：B"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2020-106",
@@ -2936,7 +3040,8 @@
         "B. $\\mathrm{Cu}(\\mathrm{OH})_{2} \\cdot \\mathrm{CuCO}_{3}$ 和 $\\mathrm{Cu}(\\mathrm{OH})_{2} \\cdot 2 \\mathrm{CuCO}_{3}$ 中除 $\\mathrm{O}$ 元素外, $\\mathrm{C} 、 \\mathrm{H} 、 \\mathrm{Cu}$ 均为最高价, 无还原性, 不能被空气中氧气氧化, 则孔雀石、蓝铜矿颜料不易被空气氧化, 故 B 正确; C. $\\mathrm{Cu}(\\mathrm{OH})_{2} \\cdot \\mathrm{CuCO}_{3}$ 和 $\\mathrm{Cu}(\\mathrm{OH})_{2} \\cdot 2 \\mathrm{CuCO}_{3}$ 均能与酸反应, 不与碱反应, 则孔雀石、 蓝铜矿颜料耐碱不耐酸，故 $\\mathrm{C}$ 错误;",
         "D. $\\mathrm{Cu}\\left(\\mathrm{OH}_{2}\\right) \\cdot \\mathrm{CuCO}_{3}$ 中铜的质量分数为 $\\frac{128}{222} \\times 100 \\%$ \\% $\\mathrm{Cu}\\left(\\mathrm{OH}_{2}\\right) \\cdot 2 \\mathrm{CuCO}_{3}$ 中铜的质量 分数为 $\\frac{192}{346} \\times 100 \\%$, 则 $\\mathrm{Cu}\\left(\\mathrm{OH}_{2}\\right) \\cdot \\mathrm{CuCO}_{3}$ 中铜的质量分数高于 $\\mathrm{Cu}\\left(\\mathrm{OH}_{2}\\right) \\cdot 2 \\mathrm{CuCO}_{3}$, 故 D 正确; 故选: C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2020-108",
@@ -2964,7 +3069,8 @@
         "D. 不符合客观事实, 氢氧根优先与酸性更强的氢离子反应, 正确的离子方程式: $\\mathrm{H}^{+}+\\mathrm{OH}$ $=\\mathrm{H}_{2} \\mathrm{O}$ ，故 D 错误；",
         "故选：A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2020-109",
@@ -2992,7 +3098,8 @@
         "D. $\\mathrm{Y}$ 的氧化物水化物为氢氧化钠, 氢氧化钠是强碱, 故 D 正确;",
         "故选：D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2021-110",
@@ -3020,7 +3127,8 @@
         "D. 研发催化剂将二氧化碳还原为甲醇, 可以减少二氧化碳的排放量, 达到碳中和的目的, 故 D 符合题意;",
         "故选 D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-titration"
     },
     {
       "id": "gkb-chemistry-2021-111",
@@ -3049,7 +3157,8 @@
         "D. 硫化氢为弱电解质, 书写离子方程式时不能拆, 离子方程式应为: $\\mathrm{Cu}^{2+}+\\mathrm{H}_{2} \\mathrm{~S}=\\mathrm{CuS} \\downarrow+2 \\mathrm{H}^{+}$, 故 D 错误;",
         "答案选 A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2021-112",
@@ -3077,7 +3186,8 @@
         "D. $\\mathrm{Z}$ 的氧化物的水化物为硅酸, 硅酸酸性弱于碳酸, D 错误;",
         "故选 B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2021-113",
@@ -3104,7 +3214,8 @@
         "C. 天然气主要成分为甲烷, 不完全燃烧会产生一氧化碳等有毒气体，故 C 正确;",
         "D. 含磷洗涤剂的排放, 使水中磷过多, 造成水中藻类疯长, 消耗水中溶解的氧, 水体变浑浊, 故 D 错误; 故选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-corrosion-battery"
     },
     {
       "id": "gkb-chemistry-2021-114",
@@ -3132,7 +3243,8 @@
         "$\\mathrm{D}$ 可行;",
         "故选 D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2021-115",
@@ -3159,7 +3271,8 @@
         "C. $\\mathrm{Y}$ 为 $\\mathrm{Al}$ 元素，其氧化物为两性氧化物，可与强酸、强碱反应， $\\mathrm{C}$ 错误;",
         "D. $\\mathrm{W} 、 \\mathrm{X}$ 和 $\\mathrm{Z}$ 可形成 $\\left(\\mathrm{NH}_{4}\\right)_{2} \\mathrm{~S} 、 \\mathrm{NH}_{4} \\mathrm{HS}$, 两者既含有离子键又含有共价键, D 正确。 故选 D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2022-116",
@@ -3187,7 +3300,8 @@
         "D. 钠元素灼烧显黄色，D 错误;",
         "故选 B。"
       ],
-      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：B（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-chemical-bond"
     },
     {
       "id": "gkb-chemistry-2022-117",
@@ -3212,7 +3326,8 @@
         "【详解】由题意可知, (1)取少量样品溶于水得到无色透明溶液, 说明固体溶于水且相互之间 能共存, (2)向(1)的溶液中滴加过量稀盐酸, 溶液变浑浊, 有刺激性气体放出, 说明固体中存 在 $\\mathrm{Na}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{3}$, 发生反应 $\\mathrm{S}_{2} \\mathrm{O}_{3}^{2-}+2 \\mathrm{H}^{+}=\\mathrm{S} \\downarrow+\\mathrm{H}_{2} \\mathrm{O}+\\mathrm{SO}_{2} \\uparrow$, 离心分离, (3)取(2)的上层清液, 向其中滴 加 $\\mathrm{BaCl}_{2}$ 溶液, 有沉淀生成, 则沉淀为 $\\mathrm{BaSO}_{4}$, 说明固体中存在 $\\mathrm{Na}_{2} \\mathrm{SO}_{4}$, 不能确定是否有 $\\mathrm{Na}_{2} \\mathrm{SO}_{3}$ 和 $\\mathrm{Na}_{2} \\mathrm{CO}_{3}, \\mathrm{Na}_{2} \\mathrm{SO}_{3}$ 与过量盐酸反应生成二氧化硫, $\\mathrm{Na}_{2} \\mathrm{CO}_{3}$ 与过量盐酸反应生成二 氧化碳, 而这些现象可以被 $\\mathrm{Na}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{3}$ 与过量盐酸反应的现象覆盖掉, 综上分析, 该样品中确 定存在的是: $\\mathrm{Na}_{2} \\mathrm{SO}_{4} 、 \\mathrm{Na}_{2} \\mathrm{~S}_{2} \\mathrm{O}_{3}$,",
         "答案选 A。"
       ],
-      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：A（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2022-118",
@@ -3240,7 +3355,8 @@
         "D. 聚氯乙烯加强热产生能使湿润蓝色湿润试纸变红的气体, 说明产生了氯化氢, 不能说明 氯乙烯加聚是可逆反应, 可逆反应是指在同一条件下, 既能向正反应方向进行, 同时又能向 逆反应的方向进行的反应, 而氯乙烯加聚和聚氯乙烯加强热分解条件不同, D 错误;",
         "答案选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gkb-chemistry-2022-119",
@@ -3268,7 +3384,8 @@
         "D. 干冰是固态的二氧化碳, 干冰升华时, 吸收大量的热, 使周围温度降低, 大量的水蒸气凝结成了小液滴, 形成 “云雾”效果，D 正确;",
         "答案选 D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2022-120",
@@ -3297,7 +3414,8 @@
         "D. 将等物质的量浓度的 $\\mathrm{Ba}(\\mathrm{OH})_{2}$ 与 $\\mathrm{NH}_{4} \\mathrm{HSO}_{4}$ 溶液以体积比 1: 2 混合, $\\mathrm{Ba}(\\mathrm{OH})_{2}$ 电离出的 $\\mathrm{OH}^{-}$与 $\\mathrm{NH}_{4} \\mathrm{HSO}_{4}$ 电离出的 $\\mathrm{H}+$ 反应生成水, $\\mathrm{Ba}(\\mathrm{OH})_{2}$ 电离出的 $\\mathrm{Ba}^{2+}$ 与 $\\mathrm{NH}_{4} \\mathrm{HSO}_{4}$ 电离出的 $\\mathrm{SO}_{4}^{2-}$ 反应生成 $\\mathrm{BaSO}_{4}$ 沉淀, 反应的 离子方程为为 $\\mathrm{Ba}^{2+}+2 \\mathrm{OH}^{-}+2 \\mathrm{H}^{+}+\\mathrm{SO}_{4}^{2-}=\\mathrm{BaSO}_{4} \\downarrow+2 \\mathrm{H}_{2} \\mathrm{O}, \\quad \\mathrm{D}$ 正确;",
         "故答案选 D。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2022-121",
@@ -3325,7 +3443,8 @@
         "D. 电解熔融 $\\mathrm{CuCl}_{2}$ 时, 阳极反应为 $2 \\mathrm{Cl}^{-}-2 \\mathrm{e}^{-}=\\mathrm{Cl}_{2} \\uparrow$, 阴极反应为 $\\mathrm{Cu}^{2+}+2 \\mathrm{e}^{-}=\\mathrm{Cu}$, 阴极增加的重量为 $\\mathrm{Cu}$ 的质量, $6.4 \\mathrm{gCu}$ 的物质的量为 $0.1 \\mathrm{~mol}$, 根据阴极反应可知, 外电路中通过电子的物质的量为 $0.2 \\mathrm{~mol}$, 数目 为 $0.2 \\mathrm{~N}_{\\mathrm{A}}$, 故 $\\mathrm{D}$ 错误;",
         "答案选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gkb-chemistry-2022-122",
@@ -3353,7 +3472,8 @@
         "D. 元素的非金属性越强, 其最高价含氧酸的酸性越强, $\\mathrm{P} 、 \\mathrm{~S} 、 \\mathrm{Cl}$ 的非金属性均强于 $\\mathrm{Si}$, 因此最高价含氧 酸酸性: $\\mathrm{Z}>\\mathrm{Y} ， \\mathrm{D}$ 正确;",
         "故答案为: $D$ 。"
       ],
-      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：D（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-periodic-law"
     },
     {
       "id": "gkb-chemistry-2022-123",
@@ -3381,7 +3501,8 @@
         "D. 乙醇和水均会与金属钠发生反应生成氢气, 故不能说明乙醇中含有水, D 错误;",
         "答案选 C。"
       ],
-      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）"
+      "conclusion": "原题参考答案：C（来源：OpenLMLab/GAOKAO-Bench，未逐题人工复核 OCR）",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "supp-chem-inorg-01",
@@ -3407,7 +3528,8 @@
         "C：$\\mathrm{2Na_2O_2 + 2H_2O = 4NaOH + O_2\\uparrow}$ 中，$-1$ 价氧一半升至 $0$ 价、一半降至 $-2$ 价，$\\mathrm{Na_2O_2}$ 既是氧化剂又是还原剂，C 对。",
         "D：金属钠与水及 $\\mathrm{CO_2}$ 均剧烈反应，着火时应用干燥沙土覆盖，不能用泡沫灭火器，D 错。"
       ],
-      "conclusion": "选 C。$\\mathrm{Na_2O_2}$ 与 $\\mathrm{H_2O}$、$\\mathrm{CO_2}$ 的反应均为自身歧化反应。"
+      "conclusion": "选 C。$\\mathrm{Na_2O_2}$ 与 $\\mathrm{H_2O}$、$\\mathrm{CO_2}$ 的反应均为自身歧化反应。",
+      "lessonId": "chem-metals-na-al-fe"
     },
     {
       "id": "supp-chem-inorg-02",
@@ -3433,7 +3555,8 @@
         "C：$\\mathrm{CaCO_3}$ 难溶于水，不可拆写为 $\\mathrm{CO_3^{2-}}$，C 错。",
         "D：铜与稀硝酸反应的还原产物为 $\\mathrm{NO}$ 而非 $\\mathrm{NO_2}$，D 错。"
       ],
-      "conclusion": "选 B。判断离子方程式紧抓“产物是否符合事实、难溶弱电不可拆、电荷电子须守恒”。"
+      "conclusion": "选 B。判断离子方程式紧抓“产物是否符合事实、难溶弱电不可拆、电荷电子须守恒”。",
+      "lessonId": "chem-redox-ionic"
     },
     {
       "id": "supp-chem-inorg-03",
@@ -3457,7 +3580,8 @@
         "氯水具有强氧化性，可将 $\\mathrm{Fe^{2+}}$ 氧化为 $\\mathrm{Fe^{3+}}$，A、B、C 均正确。",
         "由于未在加氯水前先加 $\\mathrm{KSCN}$ 检验原液是否变红，无法排除原 $\\mathrm{FeCl_2}$ 溶液已部分被氧化含 $\\mathrm{Fe^{3+}}$ 的可能，故 D 错误。"
       ],
-      "conclusion": "选 D。检验 $\\mathrm{Fe^{2+}}$ 必须“先加 $\\mathrm{KSCN}$ 无明显现象，再加氯水变红”。"
+      "conclusion": "选 D。检验 $\\mathrm{Fe^{2+}}$ 必须“先加 $\\mathrm{KSCN}$ 无明显现象，再加氯水变红”。",
+      "lessonId": "chem-redox-ionic"
     },
     {
       "id": "supp-chem-inorg-04",
@@ -3483,7 +3607,8 @@
         "C：$\\mathrm{SO_2 + 2H_2S = 3S\\downarrow + 2H_2O}$ 中 $\\mathrm{SO_2}$ 中硫元素化合价降低，体现氧化性，C 错。",
         "D：与石灰水反应体现酸性氧化物的通性，D 错。"
       ],
-      "conclusion": "选 A。$\\mathrm{SO_2}$ 使品红褪色是漂白性，使酸性高锰酸钾、溴水、氯水褪色是还原性。"
+      "conclusion": "选 A。$\\mathrm{SO_2}$ 使品红褪色是漂白性，使酸性高锰酸钾、溴水、氯水褪色是还原性。",
+      "lessonId": "chem-nonmetals-cl-s-n"
     },
     {
       "id": "supp-chem-inorg-05",
@@ -3509,7 +3634,8 @@
         "转化为 $3\\ \\mathrm{mol}\\ \\mathrm{Cu(NO_3)_2}$ 的 $6\\ \\mathrm{mol}\\ \\mathrm{HNO_3}$ 氮元素化合价不变，起酸性作用。",
         "二者物质的量之比为 $2 : 6 = 1 : 3$。"
       ],
-      "conclusion": "选 C。硝酸参与金属反应兼具氧化性与酸性，按氮元素去向拆算最不易错。"
+      "conclusion": "选 C。硝酸参与金属反应兼具氧化性与酸性，按氮元素去向拆算最不易错。",
+      "lessonId": "chem-metal-acid-calc"
     },
     {
       "id": "supp-chem-inorg-06",
@@ -3534,7 +3660,8 @@
         "加入 $\\mathrm{CuO}$、$\\mathrm{Cu(OH)_2}$ 或 $\\mathrm{CuCO_3}$ 均可消耗 $\\mathrm{H^+}$ 调高 $\\mathrm{pH}$ 且不引入非铜阳离子杂质，B、C 正确。",
         "若用氨水会引入 $\\mathrm{NH_4^+}$ 杂质，且过量氨水会与 $\\mathrm{Cu^{2+}}$ 配合生成 $[\\mathrm{Cu(NH_3)_4}]^{2+}$，D 错误。"
       ],
-      "conclusion": "选 D。化工流程调 $\\mathrm{pH}$ 试剂必须选用含目标主金属离子的难溶氧化物、氢氧化物或碳酸盐。"
+      "conclusion": "选 D。化工流程调 $\\mathrm{pH}$ 试剂必须选用含目标主金属离子的难溶氧化物、氢氧化物或碳酸盐。",
+      "lessonId": "chem-industrial-flow"
     },
     {
       "id": "supp-chem-inorg-07",
@@ -3559,7 +3686,8 @@
         "换算晶胞边长：$a\\ \\mathrm{pm} = a \\times 10^{-10}\\ \\mathrm{cm}$，故晶胞体积 $V = (a\\times 10^{-10})^3 = a^3\\times 10^{-30}\\ \\mathrm{cm^3}$。",
         "密度 $\\rho = \\frac{m}{V} = \\frac{4M}{N_{\\mathrm{A}} a^3 \\times 10^{-30}} = \\frac{4M \\times 10^{30}}{N_{\\mathrm{A}} a^3}\\ \\mathrm{g/cm^3}$。"
       ],
-      "conclusion": "选 B。晶胞密度计算注意 $1\\ \\mathrm{pm} = 10^{-10}\\ \\mathrm{cm}$，立方后系数为 $10^{-30}$。"
+      "conclusion": "选 B。晶胞密度计算注意 $1\\ \\mathrm{pm} = 10^{-10}\\ \\mathrm{cm}$，立方后系数为 $10^{-30}$。",
+      "lessonId": "chem-crystal-complex"
     },
     {
       "id": "supp-chem-inorg-08",
@@ -3584,7 +3712,8 @@
         "每个 $\\mathrm{NH_3}$ 分子通过氮原子上的孤电子对与 $\\mathrm{Cu^{2+}}$ 形成 $1$ 个配位键，共 $4$ 个配体。",
         "故中心离子的配位数为 $4$，配位原子为 $\\mathrm{N}$。"
       ],
-      "conclusion": "选 A。配位数只统计内界中直接与中心离子成配位键的配位原子总数。"
+      "conclusion": "选 A。配位数只统计内界中直接与中心离子成配位键的配位原子总数。",
+      "lessonId": "chem-crystal-complex"
     },
     {
       "id": "supp-chem-exp-01",
@@ -3610,7 +3739,8 @@
         "C：碱石灰含 $\\mathrm{NaOH}$ 和 $\\mathrm{CaO}$，会吸收酸性气体 $\\mathrm{Cl_2}$，C 错。",
         "D：碱石灰为碱性干燥剂，不与 $\\mathrm{NH_3}$ 反应，可用于干燥 $\\mathrm{NH_3}$，D 对。"
       ],
-      "conclusion": "选 D。干燥剂不能与目标气体发生酸碱、氧化还原或配合反应。"
+      "conclusion": "选 D。干燥剂不能与目标气体发生酸碱、氧化还原或配合反应。",
+      "lessonId": "chem-lab-prep-purify"
     },
     {
       "id": "supp-chem-exp-02",
@@ -3634,7 +3764,8 @@
         "制备 $\\mathrm{Fe(OH)_3}$ 胶体需向沸水中逐滴滴加饱和 $\\mathrm{FeCl_3}$ 溶液，继续煮沸至溶液呈红褐色即停止加热。",
         "加入 $\\mathrm{NaOH}$、用玻璃棒搅拌或过度加热都会使胶体聚沉为 $\\mathrm{Fe(OH)_3}$ 沉淀，故 A、B、D 均错误。"
       ],
-      "conclusion": "选 C。牢记沸水滴加、不搅拌、变红褐色即停热三个要点。"
+      "conclusion": "选 C。牢记沸水滴加、不搅拌、变红褐色即停热三个要点。",
+      "lessonId": "chem-colloid-solution-prep"
     },
     {
       "id": "supp-chem-exp-03",
@@ -3659,7 +3790,8 @@
         "A、C、D 均导致消耗或记录的 $V(\\text{标})$ 偏大，使测定结果偏高。",
         "B：滴定管 $0$ 刻度在上，初读数仰视偏大、末读数俯视偏小，故 $V(\\text{标}) = V_{\\text{末}} - V_{\\text{初}}$ 偏小，结果偏低。"
       ],
-      "conclusion": "选 B。滴定管读数“仰大俯小”，初大末小必使差值偏小。"
+      "conclusion": "选 B。滴定管读数“仰大俯小”，初大末小必使差值偏小。",
+      "lessonId": "chem-titration"
     },
     {
       "id": "supp-chem-exp-04",
@@ -3684,7 +3816,8 @@
         "$\\mathrm{Na_2CO_3}$ 溶液和 $\\mathrm{NaOH}$ 溶液都会吸收目标气体 $\\mathrm{CO_2}$，排除 C、D。",
         "饱和 $\\mathrm{NaHCO_3}$ 溶液吸收 $\\mathrm{HCl}$ 生成 $\\mathrm{CO_2}$ 且抑制 $\\mathrm{CO_2}$ 溶解，随后用浓硫酸干燥。"
       ],
-      "conclusion": "选 A。气路净化恒遵循“先洗气除杂、后干燥脱水”，且除杂试剂不能消耗目标气体。"
+      "conclusion": "选 A。气路净化恒遵循“先洗气除杂、后干燥脱水”，且除杂试剂不能消耗目标气体。",
+      "lessonId": "chem-lab-prep-purify"
     },
     {
       "id": "supp-chem-exp-05",
@@ -3710,7 +3843,8 @@
         "C：摇匀后补水导致总体积 $V$ 偏大，浓度偏低。",
         "D：后续本就要加蒸馏水定容至刻度线，容量瓶内壁少量蒸馏水不影响 $n$ 与最终 $V$，无误差。"
       ],
-      "conclusion": "选 D。容量瓶无需烘干，但严禁润洗或摇匀后再补水。"
+      "conclusion": "选 D。容量瓶无需烘干，但严禁润洗或摇匀后再补水。",
+      "lessonId": "chem-colloid-solution-prep"
     },
     {
       "id": "supp-chem-exp-06",
@@ -3736,7 +3870,8 @@
         "C：$\\mathrm{KMnO_4}$ 自身紫红色可作指示剂，终点现象表述准确，C 对。",
         "D：酸性条件下 $\\mathrm{MnO_4^-}$ 被还原为几乎无色的 $\\mathrm{Mn^{2+}}$，D 错。"
       ],
-      "conclusion": "选 C。酸性高锰酸钾滴定记住“稀硫酸酸化、酸式滴定管、自身作指示剂”。"
+      "conclusion": "选 C。酸性高锰酸钾滴定记住“稀硫酸酸化、酸式滴定管、自身作指示剂”。",
+      "lessonId": "chem-titration"
     },
     {
       "id": "supp-chem-exp-07",
@@ -3761,7 +3896,8 @@
         "同时 $\\mathrm{FeCl_3}$ 极易潮解水解，若直接接 $\\mathrm{NaOH}$ 水溶液，水蒸气会倒扩散进入收集器。",
         "在末端接固体碱石灰干燥管可一举两得：既吸收 $\\mathrm{Cl_2}$ 尾气，又隔绝空气中的水蒸气。"
       ],
-      "conclusion": "选 B。无水制备链末端接碱石灰干燥管是高考综合实验的经典“双功能”设计。"
+      "conclusion": "选 B。无水制备链末端接碱石灰干燥管是高考综合实验的经典“双功能”设计。",
+      "lessonId": "chem-lab-prep-purify"
     },
     {
       "id": "supp-chem-exp-08",
@@ -3786,7 +3922,8 @@
         "加热失重 $\\Delta m = 25.0 - 17.8 = 7.2\\ \\mathrm{g}$，失去结晶水的物质的量 $n(\\mathrm{H_2O}) = \\frac{7.2}{18} = 0.40\\ \\mathrm{mol}$。",
         "每 $1\\ \\mathrm{mol}$ 胆矾失去 $4\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，剩余 $1\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，故剩余固体为 $\\mathrm{CuSO_4\\cdot H_2O}$。"
       ],
-      "conclusion": "选 A。热重曲线解题按铜元素守恒算剩余摩尔质量：$M_{\\text{剩}} = 17.8 / 0.10 = 178\\ \\mathrm{g/mol}$，恰为 $\\mathrm{CuSO_4\\cdot H_2O}$。"
+      "conclusion": "选 A。热重曲线解题按铜元素守恒算剩余摩尔质量：$M_{\\text{剩}} = 17.8 / 0.10 = 178\\ \\mathrm{g/mol}$，恰为 $\\mathrm{CuSO_4\\cdot H_2O}$。",
+      "lessonId": "chem-apparatus-tg-gas"
     },
     {
       "id": "gk-chem-2024-bj-q12",
@@ -3813,7 +3950,8 @@
         "C 错误：第二周期主族元素中，由于 $\\mathrm{Be}$ 的 $2\\mathrm{s}^2$ 全充满和 $\\mathrm{N}$ 的 $2\\mathrm{p}^3$ 半充满稳定结构，第一电离能存在 $\\mathrm{Be}>\\mathrm{B}$、$\\mathrm{N}>\\mathrm{O}$ 的反常，并非依次增大。",
         "D 正确：共价键键能越大，分子越难断裂，热稳定性越强。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-balance-law"
     },
     {
       "id": "gk-chem-2024-fj-q7",
@@ -3840,7 +3978,8 @@
         "C 正确：电负性 $\\mathrm{Cl}>\\mathrm{Br}$，故 $\\mathrm{I-Cl}$ 键极性大于 $\\mathrm{I-Br}$ 键。",
         "D 正确：类比 $\\mathrm{ICl_2^-}$ 的分解规律，$\\mathrm{BrCl_2^-}$ 可分解为 $\\mathrm{BrCl}$ 和 $\\mathrm{Cl^-}$。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gk-chem-2024-hjl-q6",
@@ -3867,7 +4006,8 @@
         "C 错误：$\\mathrm{H_2O_2}$ 在体系中作为氧化剂/还原剂参与碘的价态循环反应，并非通过漂白作用使蓝色褪去。",
         "D 正确：淀粉用于指示溶液中 $\\mathrm{I_2}$ 浓度的周期性增减。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-titration"
     },
     {
       "id": "mock-chem-2025-hd1-q9",
@@ -3894,7 +4034,8 @@
         "C 正确：控制温度在 $774\\ ^\\circ\\mathrm{C}\\sim 883\\ ^\\circ\\mathrm{C}$ 之间（不超过 $\\mathrm{Na}$ 的沸点 $883\\ ^\\circ\\mathrm{C}$），可使 $\\mathrm{K}$ 汽化逸出而 $\\mathrm{Na}$ 保持液态，从而提高产物纯度并推动平衡右移。",
         "D 错误：金属性 $\\mathrm{K}>\\mathrm{Na}$，反应能正向进行不是因为金属性更强，而是利用了钾沸点较低的平衡移动原理。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gk-chem-p10-1",
@@ -3921,7 +4062,8 @@
         "C 项，同周期元素从左到右核电荷数增大，原子半径逐渐减小，故原子半径 $\\mathrm{N > O > F}$，错误。",
         "D 项，电负性同周期从左到右增大、同主族从上到下减小，故电负性 $\\mathrm{N > C > Si}$，错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-atom-electron"
     },
     {
       "id": "gk-chem-p10-2",
@@ -3948,7 +4090,8 @@
         "C 项，$\\mathrm{CO_2}$ 中 $\\mathrm{C}$ 的价层电子对数为 $2 + 0 = 2$，采取 $\\mathrm{sp}$ 杂化，空间构型为直线形，错误。",
         "D 项，$\\mathrm{CH_4}$ 中 $\\mathrm{C}$ 的价层电子对数为 $4 + 0 = 4$，采取 $\\mathrm{sp^3}$ 杂化，空间构型为正四面体形，错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-vsepr-hybrid"
     },
     {
       "id": "gk-chem-p10-3",
@@ -3975,7 +4118,8 @@
         "C 项，热稳定性属于化学性质，取决于共价键强弱，$\\mathrm{HF}$ 比 $\\mathrm{HCl}$ 稳定是因为 $\\mathrm{H—F}$ 键能大于 $\\mathrm{H—Cl}$ 键能，与氢键无关，错误。",
         "D 项，$\\mathrm{Mg^{2+}}$ 和 $\\mathrm{O^{2-}}$ 所带电荷数高于 $\\mathrm{Na^+}$ 和 $\\mathrm{Cl^-}$ 且离子半径更小，晶格能 $\\mathrm{MgO > NaCl}$，故熔点 $\\mathrm{MgO > NaCl}$，错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "chem-polarity-intermol"
     },
     {
       "id": "gk-chem-p10-4",
@@ -4002,7 +4146,8 @@
         "C 项，$\\mathrm{CO}$ 与 $\\mathrm{N_2}$ 的价电子总数均为 $10$，互为等电子体，结构相似，均含三键，正确。",
         "D 项，$\\mathrm{C_2H_4}$ 结构简式为 $\\mathrm{CH_2=CH_2}$，含 $4$ 个 $\\mathrm{C—H}$ $\\sigma$ 键、$1$ 个 $\\mathrm{C—C}$ $\\sigma$ 键和 $1$ 个 $\\pi$ 键，即共 $5$ 个 $\\sigma$ 键和 $1$ 个 $\\pi$ 键，错误。"
       ],
-      "conclusion": "不正确的说法为 D。"
+      "conclusion": "不正确的说法为 D。",
+      "lessonId": "chem-vsepr-hybrid"
     },
     {
       "id": "gk-chem-p10-5",
@@ -4031,7 +4176,8 @@
         "C 项，$\\mathrm{H}$、$\\mathrm{N}$、$\\mathrm{O}$ 可形成离子化合物 $\\mathrm{NH_4NO_3}$，错误。",
         "D 项，$\\mathrm{N}$ 的 $2\\mathrm{p}^3$ 半充满结构使其第一电离能大于相邻的 $\\mathrm{O}$，故第一电离能 $\\mathrm{N > O > C}$，即 $Z > W > Y$，正确。"
       ],
-      "conclusion": "正确答案为 A、D。"
+      "conclusion": "正确答案为 A、D。",
+      "lessonId": "chem-atom-electron"
     },
     {
       "id": "gk-chem-p10-6",
@@ -4058,7 +4204,8 @@
         "C 项，$\\mathrm{NaHCO_3}$ 受热或遇酸均能产生 $\\mathrm{CO_2}$ 使面团疏松，可用作发酵粉，对应正确。",
         "D 项，$\\mathrm{SiO_2}$ 用于制造光导纤维利用的是其良好的透光性（光的全反射性能），而非熔点高、硬度大，对应错误。"
       ],
-      "conclusion": "不具有对应关系的为 D。"
+      "conclusion": "不具有对应关系的为 D。",
+      "lessonId": "chem-nonmetals-cl-s-n"
     },
     {
       "id": "gk-chem-p10-7",
@@ -4085,7 +4232,8 @@
         "C 项，$\\mathrm{Cl_2}$ 将 $\\mathrm{Fe^{2+}}$ 氧化为 $\\mathrm{Fe^{3+}}$，原子与电荷均守恒（左右电荷均为 $+4$），正确。",
         "D 项，醋酸（$\\mathrm{CH_3COOH}$）为弱电解质，在离子方程式中不能拆成 $\\mathrm{H^+}$，错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-redox-ionic"
     },
     {
       "id": "gk-chem-p10-8",
@@ -4112,7 +4260,8 @@
         "C 项，$\\mathrm{CH_3COO^-}$ 在水溶液中会发生部分水解，因此数目小于 $0.1N_A$，错误。",
         "D 项，$\\mathrm{Cl_2}$ 氧化性强，$\\mathrm{Fe}$ 在足量 $\\mathrm{Cl_2}$ 中燃烧生成 $\\mathrm{FeCl_3}$，$1\\ \\mathrm{mol}\\ \\mathrm{Fe}$ 由 $0$ 价升至 $+3$ 价，转移电子数为 $3N_A$，正确。"
       ],
-      "conclusion": "正确答案为 D。"
+      "conclusion": "正确答案为 D。",
+      "lessonId": "chem-mole-avogadro"
     },
     {
       "id": "gk-chem-p10-9",
@@ -4140,7 +4289,8 @@
         "C 项，反应 $2\\mathrm{Na_2O_2 + 2H_2O = 4NaOH + O_2\\uparrow}$ 中，$-1$ 价氧元素一部分降为 $-2$ 价、一部分升为 $0$ 价，故 $\\mathrm{Na_2O_2}$ 既是氧化剂又是还原剂，正确。",
         "D 项，过量 $\\mathrm{CO_2}$ 会将生成的 $\\mathrm{CaCO_3}$ 沉淀继续转化为可溶的 $\\mathrm{Ca(HCO_3)_2}$，最终溶液变澄清，错误。"
       ],
-      "conclusion": "正确答案为 A、C。"
+      "conclusion": "正确答案为 A、C。",
+      "lessonId": "chem-metals-na-al-fe"
     },
     {
       "id": "gk-chem-p10-10",
@@ -4167,7 +4317,8 @@
         "C 项，缩小容积使各气体浓度增大，反应速率加快；同时该反应正方向为气体分子数减小的方向（$4 \\rightarrow 2$），增大压强平衡向正反应方向移动，符合要求。",
         "D 项，恒容下充入惰性气体 $\\mathrm{He}$，各反应物和生成物的浓度均不变，反应速率与平衡均不发生变化，不符合要求。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-mechanism-kp"
     },
     {
       "id": "gk-chem-p10-11",
@@ -4193,7 +4344,8 @@
         "题设表明反应在高温下 $\\Delta G < 0$、在常温下 $\\Delta G > 0$，只有当 $\\Delta H > 0$ 且 $\\Delta S > 0$ 时，低温下 $\\Delta H$ 占主导使 $\\Delta G > 0$，高温下 $-T\\Delta S$ 占主导使 $\\Delta G < 0$。",
         "也可由反应特征验证：碳酸钙分解吸热（$\\Delta H > 0$），且生成气体（$\\Delta S > 0$）。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "chem-hess-law"
     },
     {
       "id": "gk-chem-p10-12",
@@ -4222,7 +4374,8 @@
         "C 项，温度不变 $K=1$ 不变，等效于起始投入 $2.0\\ \\mathrm{mol}\\ \\mathrm{CO}$ 和 $3.0\\ \\mathrm{mol}\\ \\mathrm{H_2O}$。设平衡时转化 $x\\ \\mathrm{mol}$，则 $\\frac{x^2}{(2.0-x)(3.0-x)} = 1$，解得 $5x = 6$，$x = 1.2\\ \\mathrm{mol}$，故 $\\mathrm{CO}$ 转化率为 $\\frac{1.2}{2.0} \\times 100\\% = 60\\%$，正确。",
         "D 项，该反应为放热反应（$\\Delta H < 0$），升高温度平衡逆向移动，$K$ 减小，错误。"
       ],
-      "conclusion": "正确答案为 B、C。"
+      "conclusion": "正确答案为 B、C。",
+      "lessonId": "chem-balance-law"
     },
     {
       "id": "gk-chem-p10-13",
@@ -4249,7 +4402,8 @@
         "C 项，$\\mathrm{Na_2CO_3}$ 溶液呈碱性是由于 $\\mathrm{CO_3^{2-}}$ 水解产生 $\\mathrm{OH^-}$，$\\mathrm{Na^+}$ 不水解，错误。",
         "D 项，纯水升温后 $c(\\mathrm{H^+}) = c(\\mathrm{OH^-})$ 仍成立，依然呈中性，只是中性对应的 $\\mathrm{pH}$ 小于 $7$，错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "chem-water-ph"
     },
     {
       "id": "gk-chem-p10-14",
@@ -4276,7 +4430,8 @@
         "C 项，钠元素与醋酸根元素起始浓度均为 $0.1\\ \\mathrm{mol\\cdot L^{-1}}$，物料守恒正确。",
         "D 项，用电荷守恒减去物料守恒可得正确质子守恒式为 $c(\\mathrm{OH^-}) = c(\\mathrm{H^+}) + c(\\mathrm{CH_3COOH})$，而非 $c(\\mathrm{CH_3COO^-})$，错误。"
       ],
-      "conclusion": "不正确的说法为 D。"
+      "conclusion": "不正确的说法为 D。",
+      "lessonId": "chem-ion-concentration"
     },
     {
       "id": "gk-chem-p10-15",
@@ -4304,7 +4459,8 @@
         "C 项，当 $\\mathrm{Ag_2CrO_4}$ 开始沉淀时，$c(\\mathrm{Ag^+}) = 1.0\\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$，此时溶液中 $c(\\mathrm{Cl^-}) = \\frac{K_{sp}(\\mathrm{AgCl})}{c(\\mathrm{Ag^+})} = \\frac{1.8\\times 10^{-10}}{1.0\\times 10^{-5}} = 1.8\\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$，正确。",
         "D 项，溶度积常数 $K_{sp}$ 只与温度有关，加入 $\\mathrm{NaCl}$ 仅使溶解平衡逆向移动，不改变 $K_{sp}(\\mathrm{AgCl})$，错误。"
       ],
-      "conclusion": "正确答案为 B、C。"
+      "conclusion": "正确答案为 B、C。",
+      "lessonId": "chem-ksp"
     },
     {
       "id": "gk-chem-p10-16",
@@ -4331,7 +4487,8 @@
         "C 项，原电池中阳离子向正极移动，$\\mathrm{H^+}$ 在铜片上得电子被还原：$2\\mathrm{H^+ + 2e^- = H_2\\uparrow}$，正确。",
         "D 项，锌片作负极发生氧化反应，电极反应为 $\\mathrm{Zn - 2e^- = Zn^{2+}}$，错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-galvanic-cell"
     },
     {
       "id": "gk-chem-p10-17",
@@ -4358,7 +4515,8 @@
         "C 项，总反应生成 $\\mathrm{NaOH}$，溶液碱性增强，$\\mathrm{pH}$ 逐渐增大，错误。",
         "D 项，电解池中阳离子 $\\mathrm{Na^+}$ 向阴极移动，错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-electrolysis"
     },
     {
       "id": "gk-chem-p10-18",
@@ -4386,7 +4544,8 @@
         "C 项，正极反应为 $\\mathrm{O_2 + 2H_2O + 4e^- = 4OH^-}$，转移 $0.6\\ \\mathrm{mol}$ 电子时正极生成 $0.6\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 并有 $0.6\\ \\mathrm{mol}\\ \\mathrm{OH^-}$ 迁出，但消耗了 $0.3\\ \\mathrm{mol}\\ \\mathrm{H_2O}$，故 $c(\\mathrm{OH^-})$ 略微增大，正极区 $\\mathrm{pH}$ 不减小反而略有增大，错误。",
         "D 项，$n(\\mathrm{CH_3OH}) = \\frac{3.2\\ \\mathrm{g}}{32\\ \\mathrm{g\\cdot mol^{-1}}} = 0.1\\ \\mathrm{mol}$，由总反应计量比得 $n(\\mathrm{O_2}) = 0.1 \\times \\frac{3}{2} = 0.15\\ \\mathrm{mol}$，标况体积为 $0.15 \\times 22.4 = 3.36\\ \\mathrm{L}$，正确。"
       ],
-      "conclusion": "正确答案为 B、D。"
+      "conclusion": "正确答案为 B、D。",
+      "lessonId": "chem-galvanic-cell"
     },
     {
       "id": "gk-chem-p10-19",
@@ -4413,7 +4572,8 @@
         "C 项，仅油脂在碱性条件下的水解反应称为皂化反应，错误。",
         "D 项，蔗糖分子中不含醛基，为非还原性糖，不能发生银镜反应，错误。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gk-chem-p10-20",
@@ -4439,7 +4599,8 @@
         "该有机物的不饱和度为 $\\frac{4\\times 2 + 2 - 8}{2} = 1$，因此除羧基外剩余基团为饱和丙基 $-\\mathrm{C_3H_7}$。",
         "丙基有正丙基（$\\mathrm{CH_3CH_2CH_2—}$）和异丙基（$(\\mathrm{CH_3})_2\\mathrm{CH—}$）$2$ 种结构，对应丁酸与 $2$-甲基丙酸共 $2$ 种同分异构体。"
       ],
-      "conclusion": "正确答案为 B。"
+      "conclusion": "正确答案为 B。",
+      "lessonId": "chem-isomers"
     },
     {
       "id": "gk-chem-p10-21",
@@ -4467,7 +4628,8 @@
         "C 项，苯环加成消耗 $3\\ \\mathrm{mol}\\ \\mathrm{H_2}$，碳碳双键加成消耗 $1\\ \\mathrm{mol}\\ \\mathrm{H_2}$，羧基通常不与 $\\mathrm{H_2}$ 加成，故最多消耗 $4\\ \\mathrm{mol}\\ \\mathrm{H_2}$，错误。",
         "D 项，分子中不含酚羟基，不能与 $\\mathrm{FeCl_3}$ 溶液发生显色反应，错误。"
       ],
-      "conclusion": "正确答案为 A、B。"
+      "conclusion": "正确答案为 A、B。",
+      "lessonId": "chem-carbonyl-polymer"
     },
     {
       "id": "gk-chem-p10-22",
@@ -4494,7 +4656,8 @@
         "C 项，容量瓶只能用于定容，固体溶解须在烧杯中进行并冷却至室温后再转移，错误。",
         "D 项，稀释浓硫酸应将浓硫酸沿烧杯壁缓慢倒入水中并不断搅拌，防止暴沸溅出，错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "chem-colloid-solution-prep"
     },
     {
       "id": "gk-chem-p10-23",
@@ -4521,7 +4684,8 @@
         "C 项，铁粉与 $\\mathrm{CuCl_2}$ 发生置换反应生成 $\\mathrm{FeCl_2}$ 和 $\\mathrm{Cu}$，过滤即可同时除去过量铁粉和生成的铜，不引入新杂质，正确。",
         "D 项，$\\mathrm{NaOH}$ 溶液会使乙酸乙酯发生水解，应改用饱和 $\\mathrm{Na_2CO_3}$ 溶液洗涤后分液，错误。"
       ],
-      "conclusion": "正确答案为 C。"
+      "conclusion": "正确答案为 C。",
+      "lessonId": "chem-substance-test"
     },
     {
       "id": "gk-chem-p10-24",
@@ -4549,7 +4713,8 @@
         "C 项，滴定管零刻度在上方，滴定前仰视读数偏大、终点俯视读数偏小，导致读取的消耗体积 $V(\\mathrm{NaOH})$ 偏小，结果偏低，错误。",
         "D 项，终点出现气泡使读取的终点刻度偏小，$V(\\mathrm{NaOH})$ 偏小，结果偏低，错误。"
       ],
-      "conclusion": "正确答案为 A。"
+      "conclusion": "正确答案为 A。",
+      "lessonId": "chem-titration"
     }
   ]
 }

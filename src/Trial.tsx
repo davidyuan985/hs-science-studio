@@ -3,7 +3,7 @@ import {BackupPanel} from './BackupPanel'
 import {storage} from './storage'
 import {Text} from './ui'
 import {lazy,Suspense,useEffect,useMemo,useState} from 'react'
-import {ArrowLeft,Library,ListTree,Sun,Moon,PanelRightOpen,PanelRightClose} from 'lucide-react'
+import {ArrowLeft,Cloud,Library,ListTree,Sun,Moon,PanelRightOpen,PanelRightClose} from 'lucide-react'
 import {Normal} from './Normal'
 import {sample} from './sample'
 import apache from '../research/reuse/gaoshu/LICENSE?raw'
@@ -35,7 +35,8 @@ import {courseUrl} from './navigation'
 import {getEffectiveTier,readProfile} from './adaptive/profile'
 import {ProfilePanel} from './adaptive/ProfilePanel'
 import {CompanionPanel} from './companion/CompanionPanel'
-import {getKnowledgeByLesson,knowledgeCards} from './platform/knowledge'
+import {getKnowledgeByLesson,isSubjectKnowledgeLoaded,knowledgeCards,loadSubjectKnowledge,subscribeKnowledge} from './platform/knowledge'
+import {readSavedSyncCode,type SyncStatusEventDetail} from './syncClient'
 import {LessonArticle} from './components/LessonArticle'
 import {ExamPractice} from './components/ExamPractice'
 
@@ -78,6 +79,9 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  const [outline,openOutline]=useState(false)
  const [bankOpen,setBankOpen]=useState(false)
  const [bankRev,setBankRev]=useState(0)
+ const [knowledgeRev,setKnowledgeRev]=useState(0)
+ const [syncState,setSyncState]=useState<'idle'|'syncing'|'synced'|'error'>('idle')
+ const [hasSyncCode,setHasSyncCode]=useState<boolean>(()=>Boolean(readSavedSyncCode()))
  const [theme,setTheme]=useState<ThemeMode>(readTheme)
  const [dockOpen,setDockOpen]=useState<boolean>(readDockPref)
  const [isWide,setIsWide]=useState<boolean>(()=>(typeof window!=='undefined'?window.innerWidth>=1180:false))
@@ -94,13 +98,24 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
  },[])
 
  useEffect(()=>{
+  const unsub=subscribeKnowledge(()=>setKnowledgeRev(v=>v+1))
+  const onSync=(ev:Event)=>{
+   const d=(ev as CustomEvent<SyncStatusEventDetail>).detail
+   if(d?.state)setSyncState(d.state)
+   setHasSyncCode(Boolean(readSavedSyncCode()))
+  }
+  window.addEventListener('shijie-sync-status',onSync)
+  return ()=>{unsub();window.removeEventListener('shijie-sync-status',onSync)}
+ },[])
+ useEffect(()=>{
   let alive=true
+  void loadSubjectKnowledge(subject).then(()=>{if(alive)setKnowledgeRev(v=>v+1)}).catch(()=>{})
   void loadSubjectExamBank(subject).then(()=>{if(alive)setBankRev(v=>v+1)}).catch(()=>{})
   return ()=>{alive=false}
  },[subject])
  const changeSubject=(next:SubjectId)=>{if(!SUBJECTS[next]?.enabled)return;setSubject(next);setSelectedModuleId(null);open('');setQuery('')}
  const toggleTheme=()=>setTheme(t=>t==='dark'?'light':'dark')
- const modules=useMemo(()=>buildModulesFor(subject),[active,selectedModuleId,subject])
+ const modules=useMemo(()=>buildModulesFor(subject),[active,selectedModuleId,subject,knowledgeRev])
  const importedBank=useMemo(()=>selectedModuleId?getCachedExamsByModule(selectedModuleId):[],[selectedModuleId,bankRev])
  const importedMeta:BankMeta=useMemo(()=>getCachedBankMeta(subject),[subject,bankRev])
  const [query,setQuery]=useState('')
@@ -119,7 +134,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
   if(active&&!foundations[active]&&active!=='normal'&&!units[active]&&!mods[active]&&getKnowledgeByLesson(active)){
    markCardRead(active)
   }
- },[active])
+ },[active,knowledgeRev])
  const link=(id:string)=>{
   const n=groups.findIndex(g=>g.some(([,ids])=>ids.includes(id)))
   if(n<0){
@@ -222,6 +237,15 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
      >
       {theme==='dark'?<Sun size={17}/>:<Moon size={17}/>}
      </button>
+     {hasSyncCode&&<button
+      type="button"
+      className="header-btn"
+      title={syncState==='syncing'?'正在自动同步至云端…':syncState==='synced'?'已自动同步至云端':syncState==='error'?'上次自动同步失败，点击查看':'已绑定云同步码，点击管理'}
+      onClick={()=>{setBankOpen(false);choose(at);setTimeout(()=>{const el=document.querySelector('details.backup') as HTMLDetailsElement|null;if(el){el.open=true;el.scrollIntoView({behavior:'smooth',block:'center'})}},80)}}
+     >
+      <Cloud size={15}/>
+      <span>{syncState==='syncing'?'同步中':syncState==='error'?'同步异常':'已同步'}</span>
+     </button>}
      <button type="button" className="header-btn" aria-pressed={bankOpen} onClick={()=>setBankOpen(v=>!v)}>
       <Library size={16}/>
       <span>题库</span>
@@ -236,7 +260,7 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
 
   <div className={`workspace-shell${canDock&&dockOpen?' has-dock':''}`}>
    <main>
-    {bankOpen?<Suspense fallback={<p style={{padding:'24px'}}>正在加载题库系统…</p>}><QuestionBankViewLazy subject={subject} onSubjectChange={changeSubject} onJumpLesson={id=>{setBankOpen(false);jump(id)}} onBack={()=>setBankOpen(false)}/></Suspense>:foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>modCard.labMode?renderLabSlot(modCard,setLabSnapshot):null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>:active&&getKnowledgeByLesson(active)?(()=>{const card=getKnowledgeByLesson(active)!;const old=list.find(l=>l.id===active);const hasLabBlock=card.sections?.some(s=>s.kind==='lab');return <article className="leaf"><small>{(card.levels??['L1','L2','L3']).join(' / ')}　·　{card.chapter}</small><h1><Text text={card.title}/></h1><p><Text text={card.intuition}/></p>{card.labMode&&!hasLabBlock&&renderLabSlot(card,setLabSnapshot)}{card.sections?.length?<LessonArticle card={card} renderLab={()=>renderLabSlot(card,setLabSnapshot)}/>:null}{card.examItems?.length?<ExamPractice items={card.examItems}/>:null}{old&&<a className="jump" href={old.url}>打开互动图像旧版页 →</a>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>})():<>
+    {bankOpen?<Suspense fallback={<p style={{padding:'24px'}}>正在加载题库系统…</p>}><QuestionBankViewLazy subject={subject} onSubjectChange={changeSubject} onJumpLesson={id=>{setBankOpen(false);jump(id)}} onBack={()=>setBankOpen(false)}/></Suspense>:!isSubjectKnowledgeLoaded(subject)&&!active?<p style={{padding:'24px'}}>正在加载{SUBJECTS[subject].shortName}课程…</p>:foundations[active]?<Foundation key={active} id={active} link={link} exit={()=>choose(at)}/>:active==='normal'?<Chapter link={link}/>:units[active]&&!m?<Focus key={active} id={active} link={link} lab={active==='area'?<Live id="area"/>:null}/>:m?<article className="leaf"><small>{m[2]}</small><h1>{m[0]}</h1><p>{m[3]}</p><Enlarge><Live id={active as Model}/></Enlarge>{modCard?.sections?.length?<LessonArticle card={modCard} renderLab={()=>modCard.labMode?renderLabSlot(modCard,setLabSnapshot):null}/>:null}<ExamWalkthrough id={active} exam={m[2]} ask={m[3]} steps={[m[4]]} result="可结合上方互动图重新拖动验证每一步条件。" summaryText="回到高考 · 可视化原题讲解"/>{modCard?.examItems?.length?<ExamPractice items={modCard.examItems}/>:null}{active==='ellipse'&&<button className="jump" onClick={()=>link('focus26')}>2026 首问 · 自己写方程 →</button>}{active==='wave'&&<button className="jump" onClick={()=>link('trig')}>← 回看特殊角</button>}{active==='wave'&&<button className="jump" onClick={()=>link('even')}>进阶 · 根据对称性找相位 →</button>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>:active&&getKnowledgeByLesson(active)?(()=>{const card=getKnowledgeByLesson(active)!;const old=list.find(l=>l.id===active);const hasLabBlock=card.sections?.some(s=>s.kind==='lab');return <article className="leaf"><small>{(card.levels??['L1','L2','L3']).join(' / ')}　·　{card.chapter}</small><h1><Text text={card.title}/></h1><p><Text text={card.intuition}/></p>{card.labMode&&!hasLabBlock&&renderLabSlot(card,setLabSnapshot)}{card.sections?.length?<LessonArticle card={card} renderLab={()=>renderLabSlot(card,setLabSnapshot)}/>:null}{card.examItems?.length?<ExamPractice items={card.examItems}/>:null}{old&&<a className="jump" href={old.url}>打开互动图像旧版页 →</a>}<button className="leaf-back" onClick={()=>choose(at)}>返回目录</button></article>})():<>
     <HomeDashboard
      subject={subject}
      onSubjectChange={changeSubject}

@@ -154,6 +154,38 @@ export type KnowledgeCard = {
   externalSources?: ExternalSource[]
 }
 
+export type TheoremRef = {
+  lessonId: string
+  title: string
+}
+
+export type FreeResponseSubQuestion = {
+  label: string
+  ask: string
+  points: number
+  steps: string[]
+  answer: string
+  rubric: string[]
+  theoremRefs: TheoremRef[]
+}
+
+export type FreeResponseItem = {
+  id: string
+  subject: SubjectId
+  topic: string
+  lessonId: string
+  year: number
+  region: string
+  sourceType: ExamSourceType
+  label: string
+  level: KnowledgeLevel
+  title: string
+  totalPoints: number
+  prompt: string
+  subQuestions: FreeResponseSubQuestion[]
+  summary: string
+}
+
 export type LabSnapshot = {
   mode: LabMode
   lessonId: string

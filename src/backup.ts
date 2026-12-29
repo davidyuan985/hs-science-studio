@@ -5,7 +5,7 @@ import {units} from './units'
 import {courses} from './content'
 
 const format='shijie-progress'
-const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1','companion-chat-v1','exam-v1','card-read-v1',
+const keys=['math-last','normal-step','trial-stage','foundation-last','adaptive-v1','companion-chat-v1','exam-v1','fr-v1','card-read-v1',
  ...Array.from({length:5},(_,i)=>'lesson-path-'+i),
  ...Object.keys(foundations).map(id=>'base-v1-'+id),
  ...Object.keys(units).map(id=>'level-progress-'+id)]
@@ -70,6 +70,16 @@ function validateLocal(key:string,s:unknown){
   for(const [eid,rec] of entries){
    check(/^[\w.-]{1,100}$/.test(eid))
    fields(rec,{status:statusOk,viewedSolution:bool,attempts:v=>int(v,1e6),lastAt:v=>int(v,8640000000000000)})
+  }
+  return
+ }
+ if(key==='fr-v1'){
+  const parsed=JSON.parse(s)
+  check(dict(parsed))
+  const entries=Object.entries(parsed)
+  check(entries.length<=1000)
+  for(const [fid,val] of entries){
+   check(/^[\w.-]{1,100}$/.test(fid)&&typeof val==='string'&&['full','partial','missed'].includes(val))
   }
   return
  }

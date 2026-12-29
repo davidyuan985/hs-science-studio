@@ -91,15 +91,16 @@ export function mergeUnifiedQuestions(
 }
 
 export async function loadUnifiedQuestionBank(subject: SubjectId): Promise<BankQuestion[]> {
-  const [{ knowledgeCards }, { loadSubjectExamBank }, { buildModulesFor }] = await Promise.all([
+  const [{ loadSubjectKnowledge, getKnowledgeByLesson }, { loadSubjectExamBank }, { buildModulesFor }] = await Promise.all([
     import('./knowledge'),
     import('./examBank'),
     import('./modules'),
   ])
-  const [bank, modules] = await Promise.all([
+  const [subjectCards, bank] = await Promise.all([
+    loadSubjectKnowledge(subject),
     loadSubjectExamBank(subject),
-    Promise.resolve(buildModulesFor(subject)),
   ])
+  const modules = buildModulesFor(subject)
 
   const moduleTitleById = new Map<string, string>()
   const moduleByLessonId = new Map<string, { id: string; title: string }>()
@@ -113,7 +114,7 @@ export async function loadUnifiedQuestionBank(subject: SubjectId): Promise<BankQ
     }
   }
 
-  const lessonItems = buildLessonQuestions(knowledgeCards, subject, card => {
+  const lessonItems = buildLessonQuestions(subjectCards, subject, card => {
     return (
       moduleByLessonId.get(card.lessonId)
       ?? moduleByTitle.get(card.module)
@@ -124,6 +125,7 @@ export async function loadUnifiedQuestionBank(subject: SubjectId): Promise<BankQ
   const bankItems: BankQuestion[] = bank.items.map(item => {
     const moduleId = item.topic || 'topics'
     const moduleTitle = moduleTitleById.get(moduleId) ?? moduleId
+    const linkedCard = item.lessonId ? getKnowledgeByLesson(item.lessonId) : undefined
     return {
       id: item.id,
       year: item.year,
@@ -141,6 +143,9 @@ export async function loadUnifiedQuestionBank(subject: SubjectId): Promise<BankQ
       moduleId,
       moduleTitle,
       origin: 'bank',
+      lessonId: linkedCard ? linkedCard.lessonId : item.lessonId,
+      lessonTitle: linkedCard?.title,
+      hasLab: linkedCard ? Boolean(linkedCard.labMode) : false,
     }
   })
 

@@ -31,8 +31,14 @@
           "正确求出摩擦生热 $Q_1 = 25.0\\ \\mathrm{J}$ 及电动机多消耗电能 $E_{\\text{电}} = 50.0\\ \\mathrm{J}$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-newton-laws", "title": "牛顿三定律 · 惯性、作用反作用与瞬时加速度" },
-          { "lessonId": "phy-uniform-accel", "title": "匀变速直线运动规律 · 三个公式与三条二级结论" }
+          {
+            "lessonId": "phy-newton-laws",
+            "title": "牛顿三定律 · 惯性、作用反作用与瞬时加速度"
+          },
+          {
+            "lessonId": "phy-uniform-accel",
+            "title": "匀变速直线运动规律 · 三个公式与三条二级结论"
+          }
         ]
       },
       {
@@ -54,8 +60,14 @@
           "求出相对位移 $\\Delta x_2 = 2.5\\ \\mathrm{m} < L$ 判断不滑落，并验证共速后不发生二次相对滑动（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-plank-block", "title": "传送带与板块模型 · 共速临界与相对位移划痕" },
-          { "lessonId": "phy-newton-laws", "title": "牛顿三定律 · 惯性、作用反作用与瞬时加速度" }
+          {
+            "lessonId": "phy-plank-block",
+            "title": "传送带与板块模型 · 共速临界与相对位移划痕"
+          },
+          {
+            "lessonId": "phy-newton-laws",
+            "title": "牛顿三定律 · 惯性、作用反作用与瞬时加速度"
+          }
         ]
       },
       {
@@ -76,8 +88,14 @@
           "给出木板阶段及全过程功能关系校验式（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-energy-conservation", "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热" },
-          { "lessonId": "phy-plank-block", "title": "传送带与板块模型 · 共速临界与相对位移划痕" }
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          },
+          {
+            "lessonId": "phy-plank-block",
+            "title": "传送带与板块模型 · 共速临界与相对位移划痕"
+          }
         ]
       }
     ],
@@ -115,8 +133,14 @@
           "正确求出 $P$ 点坐标、速度大小 $\\frac{\\sqrt{2}E}{B}$ 及方向角 $45^\\circ$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-vel-match-cycloid", "title": "复合场配速法、旋轮线（摆线）与动量/速度空间 · 恒力+洛伦兹力降维求解" },
-          { "lessonId": "phy-kinetic-theorem", "title": "动能定理 · 多过程、变力与往复运动" }
+          {
+            "lessonId": "phy-vel-match-cycloid",
+            "title": "复合场配速法、旋轮线（摆线）与动量/速度空间 · 恒力+洛伦兹力降维求解"
+          },
+          {
+            "lessonId": "phy-kinetic-theorem",
+            "title": "动能定理 · 多过程、变力与往复运动"
+          }
         ]
       },
       {
@@ -138,8 +162,14 @@
           "正确求和得总时间 $T = \\frac{3\\pi m}{2qB}$ 与 $S$ 点横坐标 $x_S = \\frac{\\pi mE}{qB^2}$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-lorentz", "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦" },
-          { "lessonId": "phy-vel-match-cycloid", "title": "复合场配速法、旋轮线（摆线）与动量/速度空间 · 恒力+洛伦兹力降维求解" }
+          {
+            "lessonId": "phy-lorentz",
+            "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦"
+          },
+          {
+            "lessonId": "phy-vel-match-cycloid",
+            "title": "复合场配速法、旋轮线（摆线）与动量/速度空间 · 恒力+洛伦兹力降维求解"
+          }
         ]
       },
       {
@@ -161,8 +191,14 @@
           "正确判断偏转角 $\\Delta\\varphi = \\frac{\\pi}{4}$ 并求出时间 $t_c = \\frac{(\\sqrt{2} + 1)\\pi m}{4qB}$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-composite-field", "title": "复合场与现代电磁仪器 · 速度选择器、质谱仪、回旋加速器与霍尔效应" },
-          { "lessonId": "phy-lorentz", "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦" }
+          {
+            "lessonId": "phy-composite-field",
+            "title": "复合场与现代电磁仪器 · 速度选择器、质谱仪、回旋加速器与霍尔效应"
+          },
+          {
+            "lessonId": "phy-lorentz",
+            "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦"
+          }
         ]
       }
     ],
@@ -200,8 +236,14 @@
           "正确求出稳定速度差 $\\Delta v_{\\text{稳}} = 2.0\\ \\mathrm{m/s}$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-induction-rod", "title": "电磁感应导轨模型 · 单杆收尾速度、动量定理求电量与双杆动量守恒" },
-          { "lessonId": "phy-induction-law", "title": "楞次定律与法拉第电磁感应定律 · 增反减同、感生动生与电量公式" }
+          {
+            "lessonId": "phy-induction-rod",
+            "title": "电磁感应导轨模型 · 单杆收尾速度、动量定理求电量与双杆动量守恒"
+          },
+          {
+            "lessonId": "phy-induction-law",
+            "title": "楞次定律与法拉第电磁感应定律 · 增反减同、感生动生与电量公式"
+          }
         ]
       },
       {
@@ -221,8 +263,14 @@
           "写出该时刻 $v_a = 8.0\\ \\mathrm{m/s}$ 并对整体用动量定理求出 $t_1 = 3.5\\ \\mathrm{s}$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-momentum-theorem", "title": "动量与动量定理 · 微元流体与矢量正方向" },
-          { "lessonId": "phy-induction-law", "title": "楞次定律与法拉第电磁感应定律 · 增反减同、感生动生与电量公式" }
+          {
+            "lessonId": "phy-momentum-theorem",
+            "title": "动量与动量定理 · 微元流体与矢量正方向"
+          },
+          {
+            "lessonId": "phy-induction-law",
+            "title": "楞次定律与法拉第电磁感应定律 · 增反减同、感生动生与电量公式"
+          }
         ]
       },
       {
@@ -244,8 +292,14 @@
           "正确按串联电阻比例分配得出 $Q_{a2} = 0.25\\ \\mathrm{J}$ 与 $Q_{b2} = 0.75\\ \\mathrm{J}$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-momentum-conservation", "title": "动量守恒定律 · 守恒条件与反冲运动" },
-          { "lessonId": "phy-induction-rod", "title": "电磁感应导轨模型 · 单杆收尾速度、动量定理求电量与双杆动量守恒" }
+          {
+            "lessonId": "phy-momentum-conservation",
+            "title": "动量守恒定律 · 守恒条件与反冲运动"
+          },
+          {
+            "lessonId": "phy-induction-rod",
+            "title": "电磁感应导轨模型 · 单杆收尾速度、动量定理求电量与双杆动量守恒"
+          }
         ]
       }
     ],
@@ -281,8 +335,14 @@
           "正确求出损失的机械能 $\\Delta E_{\\text{损}} = 20.25\\ \\mathrm{J}$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-momentum-conservation", "title": "动量守恒定律 · 守恒条件与反冲运动" },
-          { "lessonId": "phy-collision-models", "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸" }
+          {
+            "lessonId": "phy-momentum-conservation",
+            "title": "动量守恒定律 · 守恒条件与反冲运动"
+          },
+          {
+            "lessonId": "phy-collision-models",
+            "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸"
+          }
         ]
       },
       {
@@ -302,8 +362,14 @@
           "正确求出分离后速度 $v_{AB1} = -1.5\\ \\mathrm{m/s}$ 和 $v_{C1} = 3.0\\ \\mathrm{m/s}$ 并指明方向（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-com-collision", "title": "质心系、相对运动与多体多次碰撞极值 · 约化质量、最大弹性势能与二次碰撞" },
-          { "lessonId": "phy-energy-conservation", "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热" }
+          {
+            "lessonId": "phy-com-collision",
+            "title": "质心系、相对运动与多体多次碰撞极值 · 约化质量、最大弹性势能与二次碰撞"
+          },
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          }
         ]
       },
       {
@@ -324,8 +390,14 @@
           "正确求出最终速度 $v_{AB2} = -3.5\\ \\mathrm{m/s}$、$v_{C2} = -2.0\\ \\mathrm{m/s}$ 并判定不再相互作用（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-collision-models", "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸" },
-          { "lessonId": "phy-momentum-conservation", "title": "动量守恒定律 · 守恒条件与反冲运动" }
+          {
+            "lessonId": "phy-collision-models",
+            "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸"
+          },
+          {
+            "lessonId": "phy-momentum-conservation",
+            "title": "动量守恒定律 · 守恒条件与反冲运动"
+          }
         ]
       }
     ],
@@ -361,8 +433,14 @@
           "依据 $R_A$ 精确已知而 $R_V$ 不精确选定方案乙并给出修正公式 $r = r_{\\text{测}} - R_A$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-meter-experiments", "title": "电学实验 · 伏安法内外接与测电源电动势内阻" },
-          { "lessonId": "phy-closed-circuit", "title": "闭合电路欧姆定律 · 串反并同与输出功率极值" }
+          {
+            "lessonId": "phy-meter-experiments",
+            "title": "电学实验 · 伏安法内外接与测电源电动势内阻"
+          },
+          {
+            "lessonId": "phy-closed-circuit",
+            "title": "闭合电路欧姆定律 · 串反并同与输出功率极值"
+          }
         ]
       },
       {
@@ -383,7 +461,10 @@
           "正确求出真实电动势 $E = 3.00\\ \\mathrm{V}$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-meter-experiments", "title": "电学实验 · 伏安法内外接与测电源电动势内阻" }
+          {
+            "lessonId": "phy-meter-experiments",
+            "title": "电学实验 · 伏安法内外接与测电源电动势内阻"
+          }
         ]
       },
       {
@@ -404,8 +485,14 @@
           "清晰对照“表内阻未知看量级比、表内阻精确已知优先用可修正接法”的核心判据（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-meter-experiments", "title": "电学实验 · 伏安法内外接与测电源电动势内阻" },
-          { "lessonId": "phy-circuit-basics", "title": "串并联电路与电阻定律 · 分压分流与电表改装" }
+          {
+            "lessonId": "phy-meter-experiments",
+            "title": "电学实验 · 伏安法内外接与测电源电动势内阻"
+          },
+          {
+            "lessonId": "phy-circuit-basics",
+            "title": "串并联电路与电阻定律 · 分压分流与电表改装"
+          }
         ]
       }
     ],
@@ -442,7 +529,10 @@
           "对 $A$ 室用理想气体状态方程正确求出 $T_{A1} = 900\\ \\mathrm{K}$（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-gas-laws", "title": "气体实验定律与理想气体状态方程 · 液柱、活塞与变质量" }
+          {
+            "lessonId": "phy-gas-laws",
+            "title": "气体实验定律与理想气体状态方程 · 液柱、活塞与变质量"
+          }
         ]
       },
       {
@@ -463,7 +553,10 @@
           "正确求出 $Q_{A1} = (1200 + 400\\ln 2)\\ \\mathrm{J} \\approx 1477.2\\ \\mathrm{J}$（1分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-thermo-laws", "title": "热力学第一、第二定律 · ΔU=W+Q 的符号法则与 p-V 图的功" }
+          {
+            "lessonId": "phy-thermo-laws",
+            "title": "热力学第一、第二定律 · ΔU=W+Q 的符号法则与 p-V 图的功"
+          }
         ]
       },
       {
@@ -484,11 +577,594 @@
           "正确算出循环净功（外界对 $A$ 做功约 $122.8\\ \\mathrm{J}$）并判定循环方向为逆时针（2分）"
         ],
         "theoremRefs": [
-          { "lessonId": "phy-thermo-laws", "title": "热力学第一、第二定律 · ΔU=W+Q 的符号法则与 p-V 图的功" },
-          { "lessonId": "phy-gas-laws", "title": "气体实验定律与理想气体状态方程 · 液柱、活塞与变质量" }
+          {
+            "lessonId": "phy-thermo-laws",
+            "title": "热力学第一、第二定律 · ΔU=W+Q 的符号法则与 p-V 图的功"
+          },
+          {
+            "lessonId": "phy-gas-laws",
+            "title": "气体实验定律与理想气体状态方程 · 液柱、活塞与变质量"
+          }
         ]
       }
     ],
     "summary": "双室气缸综合题的关键在于同时盯紧几何约束（$V_A + V_B = V_{\\text{总}}$）与力学约束（$p_A = p_B$）。当外壁绝热、总容积不变时，单原子理想气体总内能 $U = \\frac{3}{2}pV_{\\text{总}}$ 守恒可直接导出压强恒定；而在 $p\\text{-}V$ 闭合循环中，沿顺时针方向气体对外做正功，沿逆时针方向外界对气体做正功，用 $\\sum Q = W_{\\text{对外}}$ 即可快速校核全文计算。"
+  },
+  {
+    "id": "fr-phy-7",
+    "subject": "physics",
+    "topic": "phy-curvilinear",
+    "lessonId": "phy-vertical-circle",
+    "year": 2025,
+    "region": "广东卷",
+    "sourceType": "adapted",
+    "label": "2025 广东卷改编 · 计算题",
+    "level": "L2",
+    "title": "竖直细圆管圆周运动临界判据与斜面平抛综合",
+    "totalPoints": 16,
+    "prompt": "如图所示装置（均在同一竖直平面内）：一光滑弧形轨道 $AB$ 的底端 $B$ 与一内壁光滑、半径 $R = 0.40\\ \\mathrm{m}$ 的竖直细圆管轨道平滑相切衔接（圆管内径远小于 $R$，可视为质点轨道），圆管最高点 $C$ 处开口水平向右，且紧接着一倾角 $\\theta = 37^\\circ$ 的足够长固定斜面，斜面顶端恰好位于 $C$ 点并向右下方倾斜。现将质量 $m = 1.0\\ \\mathrm{kg}$ 的小球（视为质点）从光滑弧形轨道上距 $B$ 点高度为 $H$ 的位置由静止释放，忽略一切摩擦与空气阻力，重力加速度取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin 37^\\circ = 0.6$，$\\cos 37^\\circ = 0.8$，$\\tan 37^\\circ = 0.75$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "若释放高度 $H = 1.60\\ \\mathrm{m}$，求小球到达圆管最低点 $B$ 时的速度大小 $v_B$、圆管对小球作用力的大小 $F_B$，以及小球到达最高点 $C$ 时的速度大小 $v_C$ 和圆管对小球作用力 $F_C$ 的大小与方向。",
+        "points": 5,
+        "steps": [
+          "第一步：从释放点到圆管最低点 $B$，只有重力做功，由[[thm:phy-energy-conservation|机械能守恒定律]]得 $mgH = \\frac{1}{2}mv_B^2$，代入数据得 $v_B = \\sqrt{2gH} = \\sqrt{2 \\times 10 \\times 1.60} = 4\\sqrt{2}\\ \\mathrm{m/s}$。",
+          "第二步：在最低点 $B$，由牛顿第二定律得 $F_B - mg = m\\frac{v_B^2}{R}$，代入 $v_B^2 = 32\\ \\mathrm{m^2/s^2}$ 得 $F_B = 1.0 \\times 10 + 1.0 \\times \\frac{32}{0.40} = 90\\ \\mathrm{N}$，方向竖直向上。",
+          "第三步：从释放点到最高点 $C$，下落高度为 $H - 2R = 0.80\\ \\mathrm{m}$，由机械能守恒得 $mg(H - 2R) = \\frac{1}{2}mv_C^2$，解得 $v_C = \\sqrt{2g(H - 2R)} = \\sqrt{2 \\times 10 \\times 0.80} = 4.0\\ \\mathrm{m/s}$。",
+          "第四步：在最高点 $C$，假设圆管对小球的作用力 $F_C$ 竖直向下，由[[thm:phy-vertical-circle|竖直面圆周运动动力学方程]]得 $mg + F_C = m\\frac{v_C^2}{R}$，代入数据得 $F_C = 1.0 \\times \\frac{16}{0.40} - 10 = 30\\ \\mathrm{N} > 0$，说明假设成立，方向竖直向下（小球压迫圆管外壁）。"
+        ],
+        "answer": "$v_B = 4\\sqrt{2}\\ \\mathrm{m/s}$，$F_B = 90\\ \\mathrm{N}$（竖直向上）；$v_C = 4.0\\ \\mathrm{m/s}$，$F_C = 30\\ \\mathrm{N}$（竖直向下）。",
+        "rubric": [
+          "由机械能守恒正确求出 $v_B = 4\\sqrt{2}\\ \\mathrm{m/s}$（1分）",
+          "由牛顿第二定律正确求出 $F_B = 90\\ \\mathrm{N}$（1分）",
+          "正确求出最高点速度 $v_C = 4.0\\ \\mathrm{m/s}$（1分）",
+          "正确求出 $F_C = 30\\ \\mathrm{N}$ 并指明方向竖直向下（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          },
+          {
+            "lessonId": "phy-vertical-circle",
+            "title": "竖直面圆周运动 · 绳与杆的最高点临界"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "为使小球能完整通过圆管最高点 $C$，求在细圆管模型下释放高度的最小值 $H_1$、以及内壁对小球提供向上支持力时 $v_C$ 与 $H$ 的取值范围；若将细圆管替换为仅能提供向心弹力的光滑单侧外圆轨道（等效于长度 $R = 0.40\\ \\mathrm{m}$ 的轻绳模型），求小球能通过最高点 $C$ 的最小释放高度 $H_2$。",
+        "points": 5,
+        "steps": [
+          "第一步：细圆管属于杆模型（内外壁均可提供弹力），小球通过最高点 $C$ 的临界条件为 $v_{C,\\min} = 0$。由机械能守恒 $mg(H_1 - 2R) = 0$，得最小释放高度 $H_1 = 2R = 0.80\\ \\mathrm{m}$。",
+          "第二步：在最高点 $C$，设内壁向上支持力为 $F_N$，则 $mg - F_N = m\\frac{v_C^2}{R}$。当 $F_N > 0$ 时必有 $m\\frac{v_C^2}{R} < mg$，即 $0 \\le v_C < \\sqrt{gR} = \\sqrt{10 \\times 0.40} = 2.0\\ \\mathrm{m/s}$；当 $v_C = 2.0\\ \\mathrm{m/s}$ 时圆管内外壁均无弹力。",
+          "第三步：由 $mg(H - 2R) = \\frac{1}{2}mv_C^2$ 将速度范围转换为释放高度范围：当 $v_C = 2.0\\ \\mathrm{m/s}$ 时，$H = 2R + \\frac{v_C^2}{2g} = 0.80 + 0.20 = 1.00\\ \\mathrm{m}$，故内壁提供向上支持力时满足 $0.80\\ \\mathrm{m} \\le H < 1.00\\ \\mathrm{m}$。",
+          "第四步：若替换为光滑单侧外圆轨道（等效于[[thm:phy-vertical-circle|轻绳最高点临界模型]]），最高点弹力只能向下且 $F_N \\ge 0$，临界条件为 $mg = m\\frac{v_{C,\\min}'^2}{R}$，得 $v_{C,\\min}' = \\sqrt{gR} = 2.0\\ \\mathrm{m/s}$。对应最小释放高度 $H_2 = 2R + \\frac{v_{C,\\min}'^2}{2g} = \\frac{5}{2}R = 1.00\\ \\mathrm{m}$。"
+        ],
+        "answer": "$H_1 = 0.80\\ \\mathrm{m}$；内壁支持时 $0 \\le v_C < 2.0\\ \\mathrm{m/s}$，$0.80\\ \\mathrm{m} \\le H < 1.00\\ \\mathrm{m}$；轻绳/单侧轨道模型 $H_2 = 1.00\\ \\mathrm{m}$。",
+        "rubric": [
+          "明确细圆管最高点临界速度 $v_{C,\\min} = 0$ 并求出 $H_1 = 0.80\\ \\mathrm{m}$（1分）",
+          "正确给出内壁支持力条件 $0 \\le v_C < 2.0\\ \\mathrm{m/s}$（1分）",
+          "正确换算出对应释放高度区间 $0.80\\ \\mathrm{m} \\le H < 1.00\\ \\mathrm{m}$（1分）",
+          "明确轻绳/单侧轨道临界条件 $v_{C,\\min}' = \\sqrt{gR} = 2.0\\ \\mathrm{m/s}$ 并求出 $H_2 = 1.00\\ \\mathrm{m}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-vertical-circle",
+            "title": "竖直面圆周运动 · 绳与杆的最高点临界"
+          },
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "当释放高度仍为 $H = 1.60\\ \\mathrm{m}$ 时，小球从 $C$ 点水平向右飞出后做平抛运动，最终落在斜面上的 $P$ 点。求小球从 $C$ 到 $P$ 的飞行时间 $t$、落点到 $C$ 点的斜距 $CP$、落到 $P$ 点时的速度大小 $v_P$ 与速度偏向角正切值 $\\tan\\alpha$（$\\alpha$ 为 $v_P$ 与水平方向的夹角），以及小球在空中运动过程中离斜面的最大垂直距离 $h_{\\max}$。",
+        "points": 6,
+        "steps": [
+          "第一步：由 (1) 知小球从 $C$ 点水平抛出的初速度 $v_C = 4.0\\ \\mathrm{m/s}$。落回斜面时满足水平位移 $x = v_C t$，竖直位移 $y = \\frac{1}{2}gt^2$，且 $\\frac{y}{x} = \\tan 37^\\circ$。代入得 $\\frac{gt}{2v_C} = 0.75$，解得飞行时间 $t = \\frac{2v_C \\tan 37^\\circ}{g} = \\frac{2 \\times 4.0 \\times 0.75}{10} = 0.60\\ \\mathrm{s}$。",
+          "第二步：计算位移与斜距：$x = 4.0 \\times 0.60 = 2.4\\ \\mathrm{m}$，$y = \\frac{1}{2} \\times 10 \\times 0.60^2 = 1.8\\ \\mathrm{m}$，故斜距 $CP = \\frac{x}{\\cos 37^\\circ} = \\frac{2.4}{0.8} = 3.0\\ \\mathrm{m}$（用 $\\sqrt{2.4^2 + 1.8^2} = 3.0\\ \\mathrm{m}$ 校核一致）。",
+          "第三步：落到 $P$ 点时竖直分速度 $v_y = gt = 10 \\times 0.60 = 6.0\\ \\mathrm{m/s}$，故合速度大小 $v_P = \\sqrt{v_C^2 + v_y^2} = \\sqrt{16 + 36} = 2\\sqrt{13}\\ \\mathrm{m/s}$；由[[thm:phy-projectile|平抛运动两倍角结论]]得 $\\tan\\alpha = \\frac{v_y}{v_C} = \\frac{6.0}{4.0} = \\frac{3}{2} = 2\\tan 37^\\circ$。",
+          "第四步：求离斜面最大距离 $h_{\\max}$：建立沿斜面和垂直斜面的正交坐标系，垂直斜面方向初速度 $v_{0\\perp} = v_C \\sin 37^\\circ = 2.4\\ \\mathrm{m/s}$，加速度 $a_\\perp = -g\\cos 37^\\circ = -8.0\\ \\mathrm{m/s^2}$。当垂直分速度减为 $0$ 时（时刻 $t_{\\max} = \\frac{v_{0\\perp}}{g\\cos 37^\\circ} = 0.30\\ \\mathrm{s} = \\frac{t}{2}$），距离斜面最远，最大垂直距离 $h_{\\max} = \\frac{v_{0\\perp}^2}{2g\\cos 37^\\circ} = \\frac{2.4^2}{2 \\times 8.0} = 0.36\\ \\mathrm{m}$。"
+        ],
+        "answer": "$t = 0.60\\ \\mathrm{s}$，$CP = 3.0\\ \\mathrm{m}$，$v_P = 2\\sqrt{13}\\ \\mathrm{m/s}$，$\\tan\\alpha = \\frac{3}{2}$，$h_{\\max} = 0.36\\ \\mathrm{m}$。",
+        "rubric": [
+          "由 $\\tan\\theta = \\frac{y}{x}$ 正确求出飞行时间 $t = 0.60\\ \\mathrm{s}$（1分）",
+          "正确求出 $x = 2.4\\ \\mathrm{m}$、$y = 1.8\\ \\mathrm{m}$ 及斜距 $CP = 3.0\\ \\mathrm{m}$（1分）",
+          "正确求出 $v_P = 2\\sqrt{13}\\ \\mathrm{m/s}$ 及 $\\tan\\alpha = \\frac{3}{2}$（2分）",
+          "通过分解到垂直斜面方向正确求出 $h_{\\max} = 0.36\\ \\mathrm{m}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-projectile",
+            "title": "平抛运动 · 偏转角的两倍关系与斜面落点"
+          }
+        ]
+      }
+    ],
+    "summary": "本题串联竖直圆周两类临界模型与斜面平抛核心二级结论：圆管/杆模型最高点临界 $v_{\\min} = 0$，并以 $v = \\sqrt{gR}$ 作为内壁支持与外壁受压的分界点；轻绳/单侧轨临界则为 $v_{\\min} = \\sqrt{gR}$。斜面平抛牢记位移偏向角定时间、速度偏向角满足 $\\tan\\alpha = 2\\tan\\theta$，求最大垂距时正交分解到垂直斜面方向，且最大垂距恰发生在飞行总时间的中点 $t/2$。"
+  },
+  {
+    "id": "fr-phy-8",
+    "subject": "physics",
+    "topic": "phy-electric",
+    "lessonId": "phy-charge-in-field",
+    "year": 2025,
+    "region": "江苏卷",
+    "sourceType": "adapted",
+    "label": "2025 江苏卷改编 · 计算题",
+    "level": "L3",
+    "title": "等效重力场竖直圆周临界与平行板电场偏转综合",
+    "totalPoints": 16,
+    "prompt": "如图所示，竖直平面内固定一半径 $R = 0.50\\ \\mathrm{m}$ 的光滑绝缘圆轨道（左侧封闭、仅在最高点 $C$ 处留有水平向右的切向出口），圆心为 $O$，最低点为 $A$，最右端为 $B$，最高点为 $C$，最左端为 $D$。过 $O$、$C$ 的竖直线左侧（区域 I）存在水平向右的匀强电场 $E_1 = 3.0 \\times 10^4\\ \\mathrm{N/C}$；该竖直线右侧（区域 II）水平放置一对长度 $L = 0.40\\ \\mathrm{m}$、板间距 $d = 0.40\\ \\mathrm{m}$ 的平行金属板，两板关于过 $C$ 点的水平直线对称（即 $C$ 点位于两板中线左端），板间存在竖直向下的匀强电场 $E_2 = 6.0 \\times 10^4\\ \\mathrm{N/C}$。现有一质量 $m = 0.40\\ \\mathrm{kg}$、电荷量 $q = +1.0 \\times 10^{-4}\\ \\mathrm{C}$ 的带电小球（视为质点）从最低点 $A$ 沿轨道切线方向向左（顺时针沿 $A \\to D \\to C$ 路径）出发，不计空气阻力，重力加速度取 $g = 10\\ \\mathrm{m/s^2}$，$\\sin 37^\\circ = 0.6$，$\\cos 37^\\circ = 0.8$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "求小球在区域 I 中所受重力与电场力的合力（等效重力）$G'$ 的大小和方向，并求小球若要沿完整圆轨道不脱离地通过区域 I 中的等效最高点 $N$，在 $N$ 点的最小速度 $v_{N,\\min}$ 以及从 $A$ 点向左出发的最小初速度 $v_{A,\\min}$。",
+        "points": 5,
+        "steps": [
+          "第一步：计算恒力分量：重力 $mg = 0.40 \\times 10 = 4.0\\ \\mathrm{N}$（竖直向下），电场力 $qE_1 = 1.0 \\times 10^{-4} \\times 3.0 \\times 10^4 = 3.0\\ \\mathrm{N}$（水平向右）。二者正交合成得等效重力 $G' = \\sqrt{(mg)^2 + (qE_1)^2} = \\sqrt{4.0^2 + 3.0^2} = 5.0\\ \\mathrm{N}$，等效重力加速度 $g' = \\frac{G'}{m} = 12.5\\ \\mathrm{m/s^2}$。",
+          "第二步：设等效重力方向与竖直向下方向的夹角为 $\\theta$，则 $\\tan\\theta = \\frac{qE_1}{mg} = \\frac{3}{4}$，故 $\\theta = 37^\\circ$，即 $G'$ 方向斜向右下方，与竖直方向夹角为 $37^\\circ$。",
+          "第三步：过圆心 $O$ 沿 $G'$ 反向延伸交左上圆弧于等效最高点 $N$（位于 $DC$ 弧上，$\\angle CON = 37^\\circ$，相对 $O$ 坐标为 $(-R\\sin 37^\\circ, R\\cos 37^\\circ) = (-0.30\\ \\mathrm{m}, 0.40\\ \\mathrm{m})$）。在 $N$ 点轨道无弹力时速度最小，由[[thm:phy-vertical-circle|等效最高点临界条件]]得 $G' = m\\frac{v_{N,\\min}^2}{R}$，解得 $v_{N,\\min} = \\sqrt{g'R} = \\sqrt{12.5 \\times 0.50} = 2.5\\ \\mathrm{m/s}$。",
+          "第四步：从 $A(0, -0.50\\ \\mathrm{m})$ 沿 $A \\to D \\to N$ 运动到 $N(-0.30\\ \\mathrm{m}, 0.40\\ \\mathrm{m})$，位移 $\\Delta x = -0.30\\ \\mathrm{m}$，$\\Delta y = +0.90\\ \\mathrm{m}$。由[[thm:phy-kinetic-theorem|动能定理]]得 $-mg\\Delta y + qE_1\\Delta x = \\frac{1}{2}mv_{N,\\min}^2 - \\frac{1}{2}mv_{A,\\min}^2$，代入 $-4.0 \\times 0.90 - 3.0 \\times 0.30 = -4.50\\ \\mathrm{J}$ 且 $\\frac{1}{2}mv_{N,\\min}^2 = 1.25\\ \\mathrm{J}$，得 $\\frac{1}{2}mv_{A,\\min}^2 = 5.75\\ \\mathrm{J}$，故 $v_{A,\\min} = \\sqrt{\\frac{11.5}{0.40}} = \\frac{\\sqrt{115}}{2}\\ \\mathrm{m/s}$。"
+        ],
+        "answer": "$G' = 5.0\\ \\mathrm{N}$（方向斜向右下方，与竖直向下方向夹角 $37^\\circ$）；$v_{N,\\min} = 2.5\\ \\mathrm{m/s}$；$v_{A,\\min} = \\frac{\\sqrt{115}}{2}\\ \\mathrm{m/s}$。",
+        "rubric": [
+          "正确求出等效重力 $G' = 5.0\\ \\mathrm{N}$ 及方向（与竖直方向夹角 $37^\\circ$ 斜向右下方）（2分）",
+          "准确判断等效最高点 $N$ 位置并求出临界速度 $v_{N,\\min} = 2.5\\ \\mathrm{m/s}$（1分）",
+          "正确应用动能定理计算重力和电场力总功 $-4.50\\ \\mathrm{J}$ 并求出 $v_{A,\\min} = \\frac{\\sqrt{115}}{2}\\ \\mathrm{m/s}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-vertical-circle",
+            "title": "竖直面圆周运动 · 绳与杆的最高点临界"
+          },
+          {
+            "lessonId": "phy-kinetic-theorem",
+            "title": "动能定理 · 多过程、变力与往复运动"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "若小球从 $A$ 点以初速度 $v_A = 6.0\\ \\mathrm{m/s}$ 向左出发，通过计算验证小球不会在到达 $C$ 点前脱离轨道，并求小球从 $A$ 到 $N$ 过程中电场力做的功 $W_{E,AN}$、电势差 $U_{DN}$，以及小球到达最高点 $C$ 时的速度大小 $v_C$ 和轨道对小球的弹力 $F_{NC}$ 的大小与方向。",
+        "points": 5,
+        "steps": [
+          "第一步：验证不脱离：初动能 $E_{kA} = \\frac{1}{2}mv_A^2 = \\frac{1}{2} \\times 0.40 \\times 36 = 7.20\\ \\mathrm{J}$。由于 $E_{kA} = 7.20\\ \\mathrm{J} > 5.75\\ \\mathrm{J}$（等效最高点临界要求），到达 $N$ 点时动能 $E_{kN} = 7.20 - 4.50 = 2.70\\ \\mathrm{J} > 1.25\\ \\mathrm{J}$，故小球安全通过 $N$ 点，不会脱离轨道。",
+          "第二步：计算电场力做功与电势差：从 $A$ 到 $N$ 沿水平向右的电场方向位移 $\\Delta x_{AN} = -R\\sin 37^\\circ = -0.30\\ \\mathrm{m}$，故 $W_{E,AN} = qE_1 \\Delta x_{AN} = 3.0 \\times (-0.30) = -0.90\\ \\mathrm{J}$。$D$ 点到 $N$ 点沿电场方向位移 $\\Delta x_{DN} = (-0.30) - (-0.50) = +0.20\\ \\mathrm{m}$，由[[thm:phy-potential|电势差与场强关系]]得 $U_{DN} = E_1 \\Delta x_{DN} = 3.0 \\times 10^4 \\times 0.20 = 6.0 \\times 10^3\\ \\mathrm{V}$。",
+          "第三步：从 $A(0, -R)$ 到 $C(0, R)$，水平位移 $\\Delta x_{AC} = 0$，电场力不做功，仅重力做功 $-mg(2R) = -4.0\\ \\mathrm{J}$。由动能定理得 $E_{kC} = 7.20 - 4.00 = 3.20\\ \\mathrm{J}$，故 $v_C = \\sqrt{\\frac{2 \\times 3.20}{0.40}} = 4.0\\ \\mathrm{m/s}$。",
+          "第四步：在最高点 $C$，设轨道弹力 $F_{NC}$ 竖直向下，由 $mg + F_{NC} = m\\frac{v_C^2}{R}$ 得 $F_{NC} = 0.40 \\times \\frac{16}{0.50} - 4.0 = 12.8 - 4.0 = 8.8\\ \\mathrm{N} > 0$，方向竖直向下。"
+        ],
+        "answer": "小球不会脱离轨道；$W_{E,AN} = -0.90\\ \\mathrm{J}$，$U_{DN} = 6.0 \\times 10^3\\ \\mathrm{V}$；$v_C = 4.0\\ \\mathrm{m/s}$，$F_{NC} = 8.8\\ \\mathrm{N}$（竖直向下）。",
+        "rubric": [
+          "通过比较 $E_{kA} = 7.20\\ \\mathrm{J} > 5.75\\ \\mathrm{J}$ 或 $E_{kN} = 2.70\\ \\mathrm{J} > 1.25\\ \\mathrm{J}$ 验证不脱离轨道（1分）",
+          "正确求出 $W_{E,AN} = -0.90\\ \\mathrm{J}$ 与 $U_{DN} = 6.0 \\times 10^3\\ \\mathrm{V}$（2分）",
+          "正确求出 $v_C = 4.0\\ \\mathrm{m/s}$（1分）",
+          "正确求出 $F_{NC} = 8.8\\ \\mathrm{N}$ 并指明竖直向下（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-potential",
+            "title": "电势、电势能与等势面 · 场线定方向，图像读斜率"
+          },
+          {
+            "lessonId": "phy-kinetic-theorem",
+            "title": "动能定理 · 多过程、变力与往复运动"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "承接 (2)，小球以 $v_C = 4.0\\ \\mathrm{m/s}$ 沿水平向右方向进入区域 II 的平行金属板间。通过计算判断小球是否会撞击下极板；若能射出极板，求小球射出时的竖直偏转距离 $y$、速度偏转角正切值 $\\tan\\beta$、动能增加量 $\\Delta E_k$，并验证射出速度反向延长线交于中线中点；同时求使小球恰好不撞击下极板所允许的最大板间电压 $U_{\\max}$。",
+        "points": 6,
+        "steps": [
+          "第一步：在区域 II 中，小球受重力与竖直向下的电场力共同作用，合加速度竖直向下：$a_y = \\frac{mg + qE_2}{m} = \\frac{4.0 + 6.0}{0.40} = 25.0\\ \\mathrm{m/s^2}$。水平方向做匀速直线运动，假设小球能穿过极板，运动时间 $t = \\frac{L}{v_C} = \\frac{0.40}{4.0} = 0.10\\ \\mathrm{s}$。",
+          "第二步：竖直方向做初速度为 $0$ 的匀加速运动，侧移距离 $y = \\frac{1}{2}a_y t^2 = \\frac{1}{2} \\times 25.0 \\times 0.10^2 = 0.125\\ \\mathrm{m}$。因中线距下极板为 $\\frac{d}{2} = 0.20\\ \\mathrm{m}$，且 $y = 0.125\\ \\mathrm{m} < 0.20\\ \\mathrm{m}$，故小球不会撞击下极板，能顺利射出。",
+          "第三步：射出时竖直分速度 $v_y = a_y t = 25.0 \\times 0.10 = 2.5\\ \\mathrm{m/s}$，速度偏转角正切值 $\\tan\\beta = \\frac{v_y}{v_C} = \\frac{2.5}{4.0} = \\frac{5}{8}$。由[[thm:phy-charge-in-field|带电粒子类平抛偏转结论]]校验反向延长线交点距极板右端水平距离 $\\Delta l = \\frac{y}{\\tan\\beta} = \\frac{0.125}{5/8} = 0.20\\ \\mathrm{m} = \\frac{L}{2}$，恰交于水平中线中点。动能增量 $\\Delta E_k = (mg + qE_2)y = 10.0 \\times 0.125 = 1.25\\ \\mathrm{J}$（与 $\\frac{1}{2}mv_y^2 = 1.25\\ \\mathrm{J}$ 一致）。",
+          "第四步：当小球恰好从下极板右边缘射出时，$y_{\\max} = \\frac{d}{2} = 0.20\\ \\mathrm{m}$，穿越时间仍为 $t = 0.10\\ \\mathrm{s}$。由 $y_{\\max} = \\frac{1}{2}a_{y,\\max}t^2$ 得 $a_{y,\\max} = \\frac{0.40}{0.01} = 40.0\\ \\mathrm{m/s^2}$。再由 $mg + q\\frac{U_{\\max}}{d} = ma_{y,\\max}$ 解得 $q\\frac{U_{\\max}}{d} = 16.0 - 4.0 = 12.0\\ \\mathrm{N}$，故 $U_{\\max} = \\frac{12.0 \\times 0.40}{1.0 \\times 10^{-4}} = 4.8 \\times 10^4\\ \\mathrm{V}$。"
+        ],
+        "answer": "小球不会撞击下极板；$y = 0.125\\ \\mathrm{m}$，$\\tan\\beta = \\frac{5}{8}$，$\\Delta E_k = 1.25\\ \\mathrm{J}$；反向延长线交中线中点（距右端 $0.20\\ \\mathrm{m}$）；$U_{\\max} = 4.8 \\times 10^4\\ \\mathrm{V}$。",
+        "rubric": [
+          "正确求出竖直合加速度 $a_y = 25.0\\ \\mathrm{m/s^2}$ 及穿越时间 $t = 0.10\\ \\mathrm{s}$（1分）",
+          "正确求出 $y = 0.125\\ \\mathrm{m}$ 并与 $\\frac{d}{2} = 0.20\\ \\mathrm{m}$ 比较判断不撞板（1分）",
+          "正确求出 $\\tan\\beta = \\frac{5}{8}$、$\\Delta E_k = 1.25\\ \\mathrm{J}$ 并验证交点距右端 $\\frac{L}{2} = 0.20\\ \\mathrm{m}$（2分）",
+          "正确列式求出临界电压 $U_{\\max} = 4.8 \\times 10^4\\ \\mathrm{V}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-charge-in-field",
+            "title": "带电粒子在电场中的运动 · 加速与偏转的两级结论"
+          }
+        ]
+      }
+    ],
+    "summary": "等效重力场圆周问题的破题关键在于将所有恒力（重力与匀强电场力）矢量合成得到 $G'$，物理最高点并非几何最高点 $C$ 而是沿 $G'$ 反向的 $N$ 点；只要在 $N$ 点满足 $v_N \\ge \\sqrt{g'R}$ 即可通过整圈。宏观带电小球进入偏转极板时切勿遗漏重力，需用合加速度 $a_y = g + \\frac{qE_2}{m}$ 走类平抛流程，反向延长线交中点定理对任意恒定 $a_y$ 依然严格成立。"
+  },
+  {
+    "id": "fr-phy-9",
+    "subject": "physics",
+    "topic": "phy-waves",
+    "lessonId": "phy-refraction",
+    "year": 2024,
+    "region": "浙江卷",
+    "sourceType": "adapted",
+    "label": "2024 浙江卷改编 · 计算题",
+    "level": "L2",
+    "title": "半圆形玻璃砖全反射传播时间与机械波双图多解综合",
+    "totalPoints": 14,
+    "prompt": "本题包含【几何光学】与【机械波】两部分独立情景。（I）如图，一横截面为半圆形的玻璃砖半径为 $R = 0.15\\ \\mathrm{m}$，圆心为 $O$，直径 $AB$ 水平放置，玻璃砖折射率 $n = \\sqrt{2}$，真空中光速 $c = 3.0 \\times 10^8\\ \\mathrm{m/s}$。两束单色细光束均从 $AB$ 下方竖直向上（垂直于直径 $AB$）射入玻璃砖：光束 $a$ 入射点距圆心 $O$ 为 $d_1 = \\frac{R}{2}$，光束 $b$ 入射点距圆心 $O$ 为 $d_2 = \\frac{\\sqrt{2}}{2}R$。（II）一列简谐横波沿 $x$ 轴传播，振幅 $A = 0.10\\ \\mathrm{m}$，波长 $\\lambda = 4.0\\ \\mathrm{m}$。在 $t_1 = 0$ 时刻的波形满足 $y(x, 0) = 0.10\\sin\\left(\\frac{\\pi}{2}x\\right)\\ (\\mathrm{m})$；经过 $\\Delta t = 0.5\\ \\mathrm{s}$ 后，在 $t_2 = 0.5\\ \\mathrm{s}$ 时刻的波形满足 $y(x, 0.5) = -0.10\\cos\\left(\\frac{\\pi}{2}x\\right)\\ (\\mathrm{m})$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "针对【几何光学】部分，求玻璃砖发生全反射的临界角 $C$、直边 $AB$ 上能让垂直入射光从圆弧面射出的最大宽度 $W$，以及光束 $a$ 在圆弧面射出时的折射角 $r_1$ 和总偏转角 $\\delta$。",
+        "points": 4,
+        "steps": [
+          "第一步：由[[thm:phy-refraction|全反射临界角公式]]得 $\\sin C = \\frac{1}{n} = \\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}$，故临界角 $C = 45^\\circ$。",
+          "第二步：垂直于直边 $AB$ 入射的光线在直边不偏折，直达圆弧面。设入射点距圆心 $O$ 为 $d$，由几何关系知光线在圆弧面的入射角满足 $\\sin i = \\frac{d}{R}$。要使光线能从圆弧面射出，须满足 $i < C$，即 $d < R\\sin C = \\frac{\\sqrt{2}}{2}R$。因 $O$ 点左右两侧对称，最大透光宽度 $W = 2R\\sin C = \\sqrt{2}R \\approx 0.212\\ \\mathrm{m}$。",
+          "第三步：对光束 $a$，有 $d_1 = \\frac{R}{2}$，故在圆弧面的入射角满足 $\\sin i_1 = \\frac{d_1}{R} = \\frac{1}{2}$，即 $i_1 = 30^\\circ < 45^\\circ$，不发生全反射。",
+          "第四步：由折射定律 $n = \\frac{\\sin r_1}{\\sin i_1}$ 得 $\\sin r_1 = \\sqrt{2} \\times \\frac{1}{2} = \\frac{\\sqrt{2}}{2}$，故折射角 $r_1 = 45^\\circ$；光从光密介质射向空气远离法线偏折，总偏转角 $\\delta = r_1 - i_1 = 45^\\circ - 30^\\circ = 15^\\circ$。"
+        ],
+        "answer": "$C = 45^\\circ$；最大透光宽度 $W = \\sqrt{2}R$（约 $0.212\\ \\mathrm{m}$）；$r_1 = 45^\\circ$，$\\delta = 15^\\circ$。",
+        "rubric": [
+          "正确求出临界角 $C = 45^\\circ$（1分）",
+          "由几何关系得到 $\\sin i = \\frac{d}{R}$ 并求出最大宽度 $W = \\sqrt{2}R$（1分）",
+          "正确求出光束 $a$ 入射角 $i_1 = 30^\\circ$ 并判别不发生全反射（1分）",
+          "由折射定律正确求出 $r_1 = 45^\\circ$ 及偏转角 $\\delta = 15^\\circ$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-refraction",
+            "title": "光的折射与全反射 · 临界角、玻璃砖侧移与棱镜色散"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "针对【几何光学】部分，追踪光束 $b$（取临界全反射极限情形，即忽略微弱折射能量）在玻璃砖内的完整光路，求光束 $b$ 从直边 $AB$ 射出前的全反射次数、在玻璃砖内传播的总路程 $s$ 及传播时间 $t$。",
+        "points": 4,
+        "steps": [
+          "第一步：光束 $b$ 距圆心 $d_2 = \\frac{\\sqrt{2}}{2}R$，假设由 $O$ 左侧 $P_2\\left(-\\frac{\\sqrt{2}}{2}R, 0\\right)$ 竖直向上射入，在圆弧面 $M_2\\left(-\\frac{\\sqrt{2}}{2}R, \\frac{\\sqrt{2}}{2}R\\right)$ 处入射角满足 $\\sin i_2 = \\frac{d_2}{R} = \\frac{\\sqrt{2}}{2}$，即 $i_2 = 45^\\circ = C$，恰好发生第 1 次临界全反射。",
+          "第二步：由于法线 $M_2 O$ 与水平方向成 $45^\\circ$ 角，反射角等于入射角 $45^\\circ$，故反射光线相对入射光线偏转 $90^\\circ$，沿严格水平向右方向（平行于 $AB$）传播，射向右侧对称点 $M_2'\\left(\\frac{\\sqrt{2}}{2}R, \\frac{\\sqrt{2}}{2}R\\right)$。",
+          "第三步：在 $M_2'$ 点，法线 $M_2' O$ 与水平方向仍成 $45^\\circ$ 角，入射角再次为 $i_2' = 45^\\circ = C$，发生第 2 次临界全反射，反射光线竖直向下传播并垂直于 $AB$ 在 $P_2'\\left(\\frac{\\sqrt{2}}{2}R, 0\\right)$ 处射出玻璃砖。",
+          "第四步：由[[thm:phy-prism-fiber|几何光学光程与时间公式]]计算总路程 $s = P_2 M_2 + M_2 M_2' + M_2' P_2' = \\frac{\\sqrt{2}}{2}R + \\sqrt{2}R + \\frac{\\sqrt{2}}{2}R = 2\\sqrt{2}R$。光在玻璃砖中的传播速度 $v = \\frac{c}{n} = \\frac{c}{\\sqrt{2}}$，故总传播时间 $t = \\frac{s}{v} = \\frac{2\\sqrt{2}R}{c/\\sqrt{2}} = \\frac{4R}{c} = \\frac{4 \\times 0.15}{3.0 \\times 10^8} = 2.0 \\times 10^{-9}\\ \\mathrm{s}$。"
+        ],
+        "answer": "共发生 $2$ 次临界全反射；总路程 $s = 2\\sqrt{2}R$（约 $0.424\\ \\mathrm{m}$）；传播时间 $t = 2.0 \\times 10^{-9}\\ \\mathrm{s}$。",
+        "rubric": [
+          "判定第 1 次反射后光线严格水平向右传播并抵达对称点 $M_2'$（1分）",
+          "判定在 $M_2'$ 发生第 2 次临界全反射并垂直 $AB$ 射出（1分）",
+          "正确求出总光程 $s = 2\\sqrt{2}R$（1分）",
+          "利用 $v = \\frac{c}{n}$ 准确求出 $t = \\frac{4R}{c} = 2.0 \\times 10^{-9}\\ \\mathrm{s}$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-prism-fiber",
+            "title": "几何光学棱镜与光导纤维 · 全反射临界角、偏折色散与传播时间"
+          },
+          {
+            "lessonId": "phy-refraction",
+            "title": "光的折射与全反射 · 临界角、玻璃砖侧移与棱镜色散"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "针对【机械波】部分：（a）若传播方向未知，写出波速 $v$ 和周期 $T$ 的所有可能通解表达式；（b）若测得波速 $v = 14\\ \\mathrm{m/s}$，判断波的传播方向；（c）若另测质点 $Q(x_Q = 2.0\\ \\mathrm{m})$ 的振动图像表明在 $t_1 = 0$ 时刻 $Q$ 正向 $+y$ 方向运动且周期 $T > 0.5\\ \\mathrm{s}$，求波速 $v$、周期 $T$、质点 $Q$ 的振动方程 $y_Q(t)$ 及 $0 \\sim 2.5\\ \\mathrm{s}$ 内 $Q$ 通过的路程 $s_Q$。",
+        "points": 6,
+        "steps": [
+          "第一步：对比两时刻波形：$t_1 = 0$ 时波峰位于 $x = 1.0\\ \\mathrm{m}$；$t_2 = 0.5\\ \\mathrm{s}$ 时满足 $-\\cos\\left(\\frac{\\pi}{2}x\\right) = \\sin\\left(\\frac{\\pi}{2}x - \\frac{\\pi}{2}\\right) = \\sin\\left(\\frac{\\pi}{2}x + \\frac{3\\pi}{2}\\right)$，故波峰移至 $x = 2.0\\ \\mathrm{m}$（或向左移至 $x = -2.0\\ \\mathrm{m}$）。由[[thm:phy-wave|机械波双图联动与多解规律]]得：若沿 $+x$ 传播，$\\Delta x_+ = \\left(k + \\frac{1}{4}\\right)\\lambda = (4k + 1)\\ \\mathrm{m}$，则 $v_+ = \\frac{\\Delta x_+}{\\Delta t} = (8k + 2)\\ \\mathrm{m/s}$，$T_+ = \\frac{\\lambda}{v_+} = \\frac{2}{4k + 1}\\ \\mathrm{s}$；若沿 $-x$ 传播，$\\Delta x_- = \\left(k + \\frac{3}{4}\\right)\\lambda = (4k + 3)\\ \\mathrm{m}$，则 $v_- = (8k + 6)\\ \\mathrm{m/s}$，$T_- = \\frac{2}{4k + 3}\\ \\mathrm{s}$（以上 $k = 0, 1, 2, \\dots$）。",
+          "第二步：检验 $v = 14\\ \\mathrm{m/s}$：代回通解，若 $8k + 2 = 14$ 得 $k = 1.5$（非整数，舍去）；若 $8k + 6 = 14$ 得 $k = 1$（整数），故波沿 $-x$ 方向传播。",
+          "第三步：双图联动判方向：在 $t_1 = 0$ 时刻，质点 $Q(x_Q = 2.0\\ \\mathrm{m})$ 位于平衡位置，其左侧（$x = 1.0\\ \\mathrm{m}$）为波峰，右侧（$x = 3.0\\ \\mathrm{m}$）为波谷（波形向右下倾斜）。由“上下坡法”可知，质点 $Q$ 向上（$+y$）振动时对应波形处于“下坡”，故波沿 $+x$ 方向传播。",
+          "第四步：由 $T_+ = \\frac{2}{4k + 1}\\ \\mathrm{s} > 0.5\\ \\mathrm{s}$ 得 $4k + 1 < 4$，仅 $k = 0$ 满足，故 $T = 2.0\\ \\mathrm{s}$，$v = 2.0\\ \\mathrm{m/s}$。圆频率 $\\omega = \\frac{2\\pi}{T} = \\pi\\ \\mathrm{rad/s}$；因 $t = 0$ 时 $Q$ 在平衡位置且向 $+y$ 方向运动，振动方程为 $y_Q(t) = 0.10\\sin(\\pi t)\\ (\\mathrm{m})$。时间 $t = 2.5\\ \\mathrm{s} = \\frac{5}{4}T$，且 $Q$ 从平衡位置出发，故路程 $s_Q = 5A = 0.50\\ \\mathrm{m}$。"
+        ],
+        "answer": "（a）沿 $+x$：$v_+ = (8k+2)\\ \\mathrm{m/s}$，$T_+ = \\frac{2}{4k+1}\\ \\mathrm{s}$；沿 $-x$：$v_- = (8k+6)\\ \\mathrm{m/s}$，$T_- = \\frac{2}{4k+3}\\ \\mathrm{s}$（$k=0,1,2,\\dots$）；（b）沿 $-x$ 方向；（c）$v = 2.0\\ \\mathrm{m/s}$，$T = 2.0\\ \\mathrm{s}$，$y_Q(t) = 0.10\\sin(\\pi t)\\ (\\mathrm{m})$，$s_Q = 0.50\\ \\mathrm{m}$。",
+        "rubric": [
+          "正确写出沿 $+x$ 与沿 $-x$ 两个方向的波速及周期多解通解（2分）",
+          "正确代入 $v = 14\\ \\mathrm{m/s}$ 判定波沿 $-x$ 方向传播（1分）",
+          "结合 $t = 0$ 时 $Q$ 向上振动用上下坡法正确判定波沿 $+x$ 方向传播（1分）",
+          "由 $T > 0.5\\ \\mathrm{s}$ 锁定 $k = 0$ 得 $T = 2.0\\ \\mathrm{s}$、$v = 2.0\\ \\mathrm{m/s}$，并写出正确振动方程与路程 $s_Q = 0.50\\ \\mathrm{m}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-wave",
+            "title": "机械波的形成与图像 · 双图联动、上下坡法与多解"
+          }
+        ]
+      }
+    ],
+    "summary": "半圆形玻璃砖垂直直边入射问题的核心几何量是 $\\sin i = \\frac{d}{R}$；遇到 $n = \\sqrt{2}$（$C = 45^\\circ$）的对称入射时，光线会经历两次 $90^\\circ$ 转向而垂直原边射出，根号相互抵消得极简时间 $\\frac{4R}{c}$。机械波多解必须同时考虑“方向双向性”与“空间周期性 $k\\lambda$”，先写通解再结合双图（上下坡法）和周期不等式唯一锁定 $k$ 值。"
+  },
+  {
+    "id": "fr-phy-10",
+    "subject": "physics",
+    "topic": "phy-magnetic",
+    "lessonId": "phy-dynamic-circle",
+    "year": 2025,
+    "region": "湖北卷",
+    "sourceType": "adapted",
+    "label": "2025 湖北卷改编 · 计算题",
+    "level": "L3",
+    "title": "圆形有界磁场磁聚焦、放缩圆与旋转圆优劣弧综合",
+    "totalPoints": 18,
+    "prompt": "在平面直角坐标系 $xOy$ 中（不计粒子重力与粒子间相互作用），以原点 $O(0, 0)$ 为圆心、半径为 $R$ 的圆形区域内存在垂直于 $xOy$ 平面向里（$-z$ 方向）的匀强磁场，磁感应强度大小为 $B$。坐标点 $P(-R, 0)$ 为圆形磁场边界的最左端，一粒子源位于 $P$ 点，向磁场内（即速度方向与 $+x$ 轴夹角 $\\alpha \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$，规定逆时针偏向上方为正）发射质量为 $m$、电荷量为 $+q$ 的带电粒子。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "【磁聚焦模型】若粒子源均以速率 $v_0 = \\frac{qBR}{m}$ 在角度范围 $\\alpha \\in \\left[-30^\\circ, +30^\\circ\\right]$ 内发射粒子，证明所有粒子离开磁场时的速度方向均沿 $+y$ 方向（构成平行粒子束），并求该平行粒子束的水平宽度 $W$、粒子在磁场中运动的最短时间 $t_{\\min}$ 与最长时间 $t_{\\max}$。",
+        "points": 6,
+        "steps": [
+          "第一步：由洛伦兹力提供向心力 $qv_0 B = m\\frac{v_0^2}{r_0}$，代入 $v_0 = \\frac{qBR}{m}$ 得轨迹半径 $r_0 = R$（恰等于磁场圆半径）。由左手定则知正电荷在向里磁场中做逆时针匀速圆周运动，周期 $T = \\frac{2\\pi m}{qB}$。",
+          "第二步：设某粒子以仰角 $\\alpha$ 从 $P(-R, 0)$ 入射，速度单位矢量 $(\\cos\\alpha, \\sin\\alpha)$，洛伦兹力指向圆心 $C$ 的单位矢量 $(-\\sin\\alpha, \\cos\\alpha)$，故轨迹圆心坐标为 $C(-R - R\\sin\\alpha, R\\cos\\alpha)$。设出射点为 $Q(-R\\sin\\alpha, R\\cos\\alpha)$，验证 $|OQ|^2 = R^2\\sin^2\\alpha + R^2\\cos^2\\alpha = R^2$（在磁场边界上）且 $Q - C = (R, 0)$（$|CQ| = R = r_0$）。因此四边形 $OPCQ$ 为四边均等于 $R$ 的菱形。",
+          "第三步：因 $\\overrightarrow{CQ} = (R, 0)$ 严格沿 $+x$ 方向，且粒子逆时针运动，故出射点 $Q$ 处的速度方向（与 $\\overrightarrow{CQ}$ 垂直且逆时针旋转 $90^\\circ$）必严格沿 $+y$ 方向，与入射角 $\\alpha$ 无关。这即为[[thm:phy-lorentz|圆形有界磁场磁聚焦规律]]（的逆过程）。",
+          "第四步：随着 $\\alpha$ 在 $[-30^\\circ, +30^\\circ]$ 内变化，出射点横坐标 $x_Q = -R\\sin\\alpha$ 在 $\\left[-\\frac{R}{2}, +\\frac{R}{2}\\right]$ 内连续变化，故平行粒子束水平宽度 $W = R$。速度方向从 $\\alpha$ 逆时针偏转至 $+90^\\circ$，圆心角 $\\phi = \\frac{\\pi}{2} - \\alpha$，运动时间 $t(\\alpha) = \\frac{\\phi}{2\\pi}T = \\left(\\frac{\\pi}{2} - \\alpha\\right)\\frac{m}{qB}$。当 $\\alpha = +30^\\circ$（$\\frac{\\pi}{6}$）时时间最短 $t_{\\min} = \\frac{\\pi m}{3qB}$；当 $\\alpha = -30^\\circ$（$-\\frac{\\pi}{6}$）时时间最长 $t_{\\max} = \\frac{2\\pi m}{3qB}$。"
+        ],
+        "answer": "所有粒子出射方向均沿 $+y$ 方向（菱形 $OPCQ$ 保证 $\\overrightarrow{CQ} \\parallel +x$）；束宽 $W = R$；$t_{\\min} = \\frac{\\pi m}{3qB}$，$t_{\\max} = \\frac{2\\pi m}{3qB}$。",
+        "rubric": [
+          "正确求得 $r_0 = R$ 并判别逆时针旋转方向（1分）",
+          "利用菱形 $OPCQ$ 严格证明 $\\overrightarrow{CQ} = (R, 0)$ 从而出射速度均沿 $+y$ 方向（2分）",
+          "正确求出射横坐标范围 $\\left[-\\frac{R}{2}, \\frac{R}{2}\\right]$ 及束宽 $W = R$（1分）",
+          "正确给出圆心角 $\\phi = \\frac{\\pi}{2} - \\alpha$ 并求出 $t_{\\min} = \\frac{\\pi m}{3qB}$、$t_{\\max} = \\frac{2\\pi m}{3qB}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-lorentz",
+            "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "【放缩圆模型】若固定粒子入射方向沿 $+x$ 方向（$\\alpha = 0^\\circ$），仅连续改变入射速率 $v$（轨迹半径 $r = \\frac{mv}{qB}$ 随 $v$ 放缩）。记速度偏向角（等于轨迹圆心角）为 $\\phi$，出射点 $Q$ 满足的圆心角 $\\theta = \\angle POQ$。证明 $\\tan\\frac{\\phi}{2} = \\frac{R}{r}$ 且 $\\theta + \\phi = \\pi$；并分别求偏向角 $\\phi_1 = 60^\\circ$ 与 $\\phi_2 = 120^\\circ$ 时的入射速率 $v_1, v_2$、运动时间 $t_1, t_2$，以及 $\\phi_1 = 60^\\circ$ 时的出射点坐标 $Q_1$。",
+        "points": 6,
+        "steps": [
+          "第一步：粒子沿 $+x$ 入射，洛伦兹力沿 $+y$，轨迹圆心位于 $C(-R, r)$。连接 $OC$、$OP$、$OQ$、$CP$、$CQ$。由于 $OP = OQ = R$ 且 $CP = CQ = r$，直线 $OC$ 为弦 $PQ$ 的垂直平分线，同时平分 $\\angle POQ = \\theta$ 与 $\\angle PCQ = \\phi$。",
+          "第二步：在 $\\mathrm{Rt}\\triangle OPC$ 中（因为 $OP$ 沿 $-x$ 轴，$PC$ 沿 $+y$ 轴，故 $\\angle OPC = 90^\\circ$），有 $\\angle OCP = \\frac{\\phi}{2}$ 与 $\\angle COP = \\frac{\\theta}{2}$。由此直接得到 $\\tan\\frac{\\phi}{2} = \\frac{OP}{PC} = \\frac{R}{r} = \\frac{qBR}{mv}$ 以及 $\\frac{\\theta}{2} + \\frac{\\phi}{2} = \\frac{\\pi}{2}$，即 $\\theta + \\phi = \\pi$。",
+          "第三步：当 $\\phi_1 = 60^\\circ$（$\\frac{\\pi}{3}$）时，$\\tan 30^\\circ = \\frac{1}{\\sqrt{3}} = \\frac{R}{r_1}$，得 $r_1 = \\sqrt{3}R$，对应速率 $v_1 = \\frac{\\sqrt{3}qBR}{m}$；运动时间 $t_1 = \\frac{60^\\circ}{360^\\circ}T = \\frac{\\pi m}{3qB}$。此时 $\\theta_1 = 180^\\circ - 60^\\circ = 120^\\circ$，出射点坐标 $Q_1(-R\\cos 120^\\circ, R\\sin 120^\\circ) = \\left(\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$。",
+          "第四步：当 $\\phi_2 = 120^\\circ$（$\\frac{2\\pi}{3}$）时，$\\tan 60^\\circ = \\sqrt{3} = \\frac{R}{r_2}$，得 $r_2 = \\frac{\\sqrt{3}}{3}R$，对应速率 $v_2 = \\frac{\\sqrt{3}qBR}{3m}$；运动时间 $t_2 = \\frac{120^\\circ}{360^\\circ}T = \\frac{2\\pi m}{3qB} = 2t_1$（且恰好满足对称关系 $v_1 v_2 = v_0^2$）。"
+        ],
+        "answer": "证明见解析；$v_1 = \\frac{\\sqrt{3}qBR}{m}$，$t_1 = \\frac{\\pi m}{3qB}$，$Q_1\\left(\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$；$v_2 = \\frac{\\sqrt{3}qBR}{3m}$，$t_2 = \\frac{2\\pi m}{3qB}$。",
+        "rubric": [
+          "正确构造 $\\mathrm{Rt}\\triangle OPC$ 并严格证明 $\\tan\\frac{\\phi}{2} = \\frac{R}{r}$ 及 $\\theta + \\phi = \\pi$（2分）",
+          "正确求出 $v_1 = \\frac{\\sqrt{3}qBR}{m}$ 与 $t_1 = \\frac{\\pi m}{3qB}$（1分）",
+          "正确求出出射点坐标 $Q_1\\left(\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$（1分）",
+          "正确求出 $v_2 = \\frac{\\sqrt{3}qBR}{3m}$ 与 $t_2 = \\frac{2\\pi m}{3qB}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-dynamic-circle",
+            "title": "磁场动态圆四大模型 · 旋转圆、放缩圆、平移圆与多磁场周期追及"
+          },
+          {
+            "lessonId": "phy-lorentz",
+            "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "【旋转圆与优劣弧辨析】若固定粒子入射速率为 $v_3 = \\frac{qBR}{2m}$（轨迹半径 $r_3 = \\frac{R}{2}$），并允许入射角 $\\alpha$ 在 $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ 内任意变化。（a）求所有出射粒子在圆形边界上所能到达的最远点 $Q_A$ 的坐标、对应入射角 $\\alpha_A$、此时运动时间 $t_A$，以及所有出射点覆盖的边界圆弧长度 $L_{\\text{弧}}$；（b）当 $\\alpha = 0^\\circ$ 时，求精确的出射点坐标 $Q_0$ 及轨迹圆心角 $\\phi_0$ 的正弦、余弦值；（c）指出运动时间是否存在大于 $\\frac{T}{2}$ 的情况，并求粒子在磁场内运动时间趋近的最大极限值（上确界）$t_{\\sup}$。",
+        "points": 6,
+        "steps": [
+          "第一步：轨迹半径 $r_3 = \\frac{R}{2}$，圆心 $C\\left(-R - \\frac{R}{2}\\sin\\alpha, \\frac{R}{2}\\cos\\alpha\\right)$ 绕 $P(-R, 0)$ 旋转。由[[thm:phy-dynamic-circle|旋转圆弦长极值原理]]知，磁场内轨迹弦长 $PQ$ 不超过轨迹直径 $2r_3 = R$。当 $PQ = R$ 时，$\\triangle OPQ$ 为等边三角形（$OP = OQ = PQ = R$），磁场圆弧心角 $\\theta_{\\max} = 60^\\circ = \\frac{\\pi}{3}$。",
+          "第二步：因粒子逆时针转过半圆（$\\phi = \\pi$），弦方向角比入射速度方向角超前 $+90^\\circ$。对上半圆弧点 $Q_A\\left(-\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$，$\\overrightarrow{PQ_A} = \\left(\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$ 方向角为 $+60^\\circ$，故对应入射角 $\\alpha_A = 60^\\circ - 90^\\circ = -30^\\circ \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$，运动时间 $t_A = \\frac{T}{2} = \\frac{\\pi m}{qB}$。所有出射点均落在 $P$ 与 $Q_A$ 之间的左上圆弧上，弧长 $L_{\\text{弧}} = R\\theta_{\\max} = \\frac{\\pi R}{3}$。",
+          "第三步：当 $\\alpha = 0^\\circ$ 时，套用 (2) 的放缩圆公式得 $\\tan\\frac{\\phi_0}{2} = \\frac{R}{r_3} = 2$。由万能公式得 $\\sin\\phi_0 = \\frac{2\\tan(\\phi_0/2)}{1 + \\tan^2(\\phi_0/2)} = \\frac{4}{5}$，$\\cos\\phi_0 = \\frac{1 - \\tan^2(\\phi_0/2)}{1 + \\tan^2(\\phi_0/2)} = -\\frac{3}{5}$。再由 $\\theta_0 = \\pi - \\phi_0$ 得 $\\cos\\theta_0 = \\frac{3}{5}$、$\\sin\\theta_0 = \\frac{4}{5}$，故出射点 $Q_0(-R\\cos\\theta_0, R\\sin\\theta_0) = \\left(-\\frac{3}{5}R, \\frac{4}{5}R\\right)$。",
+          "第四步：优劣弧辨析：由于 $r_3 = \\frac{R}{2} < R$，当 $\\alpha \\in \\left(-\\frac{\\pi}{2}, -\\frac{\\pi}{6}\\right)$ 时，粒子先向右下进入下半圆再绕过圆心附近从左上边界射出，所走轨迹为优弧（$\\phi > \\pi$），运动时间大于 $\\frac{T}{2}$。当 $\\alpha \\to -\\frac{\\pi}{2}^+$ 时，圆心 $C \\to \\left(-\\frac{R}{2}, 0\\right)$，轨迹圆趋于与磁场圆在 $P$ 点内切，故运动时间逼近一整周期，上确界为 $t_{\\sup} = T = \\frac{2\\pi m}{qB}$。"
+        ],
+        "answer": "（a）$Q_A\\left(-\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$，$\\alpha_A = -30^\\circ$，$t_A = \\frac{\\pi m}{qB}$，$L_{\\text{弧}} = \\frac{\\pi R}{3}$；（b）$Q_0\\left(-\\frac{3}{5}R, \\frac{4}{5}R\\right)$，$\\sin\\phi_0 = \\frac{4}{5}$，$\\cos\\phi_0 = -\\frac{3}{5}$；（c）存在大于 $\\frac{T}{2}$ 的情况（$\\alpha \\in (-90^\\circ, -30^\\circ)$ 走优弧），$t_{\\sup} = \\frac{2\\pi m}{qB}$。",
+        "rubric": [
+          "正确利用最长弦 $PQ = 2r_3 = R$ 求出 $Q_A\\left(-\\frac{R}{2}, \\frac{\\sqrt{3}}{2}R\\right)$ 及弧长 $L_{\\text{弧}} = \\frac{\\pi R}{3}$（2分）",
+          "正确判定 $\\alpha_A = -30^\\circ$ 及对应时间 $t_A = \\frac{\\pi m}{qB}$（1分）",
+          "由 $\\tan\\frac{\\phi_0}{2} = 2$ 精确求出 $\\sin\\phi_0 = \\frac{4}{5}$、$\\cos\\phi_0 = -\\frac{3}{5}$ 及 $Q_0\\left(-\\frac{3}{5}R, \\frac{4}{5}R\\right)$（2分）",
+          "明确指出 $\\alpha \\in (-90^\\circ, -30^\\circ)$ 时走优弧时间大于 $\\frac{T}{2}$，并给出上确界 $t_{\\sup} = \\frac{2\\pi m}{qB}$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-dynamic-circle",
+            "title": "磁场动态圆四大模型 · 旋转圆、放缩圆、平移圆与多磁场周期追及"
+          },
+          {
+            "lessonId": "phy-lorentz",
+            "title": "洛伦兹力与圆周轨迹 · 圆心定位、偏向角关系与磁聚焦"
+          }
+        ]
+      }
+    ],
+    "summary": "本题完整串联圆形有界磁场三大高频几何模型：磁聚焦（$r = R$ 构成菱形 $OPCQ$，发散变平行或平行聚一点）；放缩圆（沿直径入射时 $\\tan\\frac{\\phi}{2} = \\frac{R}{r}$ 且 $\\theta + \\phi = \\pi$）；旋转圆（固定 $r < R$ 时最大弦长 $2r$ 对应直径并决定边界最远出射点，但切忌把“最长弦”盲目等同于“最长时间”——若粒子在圆形场内存在内切极限，走优弧可使运动时间趋近完整周期 $T$）。"
+  },
+  {
+    "id": "fr-phy-11",
+    "subject": "physics",
+    "topic": "phy-kinematics",
+    "lessonId": "phy-chase",
+    "year": 2026,
+    "region": "河北卷",
+    "sourceType": "mock",
+    "label": "2026 河北卷模拟 · 综合题",
+    "level": "L2",
+    "title": "多阶段追及相遇 v-t 图像分析与打点计时器实验误差探究",
+    "totalPoints": 14,
+    "prompt": "本题包含【追及相遇运动学】与【纸带力学实验】两部分。（I）平直公路上两辆测试车 $A$、$B$ 同向行驶，$t = 0$ 时刻 $B$ 车在 $A$ 车前方 $x_0 = 18.0\\ \\mathrm{m}$ 处。$A$ 车从静止出发，先以 $a_A = 4.0\\ \\mathrm{m/s^2}$ 匀加速至 $t = 4.0\\ \\mathrm{s}$，随后立即以 $a_A' = -2.0\\ \\mathrm{m/s^2}$ 匀减速直至停下；$B$ 车先以 $v_B = 8.0\\ \\mathrm{m/s}$ 匀速行驶至 $t = 6.0\\ \\mathrm{s}$，随后以 $a_B' = -1.0\\ \\mathrm{m/s^2}$ 匀减速直至停下。（II）在“探究加速度与力、质量的关系”实验中，使用工作频率为 $f = 50\\ \\mathrm{Hz}$ 的打点计时器，在所得纸带上每 $5$ 个点取一个计数点（相邻计数点间还有 $4$ 个点未画出），测得连续 $6$ 段位移依次为 $x_1 = 3.20\\ \\mathrm{cm}$、$x_2 = 4.81\\ \\mathrm{cm}$、$x_3 = 6.39\\ \\mathrm{cm}$、$x_4 = 8.01\\ \\mathrm{cm}$、$x_5 = 9.60\\ \\mathrm{cm}$、$x_6 = 11.21\\ \\mathrm{cm}$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "针对【追及相遇】部分，写出两车在 $v\\text{-}t$ 图像上的关键折点速度与停止时刻，求出在 $A$ 车追上 $B$ 车之前两车共速的时刻 $t_1$ 及两车间的最大距离 $\\Delta x_{\\max}$。",
+        "points": 4,
+        "steps": [
+          "第一步：描绘两车[[thm:phy-xt-vt-graph|v-t 图像]]分段特征：$A$ 车在 $0 \\le t \\le 4.0\\ \\mathrm{s}$ 时 $v_A(t) = 4t$（$t = 4.0\\ \\mathrm{s}$ 达峰值 $16.0\\ \\mathrm{m/s}$），在 $4.0 \\le t \\le 12.0\\ \\mathrm{s}$ 时 $v_A(t) = 16 - 2(t - 4) = 24 - 2t$，并于 $t = 12.0\\ \\mathrm{s}$ 停下。",
+          "第二步：$B$ 车在 $0 \\le t \\le 6.0\\ \\mathrm{s}$ 时 $v_B(t) = 8.0\\ \\mathrm{m/s}$，在 $6.0 \\le t \\le 14.0\\ \\mathrm{s}$ 时 $v_B(t) = 8 - (t - 6) = 14 - t$，并于 $t = 14.0\\ \\mathrm{s}$ 停下。",
+          "第三步：在 $A$ 车追上 $B$ 车之前，当 $v_A < v_B$ 时距离拉大，当 $v_A > v_B$ 时距离缩小，故共速时刻出现最大距离。在 $[0, 4.0\\ \\mathrm{s}]$ 内令 $4t_1 = 8.0$，解得首次共速时刻 $t_1 = 2.0\\ \\mathrm{s}$。",
+          "第四步：在 $0 \\sim 2.0\\ \\mathrm{s}$ 内由 $v\\text{-}t$ 图面积计算位移：$x_A(2) = \\frac{1}{2} \\times 2.0 \\times 8.0 = 8.0\\ \\mathrm{m}$，$x_B(2) = 8.0 \\times 2.0 = 16.0\\ \\mathrm{m}$。故两车间最大距离 $\\Delta x_{\\max} = x_0 + x_B(2) - x_A(2) = 18.0 + 16.0 - 8.0 = 26.0\\ \\mathrm{m}$。"
+        ],
+        "answer": "$A$ 车 $t = 4.0\\ \\mathrm{s}$ 达 $16.0\\ \\mathrm{m/s}$、$t = 12.0\\ \\mathrm{s}$ 停止；$B$ 车 $t = 6.0\\ \\mathrm{s}$ 开始减速、$t = 14.0\\ \\mathrm{s}$ 停止；$t_1 = 2.0\\ \\mathrm{s}$；$\\Delta x_{\\max} = 26.0\\ \\mathrm{m}$。",
+        "rubric": [
+          "正确给出两车速度折点及停止时刻 $t_{A,\\text{停}} = 12.0\\ \\mathrm{s}$、$t_{B,\\text{停}} = 14.0\\ \\mathrm{s}$（1分）",
+          "利用共速临界条件求出 $t_1 = 2.0\\ \\mathrm{s}$（1分）",
+          "正确求得 $x_A(2) = 8.0\\ \\mathrm{m}$、$x_B(2) = 16.0\\ \\mathrm{m}$ 及最大间距 $\\Delta x_{\\max} = 26.0\\ \\mathrm{m}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-xt-vt-graph",
+            "title": "x-t 与 v-t 图像 · 斜率、面积与折返判读"
+          },
+          {
+            "lessonId": "phy-chase",
+            "title": "追及与相遇 · 共速临界、判别式与图像法"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "针对【追及相遇】部分，判断两车在全程中共有几次相遇并求出每一次相遇的时刻与位置（以 $t = 0$ 时 $A$ 车位置为原点），以及 $A$ 车超越 $B$ 车后所能领先的最大距离与两车均停止后的最终间距。",
+        "points": 4,
+        "steps": [
+          "第一步：核查关键节点位移：$t = 4.0\\ \\mathrm{s}$ 时，$x_A(4) = 32.0\\ \\mathrm{m}$，$x_B(4) + x_0 = 32.0 + 18.0 = 50.0\\ \\mathrm{m}$（未追上）；$t = 6.0\\ \\mathrm{s}$ 时，$v_A(6) = 12.0\\ \\mathrm{m/s}$，$x_A(6) = 32.0 + \\frac{16 + 12}{2} \\times 2.0 = 60.0\\ \\mathrm{m}$，$x_B(6) + x_0 = 48.0 + 18.0 = 66.0\\ \\mathrm{m}$，此时 $B$ 仍领先 $\\Delta x(6) = 6.0\\ \\mathrm{m}$。",
+          "第二步：在 $6.0 \\le t \\le 12.0\\ \\mathrm{s}$ 内，令 $\\tau = t - 6.0 \\in [0, 6.0\\ \\mathrm{s}]$。$A$ 车多走位移与 $B$ 车之差为 $\\Delta x_{AB}(\\tau) = (12\\tau - \\tau^2) - \\left(8\\tau - \\frac{1}{2}\\tau^2\\right) = 4\\tau - \\frac{1}{2}\\tau^2$。由[[thm:phy-chase|追及相遇方程]]令 $\\Delta x_{AB}(\\tau) = 6.0$，整理得 $\\tau^2 - 8\\tau + 12 = 0$，即 $(\\tau - 2)(\\tau - 6) = 0$，解得 $\\tau_1 = 2.0\\ \\mathrm{s}$（$t_{m1} = 8.0\\ \\mathrm{s}$）和 $\\tau_2 = 6.0\\ \\mathrm{s}$（$t_{m2} = 12.0\\ \\mathrm{s}$）。",
+          "第三步：共相遇 $2$ 次：第 1 次在 $t_{m1} = 8.0\\ \\mathrm{s}$，位置 $x_1 = x_A(8) = 60.0 + \\frac{12 + 8}{2} \\times 2.0 = 80.0\\ \\mathrm{m}$（$A$ 追上并超过 $B$）；第 2 次在 $t_{m2} = 12.0\\ \\mathrm{s}$，位置 $x_2 = x_A(12) = 32.0 + \\frac{1}{2} \\times 16.0 \\times 8.0 = 96.0\\ \\mathrm{m}$（恰在 $A$ 车停下瞬间 $B$ 追上 $A$）。",
+          "第四步：二次共速发生在 $24 - 2t_2 = 14 - t_2 \\implies t_2 = 10.0\\ \\mathrm{s}$（$\\tau = 4.0\\ \\mathrm{s}$，$v_A = v_B = 4.0\\ \\mathrm{m/s}$），此时 $A$ 车领先最大距离 $\\Delta x_{\\text{领}} = \\left(4 \\times 4 - \\frac{1}{2} \\times 16\\right) - 6.0 = 2.0\\ \\mathrm{m}$。$t = 12.0\\ \\mathrm{s}$ 后 $A$ 静止于 $96.0\\ \\mathrm{m}$，$B$ 以 $v_B(12) = 2.0\\ \\mathrm{m/s}$ 继续减速滑行 $\\frac{2.0^2}{2 \\times 1.0} = 2.0\\ \\mathrm{m}$ 停于 $98.0\\ \\mathrm{m}$，最终 $B$ 领先 $A$ 距离 $2.0\\ \\mathrm{m}$。"
+        ],
+        "answer": "共相遇 $2$ 次：第 1 次 $t = 8.0\\ \\mathrm{s}$、$x = 80.0\\ \\mathrm{m}$；第 2 次 $t = 12.0\\ \\mathrm{s}$、$x = 96.0\\ \\mathrm{m}$。$A$ 车领先最大距离 $2.0\\ \\mathrm{m}$（在 $t = 10.0\\ \\mathrm{s}$）；最终 $B$ 在 $A$ 前方 $2.0\\ \\mathrm{m}$。",
+        "rubric": [
+          "正确算出 $t = 6.0\\ \\mathrm{s}$ 时 $B$ 领先 $6.0\\ \\mathrm{m}$ 并建立 $[6, 12]\\ \\mathrm{s}$ 相遇方程（1分）",
+          "正确判定共相遇 $2$ 次并求得 $t_{m1} = 8.0\\ \\mathrm{s}$ ($x = 80.0\\ \\mathrm{m}$)、$t_{m2} = 12.0\\ \\mathrm{s}$ ($x = 96.0\\ \\mathrm{m}$)（2分）",
+          "正确求出 $A$ 最大领先距离 $2.0\\ \\mathrm{m}$ 及最终静止间距 $2.0\\ \\mathrm{m}$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-chase",
+            "title": "追及与相遇 · 共速临界、判别式与图像法"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "针对【纸带力学实验】部分：（a）求相邻计数点的时间间隔 $T$、打第 $3$ 个计数点（$x_3$ 与 $x_4$ 之间）时的瞬时速度 $v_3$，并用逐差法求小车运动的加速度 $a$（结果均保留 $3$ 位有效数字）；（b）若实际交流电源频率为 $f_{\\text{实}} = 49\\ \\mathrm{Hz}$，而实验者仍按 $50\\ \\mathrm{Hz}$ 计算，则加速度测量值偏大还是偏小？说明理由；（c）用钩码重力 $mg$ 代替小车所受拉力 $F$ 绘制 $a\\text{-}F$ 图像时，写出绳子实际拉力 $T_{\\text{绳}}$ 的表达式，并说明当 $m$ 不再远小于小车质量 $M$ 时图线如何弯曲，以及图线出现正 $a$ 轴截距的实验原因。",
+        "points": 6,
+        "steps": [
+          "第一步：打点周期 $T_0 = \\frac{1}{f} = 0.02\\ \\mathrm{s}$，每 $5$ 个点取一个计数点，故相邻计数点时间间隔 $T = 5T_0 = 0.10\\ \\mathrm{s}$。由[[thm:phy-ticker-tape|纸带测速度与逐差法]]得第 $3$ 个计数点瞬时速度 $v_3 = \\frac{x_3 + x_4}{2T} = \\frac{(6.39 + 8.01) \\times 10^{-2}}{2 \\times 0.10} = 0.720\\ \\mathrm{m/s}$。",
+          "第二步：逐差法求加速度：$x_4 + x_5 + x_6 = 8.01 + 9.60 + 11.21 = 28.82\\ \\mathrm{cm}$，$x_1 + x_2 + x_3 = 3.20 + 4.81 + 6.39 = 14.40\\ \\mathrm{cm}$，故 $a = \\frac{(x_4 + x_5 + x_6) - (x_1 + x_2 + x_3)}{9T^2} = \\frac{(28.82 - 14.40) \\times 10^{-2}}{9 \\times 0.10^2} = \\frac{0.1442}{0.09} \\approx 1.60\\ \\mathrm{m/s^2}$。",
+          "第三步：电源频率误差分析：当 $f_{\\text{实}} = 49\\ \\mathrm{Hz} < 50\\ \\mathrm{Hz}$ 时，实际计数点时间间隔 $T_{\\text{实}} > T$，相同的打点间隔数（相邻计数点间）对应了更长的实际时间，因此逐差分子 $\\Delta x = 9a_{\\text{实}}T_{\\text{实}}^2$ 偏大；计算时仍代入较小的标称 $T^2$，得 $a_{\\text{测}} = \\frac{\\Delta x}{9T^2} = a_{\\text{实}}\\left(\\frac{T_{\\text{实}}}{T}\\right)^2 > a_{\\text{实}}$，故加速度测量值偏大。",
+          "第四步：$m \\ll M$ 误差与图像诊断：对整体与小车分别列[[thm:phy-lab-mechanics-force|牛顿第二定律系统方程]]得 $mg = (M + m)a$、$T_{\\text{绳}} = Ma$，联立得 $T_{\\text{绳}} = \\frac{M}{M + m}mg$。当 $m$ 不再远小于 $M$ 时，随 $F = mg$ 增大，$a = \\frac{mg}{M + m} = \\frac{F}{M + F/g}$ 的斜率 $\\frac{1}{M + m}$ 逐渐减小，图线向下（向 $F$ 轴方向）弯曲并渐近于 $a = g$。若图线出现正 $a$ 轴截距（$F = 0$ 时已有加速度），说明平衡摩擦力过度（导轨垫得过高）。"
+        ],
+        "answer": "（a）$T = 0.10\\ \\mathrm{s}$，$v_3 = 0.720\\ \\mathrm{m/s}$，$a = 1.60\\ \\mathrm{m/s^2}$；（b）偏大（实际 $T_{\\text{实}} > T$，代入偏小的 $T^2$ 导致结果偏大）；（c）$T_{\\text{绳}} = \\frac{M}{M + m}mg$；图线向 $F$ 轴（下方）弯曲渐近于 $g$；正 $a$ 轴截距原因是平衡摩擦力过度。",
+        "rubric": [
+          "正确求出 $T = 0.10\\ \\mathrm{s}$ 及 $v_3 = 0.720\\ \\mathrm{m/s}$（1分）",
+          "用逐差法规范计算并得出 $a = 1.60\\ \\mathrm{m/s^2}$（2分）",
+          "正确判定 $f_{\\text{实}} = 49\\ \\mathrm{Hz}$ 时测量值偏大并说清理由（1分）",
+          "给出 $T_{\\text{绳}} = \\frac{M}{M + m}mg$，并正确说明弯曲方向（向下/向 $F$ 轴）及正 $a$ 轴截距成因（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-ticker-tape",
+            "title": "实验：打点计时器 · 纸带测速度与加速度"
+          },
+          {
+            "lessonId": "phy-lab-mechanics-force",
+            "title": "实验：探究弹力与形变量、加速度与力质量关系 · 胡克定律图像法与 m≪M 误差"
+          }
+        ]
+      }
+    ],
+    "summary": "多阶段追及题牢记两条铁律：间距极值必在共速点，相遇次数需分段检验是否停下并警惕二次方程双根均在有效时间区间内（本题 $t=8\\ \\mathrm{s}$ 与 $t=12\\ \\mathrm{s}$ 两次相遇）。打点实验误差分析统一回归公式本质：频率偏低 $\\Rightarrow T_{\\text{实}}$ 偏大 $\\Rightarrow a_{\\text{测}}$ 偏大；$a\\text{-}F$ 图像斜率退化来自 $m$ 不可忽略导致分母 $M + m$ 增大。"
+  },
+  {
+    "id": "fr-phy-12",
+    "subject": "physics",
+    "topic": "phy-conservation",
+    "lessonId": "phy-collision-models",
+    "year": 2026,
+    "region": "新课标卷",
+    "sourceType": "adapted",
+    "label": "2026 新课标卷改编 · 计算题",
+    "level": "L3",
+    "title": "滑块与光滑弧形槽小车：人船模型、最高点共速与反冲飞出综合",
+    "totalPoints": 16,
+    "prompt": "光滑水平地面上静止放置一质量为 $M = 3.0\\ \\mathrm{kg}$ 的光滑凹槽小车 $B$，其上表面为半径 $R = 0.60\\ \\mathrm{m}$ 的四分之一光滑圆弧槽，圆弧底端切线水平并向右开口，顶端切线竖直向上（位于小车左上方）。一质量为 $m = 1.0\\ \\mathrm{kg}$ 的小物块 $A$（视为质点）与小车之间摩擦不计，重力加速度取 $g = 10\\ \\mathrm{m/s^2}$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "【人船模型与反冲分离】现将物块 $A$ 从圆弧槽顶端由静止释放，求 $A$ 从圆弧底端滑离小车 $B$ 的过程中，物块 $A$ 与小车 $B$ 的水平位移大小 $x_A$、$x_B$，分离瞬间二者的速率 $v_A$、$v_B$，以及 $A$ 经过圆弧最低点（尚未脱离槽底）瞬间对小车轨道的压力大小 $F_N'$。",
+        "points": 5,
+        "steps": [
+          "第一步：系统水平方向不受外力，故水平方向动量守恒；且全过程无摩擦，机械能守恒。由[[thm:phy-collision-models|人船模型水平位移比例规律]]，任一时刻有 $mv_{Ax} = Mv_{Bx}$，对时间积分得 $mx_A = Mx_B$，又相对水平位移满足 $x_A + x_B = R = 0.60\\ \\mathrm{m}$。",
+          "第二步：联立解得 $x_A = \\frac{M}{M + m}R = \\frac{3.0}{4.0} \\times 0.60 = 0.45\\ \\mathrm{m}$（向右），$x_B = \\frac{m}{M + m}R = \\frac{1.0}{4.0} \\times 0.60 = 0.15\\ \\mathrm{m}$（向左反冲）。",
+          "第三步：滑至底端分离瞬间，由水平动量守恒 $mv_A - Mv_B = 0$ 得 $v_A = 3v_B$；由[[thm:phy-energy-conservation|机械能守恒定律]]得 $mgR = \\frac{1}{2}mv_A^2 + \\frac{1}{2}Mv_B^2 = \\frac{1}{2}(1.0)(9v_B^2) + \\frac{1}{2}(3.0)v_B^2 = 6v_B^2$。代入 $mgR = 6.0\\ \\mathrm{J}$ 解得 $v_B = 1.0\\ \\mathrm{m/s}$（向左），$v_A = 3.0\\ \\mathrm{m/s}$（向右）。",
+          "第四步：在圆弧最低点瞬间，支持力竖直向上，小车水平加速度为零（惯性系与小车参考系等效）。物块相对小车的速度 $v_{\\text{rel}} = v_A + v_B = 4.0\\ \\mathrm{m/s}$，由圆周向心力公式得 $F_N - mg = m\\frac{v_{\\text{rel}}^2}{R} = 1.0 \\times \\frac{16.0}{0.60} = \\frac{80}{3}\\ \\mathrm{N}$，故 $F_N = 10 + \\frac{80}{3} = \\frac{110}{3}\\ \\mathrm{N}$。由牛顿第三定律知物块对轨道的压力大小 $F_N' = \\frac{110}{3}\\ \\mathrm{N}$（方向竖直向下）。"
+        ],
+        "answer": "$x_A = 0.45\\ \\mathrm{m}$，$x_B = 0.15\\ \\mathrm{m}$；$v_A = 3.0\\ \\mathrm{m/s}$（向右），$v_B = 1.0\\ \\mathrm{m/s}$（向左）；$F_N' = \\frac{110}{3}\\ \\mathrm{N}$（约 $36.7\\ \\mathrm{N}$）。",
+        "rubric": [
+          "正确应用人船模型得出 $x_A = 0.45\\ \\mathrm{m}$、$x_B = 0.15\\ \\mathrm{m}$（2分）",
+          "联立水平动量守恒与机械能守恒正确求出 $v_A = 3.0\\ \\mathrm{m/s}$、$v_B = 1.0\\ \\mathrm{m/s}$（2分）",
+          "明确最低点须用相对速度 $v_{\\text{rel}} = v_A + v_B = 4.0\\ \\mathrm{m/s}$ 并求出 $F_N' = \\frac{110}{3}\\ \\mathrm{N}$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-collision-models",
+            "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸"
+          },
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "【最高点共速与弹性反冲等价】若小车 $B$ 初始静止，物块 $A$ 从底端右侧以水平向左的初速度 $v_0 = 4.0\\ \\mathrm{m/s}$ 滑上圆弧槽。求 $A$ 沿圆弧槽上升所能达到的最大高度 $h_{\\max}$ 及此时二者的共同速度 $v_{\\text{共}}$；随后 $A$ 滑回并从底端离开 $B$，求分离瞬间二者的速度 $v_A'$、$v_B'$（规定向左为正方向）以及全程小车 $B$ 的最大速率 $v_{B,\\max}$；若右侧足够远处有一固定竖直弹性挡板，判断 $A$ 与挡板碰撞反弹后能否再次追上 $B$。",
+        "points": 5,
+        "steps": [
+          "第一步：物块 $A$ 上升至最高点瞬间，相对小车竖直速度为零，二者水平方向共速 $v_{\\text{共}}$。由[[thm:phy-momentum-conservation|水平动量守恒定律]]得 $mv_0 = (m + M)v_{\\text{共}}$，解得 $v_{\\text{共}} = \\frac{1.0 \\times 4.0}{1.0 + 3.0} = 1.0\\ \\mathrm{m/s}$（向左）。",
+          "第二步：由机械能守恒得 $\\frac{1}{2}mv_0^2 = \\frac{1}{2}(m + M)v_{\\text{共}}^2 + mgh_{\\max}$，代入 $8.0 = 2.0 + 10 h_{\\max}$，解得 $h_{\\max} = 0.60\\ \\mathrm{m} = R$，即物块 $A$ 恰好到达圆弧槽顶端而不飞出。",
+          "第三步：$A$ 滑回底端与 $B$ 分离的全过程无机械能损失且水平动量守恒，严格等价于一维[[thm:phy-collision-models|弹性碰撞模型]]：联立 $mv_0 = mv_A' + Mv_B'$ 与 $\\frac{1}{2}mv_0^2 = \\frac{1}{2}mv_A'^2 + \\frac{1}{2}Mv_B'^2$，解得 $v_A' = \\frac{m - M}{m + M}v_0 = \\frac{1.0 - 3.0}{4.0} \\times 4.0 = -2.0\\ \\mathrm{m/s}$（即 $2.0\\ \\mathrm{m/s}$ 向右反冲），$v_B' = \\frac{2m}{m + M}v_0 = \\frac{2.0}{4.0} \\times 4.0 = +2.0\\ \\mathrm{m/s}$（向左）。",
+          "第四步：小车 $B$ 在 $A$ 上升和下滑的整个接触期间均受向左的水平弹力作用而一直向左加速，故分离瞬间达到最大速率 $v_{B,\\max} = 2.0\\ \\mathrm{m/s}$。物块 $A$ 与右侧竖直挡板弹性碰撞后速度变为向左 $2.0\\ \\mathrm{m/s}$，恰等于小车向左速度 $v_B' = 2.0\\ \\mathrm{m/s}$，故不能再次追上小车 $B$。"
+        ],
+        "answer": "$v_{\\text{共}} = 1.0\\ \\mathrm{m/s}$（向左），$h_{\\max} = 0.60\\ \\mathrm{m}$（恰好达顶端）；$v_A' = -2.0\\ \\mathrm{m/s}$（向右 $2.0\\ \\mathrm{m/s}$），$v_B' = +2.0\\ \\mathrm{m/s}$（向左 $2.0\\ \\mathrm{m/s}$）；$v_{B,\\max} = 2.0\\ \\mathrm{m/s}$；反弹后不能追上。",
+        "rubric": [
+          "正确求出最高点共速 $v_{\\text{共}} = 1.0\\ \\mathrm{m/s}$ 及 $h_{\\max} = 0.60\\ \\mathrm{m}$（2分）",
+          "正确求出分离速度 $v_A' = -2.0\\ \\mathrm{m/s}$、$v_B' = +2.0\\ \\mathrm{m/s}$（2分）",
+          "正确指出 $v_{B,\\max} = 2.0\\ \\mathrm{m/s}$ 并判断 $A$ 反弹后因等速而不能追上 $B$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-momentum-conservation",
+            "title": "动量守恒定律 · 守恒条件与反冲运动"
+          },
+          {
+            "lessonId": "phy-collision-models",
+            "title": "碰撞与综合模型 · 弹性碰撞、人船、子弹打木块与爆炸"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "【越顶竖直飞出与落回分析】若在 (2) 的情景中将物块 $A$ 的向左初速度增大为 $v_0' = 6.0\\ \\mathrm{m/s}$，证明 $A$ 能从圆弧槽顶端竖直向上飞出；求飞出瞬间 $A$ 的竖直分速度 $v_y$、相对地面的最大上升高度 $H$、最高点处相对地面的速度大小 $v_{\\text{顶}}$；论证 $A$ 下落后能否精准落回圆弧槽顶端，并求 $A$ 在空中的飞行时间 $t_{\\text{空}}$ 与此期间小车 $B$ 移动的水平距离 $s_{\\text{空}}$。",
+        "points": 6,
+        "steps": [
+          "第一步：物块 $A$ 沿圆弧槽运动至顶端时，因顶端切线竖直向上，物块与小车水平方向无相对速度，满足水平动量守恒：$mv_0' = (m + M)v_{\\text{共}}'$，解得 $v_{\\text{共}}' = \\frac{1.0 \\times 6.0}{4.0} = 1.5\\ \\mathrm{m/s}$（向左）。",
+          "第二步：系统从初态到 $A$ 抵达槽顶转化为重力势能与竖直动能的总能量为 $\\Delta E = \\frac{1}{2}mv_0'^2 - \\frac{1}{2}(m + M)v_{\\text{共}}'^2 = \\frac{1}{2}(1.0)(36.0) - \\frac{1}{2}(4.0)(2.25) = 18.0 - 4.5 = 13.5\\ \\mathrm{J}$。由于 $\\Delta E = 13.5\\ \\mathrm{J} > mgR = 6.0\\ \\mathrm{J}$，故 $A$ 必能从顶端飞出。设飞出瞬间竖直分速度为 $v_y$，由 $\\frac{1}{2}mv_y^2 = \\Delta E - mgR = 7.5\\ \\mathrm{J}$，解得 $v_y = \\sqrt{15}\\ \\mathrm{m/s}$。",
+          "第三步：飞出后 $A$ 在空中做斜抛运动，竖直方向继续上升 $\\Delta h = \\frac{v_y^2}{2g} = \\frac{15}{20} = 0.75\\ \\mathrm{m}$，故相对地面的最大高度 $H = R + \\Delta h = 0.60 + 0.75 = 1.35\\ \\mathrm{m}$。在斜抛最高点竖直分速度为 $0$，仅保留水平分速度，故相对地面的速度大小 $v_{\\text{顶}} = v_{\\text{共}}' = 1.5\\ \\mathrm{m/s}$。",
+          "第四步：落回证明与飞行距离：飞出后 $A$ 与 $B$ 在水平方向均不受外力，各自保持恒定水平速度 $v_{\\text{共}}' = 1.5\\ \\mathrm{m/s}$ 向左匀速运动，相对水平位移恒为零，因此 $A$ 下落回到高度 $R$ 时必精准落回圆弧槽顶端。空中总时间 $t_{\\text{空}} = \\frac{2v_y}{g} = \\frac{2\\sqrt{15}}{10} = \\frac{\\sqrt{15}}{5}\\ \\mathrm{s}$，此期间小车 $B$ 向左匀速移动的水平距离 $s_{\\text{空}} = v_{\\text{共}}' t_{\\text{空}} = 1.5 \\times \\frac{\\sqrt{15}}{5} = \\frac{3\\sqrt{15}}{10}\\ \\mathrm{m}$。"
+        ],
+        "answer": "$v_y = \\sqrt{15}\\ \\mathrm{m/s}$；$H = 1.35\\ \\mathrm{m}$；$v_{\\text{顶}} = 1.5\\ \\mathrm{m/s}$；因水平方向同速且均不受外力，$A$ 必精准落回槽顶；$t_{\\text{空}} = \\frac{\\sqrt{15}}{5}\\ \\mathrm{s}$，$s_{\\text{空}} = \\frac{3\\sqrt{15}}{10}\\ \\mathrm{m}$。",
+        "rubric": [
+          "正确求出槽顶水平共速 $v_{\\text{共}}' = 1.5\\ \\mathrm{m/s}$ 并证明 $\\Delta E = 13.5\\ \\mathrm{J} > mgR$（2分）",
+          "正确求出飞出竖直分速度 $v_y = \\sqrt{15}\\ \\mathrm{m/s}$（1分）",
+          "正确求出最大高度 $H = 1.35\\ \\mathrm{m}$ 及最高点对地速度 $v_{\\text{顶}} = 1.5\\ \\mathrm{m/s}$（1分）",
+          "严密论证水平共速匀速故精准落回槽顶，并求出 $t_{\\text{空}} = \\frac{\\sqrt{15}}{5}\\ \\mathrm{s}$ 与 $s_{\\text{空}} = \\frac{3\\sqrt{15}}{10}\\ \\mathrm{m}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "phy-momentum-conservation",
+            "title": "动量守恒定律 · 守恒条件与反冲运动"
+          },
+          {
+            "lessonId": "phy-energy-conservation",
+            "title": "机械能守恒与功能关系 · 其它力做功与摩擦生热"
+          }
+        ]
+      }
+    ],
+    "summary": "滑块—光滑弧形槽小车是“水平动量守恒 + 机械能守恒”的集大成模型：静止释放时水平位移按质量反比分配（人船模型），且槽底弹力必须用相对速度 $v_{\\text{rel}} = v_A + v_B$ 计算；反向冲上并在顶端未飞出时，最高点共速而往返分离严格等价于一维弹性碰撞；若速度大到从竖直顶端飞出，由于脱离前后水平速度均等于 $v_{\\text{共}}'$ 且无水平外力，滑块做斜抛后必然精准落回槽顶，切勿误把斜抛最高点速度当成零。"
   }
 ]

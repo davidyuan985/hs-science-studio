@@ -565,5 +565,687 @@
       }
     ],
     "summary": "本题综合考查多室双极膜（BPM）电解槽的核心逻辑：膜层朝向（阳极侧接 AEL、阴极侧接 CEL）、电中性驱动下的离子跨膜迁移、电解室局部 pH 的物料守恒判读（切忌误判阳极室 pH 保持严格不变而忽略生成水对 $\\text{NaOH}$ 的稀释），以及基于法拉第定律与法拉第效率的多通道电子账核算。"
+  },
+  {
+    "id": "fr-chem-7",
+    "subject": "chemistry",
+    "topic": "chem-electrolyte",
+    "lessonId": "chem-titration-curve",
+    "year": 2025,
+    "region": "全国新课标卷",
+    "sourceType": "adapted",
+    "label": "2025 全国新课标卷改编 · 电解质溶液与滴定曲线",
+    "level": "L3",
+    "title": "草酸滴定曲线、分布分数交点、三大守恒与沉淀转化综合分析",
+    "totalPoints": 15,
+    "prompt": "草酸（$\\text{H}_2\\text{C}_2\\text{O}_4$）是典型的二元弱酸。常温（$25\\,^\\circ\\text{C}$）下，向 $20.00\\ \\text{mL}$ $0.1000\\ \\text{mol}\\cdot\\text{L}^{-1}$ 的 $\\text{H}_2\\text{C}_2\\text{O}_4$ 溶液中逐滴加入 $0.1000\\ \\text{mol}\\cdot\\text{L}^{-1}$ 的 $\\text{NaOH}$ 溶液。测得溶液中各含碳物种的分布分数 $\\delta(X) = \\frac{c(X)}{c(\\text{H}_2\\text{C}_2\\text{O}_4)+c(\\text{HC}_2\\text{O}_4^-)+c(\\text{C}_2\\text{O}_4^{2-})}$ 随溶液 pH 变化的曲线上存在两个特征交点：$P_1$ 处 $\\delta(\\text{H}_2\\text{C}_2\\text{O}_4) = \\delta(\\text{HC}_2\\text{O}_4^-)$，对应 $\\text{pH} = 1.30$；$P_2$ 处 $\\delta(\\text{HC}_2\\text{O}_4^-) = \\delta(\\text{C}_2\\text{O}_4^{2-})$，对应 $\\text{pH} = 4.30$。另知常温下 $K_w = 1.0 \\times 10^{-14}$，$\\lg 2 \\approx 0.30$（取 $10^{-0.30} \\approx 0.50$）；溶度积常数 $K_{sp}(\\text{CaSO}_4) = 4.6 \\times 10^{-5}$，$K_{sp}(\\text{CaC}_2\\text{O}_4) = 2.3 \\times 10^{-9}$；通常认为某离子浓度 $\\le 1.0 \\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$ 时沉淀完全。忽略溶液混合时的体积变化。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "利用分布分数交点计算草酸的一级电离常数 $K_{a1}$、二级电离常数 $K_{a2}$ 以及 $\\text{HC}_2\\text{O}_4^-$ 的水解常数 $K_h$；计算 $\\text{pH} = 4.30$ 时溶液中 $\\frac{c(\\text{H}_2\\text{C}_2\\text{O}_4)}{c(\\text{C}_2\\text{O}_4^{2-})}$ 的值；判断加入 $V(\\text{NaOH}) = 20.00\\ \\text{mL}$ 时所得溶液的酸碱性，并写出该溶液中 $c(\\text{Na}^+)$、$c(\\text{HC}_2\\text{O}_4^-)$、$c(\\text{C}_2\\text{O}_4^{2-})$、$c(\\text{H}_2\\text{C}_2\\text{O}_4)$、$c(\\text{OH}^-)$ 的大小顺序。",
+        "points": 5,
+        "steps": [
+          "第一步：依据[[thm:chem-titration-curve|分布分数交点求 Ka]]原理计算 $K_{a1}$ 与 $K_{a2}$。在 $P_1$ 处 $\\delta(\\text{H}_2\\text{C}_2\\text{O}_4) = \\delta(\\text{HC}_2\\text{O}_4^-)$，即 $c(\\text{H}_2\\text{C}_2\\text{O}_4) = c(\\text{HC}_2\\text{O}_4^-)$，代入电离常数定义式得 $K_{a1} = \\frac{c(\\text{H}^+)\\cdot c(\\text{HC}_2\\text{O}_4^-)}{c(\\text{H}_2\\text{C}_2\\text{O}_4)} = c(\\text{H}^+) = 10^{-1.30} = 10^{-2 + 0.70} \\approx 5.0 \\times 10^{-2}$。同理，在 $P_2$ 处 $c(\\text{HC}_2\\text{O}_4^-) = c(\\text{C}_2\\text{O}_4^{2-})$，得 $K_{a2} = \\frac{c(\\text{H}^+)\\cdot c(\\text{C}_2\\text{O}_4^{2-})}{c(\\text{HC}_2\\text{O}_4^-)} = c(\\text{H}^+) = 10^{-4.30} \\approx 5.0 \\times 10^{-5}$。",
+          "第二步：依据[[thm:chem-ionization|电离与水解常数关系]]求 $\\text{HC}_2\\text{O}_4^-$ 的水解常数。$\\text{HC}_2\\text{O}_4^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{C}_2\\text{O}_4 + \\text{OH}^-$ 的水解常数 $K_h(\\text{HC}_2\\text{O}_4^-) = \\frac{K_w}{K_{a1}} = \\frac{1.0 \\times 10^{-14}}{5.0 \\times 10^{-2}} = 2.0 \\times 10^{-13}$。",
+          "第三步：计算 $\\text{pH} = 4.30$ 时的浓度比值。将两步电离常数相乘得 $K_{a1}K_{a2} = \\frac{c^2(\\text{H}^+)\\cdot c(\\text{C}_2\\text{O}_4^{2-})}{c(\\text{H}_2\\text{C}_2\\text{O}_4)}$，故 $\\frac{c(\\text{H}_2\\text{C}_2\\text{O}_4)}{c(\\text{C}_2\\text{O}_4^{2-})} = \\frac{c^2(\\text{H}^+)}{K_{a1}K_{a2}} = \\frac{(5.0 \\times 10^{-5})^2}{(5.0 \\times 10^{-2})(5.0 \\times 10^{-5})} = 1.0 \\times 10^{-3}$。",
+          "第四步：判断 $V(\\text{NaOH}) = 20.00\\ \\text{mL}$ 时溶液的酸碱性及离子浓度排序。此时恰反应生成 $0.0500\\ \\text{mol}\\cdot\\text{L}^{-1}$ 的 $\\text{NaHC}_2\\text{O}_4$ 溶液。比较电离与水解能力：$K_{a2} = 5.0 \\times 10^{-5} \\gg K_h(\\text{HC}_2\\text{O}_4^-) = 2.0 \\times 10^{-13}$，故 $\\text{HC}_2\\text{O}_4^-$ 的电离程度远大于水解程度，溶液呈酸性（$c(\\text{H}^+) > c(\\text{OH}^-)$），且由 $\\text{NaHC}_2\\text{O}_4$ 溶液的质子守恒 $c(\\text{C}_2\\text{O}_4^{2-}) - c(\\text{H}_2\\text{C}_2\\text{O}_4) = c(\\text{H}^+) - c(\\text{OH}^-) > 0$（注：$\\text{H}_2\\text{C}_2\\text{O}_4$ 主要来自 $2\\text{HC}_2\\text{O}_4^- \\rightleftharpoons \\text{H}_2\\text{C}_2\\text{O}_4 + \\text{C}_2\\text{O}_4^{2-}$）可严格推出 $c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{H}_2\\text{C}_2\\text{O}_4)$；由于弱酸根电离和水解均微弱，主体粒子仍为 $\\text{Na}^+$ 和 $\\text{HC}_2\\text{O}_4^-$，因此 $c(\\text{Na}^+) > c(\\text{HC}_2\\text{O}_4^-) > c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{H}_2\\text{C}_2\\text{O}_4) > c(\\text{OH}^-)$。"
+        ],
+        "answer": "$K_{a1} = 5.0 \\times 10^{-2}$，$K_{a2} = 5.0 \\times 10^{-5}$，$K_h(\\text{HC}_2\\text{O}_4^-) = 2.0 \\times 10^{-13}$；$\\text{pH} = 4.30$ 时 $\\frac{c(\\text{H}_2\\text{C}_2\\text{O}_4)}{c(\\text{C}_2\\text{O}_4^{2-})} = 1.0 \\times 10^{-3}$；$V(\\text{NaOH}) = 20.00\\ \\text{mL}$ 时溶液呈酸性，浓度顺序为 $c(\\text{Na}^+) > c(\\text{HC}_2\\text{O}_4^-) > c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{H}_2\\text{C}_2\\text{O}_4) > c(\\text{OH}^-)$。",
+        "rubric": [
+          "正确求出 $K_{a1} = 5.0 \\times 10^{-2}$ 与 $K_{a2} = 5.0 \\times 10^{-5}$（2分）",
+          "正确求出 $K_h(\\text{HC}_2\\text{O}_4^-) = 2.0 \\times 10^{-13}$ 及比值 $1.0 \\times 10^{-3}$（1分）",
+          "依据 $K_{a2} > K_h$ 正确判断溶液呈酸性（1分）",
+          "正确写出五种粒子浓度的大小顺序（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-titration-curve",
+            "title": "酸碱中和滴定曲线与分布系数 · 交点求 Ka、缓冲半当量点与突跃判读"
+          },
+          {
+            "lessonId": "chem-ionization",
+            "title": "弱电解质的电离平衡 · Ka/Kb、稀释越稀越电离与强弱酸对比"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "写出 $V(\\text{NaOH}) = 40.00\\ \\text{mL}$ 时（$\\text{Na}_2\\text{C}_2\\text{O}_4$ 溶液）的电荷守恒、物料守恒和质子守恒关系式；当 $V(\\text{NaOH}) = 30.00\\ \\text{mL}$ 时（溶液呈酸性），联立该混合溶液的电荷守恒与物料守恒，推导 $c(\\text{C}_2\\text{O}_4^{2-}) - c(\\text{HC}_2\\text{O}_4^-)$ 的表达式并比较 $c(\\text{C}_2\\text{O}_4^{2-})$ 与 $c(\\text{HC}_2\\text{O}_4^-)$ 的相对大小。",
+        "points": 5,
+        "steps": [
+          "第一步：书写 $V(\\text{NaOH}) = 40.00\\ \\text{mL}$ 时 $\\text{Na}_2\\text{C}_2\\text{O}_4$ 溶液的[[thm:chem-hydrolysis|三大守恒]]。阳离子总正电荷等于阴离子总负电荷（电荷守恒）：$c(\\text{Na}^+) + c(\\text{H}^+) = c(\\text{OH}^-) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{C}_2\\text{O}_4^{2-})$；钠元素与总碳元素物质的量之比为 $2:1$（物料守恒）：$c(\\text{Na}^+) = 2[c(\\text{H}_2\\text{C}_2\\text{O}_4) + c(\\text{HC}_2\\text{O}_4^-) + c(\\text{C}_2\\text{O}_4^{2-})]$。",
+          "第二步：消去 $c(\\text{Na}^+)$ 导出质子守恒。将物料守恒代入电荷守恒并化简：$2c(\\text{H}_2\\text{C}_2\\text{O}_4) + 2c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{C}_2\\text{O}_4^{2-}) + c(\\text{H}^+) = c(\\text{OH}^-) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{C}_2\\text{O}_4^{2-})$，整理得质子守恒：$c(\\text{OH}^-) = c(\\text{H}^+) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{H}_2\\text{C}_2\\text{O}_4)$。",
+          "第三步：建立 $V(\\text{NaOH}) = 30.00\\ \\text{mL}$ 时的守恒方程。此时 $n(\\text{Na}^+) = 3.00\\ \\text{mmol}$，总碳量 $n_{\\text{总}}(\\text{C}_2\\text{O}_4) = 2.00\\ \\text{mmol}$，即 $\\text{Na}$ 与草酸根系粒子之比为 $3:2$，故物料守恒为 $2c(\\text{Na}^+) = 3[c(\\text{H}_2\\text{C}_2\\text{O}_4) + c(\\text{HC}_2\\text{O}_4^-) + c(\\text{C}_2\\text{O}_4^{2-})]$；电荷守恒仍为 $c(\\text{Na}^+) + c(\\text{H}^+) = c(\\text{OH}^-) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{C}_2\\text{O}_4^{2-})$。",
+          "第四步：消元比较 $c(\\text{C}_2\\text{O}_4^{2-})$ 与 $c(\\text{HC}_2\\text{O}_4^-)$。将电荷守恒乘以 $2$ 得 $2c(\\text{Na}^+) + 2c(\\text{H}^+) = 2c(\\text{OH}^-) + 2c(\\text{HC}_2\\text{O}_4^-) + 4c(\\text{C}_2\\text{O}_4^{2-})$，把物料守恒代入左侧得 $3c(\\text{H}_2\\text{C}_2\\text{O}_4) + 3c(\\text{HC}_2\\text{O}_4^-) + 3c(\\text{C}_2\\text{O}_4^{2-}) + 2c(\\text{H}^+) = 2c(\\text{OH}^-) + 2c(\\text{HC}_2\\text{O}_4^-) + 4c(\\text{C}_2\\text{O}_4^{2-})$，移项得 $c(\\text{C}_2\\text{O}_4^{2-}) - c(\\text{HC}_2\\text{O}_4^-) = 3c(\\text{H}_2\\text{C}_2\\text{O}_4) + 2c(\\text{H}^+) - 2c(\\text{OH}^-)$。因混合液呈酸性，$c(\\text{H}^+) > c(\\text{OH}^-)$ 且 $c(\\text{H}_2\\text{C}_2\\text{O}_4) > 0$，右侧恒大于 $0$，故 $c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{HC}_2\\text{O}_4^-)$。"
+        ],
+        "answer": "$V = 40.00\\ \\text{mL}$ 时：电荷守恒 $c(\\text{Na}^+) + c(\\text{H}^+) = c(\\text{OH}^-) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{C}_2\\text{O}_4^{2-})$；物料守恒 $c(\\text{Na}^+) = 2[c(\\text{H}_2\\text{C}_2\\text{O}_4) + c(\\text{HC}_2\\text{O}_4^-) + c(\\text{C}_2\\text{O}_4^{2-})]$；质子守恒 $c(\\text{OH}^-) = c(\\text{H}^+) + c(\\text{HC}_2\\text{O}_4^-) + 2c(\\text{H}_2\\text{C}_2\\text{O}_4)$。$V = 30.00\\ \\text{mL}$ 时：$c(\\text{C}_2\\text{O}_4^{2-}) - c(\\text{HC}_2\\text{O}_4^-) = 3c(\\text{H}_2\\text{C}_2\\text{O}_4) + 2c(\\text{H}^+) - 2c(\\text{OH}^-) > 0$，故 $c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{HC}_2\\text{O}_4^-)$。",
+        "rubric": [
+          "正确写出 $\\text{Na}_2\\text{C}_2\\text{O}_4$ 溶液的电荷守恒与物料守恒（2分）",
+          "正确写出 $\\text{Na}_2\\text{C}_2\\text{O}_4$ 溶液的质子守恒（1分）",
+          "正确联立 $V = 30.00\\ \\text{mL}$ 时的守恒式推出 $c(\\text{C}_2\\text{O}_4^{2-}) - c(\\text{HC}_2\\text{O}_4^-) = 3c(\\text{H}_2\\text{C}_2\\text{O}_4) + 2c(\\text{H}^+) - 2c(\\text{OH}^-)$（1分）",
+          "结合酸性条件正确得出 $c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{HC}_2\\text{O}_4^-)$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-hydrolysis",
+            "title": "盐类水解与三大守恒 · 电荷守恒、物料守恒、质子守恒与离子浓度排序"
+          },
+          {
+            "lessonId": "chem-ion-concentration",
+            "title": "离子浓度大小比较专项 · 电荷、物料与质子三大守恒实战"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "写出用 $\\text{Na}_2\\text{C}_2\\text{O}_4$ 溶液将难溶 $\\text{CaSO}_4$ 转化为 $\\text{CaC}_2\\text{O}_4$ 的离子方程式，并计算常温下该沉淀转化反应的平衡常数 $K$；若平衡后溶液中 $c(\\text{SO}_4^{2-}) = 0.020\\ \\text{mol}\\cdot\\text{L}^{-1}$，求溶液中残留的 $c(\\text{C}_2\\text{O}_4^{2-})$；另在维持溶液 $\\text{pH} = 4.30$ 的条件下向含 $\\text{Ca}^{2+}$ 的废水中加入草酸钠溶液，为使 $\\text{Ca}^{2+}$ 沉淀完全，溶液中总草酸物种浓度 $c_{\\text{总}}(\\text{C}_2\\text{O}_4)$ 至少应达到多少（保留两位有效数字）？",
+        "points": 5,
+        "steps": [
+          "第一步：依据[[thm:chem-ksp|沉淀转化与溶度积]]书写离子方程式并求平衡常数。反应为 $\\text{CaSO}_4(\\text{s}) + \\text{C}_2\\text{O}_4^{2-}(\\text{aq}) \\rightleftharpoons \\text{CaC}_2\\text{O}_4(\\text{s}) + \\text{SO}_4^{2-}(\\text{aq})$。分子分母同乘 $c(\\text{Ca}^{2+})$ 得 $K = \\frac{c(\\text{SO}_4^{2-})}{c(\\text{C}_2\\text{O}_4^{2-})} = \\frac{K_{sp}(\\text{CaSO}_4)}{K_{sp}(\\text{CaC}_2\\text{O}_4)} = \\frac{4.6 \\times 10^{-5}}{2.3 \\times 10^{-9}} = 2.0 \\times 10^4$。",
+          "第二步：计算沉淀转化平衡时的 $c(\\text{C}_2\\text{O}_4^{2-})$。由 $K = \\frac{c(\\text{SO}_4^{2-})}{c(\\text{C}_2\\text{O}_4^{2-})}$ 及 $c(\\text{SO}_4^{2-}) = 0.020\\ \\text{mol}\\cdot\\text{L}^{-1}$，得 $c(\\text{C}_2\\text{O}_4^{2-}) = \\frac{0.020}{2.0 \\times 10^4} = 1.0 \\times 10^{-6}\\ \\text{mol}\\cdot\\text{L}^{-1}$。",
+          "第三步：计算 $\\text{Ca}^{2+}$ 沉淀完全所需的游离 $c(\\text{C}_2\\text{O}_4^{2-})$。令 $c(\\text{Ca}^{2+}) = 1.0 \\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$，由 $K_{sp}(\\text{CaC}_2\\text{O}_4) = c(\\text{Ca}^{2+})\\cdot c(\\text{C}_2\\text{O}_4^{2-})$ 得 $c(\\text{C}_2\\text{O}_4^{2-}) = \\frac{2.3 \\times 10^{-9}}{1.0 \\times 10^{-5}} = 2.3 \\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$。",
+          "第四步：结合 $\\text{pH} = 4.30$ 时的分布分数 $\\delta(\\text{C}_2\\text{O}_4^{2-})$ 换算总浓度。由第 (1) 问知 $\\text{pH} = 4.30$ 时 $c(\\text{HC}_2\\text{O}_4^-) = c(\\text{C}_2\\text{O}_4^{2-})$ 且 $\\frac{c(\\text{H}_2\\text{C}_2\\text{O}_4)}{c(\\text{C}_2\\text{O}_4^{2-})} = 1.0 \\times 10^{-3}$，故 $\\delta(\\text{C}_2\\text{O}_4^{2-}) = \\frac{1}{1.0 \\times 10^{-3} + 1 + 1} \\approx 0.500$。因此所需总草酸物种浓度 $c_{\\text{总}}(\\text{C}_2\\text{O}_4) = \\frac{c(\\text{C}_2\\text{O}_4^{2-})}{\\delta(\\text{C}_2\\text{O}_4^{2-})} = \\frac{2.3 \\times 10^{-4}}{0.500} = 4.6 \\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$。"
+        ],
+        "answer": "离子方程式：$\\text{CaSO}_4(\\text{s}) + \\text{C}_2\\text{O}_4^{2-}(\\text{aq}) \\rightleftharpoons \\text{CaC}_2\\text{O}_4(\\text{s}) + \\text{SO}_4^{2-}(\\text{aq})$；$K = 2.0 \\times 10^4$；平衡时 $c(\\text{C}_2\\text{O}_4^{2-}) = 1.0 \\times 10^{-6}\\ \\text{mol}\\cdot\\text{L}^{-1}$；在 $\\text{pH} = 4.30$ 下沉淀完全至少需 $c_{\\text{总}}(\\text{C}_2\\text{O}_4) = 4.6 \\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$。",
+        "rubric": [
+          "正确写出沉淀转化可逆离子方程式并算出 $K = 2.0 \\times 10^4$（2分）",
+          "正确求出平衡时 $c(\\text{C}_2\\text{O}_4^{2-}) = 1.0 \\times 10^{-6}\\ \\text{mol}\\cdot\\text{L}^{-1}$（1分）",
+          "正确算出游离 $c(\\text{C}_2\\text{O}_4^{2-}) = 2.3 \\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$ 并结合 $\\delta(\\text{C}_2\\text{O}_4^{2-}) \\approx 0.500$ 得出 $c_{\\text{总}} = 4.6 \\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-ksp",
+            "title": "沉淀溶解平衡与 $K_{sp}$ · $Q_c$ 判据、沉淀转化与分步沉淀"
+          },
+          {
+            "lessonId": "chem-titration-curve",
+            "title": "酸碱中和滴定曲线与分布系数 · 交点求 Ka、缓冲半当量点与突跃判读"
+          }
+        ]
+      }
+    ],
+    "summary": "本题将二元弱酸滴定曲线、分布分数交点求 $K_a$、三大守恒联立比较与考虑副反应酸效应的 $K_{sp}$ 沉淀转化有机融合。核心易错点有二：一是误认为 $1:1$ 的 $\\text{NaHC}_2\\text{O}_4/\\text{Na}_2\\text{C}_2\\text{O}_4$ 缓冲溶液中 $c(\\text{HC}_2\\text{O}_4^-) = c(\\text{C}_2\\text{O}_4^{2-})$，忽略了溶液呈酸性导致 $c(\\text{C}_2\\text{O}_4^{2-}) > c(\\text{HC}_2\\text{O}_4^-)$；二是在给定 pH 沉淀 $\\text{Ca}^{2+}$ 时忘记用分布分数 $\\delta(\\text{C}_2\\text{O}_4^{2-})$ 将游离离子浓度折算为总浓度。"
+  },
+  {
+    "id": "fr-chem-8",
+    "subject": "chemistry",
+    "topic": "chem-inorganic",
+    "lessonId": "chem-industrial-flow",
+    "year": 2024,
+    "region": "江苏卷",
+    "sourceType": "adapted",
+    "label": "2024 江苏卷改编 · 无机工艺流程题",
+    "level": "L2",
+    "title": "废旧钴酸锂电池正极材料酸浸、除杂、萃取与沉锂工艺流程",
+    "totalPoints": 15,
+    "prompt": "废旧钴酸锂电池正极材料的主要成分为 $\\text{LiCoO}_2$，还含有少量 $\\text{Al}$ 箔残余、$\\text{FeO}$ 和炭黑。工业上回收制备 $\\text{Li}_2\\text{CO}_3$ 与 $\\text{CoSO}_4\\cdot 7\\text{H}_2\\text{O}$ 的主要工艺流程如下：第一步（粉碎酸浸），向粉碎后的正极材料中加入稀 $\\text{H}_2\\text{SO}_4$ 和 $\\text{H}_2\\text{O}_2$ 溶液，充分反应后过滤除去浸渣；第二步（氧化除铁），向浸出液中补加适量 $\\text{H}_2\\text{O}_2$（酸浸过程中因 $\\text{Al}$ 箔还原及 $\\text{H}_2\\text{O}_2$ 局部消耗，滤液中仍残留少量 $\\text{Fe}^{2+}$），使铁元素全部转化为 $\\text{Fe}^{3+}$；第三步（控 pH 除杂），加入 $\\text{Li}_2\\text{CO}_3$ 调节溶液 pH，过滤除去 $\\text{Fe(OH)}_3$ 和 $\\text{Al(OH)}_3$ 沉淀；第四步（萃取与反萃取），向除杂后滤液中加入有机萃取剂 $\\text{HR}$ 的煤油溶液，发生反应 $\\text{Co}^{2+}(\\text{aq}) + 2\\text{HR}(\\text{org}) \\rightleftharpoons \\text{CoR}_2(\\text{org}) + 2\\text{H}^+(\\text{aq})$，分液后向有机相中加入稀 $\\text{H}_2\\text{SO}_4$ 进行反萃取，得到纯净 $\\text{CoSO}_4$ 溶液；第五步（沉锂），向含 $\\text{Li}^+$ 的水相中加入饱和 $\\text{Na}_2\\text{CO}_3$ 溶液，加热搅拌、趁热过滤并洗涤干燥得 $\\text{Li}_2\\text{CO}_3$。已知常温下：$K_{sp}[\\text{Fe(OH)}_3] = 2.8 \\times 10^{-39}$，$K_{sp}[\\text{Al(OH)}_3] = 1.25 \\times 10^{-33}$，$K_{sp}[\\text{Co(OH)}_2] = 1.6 \\times 10^{-15}$；离子浓度 $\\le 1.0 \\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$ 视为沉淀完全；调 pH 前溶液中 $c(\\text{Co}^{2+}) = 0.25\\ \\text{mol}\\cdot\\text{L}^{-1}$；$\\lg 2 \\approx 0.30$，$\\lg 2.8 \\approx 0.45$。现取含 $\\text{LiCoO}_2$ 质量分数为 $75.0\\%$ 的正极废料 $196\\ \\text{g}$（其余成分不含锂），最终获得纯净 $\\text{Li}_2\\text{CO}_3$ 产品 $48.84\\ \\text{g}$。相对原子质量：$\\text{Li}$ 为 $7$，$\\text{Co}$ 为 $59$，$\\text{C}$ 为 $12$，$\\text{O}$ 为 $16$。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "写出酸浸过程中 $\\text{LiCoO}_2$ 与稀 $\\text{H}_2\\text{SO}_4$、$\\text{H}_2\\text{O}_2$ 反应的离子方程式，指出 $\\text{H}_2\\text{O}_2$ 在第一步和第二步中所起的作用分别是什么，并说明浸渣的主要成分及提高酸浸速率的两项措施。",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-redox-ionic|氧化还原电子守恒配平]]书写酸浸反应。$\\text{LiCoO}_2$ 中 $\\text{Co}$ 为 $+3$ 价，被还原为 $\\text{Co}^{2+}$（降 $1$ 价）；$\\text{H}_2\\text{O}_2$ 中 $\\text{O}$ 为 $-1$ 价，被氧化为 $\\text{O}_2$（每分子失 $2$ 个电子）。故 $\\text{LiCoO}_2$ 与 $\\text{H}_2\\text{O}_2$ 计量数比为 $2:1$，再用 $\\text{H}^+$ 和 $\\text{H}_2\\text{O}$ 配平电荷与原子：$2\\text{LiCoO}_2 + \\text{H}_2\\text{O}_2 + 6\\text{H}^+ = 2\\text{Li}^+ + 2\\text{Co}^{2+} + \\text{O}_2\\uparrow + 4\\text{H}_2\\text{O}$。核对电荷：左侧 $+6$，右侧 $2+4=+6$；核对原子：$\\text{Li}$ 为 $2$、$\\text{Co}$ 为 $2$、$\\text{H}$ 为 $8$、$\\text{O}$ 为 $6$，完全守恒。",
+          "第二步：辨析 $\\text{H}_2\\text{O}_2$ 的双重角色。第一步中 $\\text{H}_2\\text{O}_2$ 氧元素化合价从 $-1$ 升至 $0$，作还原剂；第二步中发生 $2\\text{Fe}^{2+} + \\text{H}_2\\text{O}_2 + 2\\text{H}^+ = 2\\text{Fe}^{3+} + 2\\text{H}_2\\text{O}$，氧元素化合价从 $-1$ 降至 $-2$，作氧化剂。",
+          "第三步：判断浸渣成分及酸浸强化措施。正极材料中 $\\text{Al}$、$\\text{FeO}$ 均可溶于稀硫酸，炭黑不溶，故浸渣主要成分为炭黑（$\\text{C}$）。提高酸浸速率可采取适当增大稀硫酸浓度、充分粉碎增大接触面积、搅拌或适当升高温度（注意控制温度以防 $\\text{H}_2\\text{O}_2$ 剧烈分解）。"
+        ],
+        "answer": "离子方程式：$2\\text{LiCoO}_2 + \\text{H}_2\\text{O}_2 + 6\\text{H}^+ = 2\\text{Li}^+ + 2\\text{Co}^{2+} + \\text{O}_2\\uparrow + 4\\text{H}_2\\text{O}$；$\\text{H}_2\\text{O}_2$ 在第一步作还原剂，第二步作氧化剂；浸渣主要成分为炭黑（$\\text{C}$）；提高酸浸速率的措施：粉碎原料、搅拌、适当提高硫酸浓度或适当升温（任意两项合理即可）。",
+        "rubric": [
+          "正确写出并配平 $\\text{LiCoO}_2$ 酸浸反应的离子方程式（2分）",
+          "准确指出 $\\text{H}_2\\text{O}_2$ 在两步中分别作还原剂和氧化剂（1分）",
+          "正确指出浸渣为炭黑并答出两项合理的提高浸出速率措施（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-redox-ionic",
+            "title": "氧化还原反应与离子共存 · 电子守恒配平、强弱规律与离子方程式正误判断"
+          },
+          {
+            "lessonId": "chem-industrial-flow",
+            "title": "化工工艺流程分析 · 浸出率调控、调 pH 除杂区间、氧化还原除杂与产率计算"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "结合溶度积常数计算第三步控 pH 除杂时，为使 $\\text{Fe}^{3+}$ 和 $\\text{Al}^{3+}$ 均沉淀完全且 $\\text{Co}^{2+}$ 不开始沉淀，应控制的溶液 pH 范围（保留两位有效数字）；并说明选用 $\\text{Li}_2\\text{CO}_3$ 调 pH 的优点及若改用过量 $\\text{NaOH}$ 溶液会引发的问题。",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-ksp|分步沉淀 pH 计算]]确定除杂下限。当 $c(\\text{Fe}^{3+}) = 1.0 \\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$ 时，$c(\\text{OH}^-) = \\sqrt[3]{\\frac{2.8 \\times 10^{-39}}{1.0 \\times 10^{-5}}} \\approx 6.5 \\times 10^{-12}\\ \\text{mol}\\cdot\\text{L}^{-1}$，$\\text{pH} \\approx 2.8$。当 $c(\\text{Al}^{3+}) = 1.0 \\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$ 时，$c(\\text{OH}^-) = \\sqrt[3]{\\frac{1.25 \\times 10^{-33}}{1.0 \\times 10^{-5}}} = \\sqrt[3]{125 \\times 10^{-30}} = 5.0 \\times 10^{-10}\\ \\text{mol}\\cdot\\text{L}^{-1}$，$\\text{pOH} = 10 - \\lg 5 = 9 + \\lg 2 = 9.30$，$\\text{pH} = 14 - 9.30 = 4.7$。故须满足 $\\text{pH} \\ge 4.7$。",
+          "第二步：确定 $\\text{Co}^{2+}$ 不沉淀的上限。当 $c(\\text{Co}^{2+}) = 0.25\\ \\text{mol}\\cdot\\text{L}^{-1}$ 时，$c(\\text{OH}^-) = \\sqrt{\\frac{1.6 \\times 10^{-15}}{0.25}} = \\sqrt{6.4 \\times 10^{-15}} = 8.0 \\times 10^{-8}\\ \\text{mol}\\cdot\\text{L}^{-1}$，$\\text{pOH} = 8 - \\lg 8 = 8 - 3\\lg 2 = 8 - 0.90 = 7.10$，故 $\\text{pH} = 14 - 7.10 = 6.9$。综合得控制范围 $4.7 \\le \\text{pH} < 6.9$。",
+          "第三步：分析[[thm:chem-metals-na-al-fe|铝的两性]]与调 pH 试剂选择。加入 $\\text{Li}_2\\text{CO}_3$ 可消耗 $\\text{H}^+$ 促进 $\\text{Fe}^{3+}$、$\\text{Al}^{3+}$ 水解沉淀，且仅引入目标产物阳离子 $\\text{Li}^+$，不引入新杂质；若改用过量强碱 $\\text{NaOH}$，一方面引入杂质 $\\text{Na}^+$，另一方面两性氢氧化物 $\\text{Al(OH)}_3$ 会重新溶解为 $[\\text{Al(OH)}_4]^-$ 导致铝除不净，同时 $\\text{Co}^{2+}$ 也会沉淀生成 $\\text{Co(OH)}_2$ 造成钴损失。"
+        ],
+        "answer": "应控制溶液 pH 范围为 $4.7 \\le \\text{pH} < 6.9$；选用 $\\text{Li}_2\\text{CO}_3$ 可不引入新杂质阳离子（补充目标元素 $\\text{Li}^+$）；若改用过量 $\\text{NaOH}$，会引入 $\\text{Na}^+$、使 $\\text{Al(OH)}_3$ 溶解为 $[\\text{Al(OH)}_4]^-$ 导致除铝不完全，并使 $\\text{Co}^{2+}$ 生成 $\\text{Co(OH)}_2$ 沉淀损失。",
+        "rubric": [
+          "正确算出 $\\text{Al}^{3+}$ 完全沉淀下限 $\\text{pH} = 4.7$（对比 $\\text{Fe}^{3+}$ 的 $2.8$）（1分）",
+          "正确算出 $\\text{Co}^{2+}$ 开始沉淀上限 $\\text{pH} = 6.9$ 并写出区间 $4.7 \\le \\text{pH} < 6.9$（2分）",
+          "准确说明 $\\text{Li}_2\\text{CO}_3$ 不引入新杂质及过量 $\\text{NaOH}$ 引发 $\\text{Al(OH)}_3$ 溶解和 $\\text{Co}^{2+}$ 沉淀的问题（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-ksp",
+            "title": "沉淀溶解平衡与 $K_{sp}$ · $Q_c$ 判据、沉淀转化与分步沉淀"
+          },
+          {
+            "lessonId": "chem-metals-na-al-fe",
+            "title": "钠、铝、铁及其重要化合物 · Na₂O₂ 歧化、两性氢氧化物与 Fe²⁺/Fe³⁺ 转化检验"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "第四步萃取过程中须严格控制水相 pH：解释水相 pH 过低和过高分别会带来什么不利影响；说明加入稀 $\\text{H}_2\\text{SO}_4$ 进行反萃取的原理，并指出流程中可以循环使用的物质是什么。",
+        "points": 4,
+        "steps": [
+          "第一步：从平衡移动角度分析萃取时 pH 的双向限制。萃取平衡为 $\\text{Co}^{2+}(\\text{aq}) + 2\\text{HR}(\\text{org}) \\rightleftharpoons \\text{CoR}_2(\\text{org}) + 2\\text{H}^+(\\text{aq})$。若水相 pH 过低，即 $c(\\text{H}^+)$ 过大，平衡向左移动，导致 $\\text{Co}^{2+}$ 萃取率显著降低。",
+          "第二步：若水相 pH 过高，溶液中 $c(\\text{OH}^-)$ 过大，不仅可能使 $\\text{Co}^{2+}$ 生成 $\\text{Co(OH)}_2$ 沉淀造成乳化或损失，还会削弱对 $\\text{Li}^+$ 等碱金属离子的分离选择性（共萃取率上升）。",
+          "第三步：解释反萃取原理与循环物质。向含 $\\text{CoR}_2$ 的有机相中加入稀 $\\text{H}_2\\text{SO}_4$，增大了 $c(\\text{H}^+)$，促使上述萃取平衡逆向移动，$\\text{Co}^{2+}$ 重新进入水相形成较纯净的 $\\text{CoSO}_4$ 溶液，同时有机相中的萃取剂 $\\text{HR}$ 得以再生，因此含 $\\text{HR}$ 的煤油有机相可返回第四步循环使用。"
+        ],
+        "answer": "pH 过低时 $c(\\text{H}^+)$ 过大，萃取平衡逆向移动导致 $\\text{Co}^{2+}$ 萃取率降低；pH 过高时易导致 $\\text{Co}^{2+}$ 生成 $\\text{Co(OH)}_2$ 沉淀损失且降低钴锂分离选择性。反萃取原理：加入稀 $\\text{H}_2\\text{SO}_4$ 增大 $c(\\text{H}^+)$，使萃取平衡左移，$\\text{Co}^{2+}$ 进入水相形成 $\\text{CoSO}_4$ 溶液并再生 $\\text{HR}$。可循环使用的物质：有机萃取剂 $\\text{HR}$（煤油溶液）。",
+        "rubric": [
+          "正确解释 pH 过低时平衡左移使萃取率下降（1分）",
+          "正确解释 pH 过高时 $\\text{Co}^{2+}$ 易沉淀损失或共萃取选择性降低（1分）",
+          "准确阐述稀 $\\text{H}_2\\text{SO}_4$ 反萃取的平衡移动原理（1分）",
+          "正确指出萃取剂 $\\text{HR}$（有机相）可循环使用（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-industrial-flow",
+            "title": "化工工艺流程分析 · 浸出率调控、调 pH 除杂区间、氧化还原除杂与产率计算"
+          }
+        ]
+      },
+      {
+        "label": "(4)",
+        "ask": "第五步沉锂时已知 $\\text{Li}_2\\text{CO}_3$ 在水中的溶解度随温度升高而减小，请解释操作中“趁热过滤”的目的；并计算上述正极废料制备 $\\text{Li}_2\\text{CO}_3$ 的锂元素产率（忽略第三步加入的 $\\text{Li}_2\\text{CO}_3$ 所引入的锂量，保留三位有效数字）。",
+        "points": 3,
+        "steps": [
+          "第一步：分析趁热过滤的目的。由于 $\\text{Li}_2\\text{CO}_3$ 的溶解度随温度升高而减小，趁热过滤可减少 $\\text{Li}_2\\text{CO}_3$ 沉淀在降温过程中重新溶解带来的产率损失，并利于除去溶解度随温度升高而增大的可溶性杂质（如 $\\text{Na}_2\\text{SO}_4$）。",
+          "第二步：核算原料中锂元素的物质的量。$M(\\text{LiCoO}_2) = 7 + 59 + 2 \\times 16 = 98\\ \\text{g}\\cdot\\text{mol}^{-1}$。原料中 $m(\\text{LiCoO}_2) = 196\\ \\text{g} \\times 75.0\\% = 147\\ \\text{g}$，$n(\\text{LiCoO}_2) = \\frac{147}{98} = 1.50\\ \\text{mol}$，由原子守恒得 $n(\\text{Li}) = 1.50\\ \\text{mol}$。",
+          "第三步：计算理论产量与产率。$M(\\text{Li}_2\\text{CO}_3) = 2 \\times 7 + 12 + 3 \\times 16 = 74\\ \\text{g}\\cdot\\text{mol}^{-1}$。理论生成 $n_{\\text{理论}}(\\text{Li}_2\\text{CO}_3) = \\frac{1}{2}n(\\text{Li}) = 0.750\\ \\text{mol}$，理论质量 $m_{\\text{理论}} = 0.750 \\times 74 = 55.5\\ \\text{g}$。实际产品为 $48.84\\ \\text{g}$，故锂元素产率为 $\\frac{48.84}{55.5} \\times 100\\% = 88.0\\%$。"
+        ],
+        "answer": "趁热过滤的目的：减少 $\\text{Li}_2\\text{CO}_3$ 因温度降低溶解度增大而引起的溶解损失（提高产率），同时利于滤去可溶性钠盐杂质；锂元素产率为 $88.0\\%$。",
+        "rubric": [
+          "结合溶解度随温度变化的特征准确解释趁热过滤的目的（1分）",
+          "正确算出 $n(\\text{Li}) = 1.50\\ \\text{mol}$ 及理论产量 $m_{\\text{理论}}(\\text{Li}_2\\text{CO}_3) = 55.5\\ \\text{g}$（1分）",
+          "正确算出锂元素产率为 $88.0\\%$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-industrial-flow",
+            "title": "化工工艺流程分析 · 浸出率调控、调 pH 除杂区间、氧化还原除杂与产率计算"
+          }
+        ]
+      }
+    ],
+    "summary": "本题完整呈现了废旧锂电池回收的湿法冶金链条：$\\text{H}_2\\text{O}_2$ 在还原浸出与氧化除铁中的双重角色、基于 $K_{sp}$ 的控 pH 沉铁铝边界、有机萃取剂 $\\text{HR}$ 的双向 pH 平衡调控与循环再生，以及利用反常溶解度曲线的趁热过滤和产率核算。易错点在于忽略 $\\text{Co}^{2+}$ 浓度并非 $1.0\\ \\text{mol}\\cdot\\text{L}^{-1}$ 或把 $2\\text{LiCoO}_2 \\to \\text{Li}_2\\text{CO}_3$ 的 $2:1$ 化学计量比漏掉。"
+  },
+  {
+    "id": "fr-chem-9",
+    "subject": "chemistry",
+    "topic": "chem-organic",
+    "lessonId": "chem-organic-info-rxn",
+    "year": 2025,
+    "region": "浙江选考",
+    "sourceType": "mock",
+    "label": "2025 浙江选考模拟 · 有机全合成推断题",
+    "level": "L3",
+    "title": "含羟醛缩合、格氏反应与过酸环氧化的药物中间体合成路线推断",
+    "totalPoints": 15,
+    "prompt": "化合物 E（分子式 $\\text{C}_{10}\\text{H}_{12}\\text{O}_2$）是一种重要的手性药物合成中间体，工业上以芳香醇 A（$\\text{C}_7\\text{H}_8\\text{O}$）为起始原料经如下路线合成：A $\\xrightarrow{\\text{O}_2/\\text{Cu},\\,\\Delta}$ B（$\\text{C}_7\\text{H}_6\\text{O}$） $\\xrightarrow[\\Delta]{\\text{CH}_3\\text{CHO},\\,\\text{NaOH/H}_2\\text{O}}$ C（$\\text{C}_9\\text{H}_8\\text{O}$，肉桂醛） $\\xrightarrow[\\text{2) 饱和 NH}_4\\text{Cl(aq)}]{\\text{1) CH}_3\\text{MgBr}/\\text{干乙醚}}$ D（$\\text{C}_{10}\\text{H}_{12}\\text{O}$） $\\xrightarrow{\\text{mCPBA}/\\text{CH}_2\\text{Cl}_2}$ E（$\\text{C}_{10}\\text{H}_{12}\\text{O}_2$）。已知下列信息反应：(i) 羟醛缩合：$\\text{R}^1\\text{CHO} + \\text{CH}_3\\text{CHO} \\xrightarrow[\\Delta]{\\text{NaOH/H}_2\\text{O}} \\text{R}^1\\text{CH=CHCHO} + \\text{H}_2\\text{O}$；(ii) 格氏反应（醛类主发生 $1,2$-加成）：$\\text{RCHO} + \\text{R}'\\text{MgBr} \\xrightarrow[\\text{2) 饱和 NH}_4\\text{Cl(aq)}]{\\text{1) 干乙醚}} \\text{RCH(OH)R}'$；(iii) 过氧酸环氧化：烯烃与间氯过氧苯甲酸（mCPBA）在 $\\text{CH}_2\\text{Cl}_2$ 中反应，可将碳碳双键转化为三元环醚（环氧乙烷结构），同时生成间氯苯甲酸（$\\text{m-ClC}_6\\text{H}_4\\text{COOH}$）。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "写出 A、B、C、D 的结构简式，并指出反应 C $\\to$ D 的反应类型以及产物 D 分子中含有的官能团名称。",
+        "points": 4,
+        "steps": [
+          "第一步：从分子式与不饱和度反推 A 与 B。A 为芳香醇 $\\text{C}_7\\text{H}_8\\text{O}$，不饱和度 $\\Omega = \\frac{2 \\times 7 + 2 - 8}{2} = 4$（恰为一个苯环），故 A 为苯甲醇 $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$；经铜催化氧化生成 B（$\\text{C}_7\\text{H}_6\\text{O}$），即苯甲醛 $\\text{C}_6\\text{H}_5\\text{CHO}$。",
+          "第二步：应用[[thm:chem-organic-info-rxn|羟醛缩合信息反应]]推导 C。苯甲醛与乙醛发生交叉羟醛缩合并脱水，生成 $\\alpha,\\beta$-不饱和醛 C：$\\text{C}_6\\text{H}_5\\text{CH=CHCHO}$（肉桂醛）。核对分子式：$\\text{C}_9\\text{H}_8\\text{O}$，$\\Omega = 6$（苯环 $4$、双键 $1$、醛基 $1$），完全匹配。",
+          "第三步：应用格氏反应推导 D。肉桂醛与 $\\text{CH}_3\\text{MgBr}$ 在干乙醚中发生 $1,2$-加成（亲核加成）于醛基上，经饱和 $\\text{NH}_4\\text{Cl}$ 水溶液温和酸化水解生成仲醇 D：$\\text{C}_6\\text{H}_5\\text{CH=CHCH(OH)CH}_3$（4-苯基-3-丁烯-2-醇）。核对分子式：$\\text{C}_{10}\\text{H}_{12}\\text{O}$，$\\Omega = 5$（苯环 $4$、双键 $1$），含有的官能团为碳碳双键和（醇）羟基。"
+        ],
+        "answer": "A：$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$；B：$\\text{C}_6\\text{H}_5\\text{CHO}$；C：$\\text{C}_6\\text{H}_5\\text{CH=CHCHO}$；D：$\\text{C}_6\\text{H}_5\\text{CH=CHCH(OH)CH}_3$。C $\\to$ D 的反应类型为加成反应（或格氏加成/亲核加成反应）；D 含有的官能团为碳碳双键、羟基。",
+        "rubric": [
+          "正确写出 A、B、C、D 四个结构简式（2分）",
+          "准确指出 C $\\to$ D 为加成反应（1分）",
+          "正确答出 D 中的官能团名称为碳碳双键和羟基（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-organic-info-rxn",
+            "title": "有机合成高阶信息反应库 · 格氏试剂、过氧酸、臭氧化、羟醛与双烯合成"
+          },
+          {
+            "lessonId": "chem-functional-groups",
+            "title": "醇、酚、醛、羧酸与酯 · 官能团特征反应与银镜/斐林/NaHCO₃ 三把尺子"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "写出反应 D $\\to$ E 的化学方程式，指出 E 分子中含有几个手性碳原子；并说明在 C $\\to$ D 反应中为何必须使用“干乙醚（无水无醇）”作为溶剂，以及后处理采用饱和 $\\text{NH}_4\\text{Cl}$ 水溶液而非强酸的优点。",
+        "points": 4,
+        "steps": [
+          "第一步：依据过氧酸环氧化机理书写 D $\\to$ E 方程式。mCPBA 将 D 中的碳碳双键环氧化为三元环醚，自身被还原为间氯苯甲酸：$\\text{C}_6\\text{H}_5\\text{CH=CHCH(OH)CH}_3 + \\text{m-ClC}_6\\text{H}_4\\text{CO}_3\\text{H} \\xrightarrow{\\text{CH}_2\\text{Cl}_2} \\text{C}_6\\text{H}_5\\text{CH(O)CHCH(OH)CH}_3 + \\text{m-ClC}_6\\text{H}_4\\text{COOH}$（其中 $\\text{CH(O)CH}$ 表示两个相邻碳原子共同连接同一氧原子形成三元环氧结构）。核对原子：左端 D（$\\text{C}_{10}\\text{H}_{12}\\text{O}$）与 mCPBA（$\\text{C}_7\\text{H}_5\\text{ClO}_3$）总计 $\\text{C}_{17}\\text{H}_{17}\\text{ClO}_4$，右端 E（$\\text{C}_{10}\\text{H}_{12}\\text{O}_2$）与间氯苯甲酸（$\\text{C}_7\\text{H}_5\\text{ClO}_2$）总计 $\\text{C}_{17}\\text{H}_{17}\\text{ClO}_4$，完全守恒。",
+          "第二步：辨认 E 中的手性碳原子。以 3,4-环氧-4-苯基-2-丁醇编号：$C_4$ 连接 $-\\text{C}_6\\text{H}_5$、$-\\text{H}$、$-\\text{O}-$（环氧）和 $-C_3$，四个基团互不相同；$C_3$ 连接 $-C_4$、$-\\text{H}$、$-\\text{O}-$（环氧）和 $-\\text{CH(OH)CH}_3$，四个基团互不相同；$C_2$ 连接 $-C_3$、$-\\text{H}$、$-\\text{OH}$ 和 $-\\text{CH}_3$，四个基团互不相同。故 E 分子共含 $3$ 个手性碳原子。",
+          "第三步：分析格氏试剂的溶剂与后处理禁忌。格氏试剂 $\\text{CH}_3\\text{MgBr}$ 具有极强的碱性与亲核性，遇水、醇等含活泼氢的物质会迅速发生水解（$\\text{CH}_3\\text{MgBr} + \\text{H}_2\\text{O} = \\text{CH}_4\\uparrow + \\text{Mg(OH)Br}$）而失效，故必须在无水无醇的干乙醚中进行；后处理使用弱酸性饱和 $\\text{NH}_4\\text{Cl}$ 水溶液，既能使镁醇盐温和质子化水解得到醇 D，又能溶解产生的碱式镁盐沉淀，同时避免强酸引发烯丙醇 D 发生分子内脱水或碳正离子重排副反应。"
+        ],
+        "answer": "化学方程式：$\\text{C}_6\\text{H}_5\\text{CH=CHCH(OH)CH}_3 + \\text{m-ClC}_6\\text{H}_4\\text{CO}_3\\text{H} \\xrightarrow{\\text{CH}_2\\text{Cl}_2} \\text{C}_6\\text{H}_5\\text{CH(O)CHCH(OH)CH}_3 + \\text{m-ClC}_6\\text{H}_4\\text{COOH}$（三元环醚连接于 C3 与 C4 之间）；E 分子中含 $3$ 个手性碳原子；干乙醚原因：防止 $\\text{CH}_3\\text{MgBr}$ 与水或醇中的活泼氢反应而分解失效；使用饱和 $\\text{NH}_4\\text{Cl}$ 溶液的优点：温和酸性条件可使中间体水解且溶解镁盐，防止强酸导致烯丙醇 D 脱水或重排。",
+        "rubric": [
+          "正确写出 D $\\to$ E 的环氧化化学方程式及副产物间氯苯甲酸（2分）",
+          "准确指出 E 分子含 $3$ 个手性碳原子（1分）",
+          "正确解释干乙醚防格氏试剂水解失效及饱和 $\\text{NH}_4\\text{Cl}$ 避免强酸副反应（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-organic-info-rxn",
+            "title": "有机合成高阶信息反应库 · 格氏试剂、过氧酸、臭氧化、羟醛与双烯合成"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "满足下列条件的 E（$\\text{C}_{10}\\text{H}_{12}\\text{O}_2$）的芳香族同分异构体共有多少种？条件：① 分子中含有一个苯环，且苯环上只有两个处于对位的取代基；② 能与 $\\text{NaHCO}_3$ 溶液反应放出 $\\text{CO}_2$。其中核磁共振氢谱恰有 $5$ 组峰（不同化学环境的氢原子有 $5$ 种）的同分异构体的结构简式是什么？",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-isomers|同分异构体限定条件计数]]翻译官能团与骨架信息。E 的分子式为 $\\text{C}_{10}\\text{H}_{12}\\text{O}_2$，$\\Omega = 5$。条件①给出对二取代苯环（$-\\text{C}_6\\text{H}_4-$，占 $\\Omega = 4$）；条件②说明含羧基 $-\\text{COOH}$（占 $\\Omega = 1$ 和全部 $2$ 个 $\\text{O}$ 原子）。扣除苯环与羧基后剩余饱和碳氢片段共 $3$ 个碳原子，需分配在苯环对位的两个取代基 $R_1$ 和 $R_2$ 上（其中一个取代基必携 $-\\text{COOH}$）。",
+          "第二步：按碳数分配 $(n_1, n_2)$ 穷举（因苯环对位对称，不重复交换位置）。情形一 $(0, 3)$：一个取代基为 $-\\text{COOH}$，另一个为丙基（正丙基 $-\\text{CH}_2\\text{CH}_2\\text{CH}_3$ 或异丙基 $-\\text{CH(CH}_3)_2$），共 $2$ 种；情形二 $(1, 2)$：一个取代基为 $-\\text{CH}_3$，另一个为含羧基的两碳链（$-\\text{CH}_2\\text{CH}_2\\text{COOH}$ 或 $-\\text{CH(CH}_3)\\text{COOH}$），共 $2$ 种；情形三 $(2, 1)$：一个取代基为 $-\\text{CH}_2\\text{CH}_3$，另一个为 $-\\text{CH}_2\\text{COOH}$，共 $1$ 种。合计 $2 + 2 + 1 = 5$ 种。",
+          "第三步：依据[[thm:chem-organic-naming-spec|核磁共振氢谱]]确定唯一结构。逐一清点等效氢组数：上述前 4 种结构（对正丙基苯甲酸、对甲基苯丙酸、2-(对甲苯基)丙酸、对乙基苯乙酸）均含 $6$ 组不同化学环境的氢；而对异丙基苯甲酸 $\\text{p-(CH}_3)_2\\text{CHC}_6\\text{H}_4\\text{COOH}$ 中，异丙基的两个甲基等效，苯环上两组对位对称氢各占 $1$ 组，故等效氢共 $5$ 组（面积比 $6:1:2:2:1$）。"
+        ],
+        "answer": "满足条件的同分异构体共有 $5$ 种；其中核磁共振氢谱恰有 $5$ 组峰的结构简式为 $\\text{(CH}_3)_2\\text{CH}-\\text{C}_6\\text{H}_4-\\text{COOH}$（对异丙基苯甲酸，即两个取代基位于苯环对位）。",
+        "rubric": [
+          "准确译出苯环对二取代与含 $-\\text{COOH}$ 的剩余碳数分配方案（1分）",
+          "不重不漏数出共有 $5$ 种同分异构体（2分）",
+          "正确写出核磁共振氢谱含 $5$ 组峰的对异丙基苯甲酸结构简式（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-isomers",
+            "title": "同分异构体 · 不饱和度定骨架、等效氢数取代、苯环对称计数"
+          },
+          {
+            "lessonId": "chem-organic-naming-spec",
+            "title": "有机化合物系统命名与波谱分析 · IUPAC 规则、质谱/红外与核磁共振氢谱"
+          }
+        ]
+      },
+      {
+        "label": "(4)",
+        "ask": "参考本题反应信息，以苯甲醛（$\\text{C}_6\\text{H}_5\\text{CHO}$）和溴乙烷（$\\text{CH}_3\\text{CH}_2\\text{Br}$）为有机原料，设计合成 1,2-环氧-1-苯基丙烷（$\\text{C}_6\\text{H}_5\\text{CH(O)CHCH}_3$）的合理路线（无机试剂及 mCPBA 任选）。",
+        "points": 3,
+        "steps": [
+          "第一步：采用[[thm:chem-organic-synthesis|逆合成分析]]拆解目标分子。目标分子含 $9$ 个碳原子和三元环醚，可由烯烃 1-苯基丙烯（$\\text{C}_6\\text{H}_5\\text{CH=CHCH}_3$）经 mCPBA 环氧化一步得到。",
+          "第二步：逆推烯烃前体。1-苯基丙烯可由仲醇 1-苯基-1-丙醇（$\\text{C}_6\\text{H}_5\\text{CH(OH)CH}_2\\text{CH}_3$）在浓硫酸加热条件下发生消去反应脱水得到（该消去反应优先生成与苯环共轭的内烯烃 1-苯基丙烯）。",
+          "第三步：逆推碳链构建。目标仲醇由 $7$ 碳苯甲醛与 $2$ 碳乙基格氏试剂（$\\text{CH}_3\\text{CH}_2\\text{MgBr}$）发生格氏加成并经饱和 $\\text{NH}_4\\text{Cl}$ 溶液水解得到；而 $\\text{CH}_3\\text{CH}_2\\text{MgBr}$ 可由溴乙烷与镁屑在干乙醚中直接制得。串联正向合成路线即完成。"
+        ],
+        "answer": "合成路线：$\\text{CH}_3\\text{CH}_2\\text{Br} \\xrightarrow[\\text{干乙醚}]{\\text{Mg}} \\text{CH}_3\\text{CH}_2\\text{MgBr} \\xrightarrow[\\text{2) 饱和 NH}_4\\text{Cl(aq)}]{\\text{1) C}_6\\text{H}_5\\text{CHO}} \\text{C}_6\\text{H}_5\\text{CH(OH)CH}_2\\text{CH}_3 \\xrightarrow[\\Delta]{\\text{浓 H}_2\\text{SO}_4} \\text{C}_6\\text{H}_5\\text{CH=CHCH}_3 \\xrightarrow[\\text{CH}_2\\text{Cl}_2]{\\text{mCPBA}} \\text{C}_6\\text{H}_5\\text{CH(O)CHCH}_3$。",
+        "rubric": [
+          "正确由溴乙烷制备格氏试剂并与苯甲醛加成得到 1-苯基-1-丙醇（1分）",
+          "正确设计醇消去得到 1-苯基丙烯（1分）",
+          "正确使用 mCPBA/$\\text{CH}_2\\text{Cl}_2$ 环氧化得到目标产物且各步条件规范（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-organic-synthesis",
+            "title": "有机反应类型与合成路线 · 碳链的增减、逆合成分析与官能团保护"
+          },
+          {
+            "lessonId": "chem-organic-info-rxn",
+            "title": "有机合成高阶信息反应库 · 格氏试剂、过氧酸、臭氧化、羟醛与双烯合成"
+          }
+        ]
+      }
+    ],
+    "summary": "本题将高考高阶信息反应库中的羟醛缩合、格氏 $1,2$-加成与过酸环氧化串联为一条完整的新药中间体合成链，并深入考查无水溶剂与温和后处理机理、多手性中心计数、芳香羧酸同分异构体穷举及逆合成路线设计。易错点在于漏判三元环醚上的两个手性碳（只数醇碳）、将格氏试剂溶剂写成乙醇/水，或在同分异构体分配中忘记苯环对位对称性导致重复计数。"
+  },
+  {
+    "id": "fr-chem-10",
+    "subject": "chemistry",
+    "topic": "chem-experiment",
+    "lessonId": "chem-substance-test",
+    "year": 2024,
+    "region": "湖北卷",
+    "sourceType": "adapted",
+    "label": "2024 湖北卷改编 · 有机制备实验题",
+    "level": "L2",
+    "title": "乙酸正丁酯的回流分水制备、洗涤分液、干燥与蒸馏提纯实验",
+    "totalPoints": 14,
+    "prompt": "实验室利用冰乙酸与正丁醇在浓硫酸催化下制备乙酸正丁酯（$\\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_3$）。实验步骤如下：向装配有分水器、球形冷凝管和温度计的 $100\\ \\text{mL}$ 圆底烧瓶中加入 $14.8\\ \\text{g}$ 正丁醇（约 $18.3\\ \\text{mL}$）、$18.0\\ \\text{g}$ 冰乙酸（约 $17.1\\ \\text{mL}$）、$2\\ \\text{mL}$ 浓硫酸及几片碎瓷片，在分水器中先加水至略低于支管口处，加热回流约 $1\\ \\text{h}$；冷却后将反应液转移至分液漏斗中，依次用水、饱和 $\\text{Na}_2\\text{CO}_3$ 溶液、水洗涤并分液；向有机相中加入适量无水 $\\text{MgSO}_4$ 固体干燥后过滤；最后将滤液转入蒸馏烧瓶中蒸馏，收集目标馏分得纯净乙酸正丁酯 $17.4\\ \\text{g}$。相关物质的物理常数如下：乙酸（$M = 60.0\\ \\text{g}\\cdot\\text{mol}^{-1}$，密度 $1.05\\ \\text{g}\\cdot\\text{cm}^{-3}$，沸点 $117.9\\,^\\circ\\text{C}$，易溶于水）；正丁醇（$M = 74.0\\ \\text{g}\\cdot\\text{mol}^{-1}$，密度 $0.81\\ \\text{g}\\cdot\\text{cm}^{-3}$，沸点 $117.7\\,^\\circ\\text{C}$，微溶于水）；乙酸正丁酯（$M = 116.0\\ \\text{g}\\cdot\\text{mol}^{-1}$，密度 $0.88\\ \\text{g}\\cdot\\text{cm}^{-3}$，沸点 $126.5\\,^\\circ\\text{C}$，难溶于水）。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "写出制备乙酸正丁酯的主反应化学方程式，并写出可能发生的一个副反应的化学方程式；说明实验中使用分水器的目的及如何通过分水器判断酯化反应已基本达到终点。",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-functional-groups|酯化反应规律]]书写主反应。乙酸与正丁醇在浓硫酸、加热条件下发生可逆酯化反应：$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} \\underset{\\Delta}{\\overset{\\text{浓 H}_2\\text{SO}_4}{\\rightleftharpoons}} \\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$。",
+          "第二步：识别浓硫酸加热条件下正丁醇的典型脱水副反应。分子间脱水生成正丁醚：$2\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} \\xrightarrow[\\Delta]{\\text{浓 H}_2\\text{SO}_4} (\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2)_2\\text{O} + \\text{H}_2\\text{O}$；或分子内脱水消去生成 1-丁烯：$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} \\xrightarrow[\\Delta]{\\text{浓 H}_2\\text{SO}_4} \\text{CH}_3\\text{CH}_2\\text{CH=CH}_2\\uparrow + \\text{H}_2\\text{O}$。",
+          "第三步：分析分水器的作用与终点判据。酯化反应为可逆反应，回流中蒸出的水与有机相在冷凝后进入分水器并分层，水在下层被持续分离出反应体系（上层有机相满过支管口自动回流至烧瓶），从而减小生成物浓度、促使化学平衡向正反应方向移动以提高产率。当分水器中水层液面高度不再上升时，说明不再有新的水生成，反应已基本达到终点。"
+        ],
+        "answer": "主反应：$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} \\underset{\\Delta}{\\overset{\\text{浓 H}_2\\text{SO}_4}{\\rightleftharpoons}} \\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_3 + \\text{H}_2\\text{O}$；副反应（任写其一）：$2\\text{C}_4\\text{H}_9\\text{OH} \\xrightarrow[\\Delta]{\\text{浓 H}_2\\text{SO}_4} (\\text{C}_4\\text{H}_9)_2\\text{O} + \\text{H}_2\\text{O}$ 或 $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH} \\xrightarrow[\\Delta]{\\text{浓 H}_2\\text{SO}_4} \\text{CH}_3\\text{CH}_2\\text{CH=CH}_2\\uparrow + \\text{H}_2\\text{O}$；分水器目的：及时分离生成的水，使平衡正向移动以提高酯的产率；终点判据：分水器中水层液面高度不再上升。",
+        "rubric": [
+          "正确写出酯化主反应方程式（含可逆号、浓硫酸与加热条件）（2分）",
+          "正确写出正丁醇分子间或分子内脱水的一个副反应方程式（1分）",
+          "准确说明分水器移水促平衡的作用及水层液面不再上升的终点判据（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-functional-groups",
+            "title": "醇、酚、醛、羧酸与酯 · 官能团特征反应与银镜/斐林/NaHCO₃ 三把尺子"
+          },
+          {
+            "lessonId": "chem-carbonyl-polymer",
+            "title": "醛酮羧酸酯与生物大分子 · 银镜反应、酯化水解与高分子合成"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "在粗产物“水洗—饱和 $\\text{Na}_2\\text{CO}_3$ 溶液洗—水洗”三步洗涤操作中，分别说明前两步洗涤的主要目的；解释为什么不能用 $\\text{NaOH}$ 溶液代替饱和 $\\text{Na}_2\\text{CO}_3$ 溶液，并指出分液时乙酸正丁酯粗品所在层位及正确的取出操作。",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-substance-test|萃取洗涤与分液规范]]分析三步洗涤。第一次水洗可除去反应液中大部分未反应的乙酸和催化剂硫酸，从而显著减少后续饱和 $\\text{Na}_2\\text{CO}_3$ 的用量，并防止剧烈产生大量 $\\text{CO}_2$ 气体引起喷液或冲塞；饱和 $\\text{Na}_2\\text{CO}_3$ 溶液洗用于彻底中和残留的乙酸与硫酸（生成易溶于水的盐），同时降低乙酸正丁酯在水相中的溶解度；第二次水洗则用于洗去残留的 $\\text{Na}_2\\text{CO}_3$ 及生成的可溶性钠盐。",
+          "第二步：辨析 $\\text{NaOH}$ 的禁忌。乙酸正丁酯在强碱性 $\\text{NaOH}$ 溶液中易发生不可逆的碱性水解（皂化反应）：$\\text{CH}_3\\text{COOC}_4\\text{H}_9 + \\text{NaOH} \\to \\text{CH}_3\\text{COONa} + \\text{C}_4\\text{H}_9\\text{OH}$，导致产品严重损失。",
+          "第三步：判断层位与规范分液。由物理常数表知乙酸正丁酯密度为 $0.88\\ \\text{g}\\cdot\\text{cm}^{-3} < 1.0\\ \\text{g}\\cdot\\text{cm}^{-3}$，故有机相位于分液漏斗上层。操作时应先打开旋塞将下层水相从下口放出，关闭旋塞后再将上层乙酸正丁酯粗品从分液漏斗上口倒出。"
+        ],
+        "answer": "第一次水洗：除去大部分 $\\text{H}_2\\text{SO}_4$ 和过量 $\\text{CH}_3\\text{COOH}$，减少 $\\text{Na}_2\\text{CO}_3$ 消耗并防止剧烈产生 $\\text{CO}_2$ 喷溅；饱和 $\\text{Na}_2\\text{CO}_3$ 洗涤：彻底中和残留酸并降低乙酸正丁酯在水中的溶解度；不能用 $\\text{NaOH}$ 代替的原因：强碱会促使乙酸正丁酯发生水解而损失产品；乙酸正丁酯位于上层，下层水相从下口放出后，上层粗酯从分液漏斗上口倒出。",
+        "rubric": [
+          "准确说明第一次水洗和饱和 $\\text{Na}_2\\text{CO}_3$ 洗涤的目的（2分）",
+          "指出 $\\text{NaOH}$ 碱性强会导致乙酸正丁酯水解（1分）",
+          "正确判断有机相在上层且写清下口放水、上口倒酯的操作（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-substance-test",
+            "title": "物质检验、鉴别与分离提纯 · 常见阴阳离子检验顺序、过滤结晶萃取蒸馏操作要点"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "加入无水 $\\text{MgSO}_4$ 固体干燥并过滤后，蒸馏提纯时温度计水银球应置于何处？应选用球形冷凝管还是直形冷凝管？冷却水的流向如何？根据题给沸点数据，应收集大约多少温度的馏分（并指出可能混有的低沸点杂质是什么）？",
+        "points": 3,
+        "steps": [
+          "第一步：核对温度计定位规范。蒸馏时温度计用于测量蒸出气体的沸点而非液体温度，因此温度计水银球上沿应与蒸馏烧瓶支管口下沿相平（位于支管口处）。",
+          "第二步：选择冷凝管并确定水流方向。蒸馏需使冷凝后的馏分顺利流入接收器而避免液体滞留在管内，故必须选用直形冷凝管（不可用用于回流的球形冷凝管）；为保证逆流充分换热，冷却水应从下口进入、上口流出。",
+          "第三步：依据沸点数据选择馏分与辨识杂质。乙酸正丁酯的沸点为 $126.5\\,^\\circ\\text{C}$，而正丁醇沸点为 $117.7\\,^\\circ\\text{C}$、乙酸沸点为 $117.9\\,^\\circ\\text{C}$。由于前步洗涤已除净绝大部分乙酸，有机相中主要残留的未反应低沸点杂质是微溶于水的正丁醇，故蒸馏时应先蒸去低沸点前馏分，再收集 $126.5\\,^\\circ\\text{C}$ 左右（约 $125\\sim 127\\,^\\circ\\text{C}$）的馏分。"
+        ],
+        "answer": "温度计水银球应置于蒸馏烧瓶支管口处；选用直形冷凝管；冷却水下进上出；应收集 $126.5\\,^\\circ\\text{C}$ 左右（约 $125\\sim 127\\,^\\circ\\text{C}$）的馏分；可能混有的主要低沸点杂质是未反应完的正丁醇（沸点 $117.7\\,^\\circ\\text{C}$）。",
+        "rubric": [
+          "正确答出温度计水银球位于蒸馏烧瓶支管口处及选用直形冷凝管（1分）",
+          "正确答出冷却水下进上出（1分）",
+          "正确答出收集 $126.5\\,^\\circ\\text{C}$ 左右（$125\\sim 127\\,^\\circ\\text{C}$）馏分并指出低沸点杂质主要为正丁醇（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-substance-test",
+            "title": "物质检验、鉴别与分离提纯 · 常见阴阳离子检验顺序、过滤结晶萃取蒸馏操作要点"
+          }
+        ]
+      },
+      {
+        "label": "(4)",
+        "ask": "结合投料量判断本实验中的限量反应物，计算分水器中理论上最多能收集到的反应生成水的体积（水的密度按 $1.00\\ \\text{g}\\cdot\\text{cm}^{-3}$ 计），并计算乙酸正丁酯的实际产率（均保留三位有效数字）。",
+        "points": 3,
+        "steps": [
+          "第一步：计算各反应物的物质的量并判别限量反应物。$n(\\text{正丁醇}) = \\frac{14.8\\ \\text{g}}{74.0\\ \\text{g}\\cdot\\text{mol}^{-1}} = 0.200\\ \\text{mol}$；$n(\\text{冰乙酸}) = \\frac{18.0\\ \\text{g}}{60.0\\ \\text{g}\\cdot\\text{mol}^{-1}} = 0.300\\ \\text{mol}$。主反应按 $1:1$ 进行，冰乙酸过量（提高廉价醇以外原料的利用率），故限量反应物为正丁醇（$0.200\\ \\text{mol}$）。",
+          "第二步：计算理论生成水的体积。若正丁醇完全发生主反应酯化，生成 $n_{\\text{理论}}(\\text{H}_2\\text{O}) = 0.200\\ \\text{mol}$，对应质量 $m_{\\text{理论}}(\\text{H}_2\\text{O}) = 0.200 \\times 18.0 = 3.60\\ \\text{g}$，按密度 $1.00\\ \\text{g}\\cdot\\text{cm}^{-3}$ 计，理论上最多收集到 $3.60\\ \\text{mL}$ 水。",
+          "第三步：计算乙酸正丁酯的产率。理论生成 $n_{\\text{理论}}(\\text{酯}) = 0.200\\ \\text{mol}$，理论质量 $m_{\\text{理论}}(\\text{酯}) = 0.200\\ \\text{mol} \\times 116.0\\ \\text{g}\\cdot\\text{mol}^{-1} = 23.2\\ \\text{g}$。实际收集纯净产品 $17.4\\ \\text{g}$，故产率 $= \\frac{17.4}{23.2} \\times 100\\% = 75.0\\%$。"
+        ],
+        "answer": "限量反应物为正丁醇；分水器中理论上最多收集到水的体积为 $3.60\\ \\text{mL}$；乙酸正丁酯的实际产率为 $75.0\\%$。",
+        "rubric": [
+          "通过计算物质的量正确判定限量反应物为正丁醇（1分）",
+          "正确算出理论生成水体积为 $3.60\\ \\text{mL}$（1分）",
+          "正确算出理论产量 $23.2\\ \\text{g}$ 及产率 $75.0\\%$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-experiment-design",
+            "title": "综合实验方案设计与评价 · 控制变量、干扰离子排除、定量测定与误差评价"
+          }
+        ]
+      }
+    ],
+    "summary": "本题涵盖有机制备实验的核心闭环：回流分水移水促平衡、三步洗涤的除酸与控泡逻辑、分液层位与倒出方向、蒸馏冷凝管与温度计定位以及基于限量试剂的水量与产率双核算。常见失分点在于混淆回流用的球形冷凝管与蒸馏用的直形冷凝管，或者忽视冰乙酸过量而错用乙酸的物质的量计算理论产率。"
+  },
+  {
+    "id": "fr-chem-11",
+    "subject": "chemistry",
+    "topic": "chem-equilibrium",
+    "lessonId": "chem-mechanism-kp",
+    "year": 2025,
+    "region": "山东卷",
+    "sourceType": "adapted",
+    "label": "2025 山东卷改编 · 反应原理与多反应平衡",
+    "level": "L3",
+    "title": "$\\text{CH}_4/\\text{CO}_2$ 干重整主副反应竞争、温度拐点与分压平衡常数计算",
+    "totalPoints": 15,
+    "prompt": "利用 $\\text{CH}_4$ 和 $\\text{CO}_2$ 进行干重整制备合成气（$\\text{CO}$ 和 $\\text{H}_2$）是实现碳资源化利用的重要途径。反应体系中存在如下主反应 (I) 和主要副反应（逆水煤气变换反应）(II)：\n主反应 (I)：$\\text{CH}_4(\\text{g}) + \\text{CO}_2(\\text{g}) \\rightleftharpoons 2\\text{CO}(\\text{g}) + 2\\text{H}_2(\\text{g})$ $\\quad \\Delta H_1$\n副反应 (II)：$\\text{CO}_2(\\text{g}) + \\text{H}_2(\\text{g}) \\rightleftharpoons \\text{CO}(\\text{g}) + \\text{H}_2\\text{O}(\\text{g})$ $\\quad \\Delta H_2$\n已知下列热化学方程式（均折算至相应反应条件近似值）：\n① $\\text{CH}_4(\\text{g}) + 2\\text{O}_2(\\text{g}) = \\text{CO}_2(\\text{g}) + 2\\text{H}_2\\text{O}(\\text{g})$ $\\quad \\Delta H = -802\\ \\text{kJ}\\cdot\\text{mol}^{-1}$\n② $\\text{CO}(\\text{g}) + \\frac{1}{2}\\text{O}_2(\\text{g}) = \\text{CO}_2(\\text{g})$ $\\quad \\Delta H = -283\\ \\text{kJ}\\cdot\\text{mol}^{-1}$\n③ $\\text{H}_2(\\text{g}) + \\frac{1}{2}\\text{O}_2(\\text{g}) = \\text{H}_2\\text{O}(\\text{g})$ $\\quad \\Delta H = -242\\ \\text{kJ}\\cdot\\text{mol}^{-1}$\n向一恒温恒压（总压恒为 $p = 160\\ \\text{kPa}$）反应器中按等物质的量投入 $1.0\\ \\text{mol}$ $\\text{CH}_4$ 和 $1.0\\ \\text{mol}$ $\\text{CO}_2$，在某催化剂作用下反应达到平衡时，测得温度-组成曲线中出现以下现象：随着温度从 $400\\,^\\circ\\text{C}$ 升至 $1000\\,^\\circ\\text{C}$，平衡时 $\\text{H}_2\\text{O}(\\text{g})$ 的物质的量先增大后减小，在约 $680\\,^\\circ\\text{C}$ 处出现极大值；同时在某一温度 $T_1$ 下达到平衡时，测得 $\\text{CH}_4$ 的平衡转化率为 $60\\%$，$\\text{CO}_2$ 的平衡转化率为 $80\\%$（忽略积炭等其他副反应）。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "利用盖斯定律计算主反应 (I) 的 $\\Delta H_1$ 和副反应 (II) 的 $\\Delta H_2$；判断主反应 (I) 在什么温度条件下能自发进行（填“高温”“低温”或“任意温度”），并说明判断依据。",
+        "points": 3,
+        "steps": [
+          "第一步：依据[[thm:chem-hess-law|盖斯定律叠加规则]]计算 $\\Delta H_1$。观察目标反应 (I)：$\\text{CH}_4(\\text{g}) + \\text{CO}_2(\\text{g}) \\rightleftharpoons 2\\text{CO}(\\text{g}) + 2\\text{H}_2(\\text{g})$。对比已知方程式，由 ① $- 2 \\times$ ② $- 2 \\times$ ③ 可消去 $\\text{O}_2$ 与 $\\text{H}_2\\text{O}(\\text{g})$：左侧为 $\\text{CH}_4 + 2\\text{O}_2 - 2\\text{CO} - \\text{O}_2 - 2\\text{H}_2 - \\text{O}_2 = \\text{CH}_4 - 2\\text{CO} - 2\\text{H}_2$，右侧为 $\\text{CO}_2 + 2\\text{H}_2\\text{O} - 2\\text{CO}_2 - 2\\text{H}_2\\text{O} = -\\text{CO}_2$，移项恰好等于反应 (I)。因此 $\\Delta H_1 = -802 - 2 \\times (-283) - 2 \\times (-242) = -802 + 566 + 484 = +248\\ \\text{kJ}\\cdot\\text{mol}^{-1}$。",
+          "第二步：计算副反应 (II) 的 $\\Delta H_2$。由 ③ $-$ ② 得 $\\text{H}_2(\\text{g}) - \\text{CO}(\\text{g}) = \\text{H}_2\\text{O}(\\text{g}) - \\text{CO}_2(\\text{g})$，移项即为反应 (II)。故 $\\Delta H_2 = -242 - (-283) = +41\\ \\text{kJ}\\cdot\\text{mol}^{-1}$。",
+          "第三步：判断主反应 (I) 的自发条件。反应 (I) 为吸热反应（$\\Delta H_1 > 0$），且反应前后气体分子数由 $2$ 增至 $4$，属于熵增反应（$\\Delta S_1 > 0$）。根据吉布斯自由能判据 $\\Delta G = \\Delta H - T\\Delta S < 0$，仅在高温下满足 $T\\Delta S_1 > \\Delta H_1$，故主反应 (I) 在高温条件下能自发进行。"
+        ],
+        "answer": "$\\Delta H_1 = +248\\ \\text{kJ}\\cdot\\text{mol}^{-1}$，$\\Delta H_2 = +41\\ \\text{kJ}\\cdot\\text{mol}^{-1}$；主反应 (I) 在高温条件下能自发进行，依据是 $\\Delta H_1 > 0$、$\\Delta S_1 > 0$，高温下才能满足 $\\Delta G = \\Delta H_1 - T\\Delta S_1 < 0$。",
+        "rubric": [
+          "正确算出 $\\Delta H_1 = +248\\ \\text{kJ}\\cdot\\text{mol}^{-1}$（1分）",
+          "正确算出 $\\Delta H_2 = +41\\ \\text{kJ}\\cdot\\text{mol}^{-1}$（1分）",
+          "正确判断主反应在高温下自发进行并给出 $\\Delta H > 0, \\Delta S > 0$ 依据（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-hess-law",
+            "title": "反应热与盖斯定律 · 键能估算 $\\Delta H$ 与路径叠加的符号规则"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "解释平衡体系中 $\\text{H}_2\\text{O}(\\text{g})$ 的物质的量随温度升高呈现“先增大后减小”（在约 $680\\,^\\circ\\text{C}$ 出现拐点）的原因；并分析在其他条件不变时，降低总压强 $p$ 对 $\\text{CH}_4$ 平衡转化率以及合成气中 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值的影响（说明理由）。",
+        "points": 4,
+        "steps": [
+          "第一步：依据[[thm:chem-balance-graph|多重平衡温度拐点分析]]解释 $\\text{H}_2\\text{O}(\\text{g})$ 极大值的成因。主反应 (I) 和副反应 (II) 均为吸热反应，但 $\\Delta H_1 = +248\\ \\text{kJ}\\cdot\\text{mol}^{-1} \\gg \\Delta H_2 = +41\\ \\text{kJ}\\cdot\\text{mol}^{-1}$。在低于 $680\\,^\\circ\\text{C}$ 的低温区间，反应 (I) 的转化程度仍较低，但升温同时提高 $K_{p1}$ 与 $K_{p2}$，促使副反应 (II) 正向移动（同时少量生成的 $\\text{H}_2$ 立即被 $\\text{CO}_2$ 消耗），故 $n(\\text{H}_2\\text{O})$ 随温度升高而增大。",
+          "第二步：分析高于 $680\\,^\\circ\\text{C}$ 的高温区间。由于 $\\Delta H_1 \\gg \\Delta H_2$，升温时 $K_{p1}$ 的增幅远大于 $K_{p2}$，主反应 (I) 占据主导并剧烈消耗 $\\text{CO}_2$、大量生成 $\\text{CO}$，导致 $\\frac{p(\\text{CO})}{p(\\text{CO}_2)}$ 急剧增大，反过来促使副反应 (II) 平衡向左（逆反应方向）移动，从而使 $n(\\text{H}_2\\text{O})$ 转为下降。",
+          "第三步：分析减压对双平衡的联动影响。降低总压强 $p$，主反应 (I) 为气体分子数增大的反应（$\\Delta n_g = +2$），平衡显著正向移动，$\\text{CH}_4$ 平衡转化率增大。虽然副反应 (II) 本身气体分子数不变（$\\Delta n_g = 0$），但主反应 (I) 右移使体系中 $p(\\text{CO}_2)$ 降低而 $p(\\text{CO})$ 相对升高，根据浓度商/分压商判据，反应 (II) 的平衡间接向左移动（受抑制），生成 $\\text{H}_2$ 被消耗的比例减小，因此合成气中 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值增大（趋近于 $1$）。"
+        ],
+        "answer": "低温区（$< 680\\,^\\circ\\text{C}$），升温使吸热的副反应 (II) 正移程度大于主反应 (I)，$n(\\text{H}_2\\text{O})$ 增大；高温区（$> 680\\,^\\circ\\text{C}$），因 $\\Delta H_1 \\gg \\Delta H_2$，主反应 (I) 占据主导，大量消耗 $\\text{CO}_2$ 并生成 $\\text{CO}$，抑制副反应 (II)（使其逆移），故 $n(\\text{H}_2\\text{O})$ 减小。降低压强时：$\\text{CH}_4$ 平衡转化率增大，$\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值增大（原因：减压使主反应 (I) 右移导致 $\\text{CO}_2$ 减少、$\\text{CO}$ 增多，间接抑制消耗 $\\text{H}_2$ 的副反应 (II)）。",
+        "rubric": [
+          "正确解释低温段副反应 (II) 主导升温正移导致 $n(\\text{H}_2\\text{O})$ 上升（1分）",
+          "结合 $\\Delta H_1 \\gg \\Delta H_2$ 正确解释高温段主反应 (I) 占优抑制副反应 (II) 导致 $n(\\text{H}_2\\text{O})$ 下降（1分）",
+          "正确判断减压使 $\\text{CH}_4$ 转化率增大及理由（1分）",
+          "正确判断减压使 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 增大并给出 (I) 间接抑制 (II) 的理由（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-balance-graph",
+            "title": "平衡图像与转化率分析 · 先拐先平数值大、定一议二与恒压恒容加气"
+          },
+          {
+            "lessonId": "chem-balance-law",
+            "title": "化学平衡常数与勒夏特列原理 · 三段式、浓度商 $Q$ 与多重平衡"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "在温度 $T_1$、恒压 $p = 160\\ \\text{kPa}$ 平衡状态下，计算：① 副反应 (II) 消耗的 $\\text{CO}_2$ 物质的量与生成 $\\text{CO}$ 的选择性 $S(\\text{CO}) = \\frac{\\text{主反应(I)消耗的 }n(\\text{CO}_2)}{\\text{总消耗的 }n(\\text{CO}_2)} \\times 100\\%$；② 平衡时混合气体总物质的量 $n_{\\text{总}}$ 及合成气中 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$；③ 该温度下主反应 (I) 的分压平衡常数 $K_{p1}$（单位 $\\text{kPa}^2$）与副反应 (II) 的分压平衡常数 $K_{p2}$。",
+        "points": 5,
+        "steps": [
+          "第一步：建立[[thm:chem-mechanism-kp|双反应分压三段式]]。设主反应 (I) 消耗 $\\text{CH}_4$ 为 $x$，副反应 (II) 消耗 $\\text{CO}_2$ 为 $y$。因为 $\\text{CH}_4$ 仅在主反应 (I) 中消耗，故 $x = 1.0 \\times 60\\% = 0.60\\ \\text{mol}$；总消耗的 $\\text{CO}_2$ 为 $x + y = 1.0 \\times 80\\% = 0.80\\ \\text{mol}$，解得 $y = 0.20\\ \\text{mol}$。因此 $S(\\text{CO}) = \\frac{0.60}{0.80} \\times 100\\% = 75.0\\%$。",
+          "第二步：核算平衡时各组分物质的量与总物质的量。\n- $n(\\text{CH}_4) = 1.0 - 0.60 = 0.40\\ \\text{mol}$\n- $n(\\text{CO}_2) = 1.0 - 0.60 - 0.20 = 0.20\\ \\text{mol}$\n- $n(\\text{CO}) = 2x + y = 2(0.60) + 0.20 = 1.40\\ \\text{mol}$\n- $n(\\text{H}_2) = 2x - y = 2(0.60) - 0.20 = 1.00\\ \\text{mol}$\n- $n(\\text{H}_2\\text{O}) = y = 0.20\\ \\text{mol}$\n元素守恒复核：C $= 0.40 + 0.20 + 1.40 = 2.00$，H $= 4(0.40) + 2(1.00) + 2(0.20) = 4.00$，O $= 2(0.20) + 1.40 + 0.20 = 2.00$，完全守恒。总物质的量 $n_{\\text{总}} = 0.40 + 0.20 + 1.40 + 1.00 + 0.20 = 3.20\\ \\text{mol}$；$\\frac{n(\\text{H}_2)}{n(\\text{CO})} = \\frac{1.00}{1.40} = \\frac{5}{7} \\approx 0.71$。",
+          "第三步：计算平衡分压。恒压 $p = 160\\ \\text{kPa}$，由 $p_i = \\frac{n_i}{n_{\\text{总}}} p$（此比例恰为 $50\\ \\text{kPa}\\cdot\\text{mol}^{-1}$）得：$p(\\text{CH}_4) = 20\\ \\text{kPa}$，$p(\\text{CO}_2) = 10\\ \\text{kPa}$，$p(\\text{CO}) = 70\\ \\text{kPa}$，$p(\\text{H}_2) = 50\\ \\text{kPa}$，$p(\\text{H}_2\\text{O}) = 10\\ \\text{kPa}$。",
+          "第四步：代入分压平衡常数表达式计算。$K_{p1} = \\frac{p^2(\\text{CO})\\cdot p^2(\\text{H}_2)}{p(\\text{CH}_4)\\cdot p(\\text{CO}_2)} = \\frac{70^2 \\times 50^2}{20 \\times 10} = \\frac{4900 \\times 2500}{200} = 6.125 \\times 10^4\\ \\text{kPa}^2$（或 $61250\\ \\text{kPa}^2$）；$K_{p2} = \\frac{p(\\text{CO})\\cdot p(\\text{H}_2\\text{O})}{p(\\text{CO}_2)\\cdot p(\\text{H}_2)} = \\frac{70 \\times 10}{10 \\times 50} = 1.4$。"
+        ],
+        "answer": "副反应 (II) 消耗 $\\text{CO}_2$ 为 $0.20\\ \\text{mol}$，$S(\\text{CO}) = 75.0\\%$；$n_{\\text{总}} = 3.20\\ \\text{mol}$，$\\frac{n(\\text{H}_2)}{n(\\text{CO})} = \\frac{5}{7}$（约 $0.71$）；$K_{p1} = 6.125 \\times 10^4\\ \\text{kPa}^2$（$61250\\ \\text{kPa}^2$），$K_{p2} = 1.4$。",
+        "rubric": [
+          "正确算出 $y = 0.20\\ \\text{mol}$ 及 $S(\\text{CO}) = 75.0\\%$（1分）",
+          "正确列出平衡时五种气体物质的量并得出 $n_{\\text{总}} = 3.20\\ \\text{mol}$ 与 $\\frac{n(\\text{H}_2)}{n(\\text{CO})} = \\frac{5}{7}$（1分）",
+          "正确计算各组分平衡分压（1分）",
+          "正确算出 $K_{p1} = 6.125 \\times 10^4\\ \\text{kPa}^2$（含单位）与 $K_{p2} = 1.4$（2分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-mechanism-kp",
+            "title": "多步反应机理能垒图、决速步、速率常数与 Kp · 催化剂、选择性与分压三段式"
+          },
+          {
+            "lessonId": "chem-balance-law",
+            "title": "化学平衡常数与勒夏特列原理 · 三段式、浓度商 $Q$ 与多重平衡"
+          }
+        ]
+      },
+      {
+        "label": "(4)",
+        "ask": "实际工业生产中还可能伴随积炭副反应 (III)：$\\text{CH}_4(\\text{g}) \\rightleftharpoons \\text{C}(\\text{s}) + 2\\text{H}_2(\\text{g})$。若适当提高原料气中的投料比 $\\frac{n(\\text{CO}_2)}{n(\\text{CH}_4)}$（大于 $1$），请从平衡移动角度分析这对催化剂寿命（积炭量）以及合成气 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值分别带来什么利弊影响。",
+        "points": 3,
+        "steps": [
+          "第一步：分析提高 $\\frac{n(\\text{CO}_2)}{n(\\text{CH}_4)}$ 对积炭生成的抑制作用（利）。提高 $\\text{CO}_2$ 比例可促使主反应 (I) 向右移动，消耗更多的 $\\text{CH}_4$ 并降低体系中 $\\text{CH}_4$ 分压，从而抑制甲烷裂解积炭副反应 (III) 的发生。",
+          "第二步：分析消炭反应对催化剂寿命的保护（利）。体系中富余的 $\\text{CO}_2$ 还能与已沉积在催化剂表面的积炭发生消炭反应（$\\text{C}(\\text{s}) + \\text{CO}_2(\\text{g}) \\rightleftharpoons 2\\text{CO}(\\text{g})$），将固体碳转化为气态 $\\text{CO}$ 移出催化剂表面，有效延长催化剂寿命。",
+          "第三步：分析提高 $\\frac{n(\\text{CO}_2)}{n(\\text{CH}_4)}$ 对合成气组成的负面影响（弊）。过量的 $\\text{CO}_2$ 会促使消耗 $\\text{H}_2$ 并生成 $\\text{CO}$ 的逆水煤气变换副反应 (II) 平衡显著右移，同时消炭反应也会额外生成 $\\text{CO}$，双重作用导致产品合成气中 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值进一步下降，增加后续比例调节或分离能耗。"
+        ],
+        "answer": "利（催化剂寿命）：提高 $\\frac{n(\\text{CO}_2)}{n(\\text{CH}_4)}$ 可促进 $\\text{CH}_4$ 转化为合成气并与积炭发生 $\\text{C} + \\text{CO}_2 \\rightleftharpoons 2\\text{CO}$ 消炭反应，显著减少积炭、延长催化剂寿命。弊（合成气比例）：过量 $\\text{CO}_2$ 会促使副反应 (II) 右移消耗 $\\text{H}_2$ 并生成更多 $\\text{CO}$，导致 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 比值进一步降低。",
+        "rubric": [
+          "正确说明提高 $\\text{CO}_2$ 比例能抑制积炭或发生消炭反应以延长催化剂寿命（2分）",
+          "正确说明过量 $\\text{CO}_2$ 会促进副反应 (II) 右移使 $\\frac{n(\\text{H}_2)}{n(\\text{CO})}$ 下降（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-balance-law",
+            "title": "化学平衡常数与勒夏特列原理 · 三段式、浓度商 $Q$ 与多重平衡"
+          },
+          {
+            "lessonId": "chem-mechanism-kp",
+            "title": "多步反应机理能垒图、决速步、速率常数与 Kp · 催化剂、选择性与分压三段式"
+          }
+        ]
+      }
+    ],
+    "summary": "本题以 $\\text{CH}_4/\\text{CO}_2$ 干重整为载体，串联盖斯定律与热力学自发判据、两个吸热反应竞争下的温度极大值拐点剖析、恒压体系双反应分压三段式与 $K_p$ 精确核算，以及工业投料比权衡。关键易错点在于计算 $K_{p1}$ 时忘记用 $n_{\\text{总}} = 3.20\\ \\text{mol}$ 求各组分平衡分压，以及忽略主反应 (I) 通过改变 $\\text{CO}$ 和 $\\text{CO}_2$ 分压间接抑制副反应 (II) 的耦合效应。"
+  },
+  {
+    "id": "fr-chem-12",
+    "subject": "chemistry",
+    "topic": "chem-structure",
+    "lessonId": "chem-crystal-coord",
+    "year": 2026,
+    "region": "河北卷",
+    "sourceType": "mock",
+    "label": "2026 河北卷模拟 · 物质结构与晶体综合题",
+    "level": "L2",
+    "title": "乙二胺钴配合物结构、手性异构、氢键与 $\\text{CaF}_2$ 型晶胞投影及密度计算",
+    "totalPoints": 14,
+    "prompt": "含钴配合物 $[\\text{Co(en)}_2\\text{Cl}_2]^+$（其中双齿配体 $\\text{en}$ 为乙二胺 $\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$）在立体化学研究与催化领域具有重要地位；萤石（$\\text{CaF}_2$）是典型的离子晶体，其晶胞属面心立方结构，晶胞参数为 $a = 546\\ \\text{pm}$，晶胞中 $\\text{Ca}^{2+}$ 位于顶点和面心，$\\text{F}^-$ 填充在由 $\\text{Ca}^{2+}$ 形成的全部四面体空隙中。已知：$\\text{Co}$ 的原子序数为 $27$；相对原子质量 $\\text{Ca}$ 为 $40.0$、$\\text{F}$ 为 $19.0$；阿伏加德罗常数 $N_A = 6.02 \\times 10^{23}\\ \\text{mol}^{-1}$；$\\sqrt{3} \\approx 1.732$；乙二胺的沸点（$116\\,^\\circ\\text{C}$）远高于摩尔质量相近的三甲胺 $\\text{N(CH}_3)_3$（沸点 $3\\,^\\circ\\text{C}$）。",
+    "subQuestions": [
+      {
+        "label": "(1)",
+        "ask": "写出基态 $\\text{Co}$ 原子的价电子排布式及基态 $\\text{Co}^{3+}$ 的未成对电子数；指出乙二胺（$\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$）分子中 $\\text{C}$ 与 $\\text{N}$ 原子的杂化方式，并从分子间作用力角度解释乙二胺沸点远高于三甲胺的原因。",
+        "points": 3,
+        "steps": [
+          "第一步：依据[[thm:chem-atom-electron|构造原理与洪特规则]]书写电子排布。$\\text{Co}$ 为 $27$ 号元素，基态原子电子排布为 $[\\text{Ar}]3d^74s^2$，价电子排布式为 $3d^74s^2$。失去电子时先失最外层 $4s$ 电子，再失 $3d$ 电子，故基态 $\\text{Co}^{3+}$ 价电子排布为 $3d^6$，根据洪特规则 $5$ 个 $3d$ 轨道中 $1$ 个排满 $2$ 个电子、其余 $4$ 个轨道各排 $1$ 个电子，未成对电子数为 $4$。",
+          "第二步：依据[[thm:chem-vsepr-hybrid|杂化轨道判定]]分析 $\\text{en}$。在 $\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$ 中，每个 $\\text{C}$ 形成 $4$ 个 $\\sigma$ 键、无孤电子对，价层电子对数为 $4$，采取 $sp^3$ 杂化；每个 $\\text{N}$ 形成 $3$ 个 $\\sigma$ 键、有 $1$ 对孤电子对，价层电子对数为 $4$，亦采取 $sp^3$ 杂化。",
+          "第三步：依据[[thm:chem-polarity-intermol|氢键与沸点规律]]解释差异。乙二胺分子中存在电负性很大的 $\\text{N}$ 与直接相连的 $\\text{H}$（$\\text{N}-\\text{H}$ 键），分子间能形成大量氢键（$\\text{N}-\\text{H}\\cdots\\text{N}$）；而三甲胺 $\\text{N(CH}_3)_3$ 中无 $\\text{N}-\\text{H}$ 键，分子间不能形成氢键，仅存在较弱的范德华力，故乙二胺沸点远高于三甲胺。"
+        ],
+        "answer": "基态 $\\text{Co}$ 原子价电子排布式为 $3d^74s^2$；基态 $\\text{Co}^{3+}$ 未成对电子数为 $4$；乙二胺中 $\\text{C}$、$\\text{N}$ 原子均为 $sp^3$ 杂化；原因：乙二胺分子间可形成氢键，而三甲胺分子间不能形成氢键（仅存在范德华力），氢键作用远强于范德华力。",
+        "rubric": [
+          "正确写出价电子排布式 $3d^74s^2$ 及 $\\text{Co}^{3+}$ 未成对电子数 $4$（1分）",
+          "正确答出 $\\text{C}$、$\\text{N}$ 均采取 $sp^3$ 杂化（1分）",
+          "准确答出乙二胺分子间存在氢键而三甲胺分子间无氢键（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-atom-electron",
+            "title": "原子结构与电子排布 · 构造原理、洪特规则特例与电离能反常"
+          },
+          {
+            "lessonId": "chem-vsepr-hybrid",
+            "title": "杂化轨道与 VSEPR 模型 · sp/sp²/sp³ 判型、孤对电子排斥与键角比较"
+          },
+          {
+            "lessonId": "chem-polarity-intermol",
+            "title": "分子极性、范德华力与氢键 · 极性判定、熔沸点异常与溶解度规律"
+          }
+        ]
+      },
+      {
+        "label": "(2)",
+        "ask": "在八面体配离子 $[\\text{Co(en)}_2\\text{Cl}_2]^+$ 中，指出中心离子 $\\text{Co}^{3+}$ 的配位数及形成配位键的配位原子；计算 $1\\ \\text{mol}$ $[\\text{Co(en)}_2\\text{Cl}_2]^+$ 含有的 $\\sigma$ 键物质的量；比较配体 $\\text{en}$ 与 $\\text{Co}^{3+}$ 配位前后 $\\text{C}-\\text{N}-\\text{H}$ 键角的变化趋势并说明理由；判断该配离子的顺式（*cis*）和反式（*trans*）异构体中哪一种存在手性（旋光）异构。",
+        "points": 4,
+        "steps": [
+          "第一步：核对配位数与配位原子。$\\text{en}$ 是双齿配体，每个 $\\text{en}$ 通过 $2$ 个 $\\text{N}$ 原子提供孤电子对配位；$2$ 个 $\\text{en}$ 与 $2$ 个 $\\text{Cl}^-$ 共形成 $2 \\times 2 + 2 = 6$ 个配位键，故 $\\text{Co}^{3+}$ 的配位数为 $6$，配位原子为 $\\text{N}$ 和 $\\text{Cl}$。",
+          "第二步：清点 $\\sigma$ 键总数。$1$ 个 $\\text{en}$（$\\text{H}_2\\text{N}-\\text{CH}_2-\\text{CH}_2-\\text{NH}_2$）分子内含 $4$ 个 $\\text{N}-\\text{H}$、$2$ 个 $\\text{C}-\\text{N}$、$1$ 个 $\\text{C}-\\text{C}$ 和 $4$ 个 $\\text{C}-\\text{H}$，共 $11$ 个 $\\sigma$ 键；$2$ 个 $\\text{en}$ 贡献 $22$ 个 $\\sigma$ 键，加上 $6$ 个配位 $\\sigma$ 键（$4$ 个 $\\text{N}\\to\\text{Co}$ 与 $2$ 个 $\\text{Cl}\\to\\text{Co}$），共计 $28$ 个 $\\sigma$ 键。用原子数与环数校核：配离子共 $27$ 个原子、形成 $2$ 个五元螯合环，$\\sigma$ 键数 $= 27 - 1 + 2 = 28$，完全吻合。故 $1\\ \\text{mol}$ 配离子含 $28\\ \\text{mol}$ $\\sigma$ 键。",
+          "第三步：依据孤电子对排斥比较键角变化。游离 $\\text{en}$ 中 $\\text{N}$ 原子上有一对未成键孤电子对，对成键电子对排斥作用较强（键角小于 $109.5^\\circ$）；配位后孤电子对变为与 $\\text{Co}^{3+}$ 共享的成键电子对，排斥力减弱，故 $\\text{C}-\\text{N}-\\text{H}$ 键角略有增大（更趋近四面体键角）。",
+          "第四步：判别手性异构。反式（*trans*）$[\\text{Co(en)}_2\\text{Cl}_2]^+$ 中两个 $\\text{Cl}^-$ 位于八面体对顶位置，具有对称中心与对称面，能与其镜像完全重合，非手性；顺式（*cis*）$[\\text{Co(en)}_2\\text{Cl}_2]^+$ 中两个 $\\text{Cl}^-$ 相邻，两个双齿 $\\text{en}$ 呈螺旋分布，无对称面与对称中心，与其镜像不能重合，故顺式（*cis*）异构体存在手性（旋光）异构（一对对映体）。"
+        ],
+        "answer": "配位数为 $6$，配位原子为 $\\text{N}$、$\\text{Cl}$；$1\\ \\text{mol}$ 配离子含 $28\\ \\text{mol}$ $\\sigma$ 键；配位后 $\\text{C}-\\text{N}-\\text{H}$ 键角增大，因为 $\\text{N}$ 的孤电子对转变为配位成键电子对，排斥力减弱；顺式（*cis*）$[\\text{Co(en)}_2\\text{Cl}_2]^+$ 存在手性异构。",
+        "rubric": [
+          "正确答出配位数为 $6$ 及配位原子 $\\text{N}$、$\\text{Cl}$（1分）",
+          "正确算出 $28\\ \\text{mol}$ $\\sigma$ 键（1分）",
+          "正确判断配位后键角增大并给出孤对电子转变为成键电子对、排斥减弱的理由（1分）",
+          "正确指出顺式（*cis*）异构体存在手性异构（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-crystal-complex",
+            "title": "配合物与晶体类型比较 · 配位键与配位数、四类晶体的熔沸点、晶胞均摊法与密度计算"
+          },
+          {
+            "lessonId": "chem-vsepr-hybrid",
+            "title": "杂化轨道与 VSEPR 模型 · sp/sp²/sp³ 判型、孤对电子排斥与键角比较"
+          }
+        ]
+      },
+      {
+        "label": "(3)",
+        "ask": "在 $\\text{CaF}_2$ 晶胞中，用均摊法求出每个晶胞含有的 $\\text{Ca}^{2+}$ 和 $\\text{F}^-$ 数目以及二者的配位数；描述该晶胞沿 $c$ 轴方向在 $xy$ 平面上二维投影图中的原子位置与重叠 $z$ 分数坐标；若晶胞棱长为 $a$，写出最近邻 $\\text{Ca}^{2+}$ 与 $\\text{F}^-$ 的核间距以及最近邻两个 $\\text{F}^-$ 之间的核间距。",
+        "points": 4,
+        "steps": [
+          "第一步：依据均摊法计算晶胞组成与配位数。$\\text{Ca}^{2+}$ 位于 $8$ 个顶点和 $6$ 个面心：$8 \\times \\frac{1}{8} + 6 \\times \\frac{1}{2} = 4$；$\\text{F}^-$ 位于晶胞内部全部 $8$ 个小立方体中心（四面体空隙）：$8 \\times 1 = 8$，符合化学式 $\\text{CaF}_2$。每个 $\\text{F}^-$ 周围紧邻 $4$ 个 $\\text{Ca}^{2+}$（正四面体构型），故 $\\text{F}^-$ 配位数为 $4$；由化学式配比 $n(\\text{Ca}^{2+}):n(\\text{F}^-) = 1:2$ 知 $\\text{Ca}^{2+}$ 配位数为 $8$（立方体构型）。",
+          "第二步：依据[[thm:chem-crystal-coord|晶胞二维投影与分数坐标]]分析 $xy$ 平面投影。沿 $c$ 轴投影时：四角 $(0,0)$、$(1,0)$、$(0,1)$、$(1,1)$ 与面心 $(\\frac{1}{2},\\frac{1}{2})$ 处均为重叠的 $\\text{Ca}^{2+}$（$z = 0$ 与 $1$）；四条边中点 $(\\frac{1}{2},0)$、$(0,\\frac{1}{2})$、$(1,\\frac{1}{2})$、$(\\frac{1}{2},1)$ 处为单层 $\\text{Ca}^{2+}$（$z = \\frac{1}{2}$）；内部四个四分点 $(\\frac{1}{4},\\frac{1}{4})$、$(\\frac{3}{4},\\frac{1}{4})$、$(\\frac{1}{4},\\frac{3}{4})$、$(\\frac{3}{4},\\frac{3}{4})$ 处各重叠两个 $\\text{F}^-$（$z = \\frac{1}{4}$ 与 $\\frac{3}{4}$）。",
+          "第三步：计算最近邻离子核间距。最近邻 $\\text{Ca}^{2+}$ 与 $\\text{F}^-$ 分别位于原点 $(0,0,0)$ 与四面体空隙 $(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4})$，核间距等于晶胞体对角线的 $\\frac{1}{4}$，即 $\\frac{\\sqrt{3}}{4}a$；最近邻两个 $\\text{F}^-$ 分别位于 $(\\frac{1}{4},\\frac{1}{4},\\frac{1}{4})$ 与 $(\\frac{3}{4},\\frac{1}{4},\\frac{1}{4})$，核间距为 $\\frac{1}{2}a$。"
+        ],
+        "answer": "每个晶胞含 $4$ 个 $\\text{Ca}^{2+}$ 和 $8$ 个 $\\text{F}^-$；$\\text{Ca}^{2+}$ 配位数为 $8$，$\\text{F}^-$ 配位数为 $4$。$xy$ 投影：$(0,0)/(1,0)/(0,1)/(1,1)/(\\frac{1}{2},\\frac{1}{2})$ 处为 $\\text{Ca}^{2+}$（$z = 0,1$）；$(\\frac{1}{2},0)/(0,\\frac{1}{2})/(1,\\frac{1}{2})/(\\frac{1}{2},1)$ 处为 $\\text{Ca}^{2+}$（$z = \\frac{1}{2}$）；$(\\frac{1}{4},\\frac{1}{4})/(\\frac{3}{4},\\frac{1}{4})/(\\frac{1}{4},\\frac{3}{4})/(\\frac{3}{4},\\frac{3}{4})$ 处为重叠的 $\\text{F}^-$（$z = \\frac{1}{4},\\frac{3}{4}$）。最近邻 $\\text{Ca}^{2+}-\\text{F}^-$ 间距为 $\\frac{\\sqrt{3}}{4}a$，最近邻 $\\text{F}^--\\text{F}^-$ 间距为 $\\frac{1}{2}a$。",
+        "rubric": [
+          "正确算出晶胞含 $4$ 个 $\\text{Ca}^{2+}$、$8$ 个 $\\text{F}^-$ 及配位数 $8$ 和 $4$（1分）",
+          "准确写出 $xy$ 投影中 $\\text{Ca}^{2+}$ 与 $\\text{F}^-$ 的坐标及重叠 $z$ 分数坐标（2分）",
+          "正确写出最近邻 $\\text{Ca}^{2+}-\\text{F}^-$ 间距 $\\frac{\\sqrt{3}}{4}a$ 与 $\\text{F}^--\\text{F}^-$ 间距 $\\frac{1}{2}a$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-crystal-coord",
+            "title": "晶胞二维投影图、原子分数坐标与堆积空隙 · 重叠层高、核间距与空隙占比"
+          },
+          {
+            "lessonId": "chem-crystal-complex",
+            "title": "配合物与晶体类型比较 · 配位键与配位数、四类晶体的熔沸点、晶胞均摊法与密度计算"
+          }
+        ]
+      },
+      {
+        "label": "(4)",
+        "ask": "利用晶胞参数 $a = 546\\ \\text{pm}$，计算最近邻 $\\text{Ca}^{2+}$ 与 $\\text{F}^-$ 之间的核间距（单位 pm，保留三位有效数字）以及 $\\text{CaF}_2$ 晶体的密度 $\\rho$（单位 $\\text{g}\\cdot\\text{cm}^{-3}$，保留三位有效数字）。",
+        "points": 3,
+        "steps": [
+          "第一步：计算最近邻核间距数值。将 $a = 546\\ \\text{pm}$ 代入 $\\frac{\\sqrt{3}}{4}a$ 得 $d(\\text{Ca}^{2+}-\\text{F}^-) = \\frac{1.732}{4} \\times 546 \\approx 236.4\\ \\text{pm}$，保留三位有效数字为 $236\\ \\text{pm}$。",
+          "第二步：依据[[thm:chem-crystal-complex|晶胞密度公式]]建立计算式。每个晶胞含 $4$ 个 $\\text{CaF}_2$ 单元，$M(\\text{CaF}_2) = 40.0 + 2 \\times 19.0 = 78.0\\ \\text{g}\\cdot\\text{mol}^{-1}$。换算长度单位：$1\\ \\text{pm} = 10^{-10}\\ \\text{cm}$，故 $a = 546 \\times 10^{-10}\\ \\text{cm}$，晶胞体积 $V = a^3 = (546 \\times 10^{-10})^3 \\approx 1.628 \\times 10^{-22}\\ \\text{cm}^3$。",
+          "第三步：代入计算密度。$\\rho = \\frac{4 \\times M(\\text{CaF}_2)}{N_A \\cdot V} = \\frac{4 \\times 78.0}{6.02 \\times 10^{23} \\times 1.628 \\times 10^{-22}} = \\frac{312}{97.99} \\approx 3.18\\ \\text{g}\\cdot\\text{cm}^{-3}$。"
+        ],
+        "answer": "最近邻 $\\text{Ca}^{2+}-\\text{F}^-$ 核间距为 $236\\ \\text{pm}$；$\\text{CaF}_2$ 晶体密度为 $3.18\\ \\text{g}\\cdot\\text{cm}^{-3}$。",
+        "rubric": [
+          "正确算出最近邻核间距 $236\\ \\text{pm}$（1分）",
+          "正确列出晶胞密度计算式并完成 pm 到 cm 的单位换算（1分）",
+          "正确算出晶体密度 $3.18\\ \\text{g}\\cdot\\text{cm}^{-3}$（1分）"
+        ],
+        "theoremRefs": [
+          {
+            "lessonId": "chem-crystal-complex",
+            "title": "配合物与晶体类型比较 · 配位键与配位数、四类晶体的熔沸点、晶胞均摊法与密度计算"
+          }
+        ]
+      }
+    ],
+    "summary": "本题综合考查了配合物成键与立体化学（基态离子电子排布、杂化、氢键沸点反常、螯合环 $\\sigma$ 键计数、配位后键角微调及顺式手性判定）与 $\\text{CaF}_2$ 萤石型晶胞（均摊、配位、沿 $c$ 轴投影重叠分数坐标、核间距与密度换算）。易错点在于漏算两个乙二胺五元环中的配位 $\\sigma$ 键（误计为 $22$），以及晶胞密度计算时把 $1\\ \\text{pm} = 10^{-10}\\ \\text{cm}$ 错写成 $10^{-12}\\ \\text{cm}$。"
   }
 ]

@@ -273,3 +273,76 @@
     padding: 10px;
   }
 }
+
+/* ── P2-1: AI 按采分点批改 ── */
+.fr-ai-box {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px dashed var(--accent, #2e6b4e);
+  background: var(--bg-subtle, rgba(46, 107, 78, 0.05));
+  display: grid;
+  gap: 8px;
+}
+
+.fr-ai-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--accent, #2e6b4e);
+}
+
+.fr-ai-input {
+  width: 100%;
+  min-height: 76px;
+  resize: vertical;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid var(--line, rgba(128, 128, 128, 0.3));
+  background: var(--bg-card, transparent);
+  color: var(--ink);
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.fr-ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fr-ai-submit {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--accent, #2e6b4e);
+  background: var(--accent, #2e6b4e);
+  color: var(--on-accent, #ffffff);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fr-ai-submit:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+
+.fr-ai-error {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #b43c35;
+}
+
+.fr-ai-result {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line, rgba(128, 128, 128, 0.25));
+  background: var(--bg-card, transparent);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}

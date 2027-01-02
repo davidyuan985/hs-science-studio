@@ -71,6 +71,33 @@ const PRESET_LABELS: Record<QuizPreset, string> = {
   'mix-10': '综合模拟 10 题',
 }
 
+type MockSpec = {
+  id: 'mock-5' | 'mock-10'
+  label: string
+  count: number
+  durationSec: number
+}
+
+const MOCK_SPECS: MockSpec[] = [
+  { id: 'mock-5', label: '⏱ 限时 5 题（8分钟）', count: 5, durationSec: 480 },
+  { id: 'mock-10', label: '⏱ 限时 10 题（15分钟）', count: 10, durationSec: 900 },
+]
+
+function formatClock(sec: number): string {
+  const s = Math.max(0, Math.floor(sec))
+  const mm = String(Math.floor(s / 60)).padStart(2, '0')
+  const ss = String(s % 60).padStart(2, '0')
+  return `${mm}:${ss}`
+}
+
+type MockReport = {
+  total: number
+  answered: number
+  correct: number
+  elapsedSec: number
+  byModule: Array<{ moduleId: string; title: string; correct: number; total: number; pct: number }>
+}
+
 const optionLetter = (index: number) => String.fromCharCode(65 + index)
 
 export function QuestionBankView({
@@ -97,10 +124,15 @@ export function QuestionBankView({
   const [query, setQuery] = useState('')
   const [page, setPage] = useState(1)
 
-  // Quick quiz mode
+  // Quick quiz & timed mock mode
   const [quizPreset, setQuizPreset] = useState<QuizPreset | null>(null)
   const [quizItems, setQuizItems] = useState<BankQuestion[]>([])
   const [quizResults, setQuizResults] = useState<Record<string, { answered: boolean; independentCorrect: boolean }>>({})
+  const [mockSpec, setMockSpec] = useState<MockSpec | null>(null)
+  const [mockLeftSec, setMockLeftSec] = useState(0)
+  const [mockSubmitted, setMockSubmitted] = useState(false)
+  const [mockReport, setMockReport] = useState<MockReport | null>(null)
+  const isMockPending = Boolean(mockSpec && !mockSubmitted)
 
   // Load subject bank lazily
   useEffect(() => {
@@ -135,8 +167,29 @@ export function QuestionBankView({
     setQuizPreset(null)
     setQuizItems([])
     setQuizResults({})
+    setMockSpec(null)
+    setMockLeftSec(0)
+    setMockSubmitted(false)
+    setMockReport(null)
     setProgress(readExamProgress())
   }, [subject])
+
+  // Countdown tick for active timed mock
+  useEffect(() => {
+    if (!mockSpec || mockSubmitted) return
+    const timer = window.setInterval(() => {
+      setMockLeftSec(prev => (prev <= 1 ? 0 : prev - 1))
+    }, 1000)
+    return () => window.clearInterval(timer)
+  }, [mockSpec, mockSubmitted])
+
+  // Auto-submit when countdown hits zero
+  useEffect(() => {
+    if (mockSpec && !mockSubmitted && mockLeftSec === 0) {
+      submitMockExam()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mockLeftSec, mockSpec, mockSubmitted])
 
   const stats = useMemo(() => computeTierStats(questions, progress), [questions, progress])
 
@@ -163,10 +216,10 @@ export function QuestionBankView({
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
   const safePage = Math.min(page, totalPages)
   const visibleItems = useMemo(() => {
-    if (quizPreset) return quizItems
+    if (quizPreset || mockSpec) return quizItems
     const start = (safePage - 1) * PAGE_SIZE
     return filtered.slice(start, start + PAGE_SIZE)
-  }, [quizPreset, quizItems, filtered, safePage])
+  }, [quizPreset, mockSpec, quizItems, filtered, safePage])
 
   const activeTierTotal = level === 'ALL' ? stats.total : stats.byLevel[level].total
   const activeTierMastered = level === 'ALL' ? stats.mastered : stats.byLevel[level].mastered
@@ -201,6 +254,10 @@ export function QuestionBankView({
 
   function startQuiz(preset: QuizPreset) {
     const picked = pickQuizSet(questions, preset)
+    setMockSpec(null)
+    setMockLeftSec(0)
+    setMockSubmitted(false)
+    setMockReport(null)
     setQuizPreset(preset)
     setQuizItems(picked)
     setQuizResults({})
@@ -213,8 +270,87 @@ export function QuestionBankView({
     })
   }
 
+  function startTimedMock(spec: MockSpec) {
+    const base = pickQuizSet(questions, 'mix-10')
+    const pool = base.length >= spec.count ? base : [...questions].slice(0, spec.count)
+    const picked = pool.slice(0, Math.min(spec.count, pool.length))
+    setQuizPreset(null)
+    setMockSpec(spec)
+    setMockSubmitted(false)
+    setMockReport(null)
+    setMockLeftSec(spec.durationSec)
+    setQuizItems(picked)
+    setQuizResults({})
+    setLocal(prev => {
+      const next = { ...prev }
+      for (const q of picked) {
+        next[q.id] = { ...EMPTY_LOCAL }
+      }
+      return next
+    })
+  }
+
+  function submitMockExam() {
+    if (!mockSpec || mockSubmitted) return
+    let answered = 0
+    let correct = 0
+    let nextMap = readExamProgress()
+    const modBuckets = new Map<string, { title: string; correct: number; total: number }>()
+    const nextLocalPatch: Record<string, LocalItemState> = {}
+    const nextQuizRes: Record<string, { answered: boolean; independentCorrect: boolean }> = {}
+
+    for (const q of quizItems) {
+      const st = stateOf(q.id)
+      const hasPick = st.selected.length > 0
+      const ok = hasPick && isSameAnswer(st.selected, q.answer)
+      if (hasPick) {
+        answered++
+        nextMap = recordExamAttempt(q.id, ok, false)
+      }
+      if (ok) correct++
+      const bucket = modBuckets.get(q.moduleId) ?? { title: q.moduleTitle, correct: 0, total: 0 }
+      bucket.total++
+      if (ok) bucket.correct++
+      modBuckets.set(q.moduleId, bucket)
+      nextLocalPatch[q.id] = { ...st, result: ok ? 'correct' : 'wrong' }
+      nextQuizRes[q.id] = { answered: hasPick, independentCorrect: ok }
+    }
+
+    setProgress(nextMap)
+    setLocal(prev => ({ ...prev, ...nextLocalPatch }))
+    setQuizResults(nextQuizRes)
+    setMockSubmitted(true)
+    setMockReport({
+      total: quizItems.length,
+      answered,
+      correct,
+      elapsedSec: Math.max(0, mockSpec.durationSec - mockLeftSec),
+      byModule: Array.from(modBuckets.entries()).map(([moduleId, b]) => ({
+        moduleId,
+        title: b.title,
+        correct: b.correct,
+        total: b.total,
+        pct: b.total > 0 ? Math.round((b.correct / b.total) * 100) : 0,
+      })).sort((a, b) => a.pct - b.pct),
+    })
+  }
+
+  function revealAllMockSolutions() {
+    setLocal(prev => {
+      const next = { ...prev }
+      for (const q of quizItems) {
+        next[q.id] = { ...(next[q.id] ?? EMPTY_LOCAL), openSolution: true, viewed: true }
+      }
+      return next
+    })
+  }
+
   function exitQuiz() {
     setQuizPreset(null)
+    setMockSpec(null)
+    setMockLeftSec(0)
+    setMockSubmitted(false)
+    setMockReport(null)
     setQuizItems([])
     setQuizResults({})
   }
@@ -238,6 +374,15 @@ export function QuestionBankView({
 
   function pickOption(item: BankQuestion, index: number) {
     const st = stateOf(item.id)
+    if (isMockPending) {
+      const selected = item.answer.length <= 1
+        ? [index]
+        : st.selected.includes(index)
+          ? st.selected.filter(n => n !== index)
+          : [...st.selected, index]
+      patchLocal(item.id, { selected, result: null })
+      return
+    }
     if (item.answer.length <= 1) {
       grade(item, [index])
       return
@@ -413,7 +558,7 @@ export function QuestionBankView({
           </div>
 
           {/* 快捷组卷栏 */}
-          <div className="qb-quiz-bar" role="group" aria-label="快捷组卷">
+          <div className="qb-quiz-bar" role="group" aria-label="快捷组卷与限时模考">
             <span className="qb-quiz-label">快捷组卷</span>
             <div className="qb-quiz-btns">
               {QUIZ_PRESETS.map(p => (
@@ -427,11 +572,22 @@ export function QuestionBankView({
                   {p.label}
                 </button>
               ))}
+              {MOCK_SPECS.map(ms => (
+                <button
+                  key={ms.id}
+                  type="button"
+                  className={'qb-quiz-btn qb-mock-btn' + (mockSpec?.id === ms.id ? ' is-active' : '')}
+                  aria-pressed={mockSpec?.id === ms.id}
+                  onClick={() => startTimedMock(ms)}
+                >
+                  {ms.label}
+                </button>
+              ))}
             </div>
           </div>
 
-          {/* 筛选栏（非组卷模式显示） */}
-          {!quizPreset && (
+          {/* 筛选栏（非组卷/模考模式显示） */}
+          {!quizPreset && !mockSpec && (
             <div className="qb-filters" role="region" aria-label="题目筛选">
               <label className="qb-field">
                 <span>模块</span>
@@ -518,8 +674,57 @@ export function QuestionBankView({
             </div>
           )}
 
-          {/* 组卷横幅 / 结果统计 */}
-          {quizPreset ? (
+          {/* 组卷 / 限时模考横幅与成绩单 */}
+          {mockSpec ? (
+            <div className="qb-mock-panel" role="status">
+              <div className="qb-quiz-banner">
+                <p className="qb-quiz-banner-text">
+                  <strong>限时模考</strong> · {mockSpec.label} · 已选 {quizItems.filter(q => stateOf(q.id).selected.length > 0).length}/{quizItems.length}
+                  {!mockSubmitted && (
+                    <span className={'qb-timer' + (mockLeftSec <= 120 ? ' is-warn' : '')}>
+                      剩余 {formatClock(mockLeftSec)}
+                    </span>
+                  )}
+                </p>
+                <div className="qb-quiz-banner-actions">
+                  {!mockSubmitted ? (
+                    <button type="button" className="qb-btn-primary" onClick={submitMockExam}>
+                      交卷出分
+                    </button>
+                  ) : (
+                    <>
+                      <button type="button" className="qb-btn-subtle" onClick={revealAllMockSolutions}>
+                        查看全部解析
+                      </button>
+                      <button type="button" className="qb-btn-subtle" onClick={() => startTimedMock(mockSpec)}>
+                        再考一套
+                      </button>
+                    </>
+                  )}
+                  <button type="button" className="qb-btn-ghost" onClick={exitQuiz}>
+                    退出模考
+                  </button>
+                </div>
+              </div>
+              {mockSubmitted && mockReport && (
+                <div className="qb-mock-report">
+                  <div className="qb-mock-score">
+                    <strong>{mockReport.correct} / {mockReport.total}</strong>
+                    <span>正确率 {mockReport.total > 0 ? Math.round((mockReport.correct / mockReport.total) * 100) : 0}%</span>
+                    <span>已作答 {mockReport.answered} 题</span>
+                    <span>用时 {formatClock(mockReport.elapsedSec)}</span>
+                  </div>
+                  <div className="qb-mock-mods">
+                    {mockReport.byModule.map(m => (
+                      <span key={m.moduleId} className={'qb-mock-mod-chip' + (m.pct < 70 ? ' is-weak' : '')}>
+                        {m.title} {m.correct}/{m.total}（{m.pct}%）
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          ) : quizPreset ? (
             <div className="qb-quiz-banner" role="status">
               <p className="qb-quiz-banner-text">
                 <strong>组卷模式</strong> · {PRESET_LABELS[quizPreset]} · 已答 {quizAnsweredCount}/{quizItems.length} · 独立答对 {quizCorrectCount}
@@ -568,7 +773,7 @@ export function QuestionBankView({
                 const answerText = q.answer
                   .map(i => `${optionLetter(i)}. ${q.options[i] ?? ''}`)
                   .join('；')
-                const seqNum = quizPreset ? idx + 1 : (safePage - 1) * PAGE_SIZE + idx + 1
+                const seqNum = (quizPreset || mockSpec) ? idx + 1 : (safePage - 1) * PAGE_SIZE + idx + 1
 
                 return (
                   <article
@@ -636,7 +841,7 @@ export function QuestionBankView({
                     </div>
 
                     <div className="qb-actions">
-                      {multi && (
+                      {multi && !isMockPending && (
                         <button
                           type="button"
                           className="qb-btn-primary"
@@ -646,18 +851,22 @@ export function QuestionBankView({
                           提交作答
                         </button>
                       )}
-                      <button
-                        type="button"
-                        className="qb-btn-subtle"
-                        aria-expanded={st.openSolution}
-                        aria-controls={'qb-sol-' + q.id}
-                        onClick={() => toggleSolution(q)}
-                      >
-                        {st.openSolution ? '收起解析' : '查看解析'}
-                      </button>
-                      <button type="button" className="qb-btn-ghost" onClick={() => resetItem(q)}>
-                        重置本题
-                      </button>
+                      {!isMockPending && (
+                        <button
+                          type="button"
+                          className="qb-btn-subtle"
+                          aria-expanded={st.openSolution}
+                          aria-controls={'qb-sol-' + q.id}
+                          onClick={() => toggleSolution(q)}
+                        >
+                          {st.openSolution ? '收起解析' : '查看解析'}
+                        </button>
+                      )}
+                      {!isMockPending && (
+                        <button type="button" className="qb-btn-ghost" onClick={() => resetItem(q)}>
+                          重置本题
+                        </button>
+                      )}
 
                       {q.lessonId && (
                         <button
@@ -717,7 +926,7 @@ export function QuestionBankView({
           )}
 
           {/* 分页 */}
-          {!quizPreset && filtered.length > PAGE_SIZE && (
+          {!quizPreset && !mockSpec && filtered.length > PAGE_SIZE && (
             <nav className="qb-pager" aria-label="题库分页">
               <button
                 type="button"

@@ -861,3 +861,75 @@
     font-size: 14.5px;
   }
 }
+
+/* ── P2-3: 限时模拟小测 ── */
+.qb-mock-btn {
+  border-color: var(--gold-bd, var(--warn, #a66212));
+  color: var(--gold, var(--warn, #a66212));
+}
+
+.qb-mock-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.qb-timer {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.qb-timer.is-warn {
+  background: var(--danger-soft, rgba(180, 60, 53, 0.14));
+  color: var(--danger, #b43c35);
+}
+
+.qb-mock-report {
+  padding: 14px 16px;
+  border-radius: var(--radius-lg, 12px);
+  border: 1px solid var(--accent-bd);
+  background: var(--bg-card);
+  display: grid;
+  gap: 10px;
+}
+
+.qb-mock-score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px 16px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.qb-mock-score strong {
+  font-size: 22px;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.qb-mock-mods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.qb-mock-mod-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--ok-bd, rgba(31, 111, 71, 0.35));
+  background: var(--ok-soft, rgba(31, 111, 71, 0.1));
+  color: var(--ok, #1f6f47);
+}
+
+.qb-mock-mod-chip.is-weak {
+  border-color: var(--danger-bd, rgba(180, 60, 53, 0.35));
+  background: var(--danger-soft, rgba(180, 60, 53, 0.1));
+  color: var(--danger, #b43c35);
+}

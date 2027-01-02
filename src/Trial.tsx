@@ -260,6 +260,8 @@ export function Trial({list,Mark}:{list:Link[];Mark:()=>React.JSX.Element}){
       <ListTree size={16}/>
       <span>全书总目录</span>
      </button>
+     <a className="header-btn hd-cross-link" href="/humanities/" title="切换至语英政史地文科站">文科 ↗</a>
+     <a className="header-btn hd-portal-link" href="/" title="返回双科门户">门户</a>
     </div>
    </div>
   </header>

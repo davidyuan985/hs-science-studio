@@ -844,3 +844,19 @@
     padding: 19px;
   }
 }
+
+/* ── P2-2: 跨站导航链接 ── */
+.trial a.header-btn {
+  text-decoration: none;
+}
+
+.trial a.hd-cross-link {
+  border-color: var(--accent-bd);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.trial a.hd-cross-link:hover,
+.trial a.hd-portal-link:hover {
+  filter: brightness(0.96);
+}

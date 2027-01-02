@@ -1,3 +1,4 @@
+const SYNC_BASE = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
 const SYNC_CODE_KEY = 'ui-sync-code'
 const AUTO_SYNC_KEY = 'ui-sync-auto'
 const CODE_CHARSET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'
@@ -122,7 +123,7 @@ export async function pushCloudSync(code: string, backup: string): Promise<Cloud
   if (!isValidSyncCode(clean)) {
     throw new Error('同步码须为 6–32 位字母、数字、下划线或连字符。')
   }
-  const res = await fetch('/api/ai/sync/push', {
+  const res = await fetch(`${SYNC_BASE}/api/ai/sync/push`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ code: clean, backup }),
@@ -138,7 +139,7 @@ export async function pullCloudSync(code: string): Promise<CloudPullResult> {
   if (!isValidSyncCode(clean)) {
     throw new Error('同步码须为 6–32 位字母、数字、下划线或连字符。')
   }
-  const res = await fetch('/api/ai/sync/pull', {
+  const res = await fetch(`${SYNC_BASE}/api/ai/sync/pull`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ code: clean }),

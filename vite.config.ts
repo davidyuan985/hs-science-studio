@@ -7,10 +7,11 @@ import { BRAND } from './src/platform/brand.ts'
 const pagesBase = '/ShiJieMath/'
 const version = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')).version
 const fullName = BRAND.name + ' · ' + BRAND.subtitle
-export default defineConfig(({ mode }) => {
+const prodBase = process.env.VITE_BASE_PATH || '/science/'
+export default defineConfig(({ command, mode }) => {
   const pages = mode === 'pages'
   return {
-  base: pages ? pagesBase : '/',
+  base: pages ? pagesBase : (command === 'build' ? prodBase : '/'),
   build: pages ? { outDir: 'web', emptyOutDir: true } : undefined,
   plugins: pages ? [
     {

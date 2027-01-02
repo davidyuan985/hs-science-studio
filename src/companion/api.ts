@@ -1,6 +1,7 @@
 import type { CompanionContext, CompanionSource, CompanionStatus, CompanionTurn, ExternalNote, StudioResult } from './types'
 
-const AI_BASE = (import.meta.env.VITE_AI_API_BASE as string | undefined)?.replace(/\/+$/, '') || ''
+const BASE_PREFIX = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '')
+const AI_BASE = (import.meta.env.VITE_AI_API_BASE as string | undefined)?.replace(/\/+$/, '') || BASE_PREFIX
 
 export async function fetchCompanionStatus(): Promise<CompanionStatus> {
   if (import.meta.env.MODE === 'portable') {
